@@ -2942,8 +2942,8 @@ info@erpyas.com
 </table>
 <p>價格<strong>不含增值稅</strong>。<strong>每個方案都包含 CEO 洞察。</strong>結帳時可用美元、英鎊或歐元支付（透過 Stripe 使用銀行卡、Google Pay 或 Apple Pay）。每月需要超過 3,000 張發票？請聯絡我們。</p></div>
 <details class="faq-item"><summary><span>免費試用如何運作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>每個新的 ERPYAS 帳戶都可獲得 <strong>7 天免費試用（5 張發票）</strong>和 CEO 洞察。首次登入應用時自動開始；無需銀行卡。<strong>試用結束時</strong>（7 天后，或 5 張發票提前用完時），我們會透過郵件發給您各個方案和選擇連結。每個電子郵件地址和每個 ERPNext 只能免費試用一次。試用結束後，掃描和 CEO 洞察會暫停，直到您選擇方案；已在 ERPNext 中的發票不受影響。</p></div></details>
-<details class="faq-item"><summary><span>什麼會消耗額度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>AI 讀取的每份單據消耗<strong>一個額度</strong>：- 成為 <strong>ERPNext 草稿</strong>的發票，- 讀取後發現的<strong>重複</strong>（例如對 ERPNext 中已有發票重新拍照），- 讀取後<strong>未被接受</strong>的單據（不是發票、手寫、無法識別）。</p>
-<p>以下<strong>免費</strong>：- <strong>再次傳送同一檔案</strong>（在 AI 讀取前就能識別），- 我方出錯，或 Gemini / ERPNext 不可用，- ERPNext 拒絕草稿（例如您的設定中缺少科目），- 網路中斷後重新傳送同一上傳。</p></div></details>
+<details class="faq-item"><summary><span>什麼會消耗額度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>AI 讀取的每份單據消耗<strong>一個額度</strong>：- 成為 <strong>ERPNext 草稿</strong>的發票，- 讀取後<strong>未被接受</strong>的單據（不是發票、手寫、無法識別）。</p>
+<p>以下<strong>免費</strong>：- <strong>重複的單據</strong>，無論 ERPYAS 在 AI 讀取之前還是之後發現（例如再次傳送同一檔案，或對 ERPNext 中已有發票重新拍照），- 我方出錯，或 Gemini / ERPNext 不可用，- ERPNext 拒絕草稿（例如您的設定中缺少科目），- 網路中斷後重新傳送同一上傳。</p></div></details>
 <details class="faq-item"><summary><span>撤銷發票後額度會退回嗎？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不會。</strong><strong>24 小時撤銷</strong>（見第 6 節）會刪除草稿，讓您可以重新掃描，但已用額度不退還，因為發票已經被讀取。上傳失敗和再次傳送同一檔案從不消耗額度。</p></div></details>
 <details class="faq-item"><summary><span>額度什麼時候續期？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>月付方案：</strong>每個帳單日。</li>
@@ -2989,7 +2989,7 @@ info@erpyas.com
 <p>在應用中（點選寄件匣裡的發票）或在 ERPNext 中開啟它，按備註修正，解除暫扣，然後照常審批。</p></div></details>
 <details class="faq-item"><summary><span>供應商發來更正版發票怎麼辦？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 能識別：- 如果原發票仍是草稿，則更新該草稿。- 如果原發票已提交，則建立新草稿並標記待審。</p></div></details>
 <details class="faq-item"><summary><span>如何防止重複？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 會阻止同一張發票出現兩次，無論是：- 同一檔案，- ERPNext 中已有相同供應商和發票號，- 還是再次掃描的相同發票內容。</p>
-<p>重複時顯示<strong>「已攔截重複」</strong>。再次傳送同一檔案免費；如果 AI 必須讀取發票才能發現重複，則消耗一個額度。</p></div></details></div>
+<p>重複時顯示<strong>「已攔截重複」</strong>，且從不消耗額度。</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>會計的日常流程</h3><div class="faq-intro"><ol>
 <li>發票一到就<strong>掃描</strong>（一張一張或每批最多 50 張）。</li>
 <li><strong>開啟 ERPNext → Buying → Purchase Invoice</strong>，按 <strong>Draft</strong> 篩選。</li>
@@ -3016,7 +3016,7 @@ info@erpyas.com
 <tr>
 <td><strong>已攔截重複</strong></td>
 <td>這張發票已在 ERPNext 中</td>
-<td>無需操作。同一檔案免費；如果 AI 必須讀取則消耗 1 個額度</td>
+<td>無需操作。不消耗額度</td>
 </tr>
 <tr>
 <td><strong>ERP 伺服器暫時不可用</strong></td>
@@ -3055,7 +3055,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>數字可信嗎？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可信。<strong>AI 從不計算您的財務數字。</strong>每個數字都直接來自您的 ERPNext 帳簿，使用標準會計報表，所以您看到的正是帳上的數字。</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>帳戶、隱私與安全</h3><details class="faq-item"><summary><span>幾個人可以共用一個訂閱嗎？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>訂閱屬於<strong>某一個人的 ERPYAS 帳戶</strong>（其 Google 登入）。每位負責掃描的團隊成員都應有自己的帳戶和方案。他們都可以過帳到同一個 ERPNext 公司。</p></div></details>
 <details class="faq-item"><summary><span>我的 ERPNext 金鑰存在哪裡？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>只存在您的手機上</strong>，由手機的安全硬體金鑰庫加密。ERPYAS 伺服器從不儲存它們；每次請求時使用，用完即棄。</p></div></details>
-<details class="faq-item"><summary><span>ERPYAS 會保留我的發票嗎？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不會。</strong> - 發票進入<strong>您自己的 ERPNext</strong>。- 我們只保留執行您帳戶所需的資訊：電子郵件、方案、額度餘額和查重指紋（不是單據本身）。- 為了發現和修復問題：錯誤和崩潰報告（Error ID、應用程式版本、手機型號、Android 版本）。絕不包括您的發票、金額或 ERPNext 金鑰。伺服器日誌保留 30 天，崩潰報告保留 90 天。</p></div></details>
+<details class="faq-item"><summary><span>ERPYAS 會保留我的發票嗎？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不會。</strong> - 發票進入<strong>您自己的 ERPNext</strong>。- 我們只保留執行您帳戶所需的資訊：電子郵件、方案、額度餘額和查重指紋（不是單據本身）。- 最多 24 小時，以免重新傳送的檔案被讀取或收費兩次：每次上傳的回覆，以及 ERPNext 未能儲存發票時 AI 對它的讀取結果。- 為了發現和修復問題：錯誤和崩潰報告（Error ID、應用程式版本、手機型號、Android 版本）。絕不包括您的發票、金額或 ERPNext 金鑰。伺服器日誌保留 30 天，崩潰報告保留 90 天。</p></div></details>
 <details class="faq-item"><summary><span>誰會處理這些資料？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Google Cloud</strong> 執行 ERPYAS（美國區域）。</li>
 <li><strong>Google Gemini</strong> AI 讀取發票。</li>
