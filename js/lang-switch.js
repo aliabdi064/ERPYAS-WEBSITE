@@ -21,10 +21,11 @@
   }
   function href(code) { return (code === "en" ? "/" : "/" + code + "/") + page() + location.search + location.hash; }
   function save(code) { try { localStorage.setItem(KEY, code); } catch (e) { /* private mode: still switches */ } }
-  function flag(code, cls) {
+  function flag(code, cls, lazy) {
     var img = document.createElement("img");
     img.src = "/img/flags/" + code + ".svg"; img.alt = ""; img.width = 24; img.height = 18;
     img.className = cls; img.decoding = "async";
+    if (lazy) img.loading = "lazy";
     return img;
   }
 
@@ -34,24 +35,31 @@
     btn.type = "button"; btn.className = "lang-btn";
     btn.setAttribute("aria-haspopup", "true"); btn.setAttribute("aria-expanded", "false");
     btn.setAttribute("aria-label", LABEL[cur] + ": " + me[2]); btn.title = LABEL[cur];
-    btn.appendChild(flag(me[1], "lang-flag"));
+    btn.appendChild(flag(me[1], "lang-flag", false));
     btn.insertAdjacentHTML("beforeend", '<svg class="lang-chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>');
 
     var menu = document.createElement("div");
     menu.className = "lang-menu"; menu.hidden = true; menu.setAttribute("role", "menu");
-    LANGS.forEach(function (l) {
-      var a = document.createElement("a");
-      a.className = "lang-item"; a.dir = "ltr"; a.href = href(l[0]); a.lang = l[0]; a.setAttribute("role", "menuitem");
-      if (l[0] === cur) a.setAttribute("aria-current", "true");
-      a.appendChild(flag(l[1], "lang-flag lang-flag-lg"));
-      var name = document.createElement("span"); name.textContent = l[2]; name.dir = "auto"; a.appendChild(name);
-      a.addEventListener("click", function (e) {
-        save(l[0]);
-        if (l[0] === cur) { e.preventDefault(); close(); return; }
-        a.href = href(l[0]); // the hash may have changed since the menu was built
+    var populated = false;
+    function populate() {
+      if (populated) return;
+      populated = true;
+      var frag = document.createDocumentFragment();
+      LANGS.forEach(function (l) {
+        var a = document.createElement("a");
+        a.className = "lang-item"; a.dir = "ltr"; a.href = href(l[0]); a.lang = l[0]; a.setAttribute("role", "menuitem");
+        if (l[0] === cur) a.setAttribute("aria-current", "true");
+        a.appendChild(flag(l[1], "lang-flag lang-flag-lg", true));
+        var name = document.createElement("span"); name.textContent = l[2]; name.dir = "auto"; a.appendChild(name);
+        a.addEventListener("click", function (e) {
+          save(l[0]);
+          if (l[0] === cur) { e.preventDefault(); close(); return; }
+          a.href = href(l[0]); // the hash may have changed since the menu was built
+        });
+        frag.appendChild(a);
       });
-      menu.appendChild(a);
-    });
+      menu.appendChild(frag);
+    }
 
     // Keep the open list on the screen: on a small phone the flag can sit mid-header, and a list
     // pinned to its edge would run off the side of the screen.
@@ -62,7 +70,7 @@
       if (r.left + dx < gap) dx = gap - r.left;
       if (dx) menu.style.transform = "translateX(" + Math.round(dx) + "px)";
     }
-    function open() { menu.hidden = false; btn.setAttribute("aria-expanded", "true"); host.classList.add("is-open"); fit(); }
+    function open() { populate(); menu.hidden = false; btn.setAttribute("aria-expanded", "true"); host.classList.add("is-open"); fit(); }
     window.addEventListener("resize", function () { if (!menu.hidden) fit(); });
     function close() { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); host.classList.remove("is-open"); }
     btn.addEventListener("click", function (e) {

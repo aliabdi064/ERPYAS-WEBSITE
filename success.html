@@ -12,23 +12,9 @@
 <meta name="theme-color" content="#030712">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>
-tailwind.config = {
-    darkMode: 'class',
-    theme: {
-        extend: {
-            fontFamily: {
-                sans: ['Inter', 'system-ui', 'sans-serif'],
-                display: ['Space Grotesk', 'sans-serif'],
-                mono: ['JetBrains Mono', 'monospace']
-            }
-        }
-    }
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/tailwind.min.css">
+<script src="https://unpkg.com/lucide@latest" defer></script>
 <style>
 body {
     background-color: #030712;
@@ -47,6 +33,14 @@ body {
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (max-width: 1024px), (pointer: coarse) {
+    .glow-card { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(15, 23, 42, 0.92); }
+    .success-ambient-blur { display: none !important; }
+}
+@supports (-webkit-touch-callout: none) {
+    .glow-card { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(15, 23, 42, 0.92); }
+    .success-ambient-blur { display: none !important; }
 }
 .glow-emerald {
     box-shadow: 0 0 50px -10px rgba(16, 185, 129, 0.3);
@@ -67,8 +61,8 @@ body {
 <body class="cyber-grid relative overflow-x-hidden flex flex-col justify-between">
 
 <!-- Ambient Background Glows -->
-<div class="fixed top-[-10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[120px] pointer-events-none"></div>
-<div class="fixed bottom-[-10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-cyan-500/10 blur-[120px] pointer-events-none"></div>
+<div class="success-ambient-blur fixed top-[-10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[120px] pointer-events-none"></div>
+<div class="success-ambient-blur fixed bottom-[-10%] right-[-10%] w-[500px] h-[500px] rounded-full bg-cyan-500/10 blur-[120px] pointer-events-none"></div>
 
 <!-- Header -->
 <header class="w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-wrap items-center justify-between gap-y-3 no-print relative z-20">
