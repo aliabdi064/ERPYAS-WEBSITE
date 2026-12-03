@@ -3006,9 +3006,9 @@ info@erpyas.com
 </table>
 <p>价格<strong>不含增值税</strong>。<strong>每个套餐都包含 CEO 洞察。</strong>结账时可用美元、英镑或欧元支付（通过 Stripe 使用银行卡、Google Pay 或 Apple Pay）。每月需要超过 3,000 张发票？请联系我们。</p></div>
 <details class="faq-item"><summary><span>免费试用如何运作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>每个新的 ERPYAS 账户都可获得 <strong>7 天免费试用（5 张发票）</strong>和 CEO 洞察。首次登录应用时自动开始；无需银行卡。<strong>试用结束时</strong>（7 天后，或 5 张发票提前用完时），我们会通过邮件发给您各个套餐和选择链接。每个邮箱地址和每个 ERPNext 只能免费试用一次。试用结束后，扫描和 CEO 洞察会暂停，直到您选择套餐；已在 ERPNext 中的发票不受影响。</p></div></details>
-<details class="faq-item"><summary><span>什么会消耗额度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>AI 读取的每份单据消耗<strong>一个额度</strong>：- 成为 <strong>ERPNext 草稿</strong>的发票，- 读取后<strong>未被接受</strong>的单据（不是发票、手写、无法识别）。</p>
-<p>以下<strong>免费</strong>：- <strong>重复的单据</strong>，无论 ERPYAS 在 AI 读取之前还是之后发现（例如再次发送同一文件，或对 ERPNext 中已有发票重新拍照），- 我方出错，或 Gemini / ERPNext 不可用，- ERPNext 拒绝草稿（例如您的设置中缺少科目），- 网络中断后重新发送同一上传。</p></div></details>
-<details class="faq-item"><summary><span>撤销发票后额度会退回吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong><strong>24 小时撤销</strong>（见第 6 节）会删除草稿，让您可以重新扫描，但已用额度不退还，因为发票已经被读取。上传失败和再次发送同一文件从不消耗额度。</p></div></details>
+<details class="faq-item"><summary><span>什么会消耗额度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>每次上传消耗一个额度</strong>，一到达 ERPYAS 即扣除，无论之后发生什么：- 成为 <strong>ERPNext 草稿</strong>的发票，- <strong>重复的单据</strong>（例如对 ERPNext 中已有发票重新拍照），- <strong>未被接受</strong>的单据（不是发票、手写、无法识别、一个文件中有多张发票），- <strong>失败</strong>的上传（例如 ERPNext、Gemini 或我们的服务器不可用时）。</p>
+<p>额度<strong>不予退还</strong>。一张不超过 3 页的发票算一次上传。<strong>免费：</strong>再次发送完全相同的文件（因此失败的上传可以免费重试），以及应用在发送前就在您手机上拦截的任何内容。您和您的会计对所上传的内容负责。</p></div></details>
+<details class="faq-item"><summary><span>撤销发票后额度会退回吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong><strong>24 小时撤销</strong>（见第 6 节）会删除草稿，让您可以重新扫描，但已用额度不退还，因为发票已经被读取。只有再次发送完全相同的文件才免费；其他每次上传一到达 ERPYAS 就消耗额度，即使上传失败。</p></div></details>
 <details class="faq-item"><summary><span>额度什么时候续期？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>月付套餐：</strong>每个账单日。</li>
 <li><strong>年付套餐：</strong>每年付一次，只收 11 个月的价格（<strong>免费 1 个月</strong>），<strong>每个月</strong>发放发票额度：例如 Business 套餐每月 300 张，付款后立即发放第一个月。未用完的发票可顺延到下个月（仅限一个月）。</li>
@@ -3053,7 +3053,7 @@ info@erpyas.com
 <p>在应用中（点击发件箱里的发票）或在 ERPNext 中打开它，按备注修正，解除暂扣，然后照常审批。</p></div></details>
 <details class="faq-item"><summary><span>供应商发来更正版发票怎么办？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 能识别：- 如果原发票仍是草稿，则更新该草稿。- 如果原发票已提交，则创建新草稿并标记待审。</p></div></details>
 <details class="faq-item"><summary><span>如何防止重复？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 会阻止同一张发票出现两次，无论是：- 同一文件，- ERPNext 中已有相同供应商和发票号，- 还是再次扫描的相同发票内容。</p>
-<p>重复时显示<strong>“已拦截重复”</strong>，且从不消耗额度。</p></div></details></div>
+<p>重复时显示<strong>“已拦截重复”</strong>。和每次上传一样，它仍会消耗额度，除非是再次发送完全相同的文件。</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>会计的日常流程</h3><div class="faq-intro"><ol>
 <li>发票一到就<strong>扫描</strong>（一张一张或每批最多 50 张）。</li>
 <li><strong>打开 ERPNext → Buying → Purchase Invoice</strong>，按 <strong>Draft</strong> 筛选。</li>
@@ -3061,7 +3061,7 @@ info@erpyas.com
 <li><strong>提交。</strong>ERPYAS 从不提交、付款或删除已提交的单据。这始终由您决定。</li>
 </ol></div>
 <details class="faq-item"><summary><span>扫错了发票，能撤销吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可以，在 <strong>24 小时</strong>内：1. 点击底部栏的<strong>发件箱</strong>，打开<strong>24 小时紧急撤销</strong>，点击发票旁的<strong>撤销</strong>，或<strong>回滚全部草稿</strong>。2. 草稿及其附件会从 ERPNext 中删除，您可以重新扫描。已用额度不退还，因为发票已被读取。3. 已经<strong>提交或付款</strong>的发票受到保护，永远不会被删除。</p></div></details>
-<details class="faq-item"><summary><span>可以在多部手机上使用 ERPYAS 吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可以。在每部手机上用同一个账户登录并连接同一个 ERPNext。额度、套餐和防重复保护是共享的，每张草稿都进入同一个 ERPNext。在<strong>发件箱</strong>中点击<strong>所有手机</strong>，可查看过去 3 个月 ERPYAS 从每部手机放入 ERPNext 的内容，以及它们在 ERPNext 中的当前状态（草稿、暂扣待审、已提交、已取消）。列表实时从您的 ERPNext 读取，ERPYAS 不保留副本。仍在等待上传的发票和 24 小时撤销，只保留在扫描它们的那部手机上（<strong>本机</strong>）。</p></div></details>
+<details class="faq-item"><summary><span>可以在多部手机上使用 ERPYAS 吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可以。在每部手机上用<strong>同一个邮箱</strong>登录并连接同一个 ERPNext。所有手机共享该邮箱的套餐、额度和防重复保护，每张草稿都进入同一个 ERPNext。是否共享邮箱由您决定，责任也由您承担。在<strong>发件箱</strong>中点击<strong>所有手机</strong>，可查看过去 3 个月 ERPYAS 从每部手机放入 ERPNext 的内容，以及它们在 ERPNext 中的当前状态（草稿、暂扣待审、已提交、已取消）。列表实时从您的 ERPNext 读取，ERPYAS 不保留副本。仍在等待上传的发票和 24 小时撤销，只保留在扫描它们的那部手机上（<strong>本机</strong>）。</p></div></details>
 <details class="faq-item"><summary><span>仓库里没信号？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>继续扫描。发票在应用的<strong>发件箱</strong>中等待，恢复联网后自动上传，就像 WhatsApp 消息一样。</p></div></details>
 <details class="faq-item"><summary><span>应用中的提示是什么意思？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><table>
 <thead>
@@ -3080,7 +3080,7 @@ info@erpyas.com
 <tr>
 <td><strong>已拦截重复</strong></td>
 <td>这张发票已在 ERPNext 中</td>
-<td>无需操作。不消耗额度</td>
+<td>无需操作。消耗 1 个额度；同一文件再次发送免费</td>
 </tr>
 <tr>
 <td><strong>ERP 服务器暂时不可用</strong></td>
@@ -3117,7 +3117,7 @@ info@erpyas.com
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="line-chart"></i>老板与 CEO：CEO 模式</h3><details class="faq-item"><summary><span>什么是 CEO 模式？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>老板真正关心的问题，直接从您实时的 ERPNext 账簿中即时得到答案，就在手机上：- 利润表 - 资产负债表 - 现金流 - 现金流预测 - 谁欠我们钱（应收） - 我们欠谁钱（应付） - 营运资金 - 销售漏斗 - 预算与实际 - 分部利润</p>
 <p>先选一个问题，再选期间：<strong>今天、1 个月、3 个月、6 个月或 1 年</strong>。</p><ul><li><strong>利润、现金流、销售、预算和部门利润：</strong>该期间的合计。</li><li><strong>资产负债表、应收应付、营运资金：</strong>今天的数字，加上自期间开始以来的变化。</li><li><strong>现金预测：</strong>根据发票到期日，向前预测整个期间。</li></ul><p>数字针对 ERPYAS 过账发票的那家公司（您 ERPNext 的默认公司）。</p></div></details>
 <details class="faq-item"><summary><span>数字可信吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可信。<strong>AI 从不计算您的财务数字。</strong>每个数字都直接来自您的 ERPNext 账簿，使用标准会计报表，所以您看到的正是账上的数字。</p></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>账户、隐私与安全</h3><details class="faq-item"><summary><span>几个人可以共用一个订阅吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>订阅属于<strong>某一个人的 ERPYAS 账户</strong>（其 Google 登录）。每位负责扫描的团队成员都应有自己的账户和套餐。他们都可以过账到同一个 ERPNext 公司。</p></div></details>
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>账户、隐私与安全</h3><details class="faq-item"><summary><span>几个人可以共用一个订阅吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>可以，通过共享一个邮箱。</strong>套餐属于<strong>一个邮箱</strong>（用于登录和付款的 Google 账户）。用该邮箱登录的每个人，无论在多少部手机上，都使用同一个套餐和同一份额度。- 与团队共享邮箱是<strong>您的选择，也是您的责任</strong>：任何拥有该邮箱的人都可以扫描、取消套餐或删除账户。- <strong>一个邮箱 = 一个套餐 = 一个 ERPNext。</strong>套餐绑定到其第一张付费发票所进入的 ERPNext。要使用另一个 ERPNext，请使用另一个拥有自己套餐的邮箱。- 同一 ERPNext 上的另一个邮箱是<strong>独立的客户</strong>，有自己的套餐（在该 ERPNext 上不再有第二次免费试用）。额度绝不会在邮箱之间转移。- 请使用与应用中<strong>相同的邮箱</strong>付款。- 邮箱丢失或更换：请用新邮箱开设新账户。套餐和额度<strong>不会转移</strong>；我们只能取消旧的订阅。</p></div></details>
 <details class="faq-item"><summary><span>我的 ERPNext 密钥存在哪里？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>只存在您的手机上</strong>，由手机的安全硬件密钥库加密。ERPYAS 服务器从不存储它们；每次请求时使用，用完即弃。</p></div></details>
 <details class="faq-item"><summary><span>ERPYAS 会保留我的发票吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong> - 发票进入<strong>您自己的 ERPNext</strong>。- 我们只保留运行您账户所需的信息：邮箱、套餐、额度余额和查重指纹（不是单据本身）。- 最多 24 小时，以免重新发送的文件被读取或收费两次：每次上传的答复，以及 ERPNext 未能保存发票时 AI 对它的读取结果。- 为了发现和修复问题：错误和崩溃报告（Error ID、应用版本、手机型号、Android 版本）。绝不包括您的发票、金额或 ERPNext 密钥。服务器日志保留 30 天，崩溃报告保留 90 天。</p></div></details>
 <details class="faq-item"><summary><span>谁会处理这些数据？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>

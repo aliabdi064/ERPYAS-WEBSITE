@@ -3201,15 +3201,13 @@ info@erpyas.com
 </table>
 <p>Prices <strong>exclude VAT</strong>. <strong>CEO Insights is included in every plan.</strong> Pay in US dollars, pounds or euros at checkout (card, Google Pay or Apple Pay through Stripe). Need more than 3,000 invoices a month? Contact us.</p></div>
 <details class="faq-item"><summary><span>How does the free trial work?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Every new ERPYAS account gets a <strong>7-day free trial with 5 invoices</strong> and CEO Insights. It starts automatically when you first sign in to the app; no card needed. <strong>When it ends</strong> (after 7 days, or earlier when the 5 invoices are used up) we email you the plans and a link to choose one. One free trial per email address and per ERPNext. When the trial ends, scanning and CEO Insights pause until you choose a plan; invoices already in ERPNext are not affected.</p></div></details>
-<details class="faq-item"><summary><span>What uses a credit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Every document the AI reads uses <strong>one credit</strong>:
+<details class="faq-item"><summary><span>What uses a credit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Every upload uses one credit</strong> as soon as it reaches ERPYAS, whatever happens next:
 - an invoice that becomes a <strong>draft in ERPNext</strong>,
-- a document <strong>not accepted</strong> after reading (not an invoice, handwritten, unreadable).</p>
-<p>These are <strong>free</strong>:
-- a <strong>duplicate</strong>, whether ERPYAS spots it before or after the AI reads it (e.g. the same file sent again, or a new photo of an invoice already in ERPNext),
-- errors on our side, or Gemini / ERPNext being unavailable,
-- ERPNext refusing the draft (e.g. a missing account in your setup),
-- re-sending the same upload after a network drop.</p></div></details>
-<details class="faq-item"><summary><span>Do I get credits back if I undo an invoice?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> The <strong>24-hour Undo</strong> (see section 6) removes the draft so you can scan the invoice again, but the credit already used is not returned, because the invoice was already read. Failed uploads and the same file sent again never use a credit.</p></div></details>
+- a <strong>duplicate</strong> (for example a new photo of an invoice already in ERPNext),
+- a document <strong>not accepted</strong> (not an invoice, handwritten, unreadable, several invoices in one file),
+- an upload that <strong>fails</strong> (for example when ERPNext, Gemini or our servers are unavailable).</p>
+<p>Credits are <strong>not given back</strong>. One invoice of up to 3 pages is one upload. <strong>Free:</strong> sending the very same file again (so a failed upload can be retried at no cost), and anything the app blocks on your phone before sending. You and your accountant are responsible for what you upload.</p></div></details>
+<details class="faq-item"><summary><span>Do I get credits back if I undo an invoice?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> The <strong>24-hour Undo</strong> (see section 6) removes the draft so you can scan the invoice again, but the credit already used is not returned, because the invoice was already read. Only the very same file sent again is free; every other upload uses its credit as soon as it reaches ERPYAS, even if it fails.</p></div></details>
 <details class="faq-item"><summary><span>When does my allowance renew?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Monthly plans:</strong> on every billing date.</li>
 <li><strong>Yearly plans:</strong> you pay once a year, 11 months' price (<strong>one month free</strong>), and get your invoices <strong>every month</strong>: for example 300 a month on Business, the first month as soon as you pay. Unused invoices carry over to the next month (one month only).</li>
@@ -3267,7 +3265,7 @@ info@erpyas.com
 - the same file,
 - the same supplier and invoice number already in ERPNext,
 - or the same invoice content scanned again.</p>
-<p>A duplicate shows <strong>"Duplicate Blocked"</strong> and never uses a credit.</p></div></details></div>
+<p>A duplicate shows <strong>"Duplicate Blocked"</strong>. It still uses its credit, like every upload, unless it is the very same file sent again.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>For Accountants: Your Daily Routine</h3><div class="faq-intro"><ol>
 <li><strong>Scan</strong> invoices as they arrive (one at a time or in batches of up to 50).</li>
 <li><strong>Open ERPNext → Buying → Purchase Invoice</strong> and filter by <strong>Draft</strong>.</li>
@@ -3278,7 +3276,7 @@ info@erpyas.com
 1. Tap <strong>Outbox</strong> (bottom bar), open <strong>Emergency 24-hour undo</strong> and tap <strong>Undo</strong> next to an invoice, or <strong>Roll back all</strong>.
 2. The draft and its attachment are removed from ERPNext and you can scan the invoice again. The credit already used is not returned, because the invoice was already read.
 3. Invoices that were already <strong>submitted or paid</strong> are protected and are never deleted.</p></div></details>
-<details class="faq-item"><summary><span>Can we use ERPYAS on several phones?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes. Sign in on each phone with the same account and connect the same ERPNext. Credits, plan and duplicate protection are shared, and every draft goes to the same ERPNext. In <strong>Outbox</strong>, tap <strong>All phones</strong> to see what ERPYAS put in ERPNext from every phone in the last 3 months, with its status in ERPNext now (Draft, Held for review, Submitted, Cancelled). The list is read live from your ERPNext; ERPYAS keeps no copy. Invoices still waiting to upload, and the 24-hour Undo, stay on the phone that scanned them (<strong>This phone</strong>).</p></div></details>
+<details class="faq-item"><summary><span>Can we use ERPYAS on several phones?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes. Sign in on each phone with the <strong>same email</strong> and connect the same ERPNext. All phones share that email's plan, credits and duplicate protection, and every draft goes to the same ERPNext. Sharing the email is your choice and your responsibility. In <strong>Outbox</strong>, tap <strong>All phones</strong> to see what ERPYAS put in ERPNext from every phone in the last 3 months, with its status in ERPNext now (Draft, Held for review, Submitted, Cancelled). The list is read live from your ERPNext; ERPYAS keeps no copy. Invoices still waiting to upload, and the 24-hour Undo, stay on the phone that scanned them (<strong>This phone</strong>).</p></div></details>
 <details class="faq-item"><summary><span>No signal in the warehouse?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Keep scanning. Invoices wait in the app's <strong>Outbox</strong> and upload automatically when you're back online, just like WhatsApp messages.</p></div></details>
 <details class="faq-item"><summary><span>What do the app messages mean?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><table>
 <thead>
@@ -3297,7 +3295,7 @@ info@erpyas.com
 <tr>
 <td><strong>Duplicate Blocked</strong></td>
 <td>This invoice is already in ERPNext</td>
-<td>Nothing. No credit is used</td>
+<td>Nothing. 1 credit used; the same file again is free</td>
 </tr>
 <tr>
 <td><strong>ERP server temporarily down</strong></td>
@@ -3344,7 +3342,12 @@ info@erpyas.com
 - Profit by Segment</p>
 <p>Pick a question, then a period: <strong>Today, 1 month, 3 months, 6 months or 1 year</strong>.</p><ul><li><strong>Profit, cash flow, sales, budget and profit by department:</strong> totals for that period.</li><li><strong>Balance sheet, money owed to and by you, working capital:</strong> the figure today, plus the change since the start of the period.</li><li><strong>Cash forecast:</strong> looks forward over the period, using invoice due dates.</li></ul><p>Figures are for the company ERPYAS posts invoices into (your ERPNext default company).</p></div></details>
 <details class="faq-item"><summary><span>Can I trust the numbers?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes. <strong>AI never calculates your financial figures.</strong> Every number comes directly from your ERPNext ledger using standard accounting reports, so what you see is exactly what your books say.</p></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>Accounts, Privacy &amp; Security</h3><details class="faq-item"><summary><span>Can several people use one subscription?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>A subscription belongs to <strong>one person's ERPYAS account</strong> (their Google sign-in). Each team member who scans should have their own account and plan. They can all post into the same ERPNext company.</p></div></details>
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>Accounts, Privacy &amp; Security</h3><details class="faq-item"><summary><span>Can several people use one subscription?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Yes, by sharing one email.</strong> A plan belongs to <strong>one email</strong> (the Google account used to sign in and to pay). Everyone who signs in with that email, on any number of phones, uses the same plan and credits.
+- Sharing the email with your team is <strong>your choice and your responsibility</strong>: anyone who has it can scan, cancel the plan or delete the account.
+- <strong>One email = one plan = one ERPNext.</strong> The plan is linked to the ERPNext where its first paid invoice goes. To use another ERPNext, use another email with its own plan.
+- Another email on the same ERPNext is a <strong>separate customer</strong> with its own plan (no second free trial there). Credits never move between emails.
+- Pay with the <strong>same email</strong> you use in the app.
+- Lost or changed email: open a new account with the new email. Plans and credits are <strong>not transferred</strong>; we can only cancel the old subscription.</p></div></details>
 <details class="faq-item"><summary><span>Where are my ERPNext keys stored?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Only on your phone</strong>, encrypted by the phone's secure hardware keystore. ERPYAS servers never store them; they're used for each request and then discarded.</p></div></details>
 <details class="faq-item"><summary><span>Does ERPYAS keep my invoices?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong>
 - Invoices go to <strong>your own ERPNext</strong>.
