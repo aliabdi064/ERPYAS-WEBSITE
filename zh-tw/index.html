@@ -1193,26 +1193,36 @@ footer {
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). */
-#cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(268px,calc(100vw - 32px));
-  background:#fff;color:#111;border:2.5px solid #000;border-radius:16px;box-shadow:5px 5px 0 #000;
-  padding:14px;font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.45;text-align:start;
+   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
+   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+#cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
+  background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
+  border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
+  box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 26px rgba(0,240,255,.12);
+  padding:15px 14px 14px;font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:12.5px;line-height:1.55;text-align:start;
   opacity:0;transform:translateY(14px);transition:opacity .25s ease,transform .25s ease;pointer-events:none}
+#cookie-pop::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,#00f0ff,#3b82f6,#b026ff,#ff007f)}
 #cookie-pop.show{opacity:1;transform:none;pointer-events:auto}
 #cookie-pop[hidden]{display:none}
-#cookie-pop p{margin:0 0 12px;color:#111}
-#cookie-pop a{color:#000;font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
-#cookie-pop .cookie-btns{display:flex;gap:10px}
-#cookie-pop button{flex:1;min-height:34px;padding:6px 10px;border:2.5px solid #000;border-radius:12px;box-shadow:3px 3px 0 #000;
-  font:800 14px/1.1 'Inter',system-ui,sans-serif;color:#000;cursor:pointer;transition:transform .08s ease,box-shadow .08s ease}
-#cookie-pop .cookie-cool{background:#ffe600}
-#cookie-pop .cookie-dont{background:#fff7c2}
-#cookie-pop button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
-#cookie-pop button:focus-visible,#cookie-pop a:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+#cookie-pop p{margin:0 0 12px;color:#cbd5e1}
+#cookie-pop a{color:#22d3ee;font-weight:700;text-decoration:underline;text-decoration-color:rgba(34,211,238,.45);
+  text-underline-offset:3px;white-space:nowrap}
+#cookie-pop a:hover{color:#67e8f9}
+#cookie-pop .cookie-btns{display:flex;gap:8px}
+#cookie-pop button{flex:1;min-height:34px;padding:7px 12px;border-radius:999px;font:700 13px/1.1 'Inter',system-ui,sans-serif;
+  cursor:pointer;transition:transform .1s ease,background-color .2s ease,box-shadow .2s ease}
+#cookie-pop .cookie-cool{color:#fff;border:1px solid rgba(255,255,255,.18);background:linear-gradient(90deg,#a855f7,#ec4899);
+  box-shadow:0 6px 18px rgba(176,38,255,.35)}
+#cookie-pop .cookie-cool:hover{box-shadow:0 8px 24px rgba(236,72,153,.45)}
+#cookie-pop .cookie-dont{color:#e2e8f0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+#cookie-pop .cookie-dont:hover{background:rgba(255,255,255,.11)}
+#cookie-pop button:active{transform:scale(.97)}
+#cookie-pop button:focus-visible,#cookie-pop a:focus-visible{outline:2px solid #22d3ee;outline-offset:2px}
 @media (max-width:480px){
-  #cookie-pop{bottom:12px;inset-inline-start:12px;width:min(244px,calc(100vw - 24px));padding:12px;font-size:12.5px;border-radius:14px}
+  #cookie-pop{bottom:12px;inset-inline-start:12px;width:min(252px,calc(100vw - 24px));padding:13px 12px 12px;font-size:12px;border-radius:16px}
   #cookie-pop p{margin-bottom:10px}
-  #cookie-pop button{min-height:32px;font-size:13px;border-radius:10px}
+  #cookie-pop button{min-height:32px;font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){#cookie-pop{transition:none}}
 </style>
