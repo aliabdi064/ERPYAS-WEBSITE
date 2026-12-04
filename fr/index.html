@@ -1191,6 +1191,30 @@ footer {
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
+
+/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
+   browser and changes nothing else (Google Analytics and the server are untouched). */
+#cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(268px,calc(100vw - 32px));
+  background:#fff;color:#111;border:2.5px solid #000;border-radius:16px;box-shadow:5px 5px 0 #000;
+  padding:14px;font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:13px;line-height:1.45;text-align:start;
+  opacity:0;transform:translateY(14px);transition:opacity .25s ease,transform .25s ease;pointer-events:none}
+#cookie-pop.show{opacity:1;transform:none;pointer-events:auto}
+#cookie-pop[hidden]{display:none}
+#cookie-pop p{margin:0 0 12px;color:#111}
+#cookie-pop a{color:#000;font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+#cookie-pop .cookie-btns{display:flex;gap:10px}
+#cookie-pop button{flex:1;min-height:34px;padding:6px 10px;border:2.5px solid #000;border-radius:12px;box-shadow:3px 3px 0 #000;
+  font:800 14px/1.1 'Inter',system-ui,sans-serif;color:#000;cursor:pointer;transition:transform .08s ease,box-shadow .08s ease}
+#cookie-pop .cookie-cool{background:#ffe600}
+#cookie-pop .cookie-dont{background:#fff7c2}
+#cookie-pop button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+#cookie-pop button:focus-visible,#cookie-pop a:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+@media (max-width:480px){
+  #cookie-pop{bottom:12px;inset-inline-start:12px;width:min(244px,calc(100vw - 24px));padding:12px;font-size:12.5px;border-radius:14px}
+  #cookie-pop p{margin-bottom:10px}
+  #cookie-pop button{min-height:32px;font-size:13px;border-radius:10px}
+}
+@media (prefers-reduced-motion:reduce){#cookie-pop{transition:none}}
 </style>
 <!-- i18n:head --><link rel="stylesheet" href="/css/lang-switch.css"><script src="/js/lang-switch.js" defer></script><!-- /i18n:head -->
 <!-- i18n:alternates --><link rel="alternate" hreflang="en" href="https://www.erpyas.com/"><link rel="alternate" hreflang="zh" href="https://www.erpyas.com/zh/"><link rel="alternate" hreflang="hi" href="https://www.erpyas.com/hi/"><link rel="alternate" hreflang="ar" href="https://www.erpyas.com/ar/"><link rel="alternate" hreflang="de" href="https://www.erpyas.com/de/"><link rel="alternate" hreflang="fa" href="https://www.erpyas.com/fa/"><link rel="alternate" hreflang="es" href="https://www.erpyas.com/es/"><link rel="alternate" hreflang="pt" href="https://www.erpyas.com/pt/"><link rel="alternate" hreflang="fr" href="https://www.erpyas.com/fr/"><link rel="alternate" hreflang="tr" href="https://www.erpyas.com/tr/"><link rel="alternate" hreflang="zh-TW" href="https://www.erpyas.com/zh-tw/"><link rel="alternate" hreflang="pt-BR" href="https://www.erpyas.com/pt-br/"><link rel="alternate" hreflang="nb" href="https://www.erpyas.com/nb/"><link rel="alternate" hreflang="sv" href="https://www.erpyas.com/sv/"><link rel="alternate" hreflang="sr" href="https://www.erpyas.com/sr/"><link rel="alternate" hreflang="sr-Latn" href="https://www.erpyas.com/sr-latn/"><link rel="alternate" hreflang="hr" href="https://www.erpyas.com/hr/"><link rel="alternate" hreflang="bs" href="https://www.erpyas.com/bs/"><link rel="alternate" hreflang="th" href="https://www.erpyas.com/th/"><link rel="alternate" hreflang="my" href="https://www.erpyas.com/my/"><link rel="alternate" hreflang="x-default" href="https://www.erpyas.com/"><!-- /i18n:alternates -->
@@ -3505,6 +3529,32 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   window.addEventListener("hashchange", openFromHash);
   openFromHash();
+})();
+</script>
+<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
+     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<div id="cookie-pop" role="dialog" aria-live="polite" aria-label="Avis sur les cookies" hidden>
+<p>Nous ne choisissons que les cookies analytiques les plus cool pour améliorer votre expérience. <a href="#compliance">Politique de cookies</a></p>
+<div class="cookie-btns">
+<button type="button" class="cookie-cool" data-choice="cool">cool</button>
+<button type="button" class="cookie-dont" data-choice="dont">non</button>
+</div>
+</div>
+<script>
+(function () {
+  var KEY = "erpyas_cookie_choice";
+  var box = document.getElementById("cookie-pop");
+  if (!box) return;
+  try { if (localStorage.getItem(KEY)) return; } catch (e) {}
+  box.hidden = false;
+  setTimeout(function () { box.classList.add("show"); }, 900);
+  box.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button[data-choice]");
+    if (!b) return;
+    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    box.classList.remove("show");
+    setTimeout(function () { box.hidden = true; }, 300);
+  });
 })();
 </script>
 </body>
