@@ -3094,7 +3094,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Handwritten bills?</strong></td>
-<td>Not supported. Handwritten or unreadable documents are politely rejected (1 credit per page, as the AI read them; the same file again is free)</td>
+<td>Not supported. Handwritten or unreadable documents are politely rejected (1 credit per page, as the AI read them, also when the same file is sent again)</td>
 </tr>
 <tr>
 <td><strong>Which languages and currencies?</strong></td>
@@ -3178,8 +3178,8 @@ info@erpyas.com
 - a <strong>duplicate</strong> (for example a new photo of an invoice already in ERPNext),
 - a document <strong>not accepted</strong> (not an invoice, handwritten, unreadable, several invoices in one file),
 - an upload that <strong>fails</strong> (for example when ERPNext, Gemini or our servers are unavailable).</p>
-<p>Credits are <strong>not given back</strong>. PDFs over 3 pages are refused on your phone, with no credit used. <strong>Free:</strong> sending the very same file again (so a failed upload can be retried at no cost), and anything the app blocks on your phone before sending. You and your accountant are responsible for what you upload.</p></div></details>
-<details class="faq-item"><summary><span>Do I get credits back if I undo an invoice?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> The <strong>24-hour Undo</strong> (see section 6) removes the draft so you can scan the invoice again, but the credits already used are not returned, because the invoice was already read. Only the very same file sent again is free; every other upload uses its credits as soon as it reaches ERPYAS, even if it fails.</p></div></details>
+<p>Credits are <strong>not given back</strong>. PDFs over 3 pages are refused on your phone, with no credit used. <strong>Free:</strong> only what the app blocks on your phone before sending, and the app's own automatic re-send of an upload that did not get through. Sending the same file again yourself uses its credits again. You and your accountant are responsible for what you upload.</p></div></details>
+<details class="faq-item"><summary><span>Do I get credits back if I undo an invoice?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> The <strong>24-hour Undo</strong> (see section 6) removes the draft so you can scan the invoice again, but the credits already used are not returned, because the invoice was already read. Every upload uses its credits as soon as it reaches ERPYAS, even if it fails, the same file sent again too.</p></div></details>
 <details class="faq-item"><summary><span>When does my allowance renew?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Monthly plans:</strong> on every billing date.</li>
 <li><strong>Yearly plans:</strong> you pay once a year, 11 months' price (<strong>one month free</strong>), and get your credits <strong>every month</strong>: for example 300 a month on Business, the first month as soon as you pay. Unused credits carry over to the next month (one month only).</li>
@@ -3208,7 +3208,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>Will it create suppliers and items for me?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No, never.</strong> Your supplier list and item catalogue stay exactly as you keep them. ERPYAS only <em>selects</em> an existing record when it is 100% certain:</p>
 <ul>
 <li><strong>Items:</strong> linked only when the printed code is exactly one item's code, <strong>barcode</strong>, <strong>manufacturer part number</strong> or <strong>supplier part number</strong> (punctuation and spaces don't matter, so <code>LAV-DSP-86T</code> = <code>LAVDSP86T</code>), or the name is exactly the same. Otherwise the line keeps the printed name and description, with no item. You can link it later in the app.</li>
-<li><strong>Suppliers:</strong> used only on the same VAT / GST number, the same name, or your accountant's earlier choice for that printed name. Anything else, even a 95% look-alike or a new supplier, gets the placeholder supplier <code>Unknown_supplier</code> and the draft is held, with the printed name, tax number and closest suppliers on it. Or pick the supplier yourself on the app's Supplier button (the 10 your company uses most, or search all active suppliers): it is used exactly as chosen, for that upload only.</li>
+<li><strong>Suppliers:</strong> used only on a 100% match: first the same VAT / GST number, then an identical name (only capitals, punctuation and spaces are ignored; "Ltd" counts). Anything else, even a 99% look-alike or a new supplier, gets the placeholder supplier <code>Unknown_supplier</code> and the draft is held, with the printed name, tax number and closest suppliers on it. Or pick the supplier yourself on the app's Supplier button (the 10 your company uses most, or search all active suppliers): it is used exactly as chosen, for that upload only.</li>
 <li>Nothing is asked while a batch uploads. Afterwards one window groups the drafts by supplier, and one tap fixes every draft of that supplier ("Accept all suggestions", "Create all new").</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>How are taxes, shipping and discounts handled?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3217,12 +3217,10 @@ info@erpyas.com
 <li>VAT / sales tax, shipping and similar charges are posted as a tax-and-charges line.</li>
 </ul>
 <p>This way the draft balances exactly to the invoice.</p></div></details>
-<details class="faq-item"><summary><span>Paid or unpaid?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>You choose before scanning, and one choice applies to a whole batch:
-- <strong>Credit</strong> (pay later): the draft goes to Accounts Payable.
-- <strong>Cash</strong> or <strong>Bank</strong>: recorded as already paid from the account you pick.</p></div></details>
+<details class="faq-item"><summary><span>Paid or unpaid?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Unpaid: every draft is booked on credit (pay later), to the supplier's creditor account, <strong>Credit To</strong> in ERPNext (Accounts Payable). Before scanning you choose that account with the <strong>Credit</strong> button: <strong>Default</strong> (ERPNext's own default) or one of your Payable accounts.</p></div></details>
 <details class="faq-item"><summary><span>Which expense account is used?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>The account you pick</strong> on the Debit chip above the scan button.</li>
-<li><strong>Debit (Auto)</strong> (nothing picked) uses ERPNext's own default: a line linked to one of your items gets that item's default account; any other line gets your company's <strong>Default Expense Account</strong>. If your company has none, ERPYAS uses an expense account and holds the draft, telling you how to set the default.</li>
+<li><strong>Debit (Default)</strong> (nothing picked) uses ERPNext's own default: a line linked to one of your items gets that item's default account; any other line gets your company's <strong>Default Expense Account</strong>. If your company has none, ERPYAS uses an expense account and holds the draft, telling you how to set the default.</li>
 </ol>
 <p>There is no suspense account: every line is booked on a real account.</p></div></details>
 <details class="faq-item"><summary><span>What does &quot;held for review&quot; mean? (There is no Suspense account.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>When something needs a human decision, the draft keeps its real accounts and ERPNext's own <strong>Hold Invoice</strong> switch is set, with the reasons written on the draft. For example:
@@ -3237,7 +3235,7 @@ info@erpyas.com
 - the same file,
 - the same supplier and invoice number already in ERPNext,
 - or the same invoice content scanned again.</p>
-<p>A duplicate shows <strong>"Duplicate Blocked"</strong>. It still uses its credit, like every upload, unless it is the very same file sent again.</p></div></details></div>
+<p>A duplicate shows <strong>"Duplicate Blocked"</strong>. It still uses its credit, like every upload, the very same file sent again too.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>For Accountants: Your Daily Routine</h3><div class="faq-intro"><ol>
 <li><strong>Scan</strong> invoices as they arrive (one at a time or in batches of up to 50).</li>
 <li><strong>Open ERPNext → Buying → Purchase Invoice</strong> and filter by <strong>Draft</strong>.</li>
@@ -3262,12 +3260,12 @@ info@erpyas.com
 <tr>
 <td><strong>Quality Gate Rejected</strong></td>
 <td>Handwritten, blurry or not an invoice</td>
-<td>Rescan clearly, or enter it manually (1 credit used; the same file again is free)</td>
+<td>Rescan clearly, or enter it manually (1 credit used; sending the same file again uses its credits again)</td>
 </tr>
 <tr>
 <td><strong>Duplicate Blocked</strong></td>
 <td>This invoice is already in ERPNext</td>
-<td>Nothing. 1 credit used; the same file again is free</td>
+<td>Nothing. 1 credit used; sending the same file again uses its credits again</td>
 </tr>
 <tr>
 <td><strong>ERP server temporarily down</strong></td>

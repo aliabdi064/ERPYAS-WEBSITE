@@ -2922,7 +2922,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Handskrivna verifikationer?</strong></td>
-<td>Stöds inte. Handskrivna eller oläsliga dokument avvisas artigt (1 kredit per sida, eftersom AI:n läste dem; samma fil igen är gratis)</td>
+<td>Stöds inte. Handskrivna eller oläsliga dokument avvisas artigt (1 kredit per sida, eftersom AI:n läste dem, även när samma fil skickas igen)</td>
 </tr>
 <tr>
 <td><strong>Vilka språk och valutor?</strong></td>
@@ -2999,8 +2999,8 @@ info@erpyas.com
 <p>Priserna är <strong>exklusive moms</strong>. <strong>VD-insikter ingår i alla abonnemang.</strong> Betala i amerikanska dollar, pund eller euro i kassan (kort, Google Pay eller Apple Pay via Stripe). Behöver du mer än 3,000 krediter i månaden? Kontakta oss.</p></div>
 <details class="faq-item"><summary><span>Hur fungerar den gratis provperioden?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Varje nytt ERPYAS-konto får en <strong>gratis provperiod på 7 dagar med 5 krediter</strong> och VD-insikter. Den startar automatiskt första gången du loggar in i appen; inget kort behövs. <strong>När den slutar</strong> (efter 7 dagar, eller tidigare när de 5 krediterna är förbrukade) mejlar vi dig abonnemangen med en länk för att välja ett. En gratis provperiod per e-postadress och per ERPNext. När provperioden slutar pausas skanning och VD-insikter tills du väljer ett abonnemang; fakturor som redan finns i ERPNext påverkas inte.</p></div></details>
 <details class="faq-item"><summary><span>Vad använder en kredit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Varje sida använder en kredit</strong> så snart den når ERPYAS (ett foto eller en PDF på 1 sida 1 kredit, en PDF på 2 sidor 2, en PDF på 3 sidor 3), vad som än händer sedan: - en faktura som blir ett <strong>utkast i ERPNext</strong>, - en <strong>dubblett</strong> (t.ex. ett nytt foto av en faktura som redan finns i ERPNext), - ett dokument som <strong>inte tas emot</strong> (inte en faktura, handskrivet, oläsligt, flera fakturor i en fil), - en uppladdning som <strong>misslyckas</strong> (t.ex. när ERPNext, Gemini eller våra servrar inte är tillgängliga).</p>
-<p>Krediter <strong>återlämnas inte</strong>. PDF:er på mer än 3 sidor avvisas i din telefon, utan att någon kredit används. <strong>Gratis:</strong> att skicka exakt samma fil igen (så att en misslyckad uppladdning kan göras om utan kostnad), och allt som appen stoppar på din telefon innan det skickas. Du och din bokförare ansvarar för det ni laddar upp.</p></div></details>
-<details class="faq-item"><summary><span>Får jag tillbaka krediterna om jag ångrar en faktura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nej.</strong> <strong>Ångra inom 24 timmar</strong> (se avsnitt 6) tar bort utkastet så att du kan skanna fakturan igen, men krediterna som redan använts återlämnas inte, eftersom fakturan redan har lästs. Bara exakt samma fil skickad igen är gratis; varje annan uppladdning använder sina krediter så snart den når ERPYAS, även om den misslyckas.</p></div></details>
+<p>Krediter <strong>återlämnas inte</strong>. PDF:er på mer än 3 sidor avvisas i din telefon, utan att någon kredit används. <strong>Gratis:</strong> bara det som appen stoppar på din telefon innan det skickas, och appens egen automatiska omsändning av en uppladdning som inte gick igenom. Skickar du samma fil igen själv används dess krediter igen. Du och din bokförare ansvarar för det ni laddar upp.</p></div></details>
+<details class="faq-item"><summary><span>Får jag tillbaka krediterna om jag ångrar en faktura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nej.</strong> <strong>Ångra inom 24 timmar</strong> (se avsnitt 6) tar bort utkastet så att du kan skanna fakturan igen, men krediterna som redan använts återlämnas inte, eftersom fakturan redan har lästs. Varje uppladdning använder sina krediter så snart den når ERPYAS, även om den misslyckas, och det gäller också samma fil skickad igen.</p></div></details>
 <details class="faq-item"><summary><span>När förnyas min kvot?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Månadsabonnemang:</strong> på varje faktureringsdatum.</li>
 <li><strong>Årsabonnemang:</strong> du betalar en gång om året, priset för 11 månader (<strong>en månad gratis</strong>), och får dina krediter <strong>varje månad</strong>: till exempel 300 i månaden med Business, den första månaden så fort du betalar. Oanvända krediter förs över till nästa månad (bara en månad).</li>
@@ -3026,7 +3026,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>Skapar den leverantörer och artiklar åt mig?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nej, aldrig.</strong> Din leverantörslista och din artikelkatalog förblir exakt som du sköter dem. ERPYAS <em>väljer</em> bara en befintlig post när den är 100 % säker:</p>
 <ul>
 <li><strong>Artiklar:</strong> kopplas bara när den tryckta koden är exakt koden, <strong>streckkoden</strong>, <strong>tillverkarens artikelnummer</strong> eller <strong>leverantörens artikelnummer</strong> för en artikel (skiljetecken och mellanslag spelar ingen roll, så <code>LAV-DSP-86T</code> = <code>LAVDSP86T</code>), eller namnet är exakt detsamma. Annars behåller raden det tryckta namnet och beskrivningen, utan artikel. Du kan koppla den senare i appen.</li>
-<li><strong>Leverantörer:</strong> används bara vid samma org.nr / momsnummer, samma namn eller bokförarens tidigare val för det tryckta namnet. Allt annat, även en 95 % lik eller en ny leverantör, får platshållarleverantören <code>Unknown_supplier</code>, och utkastet hålls kvar, med det tryckta namnet, org.nr och de närmaste leverantörerna. Eller välj leverantören själv med leverantörsknappen i appen (de 10 ditt företag använder mest, eller sök bland alla aktiva leverantörer): den används exakt som vald, bara för den uppladdningen.</li>
+<li><strong>Leverantörer:</strong> används bara vid 100 % matchning: först samma org.nr / momsnummer, sedan ett identiskt namn (bara versaler, skiljetecken och mellanslag ignoreras; ”Ltd” räknas). Allt annat, även en 99 % lik eller en ny leverantör, får platshållarleverantören <code>Unknown_supplier</code>, och utkastet hålls kvar, med det tryckta namnet, org.nr och de närmaste leverantörerna. Eller välj leverantören själv med leverantörsknappen i appen (de 10 ditt företag använder mest, eller sök bland alla aktiva leverantörer): den används exakt som vald, bara för den uppladdningen.</li>
 <li>Inget frågas medan en sats laddas upp. Efteråt grupperar ett fönster utkasten per leverantör, och ett tryck rättar alla utkast från den leverantören (”Godta alla förslag”, ”Skapa alla nya”).</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>Hur hanteras skatter, frakt och rabatter?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3035,17 +3035,17 @@ info@erpyas.com
 <li>Moms / försäljningsskatt, frakt och liknande avgifter bokförs som en rad för skatter och avgifter.</li>
 </ul>
 <p>På så sätt stämmer utkastet exakt med fakturan.</p></div></details>
-<details class="faq-item"><summary><span>Betald eller obetald?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Du väljer innan du skannar, och ett val gäller för en hel sats: - <strong>Kredit</strong> (betala senare): utkastet går till leverantörsskulder. - <strong>Kontant</strong> eller <strong>Bank</strong>: registreras som redan betalt från kontot du väljer.</p></div></details>
+<details class="faq-item"><summary><span>Betald eller obetald?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Obetald: varje utkast bokförs på kredit (betala senare), på leverantörens leverantörsskuldskonto, <strong>Credit To</strong> i ERPNext (leverantörsskulder). Innan du skannar väljer du kontot med knappen <strong>Kredit</strong>: <strong>Standard</strong> (ERPNexts egen standard) eller ett av dina skuldkonton.</p></div></details>
 <details class="faq-item"><summary><span>Vilket kostnadskonto används?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>Kontot du väljer</strong> på Debet-knappen ovanför skanningsknappen.</li>
-<li><strong>Debet (auto)</strong> (inget valt) använder standarden i ERPNext: en rad kopplad till en av dina artiklar får artikelns standardkonto; andra rader får företagets <strong>Default Expense Account</strong>. Om företaget inte har något använder ERPYAS ett kostnadskonto och håller kvar utkastet, med besked om hur du ställer in standarden.</li>
+<li><strong>Debet (standard)</strong> (inget valt) använder standarden i ERPNext: en rad kopplad till en av dina artiklar får artikelns standardkonto; andra rader får företagets <strong>Default Expense Account</strong>. Om företaget inte har något använder ERPYAS ett kostnadskonto och håller kvar utkastet, med besked om hur du ställer in standarden.</li>
 </ol>
 <p>Det finns inget mellankonto: varje rad bokförs på ett riktigt konto.</p></div></details>
 <details class="faq-item"><summary><span>Vad betyder ”kvarhållen för granskning”? (Det finns inget mellankonto.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>När något kräver ett mänskligt beslut behåller utkastet sina riktiga konton och brytaren <strong>Hold Invoice</strong> i ERPNext slås på, med orsakerna skrivna på utkastet. Till exempel: - raderna summerar inte till den tryckta summan, - leverantören är inte säker (<code>Unknown_supplier</code>), - ett datum eller summan kunde inte läsas.</p>
 <p>Öppna den i appen (tryck på fakturan i Utkorgen) eller i ERPNext, rätta det anteckningen säger, häv kvarhållningen och godkänn den som vanligt.</p></div></details>
 <details class="faq-item"><summary><span>Vad händer om en leverantör skickar en rättad version av en faktura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS känner igen den: - Om originalet fortfarande är ett utkast uppdateras utkastet. - Om originalet redan är inskickat skapas ett nytt utkast som markeras för granskning.</p></div></details>
 <details class="faq-item"><summary><span>Hur förhindras dubbletter?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS blockerar samma faktura två gånger, oavsett om det är: - samma fil, - samma leverantör och samma fakturanummer som redan finns i ERPNext, - eller samma fakturainnehåll skannat igen.</p>
-<p>En dubblett visar <strong>”Dubblett blockerad”</strong>. Den använder ändå sin kredit, som varje uppladdning, om det inte är exakt samma fil skickad igen.</p></div></details></div>
+<p>En dubblett visar <strong>”Dubblett blockerad”</strong>. Den använder ändå sin kredit, som varje uppladdning, också exakt samma fil skickad igen.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>För bokförare: den dagliga rutinen</h3><div class="faq-intro"><ol>
 <li><strong>Skanna</strong> fakturorna allteftersom de kommer (en i taget eller i satser om upp till 50).</li>
 <li><strong>Öppna ERPNext → Buying → Purchase Invoice</strong> och filtrera på <strong>Draft</strong>.</li>
@@ -3067,12 +3067,12 @@ info@erpyas.com
 <tr>
 <td><strong>Avvisad i kvalitetskontrollen</strong></td>
 <td>Handskriven, suddig eller inte en faktura</td>
-<td>Skanna tydligt igen, eller lägg in den manuellt (1 kredit använd; samma fil igen är gratis)</td>
+<td>Skanna tydligt igen, eller lägg in den manuellt (1 kredit använd; att skicka samma fil igen använder dess krediter igen)</td>
 </tr>
 <tr>
 <td><strong>Dubblett blockerad</strong></td>
 <td>Den här fakturan finns redan i ERPNext</td>
-<td>Inget. 1 kredit använd; samma fil igen är gratis</td>
+<td>Inget. 1 kredit använd; att skicka samma fil igen använder dess krediter igen</td>
 </tr>
 <tr>
 <td><strong>ERP-servern är tillfälligt nere</strong></td>

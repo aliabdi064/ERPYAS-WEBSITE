@@ -2922,7 +2922,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Håndskrevne bilag?</strong></td>
-<td>Ikke støttet. Håndskrevne eller uleselige dokumenter avvises høflig (1 kreditt per side, fordi AI-en leste dem; den samme filen igjen er gratis)</td>
+<td>Ikke støttet. Håndskrevne eller uleselige dokumenter avvises høflig (1 kreditt per side, fordi AI-en leste dem, også når den samme filen sendes igjen)</td>
 </tr>
 <tr>
 <td><strong>Hvilke språk og valutaer?</strong></td>
@@ -2999,8 +2999,8 @@ info@erpyas.com
 <p>Prisene er <strong>uten MVA</strong>. <strong>CEO-innsikt er med i alle abonnementer.</strong> Betal i amerikanske dollar, pund eller euro i kassen (kort, Google Pay eller Apple Pay via Stripe). Trenger du mer enn 3,000 kreditter i måneden? Kontakt oss.</p></div>
 <details class="faq-item"><summary><span>Hvordan virker den gratis prøveperioden?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Hver ny ERPYAS-konto får en <strong>gratis prøveperiode på 7 dager med 5 kreditter</strong> og CEO-innsikt. Den starter automatisk første gang du logger inn i appen; ingen kort trengs. <strong>Når den slutter</strong> (etter 7 dager, eller tidligere når de 5 kredittene er brukt opp), sender vi deg abonnementene på e-post med en lenke for å velge et. Én gratis prøveperiode per e-postadresse og per ERPNext. Når prøveperioden slutter, settes skanning og CEO-innsikt på pause til du velger et abonnement; fakturaer som allerede er i ERPNext, påvirkes ikke.</p></div></details>
 <details class="faq-item"><summary><span>Hva bruker en kreditt?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Hver side bruker én kreditt</strong> så snart den når ERPYAS (et bilde eller en PDF på 1 side 1 kreditt, en PDF på 2 sider 2, en PDF på 3 sider 3), uansett hva som skjer etterpå: - en faktura som blir et <strong>utkast i ERPNext</strong>, - et <strong>duplikat</strong> (f.eks. et nytt bilde av en faktura som allerede er i ERPNext), - et dokument som <strong>ikke godtas</strong> (ikke en faktura, håndskrevet, uleselig, flere fakturaer i én fil), - en opplasting som <strong>mislykkes</strong> (f.eks. når ERPNext, Gemini eller serverne våre er utilgjengelige).</p>
-<p>Kreditter <strong>gis ikke tilbake</strong>. PDF-er på mer enn 3 sider avvises på telefonen din, uten at noen kreditt brukes. <strong>Gratis:</strong> å sende nøyaktig den samme filen igjen (så en mislykket opplasting kan prøves på nytt uten kostnad), og alt appen stopper på telefonen din før sending. Du og regnskapsføreren din er ansvarlige for det dere laster opp.</p></div></details>
-<details class="faq-item"><summary><span>Får jeg kredittene tilbake hvis jeg angrer en faktura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nei.</strong> <strong>Angre innen 24 timer</strong> (se seksjon 6) fjerner utkastet så du kan skanne fakturaen på nytt, men kredittene som allerede er brukt, gis ikke tilbake, fordi fakturaen allerede er lest. Bare nøyaktig den samme filen sendt igjen er gratis; alle andre opplastinger bruker kredittene sine så snart de når ERPYAS, selv om de mislykkes.</p></div></details>
+<p>Kreditter <strong>gis ikke tilbake</strong>. PDF-er på mer enn 3 sider avvises på telefonen din, uten at noen kreditt brukes. <strong>Gratis:</strong> bare det appen stopper på telefonen din før sending, og appens egen automatiske nye sending av en opplasting som ikke kom fram. Sender du den samme filen igjen selv, brukes kredittene på nytt. Du og regnskapsføreren din er ansvarlige for det dere laster opp.</p></div></details>
+<details class="faq-item"><summary><span>Får jeg kredittene tilbake hvis jeg angrer en faktura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nei.</strong> <strong>Angre innen 24 timer</strong> (se seksjon 6) fjerner utkastet så du kan skanne fakturaen på nytt, men kredittene som allerede er brukt, gis ikke tilbake, fordi fakturaen allerede er lest. Hver opplasting bruker kredittene sine så snart den når ERPYAS, selv om den mislykkes, også den samme filen sendt igjen.</p></div></details>
 <details class="faq-item"><summary><span>Når fornyes kvoten min?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Månedsabonnementer:</strong> på hver faktureringsdato.</li>
 <li><strong>Årsabonnementer:</strong> du betaler én gang i året, prisen for 11 måneder (<strong>én måned gratis</strong>), og får kredittene dine <strong>hver måned</strong>: for eksempel 300 i måneden med Business, den første måneden så snart du betaler. Ubrukte kreditter overføres til neste måned (bare én måned).</li>
@@ -3026,7 +3026,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>Oppretter den leverandører og varer for meg?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nei, aldri.</strong> Leverandørlisten og varekatalogen din forblir nøyaktig slik du holder dem. ERPYAS <em>velger</em> bare en eksisterende post når den er 100 % sikker:</p>
 <ul>
 <li><strong>Varer:</strong> kobles bare når den trykte koden er nøyaktig koden, <strong>strekkoden</strong>, <strong>produsentens delenummer</strong> eller <strong>leverandørens delenummer</strong> til én vare (tegnsetting og mellomrom spiller ingen rolle, så <code>LAV-DSP-86T</code> = <code>LAVDSP86T</code>), eller navnet er nøyaktig det samme. Ellers beholder linjen det trykte navnet og beskrivelsen, uten vare. Du kan koble den senere i appen.</li>
-<li><strong>Leverandører:</strong> brukes bare ved samme organisasjons- / MVA-nummer, samme navn eller regnskapsførerens tidligere valg for det trykte navnet. Alt annet, selv en 95 % lik eller en ny leverandør, får plassholderleverandøren <code>Unknown_supplier</code>, og utkastet holdes tilbake, med det trykte navnet, org.nr. og de nærmeste leverandørene. Eller velg leverandøren selv med leverandørknappen i appen (de 10 selskapet ditt bruker mest, eller søk blant alle aktive leverandører): den brukes nøyaktig slik den er valgt, bare for den opplastingen.</li>
+<li><strong>Leverandører:</strong> brukes bare ved 100 % samsvar: først samme organisasjons- / MVA-nummer, deretter et identisk navn (bare store/små bokstaver, tegnsetting og mellomrom ignoreres; «Ltd» teller). Alt annet, selv en 99 % lik eller en ny leverandør, får plassholderleverandøren <code>Unknown_supplier</code>, og utkastet holdes tilbake, med det trykte navnet, org.nr. og de nærmeste leverandørene. Eller velg leverandøren selv med leverandørknappen i appen (de 10 selskapet ditt bruker mest, eller søk blant alle aktive leverandører): den brukes nøyaktig slik den er valgt, bare for den opplastingen.</li>
 <li>Ingenting spørres om mens en bunke lastes opp. Etterpå grupperer ett vindu utkastene etter leverandør, og ett trykk retter alle utkast fra den leverandøren («Godta alle forslag», «Opprett alle nye»).</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>Hvordan håndteres avgifter, frakt og rabatter?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3035,17 +3035,17 @@ info@erpyas.com
 <li>MVA / omsetningsavgift, frakt og lignende gebyrer bokføres som en linje for avgifter og gebyrer.</li>
 </ul>
 <p>Slik stemmer utkastet nøyaktig med fakturaen.</p></div></details>
-<details class="faq-item"><summary><span>Betalt eller ubetalt?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Du velger før du skanner, og ett valg gjelder for en hel bunke: - <strong>Kredit</strong> (betal senere): utkastet går til leverandørgjeld. - <strong>Kontant</strong> eller <strong>Bank</strong>: registreres som allerede betalt fra kontoen du velger.</p></div></details>
+<details class="faq-item"><summary><span>Betalt eller ubetalt?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Ubetalt: hvert utkast bokføres på kreditt (betal senere), på leverandørens leverandørgjeldskonto, <strong>Credit To</strong> i ERPNext (leverandørgjeld). Før du skanner, velger du denne kontoen med <strong>Kredit</strong>-knappen: <strong>Standard</strong> (ERPNexts egen standard) eller en av gjeldskontoene dine.</p></div></details>
 <details class="faq-item"><summary><span>Hvilken kostnadskonto brukes?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>Kontoen du velger</strong> på Debet-knappen over skanneknappen.</li>
-<li><strong>Debet (auto)</strong> (ingenting valgt) bruker standarden i ERPNext: en linje koblet til en av varene dine får varens standardkonto; andre linjer får selskapets <strong>Default Expense Account</strong>. Hvis selskapet ikke har noen, bruker ERPYAS en kostnadskonto og holder utkastet tilbake, med beskjed om hvordan du setter standarden.</li>
+<li><strong>Debet (standard)</strong> (ingenting valgt) bruker standarden i ERPNext: en linje koblet til en av varene dine får varens standardkonto; andre linjer får selskapets <strong>Default Expense Account</strong>. Hvis selskapet ikke har noen, bruker ERPYAS en kostnadskonto og holder utkastet tilbake, med beskjed om hvordan du setter standarden.</li>
 </ol>
 <p>Det finnes ingen mellomkonto: hver linje bokføres på en ekte konto.</p></div></details>
 <details class="faq-item"><summary><span>Hva betyr «holdt tilbake for gjennomgang»? (Det finnes ingen mellomkonto.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Når noe trenger en menneskelig avgjørelse, beholder utkastet de ekte kontoene sine, og bryteren <strong>Hold Invoice</strong> i ERPNext settes, med årsakene skrevet på utkastet. For eksempel: - linjene summerer seg ikke til den trykte totalen, - leverandøren er ikke sikker (<code>Unknown_supplier</code>), - en dato eller totalen kunne ikke leses.</p>
 <p>Åpne den i appen (trykk på fakturaen i Utboks) eller i ERPNext, rett det merknaden sier, opphev tilbakeholdingen og godkjenn den som vanlig.</p></div></details>
 <details class="faq-item"><summary><span>Hva om en leverandør sender en rettet versjon av en faktura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS gjenkjenner den: - Hvis originalen fortsatt er et utkast, oppdateres utkastet. - Hvis originalen allerede er sendt inn, lages et nytt utkast som merkes for gjennomgang.</p></div></details>
 <details class="faq-item"><summary><span>Hvordan hindres duplikater?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS blokkerer den samme fakturaen to ganger, enten det er: - den samme filen, - den samme leverandøren og det samme fakturanummeret som allerede finnes i ERPNext, - eller det samme fakturainnholdet skannet på nytt.</p>
-<p>Et duplikat viser <strong>«Duplikat blokkert»</strong>. Det bruker likevel kreditten sin, som alle opplastinger, med mindre det er nøyaktig den samme filen sendt igjen.</p></div></details></div>
+<p>Et duplikat viser <strong>«Duplikat blokkert»</strong>. Det bruker likevel kreditten sin, som alle opplastinger, også nøyaktig den samme filen sendt igjen.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>For regnskapsførere: den daglige rutinen</h3><div class="faq-intro"><ol>
 <li><strong>Skann</strong> fakturaene etter hvert som de kommer (én om gangen eller i bunker på opptil 50).</li>
 <li><strong>Åpne ERPNext → Buying → Purchase Invoice</strong> og filtrer på <strong>Draft</strong>.</li>
@@ -3067,12 +3067,12 @@ info@erpyas.com
 <tr>
 <td><strong>Avvist i kvalitetskontrollen</strong></td>
 <td>Håndskrevet, uskarpt eller ikke en faktura</td>
-<td>Skann tydelig på nytt, eller legg den inn manuelt (1 kreditt brukt; den samme filen igjen er gratis)</td>
+<td>Skann tydelig på nytt, eller legg den inn manuelt (1 kreditt brukt; å sende den samme filen igjen bruker kredittene på nytt)</td>
 </tr>
 <tr>
 <td><strong>Duplikat blokkert</strong></td>
 <td>Denne fakturaen finnes allerede i ERPNext</td>
-<td>Ingenting. 1 kreditt brukt; den samme filen igjen er gratis</td>
+<td>Ingenting. 1 kreditt brukt; å sende den samme filen igjen bruker kredittene på nytt</td>
 </tr>
 <tr>
 <td><strong>ERP-serveren er midlertidig nede</strong></td>

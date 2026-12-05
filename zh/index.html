@@ -2922,7 +2922,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>手写票据？</strong></td>
-<td>不支持。手写或无法识别的单据会被礼貌地拒绝（每页消耗 1 个额度，因为 AI 已读取；同一文件再次发送免费）</td>
+<td>不支持。手写或无法识别的单据会被礼貌地拒绝（每页消耗 1 个额度，因为 AI 已读取；同一文件再次发送也同样消耗）</td>
 </tr>
 <tr>
 <td><strong>支持哪些语言和货币？</strong></td>
@@ -2999,8 +2999,8 @@ info@erpyas.com
 <p>价格<strong>不含增值税</strong>。<strong>每个套餐都包含 CEO 洞察。</strong>结账时可用美元、英镑或欧元支付（通过 Stripe 使用银行卡、Google Pay 或 Apple Pay）。每月需要超过 3,000 个额度？请联系我们。</p></div>
 <details class="faq-item"><summary><span>免费试用如何运作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>每个新的 ERPYAS 账户都可获得 <strong>7 天免费试用（5 个额度）</strong>和 CEO 洞察。首次登录应用时自动开始；无需银行卡。<strong>试用结束时</strong>（7 天后，或 5 个额度提前用完时），我们会通过邮件发给您各个套餐和选择链接。每个邮箱地址和每个 ERPNext 只能免费试用一次。试用结束后，扫描和 CEO 洞察会暂停，直到您选择套餐；已在 ERPNext 中的发票不受影响。</p></div></details>
 <details class="faq-item"><summary><span>什么会消耗额度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>每页消耗一个额度</strong>，一到达 ERPYAS 即扣除（一张照片或 1 页 PDF 消耗 1 个额度，2 页 PDF 消耗 2 个，3 页 PDF 消耗 3 个），无论之后发生什么：- 成为 <strong>ERPNext 草稿</strong>的发票，- <strong>重复的单据</strong>（例如对 ERPNext 中已有发票重新拍照），- <strong>未被接受</strong>的单据（不是发票、手写、无法识别、一个文件中有多张发票），- <strong>失败</strong>的上传（例如 ERPNext、Gemini 或我们的服务器不可用时）。</p>
-<p>额度<strong>不予退还</strong>。超过 3 页的 PDF 会在您的手机上被拒绝，不消耗额度。<strong>免费：</strong>再次发送完全相同的文件（因此失败的上传可以免费重试），以及应用在发送前就在您手机上拦截的任何内容。您和您的会计对所上传的内容负责。</p></div></details>
-<details class="faq-item"><summary><span>撤销发票后额度会退回吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong><strong>24 小时撤销</strong>（见第 6 节）会删除草稿，让您可以重新扫描，但已用额度不退还，因为发票已经被读取。只有再次发送完全相同的文件才免费；其他每次上传一到达 ERPYAS 就消耗额度，即使上传失败。</p></div></details>
+<p>额度<strong>不予退还</strong>。超过 3 页的 PDF 会在您的手机上被拒绝，不消耗额度。<strong>免费：</strong>仅限应用在发送前就在您手机上拦截的内容，以及应用对未成功送达的上传自动重新发送。您自己再次发送同一文件会再次消耗额度。您和您的会计对所上传的内容负责。</p></div></details>
+<details class="faq-item"><summary><span>撤销发票后额度会退回吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong><strong>24 小时撤销</strong>（见第 6 节）会删除草稿，让您可以重新扫描，但已用额度不退还，因为发票已经被读取。每次上传一到达 ERPYAS 就消耗额度，即使上传失败，再次发送同一文件也一样。</p></div></details>
 <details class="faq-item"><summary><span>额度什么时候续期？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>月付套餐：</strong>每个账单日。</li>
 <li><strong>年付套餐：</strong>每年付一次，只收 11 个月的价格（<strong>免费 1 个月</strong>），<strong>每个月</strong>发放额度：例如 Business 套餐每月 300 个，付款后立即发放第一个月。未用完的额度可顺延到下个月（仅限一个月）。</li>
@@ -3026,7 +3026,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>它会帮我创建供应商和物料吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会，绝不会。</strong> 您的供应商列表和物料目录完全保持原样。ERPYAS 只有在 100% 确定时才会<em>选择</em>已有记录：</p>
 <ul>
 <li><strong>物料：</strong>只有当印刷的编码与某个物料的编码、<strong>条形码</strong>、<strong>制造商零件号</strong>或<strong>供应商零件号</strong>完全一致时才会关联（标点和空格不影响，所以 <code>LAV-DSP-86T</code> = <code>LAVDSP86T</code>），或名称完全相同。否则该行保留印刷的名称和描述，不关联物料。您可以稍后在应用中关联。</li>
-<li><strong>供应商：</strong>只有在增值税 / GST 号相同、名称相同，或您的会计以前为这个印刷名称做过选择时才会使用。其他情况，即使 95% 相似或是新供应商，都会使用占位供应商 <code>Unknown_supplier</code>，并暂扣草稿，草稿上会注明印刷的名称、税号和最接近的供应商。您也可以在应用的“供应商”按钮上自己选择供应商（本公司最常用的 10 个，或搜索全部已启用的供应商）：完全按您的选择使用，仅用于那一次上传。</li>
+<li><strong>供应商：</strong>只有 100% 匹配时才会使用：先看增值税 / GST 号完全相同，再看名称完全相同（只忽略大小写、标点和空格；“Ltd” 也要一致）。其他情况，即使 99% 相似或是新供应商，都会使用占位供应商 <code>Unknown_supplier</code>，并暂扣草稿，草稿上会注明印刷的名称、税号和最接近的供应商。您也可以在应用的“供应商”按钮上自己选择供应商（本公司最常用的 10 个，或搜索全部已启用的供应商）：完全按您的选择使用，仅用于那一次上传。</li>
 <li>批量上传过程中不会询问任何问题。完成后，一个窗口按供应商把草稿分组，点一下就能修正该供应商的所有草稿（“接受全部建议”、“全部新建”）。</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>税费、运费和折扣如何处理？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3035,17 +3035,17 @@ info@erpyas.com
 <li>增值税 / 销售税、运费和类似费用记为一行税费。</li>
 </ul>
 <p>这样草稿与发票金额完全一致。</p></div></details>
-<details class="faq-item"><summary><span>已付还是未付？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>扫描前由您选择，一次选择适用于整批：- <strong>赊账</strong>（稍后付款）：草稿记入应付账款。- <strong>现金</strong>或<strong>银行</strong>：记为已从您选择的账户付款。</p></div></details>
+<details class="faq-item"><summary><span>已付还是未付？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>未付款：每份草稿都按赊账（稍后付款）记账，记入供应商的应付账款科目，即 ERPNext 中的<strong>Credit To</strong>（应付账款）。扫描前，用<strong>赊账</strong>按钮选择该科目：<strong>默认</strong>（ERPNext 自己的默认科目）或您的某个应付科目。</p></div></details>
 <details class="faq-item"><summary><span>使用哪个费用科目？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>您选择的科目</strong>，在扫描按钮上方的借方标签中选择。</li>
-<li><strong>借方（自动）</strong>（未选择）使用 ERPNext 自己的默认设置：关联到您某个物料的行使用该物料的默认科目；其他行使用您公司的 <strong>Default Expense Account</strong>。如果您的公司没有设置，ERPYAS 会使用一个费用科目并暂扣草稿，告诉您如何设置默认科目。</li>
+<li><strong>借方（默认）</strong>（未选择）使用 ERPNext 自己的默认设置：关联到您某个物料的行使用该物料的默认科目；其他行使用您公司的 <strong>Default Expense Account</strong>。如果您的公司没有设置，ERPYAS 会使用一个费用科目并暂扣草稿，告诉您如何设置默认科目。</li>
 </ol>
 <p>没有暂记科目：每一行都记到真实的科目上。</p></div></details>
 <details class="faq-item"><summary><span>“暂扣待审”是什么意思？（没有暂记科目。）</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>当某些内容需要人来决定时，草稿保留真实科目，并打开 ERPNext 自带的 <strong>Hold Invoice</strong> 开关，原因写在草稿上。例如：- 明细合计与印刷总额不符，- 供应商不确定（<code>Unknown_supplier</code>），- 日期或总额无法识别。</p>
 <p>在应用中（点击发件箱里的发票）或在 ERPNext 中打开它，按备注修正，解除暂扣，然后照常审批。</p></div></details>
 <details class="faq-item"><summary><span>供应商发来更正版发票怎么办？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 能识别：- 如果原发票仍是草稿，则更新该草稿。- 如果原发票已提交，则创建新草稿并标记待审。</p></div></details>
 <details class="faq-item"><summary><span>如何防止重复？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 会阻止同一张发票出现两次，无论是：- 同一文件，- ERPNext 中已有相同供应商和发票号，- 还是再次扫描的相同发票内容。</p>
-<p>重复时显示<strong>“已拦截重复”</strong>。和每次上传一样，它仍会消耗额度，除非是再次发送完全相同的文件。</p></div></details></div>
+<p>重复时显示<strong>“已拦截重复”</strong>。和每次上传一样，它仍会消耗额度，再次发送完全相同的文件也一样。</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>会计的日常流程</h3><div class="faq-intro"><ol>
 <li>发票一到就<strong>扫描</strong>（一张一张或每批最多 50 张）。</li>
 <li><strong>打开 ERPNext → Buying → Purchase Invoice</strong>，按 <strong>Draft</strong> 筛选。</li>
@@ -3067,12 +3067,12 @@ info@erpyas.com
 <tr>
 <td><strong>质量检查未通过</strong></td>
 <td>手写、模糊或不是发票</td>
-<td>清晰地重新扫描，或手动录入（消耗 1 个额度；同一文件再次发送免费）</td>
+<td>清晰地重新扫描，或手动录入（消耗 1 个额度；同一文件再次发送会再次消耗额度）</td>
 </tr>
 <tr>
 <td><strong>已拦截重复</strong></td>
 <td>这张发票已在 ERPNext 中</td>
-<td>无需操作。消耗 1 个额度；同一文件再次发送免费</td>
+<td>无需操作。消耗 1 个额度；同一文件再次发送会再次消耗额度</td>
 </tr>
 <tr>
 <td><strong>ERP 服务器暂时不可用</strong></td>

@@ -2922,7 +2922,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Rukom pisani računi?</strong></td>
-<td>Nisu podržani. Rukom pisani ili nečitljivi dokumenti pristojno se odbijaju (1 kredit po stranici, jer ih je AI pročitao; ista datoteka ponovno je besplatna)</td>
+<td>Nisu podržani. Rukom pisani ili nečitljivi dokumenti pristojno se odbijaju (1 kredit po stranici, jer ih je AI pročitao, i kada se ista datoteka ponovno pošalje)</td>
 </tr>
 <tr>
 <td><strong>Koji jezici i valute?</strong></td>
@@ -2999,8 +2999,8 @@ info@erpyas.com
 <p>Cijene su <strong>bez PDV-a</strong>. <strong>CEO uvidi uključeni su u svaki paket.</strong> Plaćate u američkim dolarima, funtama ili eurima pri plaćanju (kartica, Google Pay ili Apple Pay putem Stripea). Treba vam više od 3,000 kredita mjesečno? Javite nam se.</p></div>
 <details class="faq-item"><summary><span>Kako funkcionira besplatna proba?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Svaki novi ERPYAS korisnički račun dobiva <strong>7-dnevnu besplatnu probu s 5 kredita</strong> i CEO uvide. Počinje automatski kad se prvi put prijavite u aplikaciju; kartica nije potrebna. <strong>Kad istekne</strong> (nakon 7 dana ili ranije, kad se potroši 5 kredita), e-poštom vam šaljemo pakete i poveznicu za odabir. Jedna besplatna proba po adresi e-pošte i po ERPNext-u. Kad proba istekne, skeniranje i CEO uvidi pauziraju se dok ne odaberete paket; računi koji su već u ERPNext-u ne diraju se.</p></div></details>
 <details class="faq-item"><summary><span>Što troši kredit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Svaka stranica troši jedan kredit</strong> čim stigne u ERPYAS (fotografija ili PDF od 1 stranice 1 kredit, PDF od 2 stranice 2, PDF od 3 stranice 3), što god se poslije dogodi: - račun koji postane <strong>nacrt u ERPNext-u</strong>, - <strong>duplikat</strong> (npr. nova fotografija računa koji je već u ERPNext-u), - dokument <strong>koji nije prihvaćen</strong> (nije račun, rukom je pisan, nečitljiv je, više računa u jednoj datoteci), - prijenos koji <strong>ne uspije</strong> (npr. kad ERPNext, Gemini ili naši poslužitelji nisu dostupni).</p>
-<p>Krediti se <strong>ne vraćaju</strong>. PDF-ovi dulji od 3 stranice odbijaju se na vašem telefonu, bez korištenja kredita. <strong>Besplatno:</strong> ponovno slanje potpuno iste datoteke (tako da neuspjeli prijenos možete ponoviti bez troška) i sve što aplikacija blokira na vašem telefonu prije slanja. Vi i vaš knjigovođa odgovorni ste za ono što prenesete.</p></div></details>
-<details class="faq-item"><summary><span>Dobivam li kredite natrag ako poništim račun?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Ne.</strong> <strong>Poništavanje u roku od 24 sata</strong> (pogledajte odjeljak 6) uklanja nacrt kako biste mogli ponovno skenirati račun, ali iskorišteni krediti ne vraćaju se, jer je račun već pročitan. Besplatna je samo potpuno ista datoteka ponovno poslana; svaki drugi prijenos troši svoje kredite čim stigne u ERPYAS, čak i ako ne uspije.</p></div></details>
+<p>Krediti se <strong>ne vraćaju</strong>. PDF-ovi dulji od 3 stranice odbijaju se na vašem telefonu, bez korištenja kredita. <strong>Besplatno:</strong> samo ono što aplikacija blokira na vašem telefonu prije slanja te automatsko ponovno slanje koje sama aplikacija obavlja za prijenos koji nije prošao. Ako sami ponovno pošaljete istu datoteku, ponovno se troše njezini krediti. Vi i vaš knjigovođa odgovorni ste za ono što prenesete.</p></div></details>
+<details class="faq-item"><summary><span>Dobivam li kredite natrag ako poništim račun?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Ne.</strong> <strong>Poništavanje u roku od 24 sata</strong> (pogledajte odjeljak 6) uklanja nacrt kako biste mogli ponovno skenirati račun, ali iskorišteni krediti ne vraćaju se, jer je račun već pročitan. Svaki prijenos troši svoje kredite čim stigne u ERPYAS, čak i ako ne uspije, pa i ista datoteka ponovno poslana.</p></div></details>
 <details class="faq-item"><summary><span>Kada se moja kvota obnavlja?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Mjesečni paketi:</strong> na svaki datum naplate.</li>
 <li><strong>Godišnji paketi:</strong> plaćate jednom godišnje, cijenu za 11 mjeseci (<strong>jedan mjesec besplatno</strong>), a kredite dobivate <strong>svaki mjesec</strong>: na primjer 300 mjesečno uz Business, prvi mjesec čim platite. Neiskorišteni krediti prenose se u sljedeći mjesec (samo jedan mjesec).</li>
@@ -3026,7 +3026,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>Hoće li izraditi dobavljače i artikle umjesto mene?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Ne, nikad.</strong> Vaš popis dobavljača i katalog artikala ostaju točno onakvi kakve ih vodite. ERPYAS samo <em>odabire</em> postojeći zapis kad je 100 % siguran:</p>
 <ul>
 <li><strong>Artikli:</strong> povezuju se samo kad je tiskana šifra točno šifra, <strong>barkod</strong>, <strong>kataloški broj proizvođača</strong> ili <strong>kataloški broj dobavljača</strong> jednog artikla (interpunkcija i razmaci nisu važni, pa je <code>LAV-DSP-86T</code> = <code>LAVDSP86T</code>), ili kad je naziv potpuno isti. Inače stavka zadržava tiskani naziv i opis, bez artikla. Kasnije je možete povezati u aplikaciji.</li>
-<li><strong>Dobavljači:</strong> koriste se samo pri istom OIB-u / PDV broju, istom nazivu ili ranijem odabiru vašeg knjigovođe za taj tiskani naziv. Sve ostalo, čak i 95 % sličnosti ili novi dobavljač, dobiva privremenog dobavljača <code>Unknown_supplier</code> i nacrt se zadržava, s tiskanim nazivom, poreznim brojem i najbližim dobavljačima na njemu. Ili sami odaberite dobavljača gumbom Dobavljač u aplikaciji (10 koje vaša tvrtka najviše koristi ili pretražite sve aktivne dobavljače): koristi se točno onako kako je odabran, samo za taj prijenos.</li>
+<li><strong>Dobavljači:</strong> koriste se samo pri podudaranju od 100 %: prvo isti OIB / PDV broj, zatim potpuno isti naziv (zanemaruju se samo velika i mala slova, interpunkcija i razmaci; „Ltd” se računa). Sve ostalo, čak i 99 % sličnosti ili novi dobavljač, dobiva privremenog dobavljača <code>Unknown_supplier</code> i nacrt se zadržava, s tiskanim nazivom, poreznim brojem i najbližim dobavljačima na njemu. Ili sami odaberite dobavljača gumbom Dobavljač u aplikaciji (10 koje vaša tvrtka najviše koristi ili pretražite sve aktivne dobavljače): koristi se točno onako kako je odabran, samo za taj prijenos.</li>
 <li>Tijekom prijenosa skupine ništa se ne pita. Nakon toga jedan prozor grupira nacrte po dobavljaču, a jedan dodir ispravlja sve nacrte tog dobavljača („Prihvati sve prijedloge“, „Izradi sve nove“).</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>Kako se obrađuju porezi, dostava i popusti?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3035,17 +3035,17 @@ info@erpyas.com
 <li>PDV / porez na promet, dostava i slični troškovi knjiže se kao redak poreza i troškova.</li>
 </ul>
 <p>Tako se nacrt točno slaže s računom.</p></div></details>
-<details class="faq-item"><summary><span>Plaćeno ili neplaćeno?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Odabirete prije skeniranja, a jedan odabir vrijedi za cijelu skupinu: - <strong>Na odgodu</strong> (plati kasnije): nacrt ide u obveze prema dobavljačima. - <strong>Gotovina</strong> ili <strong>Banka</strong>: evidentira se kao već plaćeno s konta koji odaberete.</p></div></details>
+<details class="faq-item"><summary><span>Plaćeno ili neplaćeno?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Neplaćeno: svaki nacrt knjiži se na odgodu (plati kasnije), na konto dobavljača, <strong>Credit To</strong> u ERPNext-u (obveze prema dobavljačima). Prije skeniranja taj konto birate gumbom <strong>Potražuje</strong>: <strong>Zadano</strong> (zadani konto samog ERPNext-a) ili jedan od vaših konta obveza.</p></div></details>
 <details class="faq-item"><summary><span>Koji se konto troška koristi?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>Konto koji odaberete</strong> gumbom Duguje iznad gumba za skeniranje.</li>
-<li><strong>Duguje (auto)</strong> (ništa nije odabrano) koristi zadano u samom ERPNext-u: stavka povezana s jednim od vaših artikala dobiva zadani konto tog artikla; svaka druga stavka dobiva <strong>Default Expense Account</strong> vaše tvrtke. Ako ga vaša tvrtka nema, ERPYAS koristi konto troška i zadržava nacrt, uz uputu kako postaviti zadani.</li>
+<li><strong>Duguje (zadano)</strong> (ništa nije odabrano) koristi zadano u samom ERPNext-u: stavka povezana s jednim od vaših artikala dobiva zadani konto tog artikla; svaka druga stavka dobiva <strong>Default Expense Account</strong> vaše tvrtke. Ako ga vaša tvrtka nema, ERPYAS koristi konto troška i zadržava nacrt, uz uputu kako postaviti zadani.</li>
 </ol>
 <p>Nema prijelaznog konta: svaka stavka knjiži se na pravi konto.</p></div></details>
 <details class="faq-item"><summary><span>Što znači „zadržano radi provjere“? (Nema prijelaznog konta.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Kad nešto traži ljudsku odluku, nacrt zadržava svoja prava konta i uključuje se prekidač <strong>Hold Invoice</strong> samog ERPNext-a, a razlozi su napisani na nacrtu. Na primjer: - stavke se ne zbrajaju u tiskani ukupni iznos, - dobavljač nije siguran (<code>Unknown_supplier</code>), - datum ili ukupni iznos nije se mogao pročitati.</p>
 <p>Otvorite ga u aplikaciji (dodirnite račun u Pošiljkama) ili u ERPNext-u, ispravite ono što piše u napomeni, uklonite zadržavanje i odobrite ga kao i obično.</p></div></details>
 <details class="faq-item"><summary><span>Što ako dobavljač pošalje ispravljenu verziju računa?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS je prepoznaje: - Ako je izvornik još nacrt, nacrt se ažurira. - Ako je izvornik već potvrđen, izrađuje se novi nacrt i označava za provjeru.</p></div></details>
 <details class="faq-item"><summary><span>Kako se sprječavaju duplikati?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS blokira isti račun dvaput, bilo da je riječ o: - istoj datoteci, - istom dobavljaču i broju računa koji su već u ERPNext-u, - ili istom sadržaju računa ponovno skeniranom.</p>
-<p>Duplikat prikazuje <strong>„Duplikat je blokiran“</strong>. I dalje troši svoj kredit, kao i svaki prijenos, osim ako je riječ o potpuno istoj datoteci ponovno poslanoj.</p></div></details></div>
+<p>Duplikat prikazuje <strong>„Duplikat je blokiran“</strong>. I dalje troši svoj kredit, kao i svaki prijenos, pa i potpuno ista datoteka ponovno poslana.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>Za knjigovođe: vaša svakodnevna rutina</h3><div class="faq-intro"><ol>
 <li><strong>Skenirajte</strong> račune kako stižu (jedan po jedan ili u skupinama do 50).</li>
 <li><strong>Otvorite ERPNext → Buying → Purchase Invoice</strong> i filtrirajte po <strong>Draft</strong>.</li>
@@ -3067,12 +3067,12 @@ info@erpyas.com
 <tr>
 <td><strong>Odbijeno u kontroli kvalitete</strong></td>
 <td>Rukom pisano, mutno ili nije račun</td>
-<td>Skenirajte ponovno jasno ili ga unesite ručno (iskorišten 1 kredit; ista datoteka ponovno je besplatna)</td>
+<td>Skenirajte ponovno jasno ili ga unesite ručno (iskorišten 1 kredit; ponovno slanje iste datoteke ponovno troši njezine kredite)</td>
 </tr>
 <tr>
 <td><strong>Duplikat je blokiran</strong></td>
 <td>Ovaj račun već je u ERPNext-u</td>
-<td>Ništa. Iskorišten 1 kredit; ista datoteka ponovno je besplatna</td>
+<td>Ništa. Iskorišten 1 kredit; ponovno slanje iste datoteke ponovno troši njezine kredite</td>
 </tr>
 <tr>
 <td><strong>ERP poslužitelj privremeno ne radi</strong></td>

@@ -2922,7 +2922,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>¿Facturas escritas a mano?</strong></td>
-<td>No admitidas. Los documentos escritos a mano o ilegibles se rechazan amablemente (1 crédito por página, porque la IA los leyó; el mismo archivo otra vez es gratis)</td>
+<td>No admitidas. Los documentos escritos a mano o ilegibles se rechazan amablemente (1 crédito por página, porque la IA los leyó, también cuando se envía otra vez el mismo archivo)</td>
 </tr>
 <tr>
 <td><strong>¿Qué idiomas y monedas?</strong></td>
@@ -2999,8 +2999,8 @@ info@erpyas.com
 <p>Precios <strong>sin IVA</strong>. <strong>Los Informes del CEO están incluidos en todos los planes.</strong> Pague en dólares, libras o euros al finalizar la compra (tarjeta, Google Pay o Apple Pay a través de Stripe). ¿Necesita más de 3.000 créditos al mes? Contáctenos.</p></div>
 <details class="faq-item"><summary><span>¿Cómo funciona la prueba gratuita?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Cada cuenta nueva de ERPYAS recibe una <strong>prueba gratuita de 7 días con 5 créditos</strong> e Informes del CEO. Empieza automáticamente la primera vez que inicia sesión en la app; sin tarjeta. <strong>Cuando termina</strong> (a los 7 días, o antes si se usan los 5 créditos) le enviamos los planes por correo con un enlace para elegir uno. Una prueba gratuita por dirección de correo y por ERPNext. Al terminar la prueba, el escaneo y los Informes del CEO se pausan hasta que elija un plan; las facturas que ya están en ERPNext no se ven afectadas.</p></div></details>
 <details class="faq-item"><summary><span>¿Qué usa un crédito?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Cada página usa un crédito</strong> en cuanto llega a ERPYAS (una foto o un PDF de 1 página, 1 crédito; un PDF de 2 páginas, 2; un PDF de 3 páginas, 3), pase lo que pase después: - una factura que se convierte en un <strong>borrador en ERPNext</strong>, - un <strong>duplicado</strong> (p. ej. una foto nueva de una factura que ya está en ERPNext), - un documento <strong>no aceptado</strong> (no es una factura, escrito a mano, ilegible, varias facturas en un archivo), - una subida que <strong>falla</strong> (p. ej. cuando ERPNext, Gemini o nuestros servidores no están disponibles).</p>
-<p>Los créditos <strong>no se devuelven</strong>. Los PDF de más de 3 páginas se rechazan en su teléfono, sin usar crédito. <strong>Gratis:</strong> enviar otra vez exactamente el mismo archivo (así una subida fallida se puede reintentar sin coste) y todo lo que la app bloquea en su teléfono antes de enviarlo. Usted y su contable son responsables de lo que suben.</p></div></details>
-<details class="faq-item"><summary><span>¿Recupero los créditos si deshago una factura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> El <strong>Deshacer de 24 horas</strong> (vea la sección 6) elimina el borrador para que pueda escanear la factura de nuevo, pero los créditos ya usados no se devuelven, porque la factura ya se leyó. Solo es gratis exactamente el mismo archivo enviado otra vez; cualquier otra subida usa sus créditos en cuanto llega a ERPYAS, aunque falle.</p></div></details>
+<p>Los créditos <strong>no se devuelven</strong>. Los PDF de más de 3 páginas se rechazan en su teléfono, sin usar crédito. <strong>Gratis:</strong> solo lo que la app bloquea en su teléfono antes de enviarlo, y el reenvío automático que hace la propia app de una subida que no llegó. Si usted envía otra vez el mismo archivo, vuelve a usar sus créditos. Usted y su contable son responsables de lo que suben.</p></div></details>
+<details class="faq-item"><summary><span>¿Recupero los créditos si deshago una factura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> El <strong>Deshacer de 24 horas</strong> (vea la sección 6) elimina el borrador para que pueda escanear la factura de nuevo, pero los créditos ya usados no se devuelven, porque la factura ya se leyó. Cada subida usa sus créditos en cuanto llega a ERPYAS, aunque falle, también el mismo archivo enviado otra vez.</p></div></details>
 <details class="faq-item"><summary><span>¿Cuándo se renueva mi cuota?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Planes mensuales:</strong> en cada fecha de facturación.</li>
 <li><strong>Planes anuales:</strong> paga una vez al año el precio de 11 meses (<strong>1 mes gratis</strong>) y recibe sus créditos <strong>cada mes</strong>: por ejemplo 300 al mes en Business, el primer mes en cuanto paga. Los créditos no usados pasan al mes siguiente (solo un mes).</li>
@@ -3026,7 +3026,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>¿Creará proveedores y artículos por mí?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No, nunca.</strong> Su lista de proveedores y su catálogo de artículos quedan exactamente como los mantiene. ERPYAS solo <em>elige</em> un registro existente cuando está 100% seguro:</p>
 <ul>
 <li><strong>Artículos:</strong> se vinculan solo cuando el código impreso es exactamente el código, el <strong>código de barras</strong>, la <strong>referencia del fabricante</strong> o la <strong>referencia del proveedor</strong> de un artículo (la puntuación y los espacios no importan, así que <code>LAV-DSP-86T</code> = <code>LAVDSP86T</code>), o el nombre es exactamente el mismo. Si no, la línea conserva el nombre y la descripción impresos, sin artículo. Puede vincularla más tarde en la app.</li>
-<li><strong>Proveedores:</strong> se usan solo con el mismo NIF / número de IVA, el mismo nombre o la elección anterior de su contable para ese nombre impreso. Cualquier otra cosa, aunque sea un parecido del 95% o un proveedor nuevo, recibe el proveedor provisional <code>Unknown_supplier</code> y el borrador queda retenido, con el nombre impreso, el NIF y los proveedores más parecidos. O elija usted el proveedor con el botón Proveedor de la app (los 10 que su empresa usa más, o busque entre todos los proveedores activos): se usa exactamente como lo eligió, solo para esa subida.</li>
+<li><strong>Proveedores:</strong> se usan solo con una coincidencia del 100%: primero el mismo NIF / número de IVA, después un nombre idéntico (solo se ignoran mayúsculas, puntuación y espacios; «Ltd» cuenta). Cualquier otra cosa, aunque sea un parecido del 99% o un proveedor nuevo, recibe el proveedor provisional <code>Unknown_supplier</code> y el borrador queda retenido, con el nombre impreso, el NIF y los proveedores más parecidos. O elija usted el proveedor con el botón Proveedor de la app (los 10 que su empresa usa más, o busque entre todos los proveedores activos): se usa exactamente como lo eligió, solo para esa subida.</li>
 <li>No se pregunta nada mientras se sube un lote. Después, una ventana agrupa los borradores por proveedor, y un toque arregla todos los borradores de ese proveedor ("Aceptar todas las sugerencias", "Crear todos los nuevos").</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>¿Cómo se tratan los impuestos, el envío y los descuentos?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3035,17 +3035,17 @@ info@erpyas.com
 <li>El IVA / impuesto sobre ventas, el envío y cargos similares se registran como una línea de impuestos y cargos.</li>
 </ul>
 <p>Así el borrador cuadra exactamente con la factura.</p></div></details>
-<details class="faq-item"><summary><span>¿Pagada o pendiente?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Usted elige antes de escanear, y una elección vale para todo un lote: - <strong>Crédito</strong> (pagar más tarde): el borrador va a cuentas a pagar. - <strong>Efectivo</strong> o <strong>Banco</strong>: se registra como ya pagada desde la cuenta que elija.</p></div></details>
+<details class="faq-item"><summary><span>¿Pagada o pendiente?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Sin pagar: cada borrador se registra a crédito (pagar más tarde), en la cuenta de acreedor del proveedor, <strong>Credit To</strong> en ERPNext (cuentas por pagar). Antes de escanear elige esa cuenta con el botón <strong>Crédito</strong>: <strong>Predeterminado</strong> (el predeterminado de ERPNext) o una de sus cuentas por pagar.</p></div></details>
 <details class="faq-item"><summary><span>¿Qué cuenta de gasto se usa?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>La cuenta que elija</strong> en el chip Débito encima del botón de escaneo.</li>
-<li><strong>Débito (Auto)</strong> (sin elegir nada) usa el predeterminado de ERPNext: una línea vinculada a uno de sus artículos usa la cuenta predeterminada de ese artículo; cualquier otra línea usa la <strong>Default Expense Account</strong> de su empresa. Si su empresa no tiene ninguna, ERPYAS usa una cuenta de gasto y retiene el borrador, indicándole cómo configurar la predeterminada.</li>
+<li><strong>Débito (predeterminado)</strong> (sin elegir nada) usa el predeterminado de ERPNext: una línea vinculada a uno de sus artículos usa la cuenta predeterminada de ese artículo; cualquier otra línea usa la <strong>Default Expense Account</strong> de su empresa. Si su empresa no tiene ninguna, ERPYAS usa una cuenta de gasto y retiene el borrador, indicándole cómo configurar la predeterminada.</li>
 </ol>
 <p>No hay cuenta transitoria: cada línea se registra en una cuenta real.</p></div></details>
 <details class="faq-item"><summary><span>¿Qué significa &quot;retenido para revisión&quot;? (No hay cuenta transitoria.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Cuando algo necesita una decisión humana, el borrador conserva sus cuentas reales y se activa el interruptor <strong>Hold Invoice</strong> de ERPNext, con los motivos escritos en el borrador. Por ejemplo: - las líneas no suman el total impreso, - el proveedor no es seguro (<code>Unknown_supplier</code>), - no se pudo leer una fecha o el total.</p>
 <p>Ábralo en la app (toque la factura en la Bandeja de salida) o en ERPNext, corrija lo que dice la nota, quite la retención y apruébelo como siempre.</p></div></details>
 <details class="faq-item"><summary><span>¿Y si un proveedor envía una versión corregida de una factura?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS la reconoce: - Si la original sigue en borrador, el borrador se actualiza. - Si la original ya se validó, se crea un borrador nuevo marcado para revisión.</p></div></details>
 <details class="faq-item"><summary><span>¿Cómo se evitan los duplicados?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS bloquea la misma factura dos veces, ya sea: - el mismo archivo, - el mismo proveedor y número de factura ya en ERPNext, - o el mismo contenido de factura escaneado otra vez.</p>
-<p>Un duplicado muestra <strong>"Duplicado bloqueado"</strong>. Aun así usa su crédito, como cualquier subida, salvo que sea exactamente el mismo archivo enviado otra vez.</p></div></details></div>
+<p>Un duplicado muestra <strong>"Duplicado bloqueado"</strong>. Aun así usa su crédito, como cualquier subida, también exactamente el mismo archivo enviado otra vez.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="calculator"></i>Para contables: su rutina diaria</h3><div class="faq-intro"><ol>
 <li><strong>Escanee</strong> las facturas según llegan (de una en una o en lotes de hasta 50).</li>
 <li><strong>Abra ERPNext → Buying → Purchase Invoice</strong> y filtre por <strong>Draft</strong>.</li>
@@ -3067,12 +3067,12 @@ info@erpyas.com
 <tr>
 <td><strong>Rechazado por el control de calidad</strong></td>
 <td>Escrito a mano, borroso o no es una factura</td>
-<td>Escanéelo de nuevo con claridad, o introdúzcalo a mano (1 crédito usado; el mismo archivo otra vez es gratis)</td>
+<td>Escanéelo de nuevo con claridad, o introdúzcalo a mano (1 crédito usado; enviar otra vez el mismo archivo vuelve a usar sus créditos)</td>
 </tr>
 <tr>
 <td><strong>Duplicado bloqueado</strong></td>
 <td>Esta factura ya está en ERPNext</td>
-<td>Nada. 1 crédito usado; el mismo archivo otra vez es gratis</td>
+<td>Nada. 1 crédito usado; enviar otra vez el mismo archivo vuelve a usar sus créditos</td>
 </tr>
 <tr>
 <td><strong>Servidor ERP caído temporalmente</strong></td>
