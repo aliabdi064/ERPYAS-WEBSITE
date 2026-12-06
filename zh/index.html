@@ -2356,7 +2356,7 @@ erpyas.core / pipeline.overview
   </button>
   
   <div class="flex items-center gap-2">
-    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">按年付款</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> 免费 1 个月 </span>
+    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">按年付款</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> 年付更省 </span>
   </div>
 </div>
 
@@ -2466,7 +2466,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 <div class="max-w-3xl mx-auto mb-8 px-4 py-3.5 rounded-2xl border border-red-500/60 bg-red-950/40 text-red-100 text-sm text-center leading-relaxed">
-  <strong class="text-white">Mandatory Google Sign-In:</strong> Clicking any plan takes you to <strong>Google Sign-In</strong> first. Only accounts verified by Google (Gmail, Google Workspace, or a Google-linked work email) can proceed to Stripe Checkout — your email is locked automatically so you never have to type it.
+  <strong class="text-white">强制使用 Google 登录：</strong>点击任意套餐都会先跳转至 <strong>Google 登录</strong>。只有经 Google 验证的账户（Gmail、Google Workspace 或关联 Google 的工作邮箱）才能进入 Stripe 结账页 — 您的邮箱会自动锁定，无需手动输入。
 </div>
 
 <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-7 items-stretch reveal reveal-stagger">
@@ -2485,9 +2485,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-white/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="9" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ 年</span>
+        <span class="price-amount">$<span class="price-value" data-mo="9.90" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ 年</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">免费 1 个月 · 省 $9</p>
+      <p class="note-yr price-note text-emerald-300">免费 2 个月 · 省 $19.80</p>
       <p class="note-mo price-note text-gray-400 hidden">按月付费 · 可随时取消</p>
       <div class="quota bg-cyan-950/60 border-cyan-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-cyan-400"></i>
@@ -2577,9 +2577,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-emerald-500/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="149" data-yr="1,639">1,639</span></span> <span class="price-subtext text-emerald-300">/ 年</span>
+        <span class="price-amount">$<span class="price-value" data-mo="179" data-yr="2,000">2,000</span></span> <span class="price-subtext text-emerald-300">/ 年</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">免费 1 个月 · 省 $149</p>
+      <p class="note-yr price-note text-emerald-300">每年省 $148</p>
       <p class="note-mo price-note text-gray-400 hidden">按月付费 · 可随时取消</p>
       <div class="quota bg-emerald-950/40 border-emerald-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-emerald-400"></i>
@@ -2594,8 +2594,8 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">价格以美元计，<strong class="text-gray-200">不含增值税</strong>。结账时也可用英镑或欧元支付：Starter £8、Business £20、Growth £47、Scale £119 每月（按年 £88、£220、£517、£1,309）。<strong class="text-gray-200">每个套餐都包含 CEO 洞察。</strong>年付套餐只收 11 个月的价格（免费 1 个月），每月发放额度；未用完的可顺延一个月。1 个额度 = 1 页：一张照片或 1 页 PDF 消耗 1 个额度，3 页 PDF 消耗 3 个。每个新账户均可免费试用：7 天，5 个额度。每月需要超过 3,000 个额度？<a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">联系我们</a>。</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">价格以美元计，<strong class="text-gray-200">不含增值税</strong>。结账时也可用英镑或欧元支付：Starter £8.50、Business £20、Growth £47、Scale £143 每月（按年 £88、£220、£517、£1,600）。<strong class="text-gray-200">每个套餐都包含 CEO 洞察。</strong>年付套餐比月付更优惠（最高免费 2 个月），每月发放额度；未用完的可顺延一个月。1 个额度 = 1 页：一张照片或 1 页 PDF 消耗 1 个额度，3 页 PDF 消耗 3 个。每个新账户均可免费试用：7 天，5 个额度。每月需要超过 3,000 个额度？<a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">联系我们</a>。</p>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">已经是客户？<a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">管理账单</a>：切换或升级套餐、更换银行卡、下载收据或取消订阅（用付款时的邮箱登录，Stripe 会给您发验证码）。新套餐在我们网站上购买，而不是在应用内；请使用与 ERPYAS 应用相同的邮箱付款。也可以在 ERPYAS 应用中取消：<strong>设置 → 账户和套餐 → 取消套餐</strong>。</div>
 </div>
 </section>
 
@@ -2959,7 +2959,7 @@ info@erpyas.com
 <tr>
 <th>套餐</th>
 <th>月付</th>
-<th>年付（免费 1 个月）</th>
+<th>年付（年付更省）</th>
 <th>每月额度</th>
 <th>适合</th>
 </tr>
@@ -2974,7 +2974,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Starter</strong></td>
-<td>$9 (£8 · €9)</td>
+<td>$9.90 (£8.50 · €9.50)</td>
 <td>$99 (£88 · €99)</td>
 <td>100</td>
 <td>小微企业</td>
@@ -2995,8 +2995,8 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Scale</strong></td>
-<td>$149 (£119 · €137)</td>
-<td>$1,639 (£1,309 · €1,507)</td>
+<td>$179 (£143 · €165)</td>
+<td>$2,000 (£1,600 · €1,840)</td>
 <td>3,000</td>
 <td>较大企业和会计师事务所</td>
 </tr>
@@ -3009,7 +3009,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>撤销发票后额度会退回吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong><strong>24 小时撤销</strong>（见第 6 节）会删除草稿，让您可以重新扫描，但已用额度不退还，因为发票已经被读取。每次上传一到达 ERPYAS 就消耗额度，即使上传失败，再次发送同一文件也一样。</p></div></details>
 <details class="faq-item"><summary><span>额度什么时候续期？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>月付套餐：</strong>每个账单日。</li>
-<li><strong>年付套餐：</strong>每年付一次，只收 11 个月的价格（<strong>免费 1 个月</strong>），<strong>每个月</strong>发放额度：例如 Business 套餐每月 300 个，付款后立即发放第一个月。未用完的额度可顺延到下个月（仅限一个月）。</li>
+<li><strong>年付套餐：</strong>每年付一次并享年付折扣（<strong>最高免费 2 个月</strong>），<strong>每个月</strong>发放额度：例如 Business 套餐每月 300 个，付款后立即发放第一个月。未用完的额度可顺延到下个月（仅限一个月）。</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>怎么知道还剩多少？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>应用上传页面的<strong>您的套餐</strong>卡片显示您的套餐、剩余额度，以及续期或到期日期；在套餐或免费试用结束前<strong>三天</strong>起会提醒您。<strong>设置 → 账户和套餐</strong>显示同样的信息。用掉 <strong>90%</strong> 时，应用也会提醒您。</p></div></details>
 <details class="faq-item"><summary><span>额度用完会怎样？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3017,10 +3017,7 @@ info@erpyas.com
 <li>已经扫描的发票<strong>安全地保存在您的手机上</strong>。升级后会继续上传。</li>
 <li>任何内容都不会丢失。</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>如何升级、换卡、下载收据或取消？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
-- Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+<details class="faq-item"><summary><span>如何升级、换卡、下载收据或取消？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>在我们的网站上：- <a href="#pricing"><strong>价格</strong></a> 让您开启新套餐。- <a href="#manage-billing"><strong>管理账单</strong></a> 打开您安全的 Stripe 账单页面，用于<strong>切换或升级您现有的套餐</strong>（不会开启第二个订阅）、更新银行卡、下载发票或取消。- 或发邮件至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。</p>
 <p><strong>如需取消</strong>，最简单的方法是在 ERPYAS 应用中：<strong>设置 → 账户和套餐 → 取消套餐</strong>。另见<a href="#refunds">取消与退款</a>。</p>
 <p>套餐在这里购买，而不是在应用内。使用<strong>与应用相同的邮箱</strong>购买，套餐会在几秒内自动生效：打开 ERPYAS 就能看到（<strong>设置 → 账户和套餐</strong>）。安装应用前就付款了？用该邮箱登录，套餐已在等您。</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>取消与退款</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>随时可以取消：在 ERPYAS 应用中（<strong>设置 → 账户和套餐 → 取消套餐</strong>）、在本页的<a href="#manage-billing">管理账单</a>中，或发邮件至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。您的套餐及其发票额度会保留到已付费的月或年结束，之后不再扣款。改变主意了？在该日期前在应用中点击<strong>保留我的套餐</strong>即可。</p>
@@ -3206,7 +3203,7 @@ info@erpyas.com
 </div>
 <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
 <p>&copy; 2026 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span><span class="text-cyan-400 font-bold">.AI</span> — 自主财务智能。保留所有权利。</p>
-<nav aria-label="Legal" class="mt-4 sm:mt-0">
+<nav aria-label="法律条款" class="mt-4 sm:mt-0">
 <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
 <li><a href="/privacy" class="hover:text-gray-300 transition-colors">隐私与无状态数据政策</a></li>
 <li><a href="/terms" class="hover:text-gray-300 transition-colors">企业服务条款</a></li>

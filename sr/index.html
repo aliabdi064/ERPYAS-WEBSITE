@@ -2356,7 +2356,7 @@ erpyas.core / pipeline.overview
   </button>
   
   <div class="flex items-center gap-2">
-    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">Плаћај годишње</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> 1 МЕСЕЦ БЕСПЛАТНО </span>
+    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">Плаћај годишње</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> УШТЕДА ГОДИШЊЕ </span>
   </div>
 </div>
 
@@ -2466,7 +2466,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 <div class="max-w-3xl mx-auto mb-8 px-4 py-3.5 rounded-2xl border border-red-500/60 bg-red-950/40 text-red-100 text-sm text-center leading-relaxed">
-  <strong class="text-white">Mandatory Google Sign-In:</strong> Clicking any plan takes you to <strong>Google Sign-In</strong> first. Only accounts verified by Google (Gmail, Google Workspace, or a Google-linked work email) can proceed to Stripe Checkout — your email is locked automatically so you never have to type it.
+  <strong class="text-white">Обавезна Google пријава:</strong> Кликом на било који пакет прво идете на <strong>Google пријаву</strong>. Само налози које је потврдио Google (Gmail, Google Workspace или пословни имејл повезан са Google-ом) могу да наставе на Stripe наплату — ваш имејл се закључава аутоматски тако да не морате да га куцате.
 </div>
 
 <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-7 items-stretch reveal reveal-stagger">
@@ -2485,9 +2485,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-white/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="9" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ год.</span>
+        <span class="price-amount">$<span class="price-value" data-mo="9.90" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ год.</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">1 месец бесплатно · уштедите $9</p>
+      <p class="note-yr price-note text-emerald-300">2 месеца бесплатно · уштедите $19.80</p>
       <p class="note-mo price-note text-gray-400 hidden">Наплата месечно · откажите кад год желите</p>
       <div class="quota bg-cyan-950/60 border-cyan-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-cyan-400"></i>
@@ -2577,9 +2577,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-emerald-500/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="149" data-yr="1,639">1,639</span></span> <span class="price-subtext text-emerald-300">/ год.</span>
+        <span class="price-amount">$<span class="price-value" data-mo="179" data-yr="2,000">2,000</span></span> <span class="price-subtext text-emerald-300">/ год.</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">1 месец бесплатно · уштедите $149</p>
+      <p class="note-yr price-note text-emerald-300">Уштедите $148 / год.</p>
       <p class="note-mo price-note text-gray-400 hidden">Наплата месечно · откажите кад год желите</p>
       <div class="quota bg-emerald-950/40 border-emerald-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-emerald-400"></i>
@@ -2594,8 +2594,8 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Цене су у америчким доларима, <strong class="text-gray-200">без ПДВ-а</strong>. Плаћајте у фунтама или еврима при плаћању: Starter £8, Business £20, Growth £47, Scale £119 месечно (годишње £88, £220, £517, £1,309). <strong class="text-gray-200">CEO увиди су укључени у сваки пакет.</strong> Годишњи пакети коштају као 11 месеци (један месец бесплатно) и дају вам кредите сваког месеца; неискоришћени се преносе за један месец. 1 кредит = 1 страна: фотографија или PDF од 1 стране троши 1 кредит, PDF од 3 стране 3. Бесплатни пробни период за сваки нови налог: 7 дана, 5 кредита. Треба вам више од 3,000 кредита месечно? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Јавите нам се</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Цене су у америчким доларима, <strong class="text-gray-200">без ПДВ-а</strong>. Плаћајте у фунтама или еврима при плаћању: Starter £8.50, Business £20, Growth £47, Scale £143 месечно (годишње £88, £220, £517, £1,600). <strong class="text-gray-200">CEO увиди су укључени у сваки пакет.</strong> Годишњи пакети штеде у односу на месечно плаћање (до 2 месеца бесплатно) и дају вам кредите сваког месеца; неискоришћени се преносе за један месец. 1 кредит = 1 страна: фотографија или PDF од 1 стране троши 1 кредит, PDF од 3 стране 3. Бесплатни пробни период за сваки нови налог: 7 дана, 5 кредита. Треба вам више од 3,000 кредита месечно? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Јавите нам се</a>.</p>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Већ сте корисник? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Управљај плаћањем</a>: промените или надоградите пакет, промените картицу, преузмите рачуне или откажите (пријавите се имејл адресом којом сте платили; Stripe вам шаље код). Нови пакети се купују овде на нашем сајту, не у апликацији; платите истом имејл адресом коју користите у апликацији ERPYAS. Можете да откажете и у апликацији ERPYAS: <strong>Подешавања → Налог и пакет → Откажи пакет</strong>.</div>
 </div>
 </section>
 
@@ -2959,7 +2959,7 @@ info@erpyas.com
 <tr>
 <th>Пакет</th>
 <th>Месечно</th>
-<th>Годишње (један месец бесплатно)</th>
+<th>Годишње (уштеда годишње)</th>
 <th>Кредита месечно</th>
 <th>Најбоље за</th>
 </tr>
@@ -2974,7 +2974,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Starter</strong></td>
-<td>$9 (£8 · €9)</td>
+<td>$9.90 (£8.50 · €9.50)</td>
 <td>$99 (£88 · €99)</td>
 <td>100</td>
 <td>Предузетнике</td>
@@ -2995,8 +2995,8 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Scale</strong></td>
-<td>$149 (£119 · €137)</td>
-<td>$1,639 (£1,309 · €1,507)</td>
+<td>$179 (£143 · €165)</td>
+<td>$2,000 (£1,600 · €1,840)</td>
 <td>3,000</td>
 <td>Већа предузећа и књиговодствене агенције</td>
 </tr>
@@ -3009,7 +3009,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>Да ли добијам кредите назад ако поништим фактуру?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Не.</strong> <strong>Поништавање у року од 24 сата</strong> (погледајте одељак 6) уклања нацрт да бисте могли поново да скенирате фактуру, али се већ искоришћени кредити не враћају, јер је фактура већ прочитана. Свако отпремање троши своје кредите чим стигне у ERPYAS, чак и ако не успе, па и исти фајл поново послат.</p></div></details>
 <details class="faq-item"><summary><span>Када се моја квота обнавља?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Месечни пакети:</strong> на сваки датум наплате.</li>
-<li><strong>Годишњи пакети:</strong> плаћате једном годишње, цену за 11 месеци (<strong>један месец бесплатно</strong>), а кредите добијате <strong>сваког месеца</strong>: на пример 300 месечно са пакетом Business, први месец чим платите. Неискоришћени кредити се преносе у следећи месец (само један месец).</li>
+<li><strong>Годишњи пакети:</strong> плаћате једном годишње уз годишњи попуст (<strong>до 2 месеца бесплатно</strong>), а кредите добијате <strong>сваког месеца</strong>: на пример 300 месечно са пакетом Business, први месец чим платите. Неискоришћени кредити се преносе у следећи месец (само један месец).</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>Како знам колико ми је остало?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Поље <strong>Ваш пакет</strong> на страни Отпреми у апликацији приказује пакет, преостале кредите и датум када се обнавља или истиче; од <strong>три дана пре</strong> истека пакета или бесплатног пробног периода вас подсећа. <strong>Подешавања → Налог и пакет</strong> приказује исто. Апликација вас подсећа и када искористите <strong>90 %</strong>.</p></div></details>
 <details class="faq-item"><summary><span>Шта се дешава када ми понестане?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3017,10 +3017,7 @@ info@erpyas.com
 <li>Фактуре које сте већ скенирали <strong>остају безбедно на телефону</strong>. Надоградите пакет и оне настављају.</li>
 <li>Ништа се никада не губи.</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>Како да надоградим, променим картицу, преузмем рачуне или откажем?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
-- Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+<details class="faq-item"><summary><span>Како да надоградим, променим картицу, преузмем рачуне или откажем?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Овде на нашем сајту: - <a href="#pricing"><strong>Цене</strong></a> вам омогућава да покренете нови пакет. - <a href="#manage-billing"><strong>Управљај плаћањем</strong></a> отвара вашу безбедну страну за плаћање код Stripe-а да <strong>промените или надоградите постојећи пакет</strong> (без покретања друге претплате), ажурирате картицу, преузмете фактуре или откажете. - Или пишите на <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p><strong>Да бисте отказали</strong>, најлакше је у апликацији ERPYAS: <strong>Подешавања → Налог и пакет → Откажи пакет</strong>. Погледајте <a href="#refunds">Отказивање и повраћај новца</a>.</p>
 <p>Пакети се купују овде, не у апликацији. Купите са <strong>истом имејл адресом коју користите у апликацији</strong>, па се пакет аутоматски активира за неколико секунди: отворите ERPYAS и ту је (<strong>Подешавања → Налог и пакет</strong>). Платили сте пре инсталирања апликације? Пријавите се том имејл адресом и пакет вас чека.</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>Отказивање и повраћај новца</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Откажите кад год желите: у апликацији ERPYAS (<strong>Подешавања → Налог и пакет → Откажи пакет</strong>), у <a href="#manage-billing">Управљај плаћањем</a> овде, или имејлом на <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Ваш пакет остаје активан, са својим фактурама, до краја месеца или године који сте платили, и више вас не наплаћујемо. Предомислили сте се? Додирните <strong>Задржи мој пакет</strong> у апликацији пре тог датума.</p>
@@ -3206,7 +3203,7 @@ AI посредни софтвер за предузећа који уноси �
 </div>
 <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
 <p>&copy; 2026 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span><span class="text-cyan-400 font-bold">.AI</span> — Аутономна финансијска интелигенција. Сва права задржана.</p>
-<nav aria-label="Legal" class="mt-4 sm:mt-0">
+<nav aria-label="Правне информације" class="mt-4 sm:mt-0">
 <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
 <li><a href="/privacy" class="hover:text-gray-300 transition-colors">Приватност и правила за податке без стања</a></li>
 <li><a href="/terms" class="hover:text-gray-300 transition-colors">Услови услуге за предузећа</a></li>

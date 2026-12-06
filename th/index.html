@@ -2356,7 +2356,7 @@ erpyas.core / pipeline.overview
   </button>
   
   <div class="flex items-center gap-2">
-    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">จ่ายรายปี</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> ฟรี 1 เดือน </span>
+    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">จ่ายรายปี</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> ประหยัดรายปี </span>
   </div>
 </div>
 
@@ -2466,7 +2466,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 <div class="max-w-3xl mx-auto mb-8 px-4 py-3.5 rounded-2xl border border-red-500/60 bg-red-950/40 text-red-100 text-sm text-center leading-relaxed">
-  <strong class="text-white">Mandatory Google Sign-In:</strong> Clicking any plan takes you to <strong>Google Sign-In</strong> first. Only accounts verified by Google (Gmail, Google Workspace, or a Google-linked work email) can proceed to Stripe Checkout — your email is locked automatically so you never have to type it.
+  <strong class="text-white">ต้องลงชื่อเข้าใช้ด้วย Google:</strong> การคลิกแพ็กเกจใดก็ตามจะพาคุณไปยังหน้า <strong>ลงชื่อเข้าใช้ด้วย Google</strong> ก่อน เฉพาะบัญชีที่ยืนยันโดย Google (Gmail, Google Workspace หรืออีเมลงานที่เชื่อมกับ Google) เท่านั้นที่สามารถไปยัง Stripe Checkout ได้ — อีเมลของคุณจะถูกล็อกให้อัตโนมัติโดยไม่ต้องพิมพ์เอง
 </div>
 
 <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-7 items-stretch reveal reveal-stagger">
@@ -2485,9 +2485,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-white/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="9" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ ปี</span>
+        <span class="price-amount">$<span class="price-value" data-mo="9.90" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ ปี</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">ฟรี 1 เดือน · ประหยัด $9</p>
+      <p class="note-yr price-note text-emerald-300">ฟรี 2 เดือน · ประหยัด $19.80</p>
       <p class="note-mo price-note text-gray-400 hidden">เรียกเก็บรายเดือน · ยกเลิกได้ทุกเมื่อ</p>
       <div class="quota bg-cyan-950/60 border-cyan-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-cyan-400"></i>
@@ -2577,9 +2577,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-emerald-500/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="149" data-yr="1,639">1,639</span></span> <span class="price-subtext text-emerald-300">/ ปี</span>
+        <span class="price-amount">$<span class="price-value" data-mo="179" data-yr="2,000">2,000</span></span> <span class="price-subtext text-emerald-300">/ ปี</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">ฟรี 1 เดือน · ประหยัด $149</p>
+      <p class="note-yr price-note text-emerald-300">ประหยัด $148 / ปี</p>
       <p class="note-mo price-note text-gray-400 hidden">เรียกเก็บรายเดือน · ยกเลิกได้ทุกเมื่อ</p>
       <div class="quota bg-emerald-950/40 border-emerald-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-emerald-400"></i>
@@ -2594,8 +2594,8 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">ราคาเป็นดอลลาร์สหรัฐ <strong class="text-gray-200">ไม่รวม VAT</strong> ชำระเป็นปอนด์หรือยูโรได้ตอนชำระเงิน: Starter £8, Business £20, Growth £47, Scale £119 ต่อเดือน (รายปี £88, £220, £517, £1,309) <strong class="text-gray-200">ข้อมูลเชิงลึก CEO รวมอยู่ในทุกแพ็กเกจ</strong> แพ็กเกจรายปีราคาเท่ากับ 11 เดือน (ฟรีหนึ่งเดือน) และให้เครดิตทุกเดือน ส่วนที่ไม่ได้ใช้ยกไปได้หนึ่งเดือน 1 เครดิต = 1 หน้า: รูปถ่ายหรือ PDF 1 หน้าใช้ 1 เครดิต PDF 3 หน้าใช้ 3 เครดิต ทดลองใช้ฟรีสำหรับทุกบัญชีผู้ใช้ใหม่: 7 วัน 5 เครดิต ต้องการมากกว่า 3,000 เครดิตต่อเดือน? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">ติดต่อเรา</a></p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">ราคาเป็นดอลลาร์สหรัฐ <strong class="text-gray-200">ไม่รวม VAT</strong> ชำระเป็นปอนด์หรือยูโรได้ตอนชำระเงิน: Starter £8.50, Business £20, Growth £47, Scale £143 ต่อเดือน (รายปี £88, £220, £517, £1,600) <strong class="text-gray-200">ข้อมูลเชิงลึก CEO รวมอยู่ในทุกแพ็กเกจ</strong> แพ็กเกจรายปีช่วยประหยัดกว่าจ่ายรายเดือน (ฟรีสูงสุด 2 เดือน) และให้เครดิตทุกเดือน ส่วนที่ไม่ได้ใช้ยกไปได้หนึ่งเดือน 1 เครดิต = 1 หน้า: รูปถ่ายหรือ PDF 1 หน้าใช้ 1 เครดิต PDF 3 หน้าใช้ 3 เครดิต ทดลองใช้ฟรีสำหรับทุกบัญชีผู้ใช้ใหม่: 7 วัน 5 เครดิต ต้องการมากกว่า 3,000 เครดิตต่อเดือน? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">ติดต่อเรา</a></p>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">เป็นลูกค้าอยู่แล้ว? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">จัดการการเรียกเก็บเงิน</a>: เปลี่ยนหรืออัปเกรดแพ็กเกจ เปลี่ยนบัตร ดาวน์โหลดใบเสร็จ หรือยกเลิก (เข้าสู่ระบบด้วยอีเมลที่ใช้ชำระเงิน Stripe จะส่งรหัสให้คุณ) แพ็กเกจใหม่ซื้อที่นี่บนเว็บไซต์ของเรา ไม่ใช่ในแอป ชำระด้วยอีเมลเดียวกับที่ใช้ในแอป ERPYAS คุณยังยกเลิกในแอป ERPYAS ได้: <strong>การตั้งค่า → บัญชีผู้ใช้และแพ็กเกจ → ยกเลิกแพ็กเกจ</strong></div>
 </div>
 </section>
 
@@ -2959,7 +2959,7 @@ info@erpyas.com
 <tr>
 <th>แพ็กเกจ</th>
 <th>รายเดือน</th>
-<th>รายปี (ฟรีหนึ่งเดือน)</th>
+<th>รายปี (ประหยัดรายปี)</th>
 <th>เครดิตต่อเดือน</th>
 <th>เหมาะสำหรับ</th>
 </tr>
@@ -2974,7 +2974,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Starter</strong></td>
-<td>$9 (£8 · €9)</td>
+<td>$9.90 (£8.50 · €9.50)</td>
 <td>$99 (£88 · €99)</td>
 <td>100</td>
 <td>ธุรกิจขนาดเล็กมาก</td>
@@ -2995,8 +2995,8 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Scale</strong></td>
-<td>$149 (£119 · €137)</td>
-<td>$1,639 (£1,309 · €1,507)</td>
+<td>$179 (£143 · €165)</td>
+<td>$2,000 (£1,600 · €1,840)</td>
 <td>3,000</td>
 <td>บริษัทขนาดใหญ่และสำนักงานบัญชี</td>
 </tr>
@@ -3009,7 +3009,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>ถ้ายกเลิกใบแจ้งหนี้ จะได้เครดิตคืนหรือไม่?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>ไม่</strong> <strong>การยกเลิกภายใน 24 ชั่วโมง</strong> (ดูหัวข้อที่ 6) จะลบฉบับร่างเพื่อให้คุณสแกนใบแจ้งหนี้ใหม่ได้ แต่เครดิตที่ใช้ไปจะไม่คืน เพราะใบแจ้งหนี้ถูกอ่านไปแล้ว การอัปโหลดทุกครั้งใช้เครดิตทันทีที่ถึง ERPYAS แม้จะล้มเหลวก็ตาม รวมถึงการส่งไฟล์เดิมซ้ำด้วย</p></div></details>
 <details class="faq-item"><summary><span>โควตาของฉันต่ออายุเมื่อไร?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>แพ็กเกจรายเดือน:</strong> ทุกวันที่เรียกเก็บเงิน</li>
-<li><strong>แพ็กเกจรายปี:</strong> คุณจ่ายปีละครั้งในราคา 11 เดือน (<strong>ฟรีหนึ่งเดือน</strong>) และได้เครดิต<strong>ทุกเดือน</strong>: เช่น เดือนละ 300 เครดิตในแพ็กเกจ Business เดือนแรกได้ทันทีที่ชำระ เครดิตที่ไม่ได้ใช้ยกไปเดือนถัดไปได้ (หนึ่งเดือนเท่านั้น)</li>
+<li><strong>แพ็กเกจรายปี:</strong> คุณจ่ายปีละครั้งพร้อมส่วนลดรายปี (<strong>ฟรีสูงสุด 2 เดือน</strong>) และได้เครดิต<strong>ทุกเดือน</strong>: เช่น เดือนละ 300 เครดิตในแพ็กเกจ Business เดือนแรกได้ทันทีที่ชำระ เครดิตที่ไม่ได้ใช้ยกไปเดือนถัดไปได้ (หนึ่งเดือนเท่านั้น)</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>จะรู้ได้อย่างไรว่าเหลือเท่าไร?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ช่อง<strong>แพ็กเกจของคุณ</strong>ในหน้าอัปโหลดของแอปแสดงแพ็กเกจ เครดิตคงเหลือ และวันที่ต่ออายุหรือหมดอายุ และจะเตือนคุณตั้งแต่<strong>สามวันก่อน</strong>แพ็กเกจหรือช่วงทดลองใช้ฟรีจะสิ้นสุด <strong>การตั้งค่า → บัญชีผู้ใช้และแพ็กเกจ</strong> แสดงข้อมูลเดียวกัน แอปยังเตือนเมื่อคุณใช้ไป <strong>90%</strong></p></div></details>
 <details class="faq-item"><summary><span>จะเกิดอะไรขึ้นเมื่อใช้หมด?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3017,10 +3017,7 @@ info@erpyas.com
 <li>ใบแจ้งหนี้ที่คุณสแกนแล้ว<strong>จะปลอดภัยอยู่บนโทรศัพท์ของคุณ</strong> อัปเกรดแล้วจะดำเนินการต่อ</li>
 <li>ไม่มีอะไรสูญหายเลย</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>จะอัปเกรด เปลี่ยนบัตร ดาวน์โหลดใบเสร็จ หรือยกเลิกอย่างไร?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
-- Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+<details class="faq-item"><summary><span>จะอัปเกรด เปลี่ยนบัตร ดาวน์โหลดใบเสร็จ หรือยกเลิกอย่างไร?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ที่นี่บนเว็บไซต์ของเรา: - <a href="#pricing"><strong>ราคา</strong></a> ให้คุณเริ่มแพ็กเกจใหม่ - <a href="#manage-billing"><strong>จัดการการเรียกเก็บเงิน</strong></a> เปิดหน้าการเรียกเก็บเงินที่ปลอดภัยของคุณใน Stripe เพื่อ<strong>เปลี่ยนหรืออัปเกรดแพ็กเกจปัจจุบันของคุณ</strong> (โดยไม่เริ่มการสมัครสมาชิกซ้ำ) อัปเดตบัตร ดาวน์โหลดใบแจ้งหนี้ หรือยกเลิก - หรือส่งอีเมลถึง <a href="mailto:info@erpyas.com">info@erpyas.com</a></p>
 <p><strong>วิธียกเลิก</strong>ที่ง่ายที่สุดคือในแอป ERPYAS: <strong>การตั้งค่า → บัญชีผู้ใช้และแพ็กเกจ → ยกเลิกแพ็กเกจ</strong> ดู<a href="#refunds">การยกเลิกและการคืนเงิน</a></p>
 <p>แพ็กเกจซื้อที่นี่ ไม่ใช่ในแอป ซื้อด้วย<strong>อีเมลเดียวกับที่ใช้ในแอป</strong> แล้วแพ็กเกจจะเปิดใช้งานอัตโนมัติภายในไม่กี่วินาที: เปิด ERPYAS แล้วจะเห็นแพ็กเกจ (<strong>การตั้งค่า → บัญชีผู้ใช้และแพ็กเกจ</strong>) ชำระก่อนติดตั้งแอป? เข้าสู่ระบบด้วยอีเมลนั้น แพ็กเกจจะรอคุณอยู่</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>การยกเลิกและการคืนเงิน</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ยกเลิกได้ทุกเมื่อ: ในแอป ERPYAS (<strong>การตั้งค่า → บัญชีผู้ใช้และแพ็กเกจ → ยกเลิกแพ็กเกจ</strong>) ใน<a href="#manage-billing">จัดการการเรียกเก็บเงิน</a>ที่นี่ หรือทางอีเมลที่ <a href="mailto:info@erpyas.com">info@erpyas.com</a> แพ็กเกจของคุณยังใช้งานได้พร้อมใบแจ้งหนี้ จนถึงสิ้นเดือนหรือสิ้นปีที่คุณชำระไว้ และจะไม่เรียกเก็บเงินอีก เปลี่ยนใจ? แตะ <strong>คงแพ็กเกจของฉันไว้</strong> ในแอปก่อนวันนั้น</p>
@@ -3206,7 +3203,7 @@ info@erpyas.com
 </div>
 <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
 <p>&copy; 2026 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span><span class="text-cyan-400 font-bold">.AI</span> — ปัญญาการเงินอัตโนมัติ สงวนลิขสิทธิ์</p>
-<nav aria-label="Legal" class="mt-4 sm:mt-0">
+<nav aria-label="กฎหมาย" class="mt-4 sm:mt-0">
 <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
 <li><a href="/privacy" class="hover:text-gray-300 transition-colors">นโยบายความเป็นส่วนตัวและข้อมูลแบบไม่เก็บสถานะ</a></li>
 <li><a href="/terms" class="hover:text-gray-300 transition-colors">ข้อกำหนดการให้บริการสำหรับองค์กร</a></li>

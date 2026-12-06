@@ -2356,7 +2356,7 @@ Planbare, transparente Abos. Starten Sie die automatische Rechnungsverarbeitung 
   </button>
   
   <div class="flex items-center gap-2">
-    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">Jährlich zahlen</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> 1 MONAT GRATIS </span>
+    <span id="label-yearly" class="text-base sm:text-lg font-bold text-white transition-colors">Jährlich zahlen</span> <span class="inline-flex items-center rounded-full bg-gradient-to-r from-green-500/20 to-emerald-500/20 px-3 py-1 text-xs sm:text-sm font-bold text-emerald-300 border border-emerald-500/40 shadow-[0_0_15px_rgba(16,185,129,0.3)] animate-pulse-slow"> JÄHRLICH SPAREN </span>
   </div>
 </div>
 
@@ -2466,7 +2466,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 <div class="max-w-3xl mx-auto mb-8 px-4 py-3.5 rounded-2xl border border-red-500/60 bg-red-950/40 text-red-100 text-sm text-center leading-relaxed">
-  <strong class="text-white">Mandatory Google Sign-In:</strong> Clicking any plan takes you to <strong>Google Sign-In</strong> first. Only accounts verified by Google (Gmail, Google Workspace, or a Google-linked work email) can proceed to Stripe Checkout — your email is locked automatically so you never have to type it.
+  <strong class="text-white">Obligatorische Google-Anmeldung:</strong> Ein Klick auf einen Tarif führt Sie zuerst zur <strong>Google-Anmeldung</strong>. Nur von Google bestätigte Konten (Gmail, Google Workspace oder eine mit Google verknüpfte geschäftliche E-Mail) können zu Stripe Checkout fortfahren — Ihre E-Mail wird automatisch gesperrt, sodass Sie sie nicht eintippen müssen.
 </div>
 
 <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-7 items-stretch reveal reveal-stagger">
@@ -2485,9 +2485,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-white/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="9" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ Jahr</span>
+        <span class="price-amount">$<span class="price-value" data-mo="9.90" data-yr="99">99</span></span> <span class="price-subtext text-cyan-300">/ Jahr</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">1 Monat gratis · Sie sparen $9</p>
+      <p class="note-yr price-note text-emerald-300">2 Monate gratis · Sie sparen $19.80</p>
       <p class="note-mo price-note text-gray-400 hidden">Monatliche Abrechnung · jederzeit kündbar</p>
       <div class="quota bg-cyan-950/60 border-cyan-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-cyan-400"></i>
@@ -2577,9 +2577,9 @@ document.addEventListener("DOMContentLoaded", function() {
     
     <div class="mt-6 mb-6 pt-6 pb-6 border-y border-emerald-500/10">
       <div class="price-row">
-        <span class="price-amount">$<span class="price-value" data-mo="149" data-yr="1,639">1,639</span></span> <span class="price-subtext text-emerald-300">/ Jahr</span>
+        <span class="price-amount">$<span class="price-value" data-mo="179" data-yr="2,000">2,000</span></span> <span class="price-subtext text-emerald-300">/ Jahr</span>
       </div>
-      <p class="note-yr price-note text-emerald-300">1 Monat gratis · Sie sparen $149</p>
+      <p class="note-yr price-note text-emerald-300">Sie sparen $148 / Jahr</p>
       <p class="note-mo price-note text-gray-400 hidden">Monatliche Abrechnung · jederzeit kündbar</p>
       <div class="quota bg-emerald-950/40 border-emerald-500/30">
         <i data-lucide="receipt" class="w-5 h-5 shrink-0 text-emerald-400"></i>
@@ -2594,8 +2594,8 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Preise in US-Dollar, <strong class="text-gray-200">zzgl. USt.</strong> An der Kasse auch in Pfund oder Euro zahlbar: Starter £8, Business £20, Growth £47, Scale £119 im Monat (jährlich £88, £220, £517, £1.309). <strong class="text-gray-200">CEO-Einblicke sind in jedem Tarif enthalten.</strong> Jahrestarife kosten den Preis von 11 Monaten (1 Monat gratis) und geben Ihnen Ihr Guthaben jeden Monat; ungenutztes wird einen Monat übertragen. 1 Guthaben = 1 Seite: Ein Foto oder ein 1-seitiges PDF verbraucht 1 Guthaben, ein 3-seitiges PDF 3. Kostenlose Testphase für jedes neue Konto: 7 Tage, 5 Guthaben. Mehr als 3.000 Guthaben im Monat? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Schreiben Sie uns</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Preise in US-Dollar, <strong class="text-gray-200">zzgl. USt.</strong> An der Kasse auch in Pfund oder Euro zahlbar: Starter £8.50, Business £20, Growth £47, Scale £143 im Monat (jährlich £88, £220, £517, £1.600). <strong class="text-gray-200">CEO-Einblicke sind in jedem Tarif enthalten.</strong> Jahrestarife sparen gegenüber der monatlichen Zahlung (bis zu 2 Monate gratis) und geben Ihnen Ihr Guthaben jeden Monat; ungenutztes wird einen Monat übertragen. 1 Guthaben = 1 Seite: Ein Foto oder ein 1-seitiges PDF verbraucht 1 Guthaben, ein 3-seitiges PDF 3. Kostenlose Testphase für jedes neue Konto: 7 Tage, 5 Guthaben. Mehr als 3.000 Guthaben im Monat? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Schreiben Sie uns</a>.</p>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Schon Kunde? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Abrechnung verwalten</a>: Tarif wechseln oder upgraden, Karte ändern, Belege herunterladen oder kündigen (mit der E-Mail anmelden, mit der Sie bezahlt haben; Stripe schickt Ihnen einen Code). Neue Tarife kaufen Sie hier auf unserer Website, nicht in der App; zahlen Sie mit derselben E-Mail, die Sie in der ERPYAS-App nutzen. Sie können auch in der ERPYAS-App kündigen: <strong>Einstellungen → Konto &amp; Tarif → Tarif kündigen</strong>.</div>
 </div>
 </section>
 
@@ -2959,7 +2959,7 @@ info@erpyas.com
 <tr>
 <th>Tarif</th>
 <th>Monatlich</th>
-<th>Jährlich (1 Monat gratis)</th>
+<th>Jährlich (jährlich sparen)</th>
 <th>Guthaben pro Monat</th>
 <th>Ideal für</th>
 </tr>
@@ -2974,7 +2974,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Starter</strong></td>
-<td>$9 (£8 · €9)</td>
+<td>$9.90 (£8.50 · €9.50)</td>
 <td>$99 (£88 · €99)</td>
 <td>100</td>
 <td>Kleinstunternehmen</td>
@@ -2995,8 +2995,8 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Scale</strong></td>
-<td>$149 (£119 · €137)</td>
-<td>$1,639 (£1,309 · €1,507)</td>
+<td>$179 (£143 · €165)</td>
+<td>$2,000 (£1,600 · €1,840)</td>
 <td>3,000</td>
 <td>Größere Unternehmen und Steuerkanzleien</td>
 </tr>
@@ -3009,7 +3009,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>Bekomme ich Guthaben zurück, wenn ich eine Rechnung rückgängig mache?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Nein.</strong> Das <strong>24-Stunden-Rückgängig</strong> (siehe Abschnitt 6) entfernt den Entwurf, damit Sie die Rechnung neu scannen können, aber das verbrauchte Guthaben wird nicht erstattet, weil die Rechnung schon gelesen wurde. Jeder Upload verbraucht sein Guthaben, sobald er bei ERPYAS ankommt, auch wenn er fehlschlägt, auch dieselbe Datei, wenn sie erneut gesendet wird.</p></div></details>
 <details class="faq-item"><summary><span>Wann erneuert sich mein Kontingent?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Monatstarife:</strong> an jedem Abrechnungstag.</li>
-<li><strong>Jahrestarife:</strong> Sie zahlen einmal im Jahr den Preis von 11 Monaten (<strong>1 Monat gratis</strong>) und erhalten Ihr Guthaben <strong>jeden Monat</strong>: zum Beispiel 300 im Monat bei Business, den ersten Monat sofort nach der Zahlung. Ungenutztes Guthaben wird in den nächsten Monat übertragen (nur einen Monat).</li>
+<li><strong>Jahrestarife:</strong> Sie zahlen einmal im Jahr mit Jahresrabatt (<strong>bis zu 2 Monate gratis</strong>) und erhalten Ihr Guthaben <strong>jeden Monat</strong>: zum Beispiel 300 im Monat bei Business, den ersten Monat sofort nach der Zahlung. Ungenutztes Guthaben wird in den nächsten Monat übertragen (nur einen Monat).</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>Woher weiß ich, wie viel ich noch habe?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Das Feld <strong>Ihr Tarif</strong> auf der Hochladen-Seite der App zeigt Ihren Tarif, das übrige Guthaben und das Datum, an dem er sich erneuert oder endet; ab <strong>drei Tagen vor</strong> dem Ende eines Tarifs oder einer Testphase erinnert es Sie daran. <strong>Einstellungen → Konto &amp; Tarif</strong> zeigt dasselbe. Die App erinnert Sie auch, wenn Sie <strong>90 %</strong> verbraucht haben.</p></div></details>
 <details class="faq-item"><summary><span>Was passiert, wenn mein Guthaben aufgebraucht ist?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3017,10 +3017,7 @@ info@erpyas.com
 <li>Bereits gescannte Rechnungen <strong>bleiben sicher auf Ihrem Telefon</strong>. Nach dem Upgrade geht es weiter.</li>
 <li>Nichts geht je verloren.</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>Wie wechsle ich den Tarif, ändere die Karte, lade Belege herunter oder kündige?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
-- Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+<details class="faq-item"><summary><span>Wie wechsle ich den Tarif, ändere die Karte, lade Belege herunter oder kündige?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Hier auf unserer Website: - Unter <a href="#pricing"><strong>Preise</strong></a> starten Sie einen neuen Tarif. - <a href="#manage-billing"><strong>Abrechnung verwalten</strong></a> öffnet Ihre sichere Stripe-Abrechnungsseite, um Ihren <strong>bestehenden Tarif zu wechseln oder upzugraden</strong> (ohne ein zweites Abo zu starten), Ihre Karte zu aktualisieren, Rechnungen herunterzuladen oder zu kündigen. - Oder schreiben Sie an <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p><strong>Zum Kündigen</strong> geht es am einfachsten in der ERPYAS-App: <strong>Einstellungen → Konto &amp; Tarif → Tarif kündigen</strong>. Siehe <a href="#refunds">Kündigung und Erstattungen</a>.</p>
 <p>Tarife werden hier gekauft, nicht in der App. Kaufen Sie mit <strong>derselben E-Mail, die Sie in der App nutzen</strong>, und Ihr Tarif ist innerhalb von Sekunden automatisch aktiv: ERPYAS öffnen, und er ist da (<strong>Einstellungen → Konto &amp; Tarif</strong>). Vor der Installation bezahlt? Melden Sie sich mit dieser E-Mail an, und der Tarif wartet auf Sie.</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>Kündigung und Erstattungen</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Jederzeit kündbar: in der ERPYAS-App (<strong>Einstellungen → Konto &amp; Tarif → Tarif kündigen</strong>), hier unter <a href="#manage-billing">Abrechnung verwalten</a> oder per E-Mail an <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Ihr Tarif bleibt mit seinen Rechnungen bis zum Ende des bezahlten Monats oder Jahres aktiv, danach wird nichts mehr abgebucht. Es sich anders überlegt? Tippen Sie vor diesem Datum in der App auf <strong>Tarif behalten</strong>.</p>
@@ -3206,7 +3203,7 @@ Pilotzugang anfragen
 </div>
 <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
 <p>&copy; 2026 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span><span class="text-cyan-400 font-bold">.AI</span> — Autonome Finanzintelligenz. Alle Rechte vorbehalten.</p>
-<nav aria-label="Legal" class="mt-4 sm:mt-0">
+<nav aria-label="Rechtliches" class="mt-4 sm:mt-0">
 <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
 <li><a href="/privacy" class="hover:text-gray-300 transition-colors">Datenschutz &amp; zustandslose Datenverarbeitung</a></li>
 <li><a href="/terms" class="hover:text-gray-300 transition-colors">Nutzungsbedingungen für Unternehmen</a></li>
