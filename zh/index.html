@@ -32,6 +32,8 @@
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
 <script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
 :root {
     --bg-color: #030712;
@@ -2496,7 +2498,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="/buy.html?plan=starter&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 hover:border-cyan-400/50 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">按月开始</a> <a href="/buy.html?plan=starter&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold text-sm sm:text-base border border-cyan-400/40 shadow-lg shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">按年开通</a>
+  <a href="/buy.html?plan=starter&amp;interval=month" data-plan="starter" data-interval="month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 hover:border-cyan-400/50 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">按月开始</a> <a href="/buy.html?plan=starter&amp;interval=year" data-plan="starter" data-interval="year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold text-sm sm:text-base border border-cyan-400/40 shadow-lg shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">按年开通</a>
 </div>
 
 <!-- Business -->
@@ -2527,7 +2529,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="/buy.html?plan=business&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">按月开始</a> <a href="/buy.html?plan=business&amp;interval=year" class="btn-yr animated-border w-full py-4 px-4 text-white font-bold text-sm sm:text-base transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25 cursor-pointer">按年开通</a>
+  <a href="/buy.html?plan=business&amp;interval=month" data-plan="business" data-interval="month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">按月开始</a> <a href="/buy.html?plan=business&amp;interval=year" data-plan="business" data-interval="year" class="btn-yr animated-border w-full py-4 px-4 text-white font-bold text-sm sm:text-base transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25 cursor-pointer">按年开通</a>
 </div>
 
 <!-- Growth -->
@@ -2557,7 +2559,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="/buy.html?plan=growth&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">按月开始</a> <a href="/buy.html?plan=growth&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-sm sm:text-base border border-violet-400/40 shadow-lg shadow-violet-500/25 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] cursor-pointer">按年开通</a>
+  <a href="/buy.html?plan=growth&amp;interval=month" data-plan="growth" data-interval="month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">按月开始</a> <a href="/buy.html?plan=growth&amp;interval=year" data-plan="growth" data-interval="year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-sm sm:text-base border border-violet-400/40 shadow-lg shadow-violet-500/25 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] cursor-pointer">按年开通</a>
 </div>
 
 <!-- Scale -->
@@ -2588,7 +2590,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="/buy.html?plan=scale&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-emerald-500/30 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">按月开始</a> <a href="/buy.html?plan=scale&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm sm:text-base border border-emerald-400/50 shadow-lg shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 cursor-pointer">按年开通</a>
+  <a href="/buy.html?plan=scale&amp;interval=month" data-plan="scale" data-interval="month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-emerald-500/30 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">按月开始</a> <a href="/buy.html?plan=scale&amp;interval=year" data-plan="scale" data-interval="year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm sm:text-base border border-emerald-400/50 shadow-lg shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 cursor-pointer">按年开通</a>
 </div>
 
 </div>
@@ -3301,12 +3303,13 @@ function handleStripeRedirect(e, url) {
 }
 
 function selectSelfServePlan(planName, price, volume) {
+  const key = (planName || '').toLowerCase();
+  if (typeof window.__erpyasDirectGoogleCheckout === 'function' && ['starter', 'business', 'growth', 'scale'].includes(key)) {
+    window.__erpyasDirectGoogleCheckout(key, 'month', null);
+    return;
+  }
   const url = STRIPE_PAYMENT_LINKS[planName];
   if (url) {
-    if (window.event && window.event.currentTarget) {
-      const textSpan = window.event.currentTarget.querySelector('span');
-      if (textSpan) textSpan.textContent = '正在跳转到 Stripe...';
-    }
     window.location.href = url;
     return;
   }
@@ -3526,6 +3529,203 @@ document.addEventListener("DOMContentLoaded", () => {
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });
+})();
+</script>
+<style>
+  #erpyas-checkout-dialog {
+    background: #0b1220;
+    color: #f3f4f6;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    padding: 24px;
+    max-width: 440px;
+    width: calc(100% - 32px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+  #erpyas-checkout-dialog::backdrop {
+    background: rgba(3, 7, 18, 0.78);
+    backdrop-filter: blur(4px);
+  }
+  #erpyas-checkout-dialog .ecd-title { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: #fff; }
+  #erpyas-checkout-dialog .ecd-body { margin: 0 0 18px; font-size: 0.94rem; line-height: 1.55; color: #cbd5e1; }
+  #erpyas-checkout-dialog .ecd-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+  #erpyas-checkout-dialog .ecd-btn {
+    min-height: 42px; padding: 8px 16px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; cursor: pointer; border: 1px solid #334155; background: transparent; color: #e2e8f0;
+  }
+  #erpyas-checkout-dialog .ecd-btn-primary {
+    border-color: rgba(34, 211, 238, 0.45); background: linear-gradient(135deg, #0891b2, #2563eb); color: #fff;
+  }
+</style>
+<dialog id="erpyas-checkout-dialog" aria-labelledby="ecd-title">
+  <h3 id="ecd-title" class="ecd-title"></h3>
+  <p id="ecd-body" class="ecd-body"></p>
+  <div class="ecd-actions">
+    <button id="ecd-portal" type="button" class="ecd-btn ecd-btn-primary" hidden></button>
+    <button id="ecd-close" type="button" class="ecd-btn">关闭</button>
+  </div>
+</dialog>
+<script>
+/* i18n:skip — Direct Google Sign-In -> Locked Stripe Checkout (no extra intermediate page) */
+(function () {
+  var API_BASE = "https://api.erpyas.com";
+  var FIREBASE_CONFIG = {
+    apiKey: "AIzaSyCTHYDKT2ohimB5efvicNRrqV3lN---jbg",
+    authDomain: "plexiform-crane-480016-r7.firebaseapp.com",
+    projectId: "plexiform-crane-480016-r7",
+    appId: "1:196649529280:web:66151601faccb7d55f2225"
+  };
+  var ALLOWED_STRIPE_HOSTS = { "checkout.stripe.com": true, "billing.stripe.com": true };
+  var PENDING_KEY = "erpyas_pending_checkout";
+  var auth = null;
+  var lastToken = null;
+  var busy = false;
+
+  var dlg = document.getElementById("erpyas-checkout-dialog");
+  var dlgTitle = document.getElementById("ecd-title");
+  var dlgBody = document.getElementById("ecd-body");
+  var dlgPortal = document.getElementById("ecd-portal");
+  var dlgClose = document.getElementById("ecd-close");
+
+  function showDialog(title, body, portalLabel) {
+    if (!dlg) { alert(title + "\n\n" + body); return; }
+    dlgTitle.textContent = title;
+    dlgBody.textContent = body;
+    if (portalLabel) {
+      dlgPortal.textContent = portalLabel;
+      dlgPortal.hidden = false;
+      dlgPortal.disabled = false;
+    } else {
+      dlgPortal.hidden = true;
+    }
+    if (!dlg.open) dlg.showModal();
+  }
+
+  function closeDialog() {
+    if (dlg && dlg.open) dlg.close();
+  }
+
+  function validateStripeUrl(rawUrl) {
+    var u = new URL(rawUrl);
+    if (u.protocol !== "https:" || !ALLOWED_STRIPE_HOSTS[u.hostname]) {
+      throw new Error("Unexpected checkout redirect URL.");
+    }
+    return u.toString();
+  }
+
+  async function finishCheckout(fbUser, planId, interval, triggerEl) {
+    busy = true;
+    var origText = triggerEl ? triggerEl.textContent : null;
+    if (triggerEl) triggerEl.textContent = "Opening Stripe…";
+    try {
+      var token = await fbUser.getIdToken(true);
+      lastToken = token;
+      var resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ id_token: token, plan_id: planId, interval: interval })
+      });
+      var data = await resp.json().catch(function () { return {}; });
+      if (resp.ok && data.checkout_url) {
+        window.location.href = validateStripeUrl(data.checkout_url);
+        return;
+      }
+      var errCode = (data.error && data.error.code) || "";
+      var errMsg = data.detail || (data.error && data.error.message) || "Could not start Stripe Checkout. Please try again.";
+      if (errCode === "already_subscribed") {
+        showDialog("Active ERPYAS plan found", errMsg, "Open Stripe Billing Portal →");
+      } else {
+        showDialog("Checkout notice", typeof errMsg === "string" ? errMsg : "Could not start Stripe Checkout.", "");
+      }
+    } catch (err) {
+      showDialog("Connection error", (err && err.message) ? err.message : "Could not connect to checkout server.", "");
+    } finally {
+      busy = false;
+      if (triggerEl && origText !== null) triggerEl.textContent = origText;
+    }
+  }
+
+  function startDirectGoogleCheckout(planId, interval, triggerEl) {
+    if (busy) return;
+    if (!auth) {
+      // Fallback if Firebase SDK is still loading or blocked.
+      window.location.href = "/buy.html?plan=" + encodeURIComponent(planId) + "&interval=" + encodeURIComponent(interval);
+      return;
+    }
+    var provider = new window.firebase.auth.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
+    // Called synchronously inside the click handler so browsers never block the Google Sign-In popup.
+    auth.signInWithPopup(provider).then(function (result) {
+      if (result && result.user) {
+        return finishCheckout(result.user, planId, interval, triggerEl);
+      }
+    }).catch(function (err) {
+      var code = (err && err.code) || "";
+      if (code === "auth/popup-blocked" || code === "auth/operation-not-supported-in-this-environment") {
+        try { sessionStorage.setItem(PENDING_KEY, JSON.stringify({ plan: planId, interval: interval })); } catch (e) {}
+        auth.signInWithRedirect(provider);
+        return;
+      }
+      if (code === "auth/popup-closed-by-user" || code === "auth/cancelled-popup-request") {
+        return;
+      }
+      showDialog("Google Sign-In required", (err && err.message) ? err.message : "Please sign in with your Google account to continue to payment.", "");
+    });
+  }
+
+  window.__erpyasDirectGoogleCheckout = startDirectGoogleCheckout;
+
+  if (dlgClose) dlgClose.addEventListener("click", closeDialog);
+  if (dlgPortal) {
+    dlgPortal.addEventListener("click", async function () {
+      if (!lastToken) return;
+      dlgPortal.disabled = true;
+      dlgPortal.textContent = "Opening Billing Portal…";
+      try {
+        var r = await fetch(API_BASE + "/api/v1/stripe/web-portal", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ id_token: lastToken })
+        });
+        var d = await r.json().catch(function () { return {}; });
+        if (r.ok && d.portal_url) {
+          window.location.href = validateStripeUrl(d.portal_url);
+          return;
+        }
+        showDialog("Billing Portal unavailable", d.detail || "Could not open Stripe Billing Portal.", "");
+      } catch (err) {
+        showDialog("Billing Portal unavailable", (err && err.message) || "Could not open Stripe Billing Portal.", "");
+      }
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    var link = e.target && e.target.closest ? e.target.closest("a[data-plan][data-interval]") : null;
+    if (!link) return;
+    e.preventDefault();
+    startDirectGoogleCheckout(link.getAttribute("data-plan"), link.getAttribute("data-interval"), link);
+  });
+
+  function initFirebase(attempt) {
+    if (window.firebase && window.firebase.auth) {
+      if (!window.firebase.apps.length) window.firebase.initializeApp(FIREBASE_CONFIG);
+      auth = window.firebase.auth();
+      auth.setPersistence(window.firebase.auth.Auth.Persistence.SESSION).catch(function () {});
+      auth.getRedirectResult().then(function (res) {
+        if (!res || !res.user) return;
+        var raw = null;
+        try { raw = sessionStorage.getItem(PENDING_KEY); sessionStorage.removeItem(PENDING_KEY); } catch (e) {}
+        if (!raw) return;
+        var pending = JSON.parse(raw);
+        if (pending && pending.plan) {
+          return finishCheckout(res.user, pending.plan, pending.interval || "year", null);
+        }
+      }).catch(function () {});
+      return;
+    }
+    if (attempt < 50) window.setTimeout(function () { initFirebase(attempt + 1); }, 100);
+  }
+  initFirebase(0);
 })();
 </script>
 </body>
