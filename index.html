@@ -2617,6 +2617,10 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 </div>
 
+<div class="max-w-3xl mx-auto mb-8 px-4 py-3.5 rounded-2xl border border-red-500/60 bg-red-950/40 text-red-100 text-sm text-center leading-relaxed">
+  <strong class="text-white">Mandatory Google Sign-In:</strong> Clicking any plan takes you to <strong>Google Sign-In</strong> first. Only accounts verified by Google (Gmail, Google Workspace, or a Google-linked work email) can proceed to Stripe Checkout — your email is locked automatically so you never have to type it.
+</div>
+
 <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-7 items-stretch reveal reveal-stagger">
 
 <!-- Starter -->
@@ -2647,8 +2651,8 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/dRm00k9CK3HK4zKaaM6sw08" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 hover:border-cyan-400/50 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Start Monthly</a>
-  <a href="https://buy.stripe.com/aFa9AU2aibac1ny6YA6sw0g" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold text-sm sm:text-base border border-cyan-400/40 shadow-lg shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Activate Yearly</a>
+  <a href="/buy.html?plan=starter&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 hover:border-cyan-400/50 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Start Monthly</a>
+  <a href="/buy.html?plan=starter&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold text-sm sm:text-base border border-cyan-400/40 shadow-lg shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Activate Yearly</a>
 </div>
 
 <!-- Business -->
@@ -2680,8 +2684,8 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/dRmeVeg180vygis96I6sw0h" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Start Monthly</a>
-  <a href="https://buy.stripe.com/9B69AU16e6TW3vG6YA6sw0i" class="btn-yr animated-border w-full py-4 px-4 text-white font-bold text-sm sm:text-base transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25 cursor-pointer">Activate Yearly</a>
+  <a href="/buy.html?plan=business&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Start Monthly</a>
+  <a href="/buy.html?plan=business&amp;interval=year" class="btn-yr animated-border w-full py-4 px-4 text-white font-bold text-sm sm:text-base transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25 cursor-pointer">Activate Yearly</a>
 </div>
 
 <!-- Growth -->
@@ -2712,8 +2716,8 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/eVq8wQcOWemoaY83Mo6sw0j" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Start Monthly</a>
-  <a href="https://buy.stripe.com/14AbJ2aGObac8Q05Uw6sw0k" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-sm sm:text-base border border-violet-400/40 shadow-lg shadow-violet-500/25 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] cursor-pointer">Activate Yearly</a>
+  <a href="/buy.html?plan=growth&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Start Monthly</a>
+  <a href="/buy.html?plan=growth&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-sm sm:text-base border border-violet-400/40 shadow-lg shadow-violet-500/25 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] cursor-pointer">Activate Yearly</a>
 </div>
 
 <!-- Scale -->
@@ -2745,13 +2749,13 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/3cIfZibKS7Y09U4aaM6sw0l" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-emerald-500/30 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Start Monthly</a>
-  <a href="https://buy.stripe.com/00wbJ24iq3HK6HSdmY6sw0m" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm sm:text-base border border-emerald-400/50 shadow-lg shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 cursor-pointer">Activate Yearly</a>
+  <a href="/buy.html?plan=scale&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-emerald-500/30 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Start Monthly</a>
+  <a href="/buy.html?plan=scale&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm sm:text-base border border-emerald-400/50 shadow-lg shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 cursor-pointer">Activate Yearly</a>
 </div>
 
 </div>
 <p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Prices in US dollars, <strong class="text-gray-200">excluding VAT</strong>. Pay in pounds or euros at checkout: Starter £8, Business £20, Growth £47, Scale £119 a month (yearly £88, £220, £517, £1,309). <strong class="text-gray-200">CEO Insights included in every plan.</strong> Yearly plans cost 11 months' price (one month free) and give your credits every month; unused ones carry over one month. 1 credit = 1 page: a photo or a 1-page PDF uses 1 credit, a 3-page PDF 3. Free trial for every new account: 7 days, 5 credits. Need more than 3,000 credits a month? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Contact us</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). Plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
 </div>
 </section>
 
@@ -3191,8 +3195,8 @@ info@erpyas.com
 <li>Nothing is ever lost.</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>How do I upgrade, change card, download receipts or cancel?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you choose or change a plan.
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page (card, invoices, cancellation).
+- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
+- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
 - Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p><strong>To cancel</strong>, the easiest way is the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>. See <a href="#refunds">Cancelling and refunds</a>.</p>
 <p>Plans are bought here, not in the app. Buy with the <strong>same email you use in the app</strong> and your plan activates automatically within seconds: open ERPYAS and it is there (<strong>Settings → Account &amp; plan</strong>). Paid before installing the app? Sign in with that email and the plan is waiting for you.</p></div></details>
@@ -3492,10 +3496,10 @@ Close
 let currentSelectedPlan = null;
 
 const STRIPE_PAYMENT_LINKS = {
-  'Starter': 'https://buy.stripe.com/dRm00k9CK3HK4zKaaM6sw08',
-  'Business': 'https://buy.stripe.com/dRmeVeg180vygis96I6sw0h',
-  'Growth': 'https://buy.stripe.com/eVq8wQcOWemoaY83Mo6sw0j',
-  'Scale': 'https://buy.stripe.com/3cIfZibKS7Y09U4aaM6sw0l'
+  'Starter': '/buy.html?plan=starter&interval=month',
+  'Business': '/buy.html?plan=business&interval=month',
+  'Growth': '/buy.html?plan=growth&interval=month',
+  'Scale': '/buy.html?plan=scale&interval=month'
 };
 
 function handleStripeRedirect(e, url) {
@@ -3670,20 +3674,16 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <script>
-// Opened from the trial-ended email ("Choose your plan"): ?account=<uid>&email=<email>. Hand both to the
-// Stripe Payment Links so the purchase reaches that app account even if another email is typed.
+// Opened from the trial-ended email ("Choose your plan"): ?account=<uid>&email=<email>. Forward
+// the email hint to /buy.html (real Google Sign-In is still mandatory before Stripe Checkout).
 (function () {
     const q = new URLSearchParams(location.search);
-    const account = q.get("account") || "";
     const email = (q.get("email") || "").trim().toLowerCase();
-    const extra = {};
-    if (/^[A-Za-z0-9_-]{1,200}$/.test(account)) extra.client_reference_id = account;
-    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) extra.prefilled_email = email;
-    if (!Object.keys(extra).length) return;
-    document.querySelectorAll('a[href^="https://buy.stripe.com/"]').forEach(a => {
-        const url = new URL(a.href);
-        Object.entries(extra).forEach(([k, v]) => url.searchParams.set(k, v));
-        a.href = url.toString();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return;
+    document.querySelectorAll('a[href^="/buy.html"]').forEach(a => {
+        const url = new URL(a.getAttribute("href"), location.origin);
+        url.searchParams.set("email", email);
+        a.setAttribute("href", url.pathname + url.search);
     });
 })();
 </script>

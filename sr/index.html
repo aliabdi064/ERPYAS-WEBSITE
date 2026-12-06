@@ -2463,6 +2463,10 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 </div>
 
+<div class="max-w-3xl mx-auto mb-8 px-4 py-3.5 rounded-2xl border border-red-500/60 bg-red-950/40 text-red-100 text-sm text-center leading-relaxed">
+  <strong class="text-white">Mandatory Google Sign-In:</strong> Clicking any plan takes you to <strong>Google Sign-In</strong> first. Only accounts verified by Google (Gmail, Google Workspace, or a Google-linked work email) can proceed to Stripe Checkout — your email is locked automatically so you never have to type it.
+</div>
+
 <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 xl:gap-7 items-stretch reveal reveal-stagger">
 
 <!-- Starter -->
@@ -2492,7 +2496,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/dRm00k9CK3HK4zKaaM6sw08" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 hover:border-cyan-400/50 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Почни месечно</a> <a href="https://buy.stripe.com/aFa9AU2aibac1ny6YA6sw0g" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold text-sm sm:text-base border border-cyan-400/40 shadow-lg shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Укључи годишње</a>
+  <a href="/buy.html?plan=starter&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 hover:border-cyan-400/50 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Почни месечно</a> <a href="/buy.html?plan=starter&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white font-semibold text-sm sm:text-base border border-cyan-400/40 shadow-lg shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Укључи годишње</a>
 </div>
 
 <!-- Business -->
@@ -2523,7 +2527,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/dRmeVeg180vygis96I6sw0h" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Почни месечно</a> <a href="https://buy.stripe.com/9B69AU16e6TW3vG6YA6sw0i" class="btn-yr animated-border w-full py-4 px-4 text-white font-bold text-sm sm:text-base transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25 cursor-pointer">Укључи годишње</a>
+  <a href="/buy.html?plan=business&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 group/btn cursor-pointer">Почни месечно</a> <a href="/buy.html?plan=business&amp;interval=year" class="btn-yr animated-border w-full py-4 px-4 text-white font-bold text-sm sm:text-base transition-transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/25 cursor-pointer">Укључи годишње</a>
 </div>
 
 <!-- Growth -->
@@ -2553,7 +2557,7 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/eVq8wQcOWemoaY83Mo6sw0j" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Почни месечно</a> <a href="https://buy.stripe.com/14AbJ2aGObac8Q05Uw6sw0k" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-sm sm:text-base border border-violet-400/40 shadow-lg shadow-violet-500/25 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] cursor-pointer">Укључи годишње</a>
+  <a href="/buy.html?plan=growth&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-white/15 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Почни месечно</a> <a href="/buy.html?plan=growth&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-500 hover:to-indigo-500 text-white font-semibold text-sm sm:text-base border border-violet-400/40 shadow-lg shadow-violet-500/25 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] cursor-pointer">Укључи годишње</a>
 </div>
 
 <!-- Scale -->
@@ -2584,12 +2588,12 @@ document.addEventListener("DOMContentLoaded", function() {
       </div>
     </div>
   </div>
-  <a href="https://buy.stripe.com/3cIfZibKS7Y09U4aaM6sw0l" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-emerald-500/30 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Почни месечно</a> <a href="https://buy.stripe.com/00wbJ24iq3HK6HSdmY6sw0m" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm sm:text-base border border-emerald-400/50 shadow-lg shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 cursor-pointer">Укључи годишње</a>
+  <a href="/buy.html?plan=scale&amp;interval=month" class="btn-mo hidden w-full py-4 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm sm:text-base border border-emerald-500/30 shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">Почни месечно</a> <a href="/buy.html?plan=scale&amp;interval=year" class="btn-yr w-full py-4 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm sm:text-base border border-emerald-400/50 shadow-lg shadow-emerald-500/30 transition-all flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 cursor-pointer">Укључи годишње</a>
 </div>
 
 </div>
 <p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Цене су у америчким доларима, <strong class="text-gray-200">без ПДВ-а</strong>. Плаћајте у фунтама или еврима при плаћању: Starter £8, Business £20, Growth £47, Scale £119 месечно (годишње £88, £220, £517, £1,309). <strong class="text-gray-200">CEO увиди су укључени у сваки пакет.</strong> Годишњи пакети коштају као 11 месеци (један месец бесплатно) и дају вам кредите сваког месеца; неискоришћени се преносе за један месец. 1 кредит = 1 страна: фотографија или PDF од 1 стране троши 1 кредит, PDF од 3 стране 3. Бесплатни пробни период за сваки нови налог: 7 дана, 5 кредита. Треба вам више од 3,000 кредита месечно? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Јавите нам се</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Већ сте корисник? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Управљај плаћањем</a>: промените картицу, преузмите рачуне или откажите (пријавите се имејл адресом којом сте платили; Stripe вам шаље код). Пакети се купују овде на нашем сајту, не у апликацији; платите истом имејл адресом коју користите у апликацији ERPYAS. Можете да откажете и у апликацији ERPYAS: <strong>Подешавања → Налог и пакет → Откажи пакет</strong>.</div>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
 </div>
 </section>
 
@@ -3011,7 +3015,10 @@ info@erpyas.com
 <li>Фактуре које сте већ скенирали <strong>остају безбедно на телефону</strong>. Надоградите пакет и оне настављају.</li>
 <li>Ништа се никада не губи.</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>Како да надоградим, променим картицу, преузмем рачуне или откажем?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Овде на нашем сајту: - <a href="#pricing"><strong>Цене</strong></a> вам омогућава да изаберете или промените пакет. - <a href="#manage-billing"><strong>Управљај плаћањем</strong></a> отвара вашу безбедну страну за плаћање код Stripe-а (картица, фактуре, отказивање). - Или пишите на <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+<details class="faq-item"><summary><span>Како да надоградим, променим картицу, преузмем рачуне или откажем?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
+- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
+- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
+- Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p><strong>Да бисте отказали</strong>, најлакше је у апликацији ERPYAS: <strong>Подешавања → Налог и пакет → Откажи пакет</strong>. Погледајте <a href="#refunds">Отказивање и повраћај новца</a>.</p>
 <p>Пакети се купују овде, не у апликацији. Купите са <strong>истом имејл адресом коју користите у апликацији</strong>, па се пакет аутоматски активира за неколико секунди: отворите ERPYAS и ту је (<strong>Подешавања → Налог и пакет</strong>). Платили сте пре инсталирања апликације? Пријавите се том имејл адресом и пакет вас чека.</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>Отказивање и повраћај новца</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Откажите кад год желите: у апликацији ERPYAS (<strong>Подешавања → Налог и пакет → Откажи пакет</strong>), у <a href="#manage-billing">Управљај плаћањем</a> овде, или имејлом на <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Ваш пакет остаје активан, са својим фактурама, до краја месеца или године који сте платили, и више вас не наплаћујемо. Предомислили сте се? Додирните <strong>Задржи мој пакет</strong> у апликацији пре тог датума.</p>
@@ -3277,10 +3284,10 @@ AI посредни софтвер за предузећа који уноси �
 let currentSelectedPlan = null;
 
 const STRIPE_PAYMENT_LINKS = {
-  'Starter': 'https://buy.stripe.com/dRm00k9CK3HK4zKaaM6sw08',
-  'Business': 'https://buy.stripe.com/dRmeVeg180vygis96I6sw0h',
-  'Growth': 'https://buy.stripe.com/eVq8wQcOWemoaY83Mo6sw0j',
-  'Scale': 'https://buy.stripe.com/3cIfZibKS7Y09U4aaM6sw0l'
+  'Starter': '/buy.html?plan=starter&interval=month',
+  'Business': '/buy.html?plan=business&interval=month',
+  'Growth': '/buy.html?plan=growth&interval=month',
+  'Scale': '/buy.html?plan=scale&interval=month'
 };
 
 function handleStripeRedirect(e, url) {
@@ -3455,20 +3462,16 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <script>
-// Opened from the trial-ended email ("Choose your plan"): ?account=<uid>&email=<email>. Hand both to the
-// Stripe Payment Links so the purchase reaches that app account even if another email is typed.
+// Opened from the trial-ended email ("Choose your plan"): ?account=<uid>&email=<email>. Forward
+// the email hint to /buy.html (real Google Sign-In is still mandatory before Stripe Checkout).
 (function () {
     const q = new URLSearchParams(location.search);
-    const account = q.get("account") || "";
     const email = (q.get("email") || "").trim().toLowerCase();
-    const extra = {};
-    if (/^[A-Za-z0-9_-]{1,200}$/.test(account)) extra.client_reference_id = account;
-    if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) extra.prefilled_email = email;
-    if (!Object.keys(extra).length) return;
-    document.querySelectorAll('a[href^="https://buy.stripe.com/"]').forEach(a => {
-        const url = new URL(a.href);
-        Object.entries(extra).forEach(([k, v]) => url.searchParams.set(k, v));
-        a.href = url.toString();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return;
+    document.querySelectorAll('a[href^="/buy.html"]').forEach(a => {
+        const url = new URL(a.getAttribute("href"), location.origin);
+        url.searchParams.set("email", email);
+        a.setAttribute("href", url.pathname + url.search);
     });
 })();
 </script>

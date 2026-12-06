@@ -178,8 +178,8 @@ body {
 <script>
 // Deterministic 9-digit Customer Service ID generation from Stripe Session ID
 async function computeServiceId(sessionId) {
-    if (!sessionId) {
-        return "849-302-119";
+    if (!sessionId || !sessionId.startsWith("cs_")) {
+        return null;
     }
     try {
         const encoder = new TextEncoder();
@@ -191,7 +191,7 @@ async function computeServiceId(sessionId) {
         const s = String(num);
         return `${s.slice(0, 3)}-${s.slice(3, 6)}-${s.slice(6, 9)}`;
     } catch (e) {
-        return "849-302-119";
+        return null;
     }
 }
 
@@ -242,24 +242,26 @@ window.addEventListener("DOMContentLoaded", async () => {
 
     // Extract Session ID from URL
     const urlParams = new URLSearchParams(window.location.search);
-    const sessionId = urlParams.get("session_id") || "";
+    const sessionId = (urlParams.get("session_id") || "").trim();
 
     const sessionRefEl = document.getElementById("stripe-session-id");
     if (sessionRefEl) {
-        sessionRefEl.innerText = sessionId ? sessionId : "cs_test_instant_confirmed";
+        sessionRefEl.innerText = sessionId ? sessionId : "Not provided — open from Stripe confirmation link";
     }
 
-    // Compute & Display 9-digit Service ID
+    // Compute & Display 9-digit Service ID only when a real Stripe Checkout Session ID is present
     const serviceId = await computeServiceId(sessionId);
     const serviceIdEl = document.getElementById("customer-service-id");
     if (serviceIdEl) {
-        serviceIdEl.innerText = serviceId;
+        serviceIdEl.innerText = serviceId || "Check Settings → Account & plan in the app";
     }
 
     // Update Support email link with ID in subject
     const supportLink = document.getElementById("support-link");
     if (supportLink) {
-        supportLink.href = `mailto:info@erpyas.com?subject=ERPYAS%20Support%20Request%20-%20Customer%20ID:%20${serviceId}`;
+        supportLink.href = serviceId
+            ? `mailto:info@erpyas.com?subject=ERPYAS%20Support%20Request%20-%20Customer%20ID:%20${serviceId}`
+            : `mailto:info@erpyas.com?subject=ERPYAS%20Support%20Request`;
     }
 });
 </script>

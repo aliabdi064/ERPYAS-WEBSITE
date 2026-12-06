@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sign in with Google to Choose Your ERPYAS Plan</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta name="description" content="Sign in with your Google or Google Workspace account to activate your ERPYAS plan with automatic Stripe checkout.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#030712">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+<style>
+  :root {
+    --bg: #030712;
+    --surface: #0b1220;
+    --surface-2: #111a2e;
+    --line: #1f2937;
+    --line-strong: #334155;
+    --text: #f3f4f6;
+    --muted: #9ca3af;
+    --accent: #22d3ee;
+    --green: #34d399;
+    --danger-bg: rgba(127, 29, 29, 0.34);
+    --danger-border: rgba(248, 113, 113, 0.65);
+    --danger-text: #fecaca;
+    --warn-bg: rgba(120, 53, 15, 0.32);
+    --warn-border: rgba(251, 191, 36, 0.55);
+    --warn-text: #fde68a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at 20% 0%, rgba(14, 116, 144, 0.18), transparent 45%),
+                radial-gradient(circle at 85% 15%, rgba(139, 92, 246, 0.12), transparent 40%),
+                var(--bg);
+    color: var(--text);
+    font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 28px 16px 64px; }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.2px;
+  }
+  .brand img { width: 36px; height: 36px; border-radius: 50%; }
+  .back-link {
+    font-size: 0.9rem;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+  .back-link:hover { color: var(--text); border-color: var(--line-strong); }
+
+  .steps {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .step-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    background: var(--surface);
+  }
+  .step-pill.active {
+    border-color: var(--accent);
+    color: #cffafe;
+    background: rgba(6, 182, 212, 0.14);
+  }
+  .step-pill.done {
+    border-color: rgba(52, 211, 153, 0.5);
+    color: #a7f3d0;
+    background: rgba(16, 185, 129, 0.14);
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  h1 { margin: 0 0 8px; font-size: clamp(1.55rem, 3vw, 2.05rem); line-height: 1.25; }
+  h2 { margin: 0 0 10px; font-size: 1.2rem; line-height: 1.3; }
+  .lead { margin: 0 0 20px; color: var(--muted); }
+
+  .red-rule {
+    background: var(--danger-bg);
+    border: 1.5px solid var(--danger-border);
+    border-left: 5px solid #ef4444;
+    border-radius: 12px;
+    padding: 15px 18px;
+    margin: 0 0 22px;
+    color: var(--danger-text);
+    font-size: 0.95rem;
+  }
+  .red-rule strong { color: #ffffff; }
+
+  .banner {
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 0 0 18px;
+    font-size: 0.95rem;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+  }
+  .banner.error {
+    background: var(--danger-bg);
+    border-color: var(--danger-border);
+    color: var(--danger-text);
+  }
+  .banner.warn {
+    background: var(--warn-bg);
+    border-color: var(--warn-border);
+    color: var(--warn-text);
+  }
+  .banner.info {
+    background: rgba(6, 182, 212, 0.12);
+    border-color: rgba(34, 211, 238, 0.45);
+    color: #cffafe;
+  }
+
+  .google-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 28px 16px;
+    border-radius: 14px;
+    background: var(--surface-2);
+    border: 1px dashed var(--line-strong);
+    text-align: center;
+  }
+  .google-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 48px;
+    min-width: 260px;
+    padding: 0 22px;
+    border-radius: 999px;
+    border: 1px solid #dadce0;
+    background: #ffffff;
+    color: #1f1f1f;
+    font: 600 15.5px/1 Roboto, Inter, system-ui, -apple-system, sans-serif;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.12s ease, transform 0.12s ease, opacity 0.12s ease;
+  }
+  .google-btn:hover:not(:disabled) { background: #f8fafc; transform: translateY(-1px); }
+  .google-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+  .google-note { font-size: 0.88rem; color: var(--muted); max-width: 540px; margin: 0; }
+
+  details.help {
+    margin-top: 18px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 16px;
+    background: rgba(17, 24, 39, 0.55);
+  }
+  details.help summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #e5e7eb;
+    list-style-position: outside;
+  }
+  details.help ul { margin: 10px 0 4px; padding-left: 1.25rem; color: var(--muted); font-size: 0.92rem; }
+  details.help li { margin: 6px 0; }
+
+  .verified-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    border-radius: 14px;
+    padding: 14px 18px;
+    margin-bottom: 22px;
+  }
+  .verified-user { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #0e7490;
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+  .avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .verified-email { font-weight: 700; color: #fff; word-break: break-all; }
+  .verified-sub { font-size: 0.85rem; color: #a7f3d0; }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 18px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.12s ease, opacity 0.12s ease, border-color 0.12s ease;
+  }
+  .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+  .btn-secondary {
+    background: transparent;
+    border-color: var(--line-strong);
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .btn-secondary:hover:not(:disabled) { border-color: var(--accent); color: #cffafe; }
+  .btn-primary {
+    width: 100%;
+    background: linear-gradient(135deg, #0891b2, #2563eb);
+    color: #fff;
+    border-color: rgba(34, 211, 238, 0.45);
+  }
+  .btn-primary:hover:not(:disabled) { transform: translateY(-1px); }
+
+  .interval-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .toggle-group {
+    display: inline-flex;
+    padding: 4px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    gap: 4px;
+  }
+  .toggle-btn {
+    min-height: 40px;
+    padding: 8px 16px;
+    border-radius: 9px;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .toggle-btn[aria-pressed="true"] {
+    background: #0e7490;
+    color: #fff;
+  }
+
+  .plan-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
+    gap: 14px;
+  }
+  .plan-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    background: var(--surface-2);
+    border: 1.5px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .plan-card.selected {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.35), 0 12px 28px rgba(6, 182, 212, 0.14);
+  }
+  .plan-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .plan-name { font-size: 1.15rem; font-weight: 800; color: #fff; margin: 0; }
+  .badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: rgba(34, 211, 238, 0.16);
+    color: #67e8f9;
+    border: 1px solid rgba(34, 211, 238, 0.4);
+  }
+  .plan-price { font-size: 1.8rem; font-weight: 900; color: #fff; margin: 10px 0 2px; line-height: 1.1; }
+  .plan-unit { font-size: 0.9rem; font-weight: 500; color: var(--muted); }
+  .plan-alt { font-size: 0.82rem; color: var(--muted); margin: 0 0 10px; }
+  .plan-quota {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #a7f3d0;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    border-radius: 10px;
+    padding: 8px 10px;
+  }
+  .plan-meta { font-size: 0.84rem; color: var(--muted); margin: 8px 0 0; }
+
+  .terms-foot {
+    margin-top: 18px;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  footer {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.86rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">
+      <img src="/img/erpyas-logo-192.webp" alt="ERPYAS logo" width="36" height="36">
+      <span>ERPYAS</span>
+    </a>
+    <a class="back-link" href="/#pricing">&larr; Back to Pricing</a>
+  </header>
+
+  <main id="main-content">
+    <div class="steps" aria-label="Checkout steps">
+      <span id="pill-1" class="step-pill active">1. Verify Google Account (Mandatory)</span>
+      <span id="pill-2" class="step-pill">2. Choose Plan</span>
+      <span id="pill-3" class="step-pill">3. Pay on Stripe (Email Locked)</span>
+    </div>
+
+    <div id="alert-box" class="banner error" role="alert" hidden></div>
+    <div id="status-box" class="banner info" aria-live="polite" hidden></div>
+
+    <!-- STEP 1: MANDATORY GOOGLE SIGN-IN GATE (ZERO STRIPE LINKS IN HTML) -->
+    <section id="gate-section" class="card" aria-labelledby="gate-heading">
+      <h1 id="gate-heading">Sign in with Google to continue to payment</h1>
+      <p class="lead">ERPYAS verifies your Google account first so your paid plan activates automatically in the Android app with zero email typos.</p>
+
+      <div class="red-rule" role="note">
+        <strong>MANDATORY REQUIREMENT:</strong> ERPYAS on Android signs in strictly with <strong>Google Sign-In</strong>.
+        You must sign in below with a <strong>Google account</strong> — Gmail (<code>@gmail.com</code>), <strong>Google Workspace</strong> (e.g. <code>you@company.com</code>), or any work email linked to a Google Account.
+        <strong>Non-Google emails cannot enter the app or proceed to Stripe checkout.</strong>
+      </div>
+
+      <div id="email-hint-box" class="banner warn" hidden></div>
+
+      <div class="google-box">
+        <button id="google-signin-btn" type="button" class="google-btn" disabled>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 48 48">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+          <span id="google-btn-label">Continue with Google</span>
+        </button>
+        <p class="google-note">Once you sign in with Google, your verified email is locked automatically on Stripe — you will not need to type it again.</p>
+      </div>
+
+      <details class="help">
+        <summary>Using a work email (Outlook, Microsoft 365, custom domain) that is not in Google yet?</summary>
+        <ul>
+          <li>If your company email is already on <strong>Google Workspace</strong> or linked to Google (for example <code>name@company.de</code>), simply click <strong>Continue with Google</strong> above and pick it — it works automatically on both this page and Android.</li>
+          <li>If your work email is NOT a Google account yet, you can link it to a free Google Account in 30 seconds without creating a Gmail address at <a href="https://accounts.google.com/SignUpWithoutGmail" target="_blank" rel="noopener noreferrer">accounts.google.com/SignUpWithoutGmail</a> (choose <em>"Use my current email address instead"</em>), then return here and sign in with Google.</li>
+          <li>Already a paying customer? Use <a href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener noreferrer">Manage Billing</a> or sign in with Google above to open your billing portal directly.</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- STEP 2: UNLOCKED ONLY AFTER BACKEND VERIFIES THE GOOGLE ID TOKEN -->
+    <section id="plans-section" class="card" aria-labelledby="plans-heading" hidden>
+      <div class="verified-bar">
+        <div class="verified-user">
+          <div id="user-avatar" class="avatar" aria-hidden="true">G</div>
+          <div>
+            <div id="user-email" class="verified-email"></div>
+            <div class="verified-sub">Verified with Google &middot; Email automatically locked for Stripe</div>
+          </div>
+        </div>
+        <button id="switch-account-btn" type="button" class="btn btn-secondary">Switch Google account</button>
+      </div>
+
+      <!-- Shown if account is BLOCKED, PAUSED, BILLING HOLD, or ALREADY SUBSCRIBED -->
+      <div id="ineligible-panel" hidden>
+        <h2 id="ineligible-heading">Account notice</h2>
+        <p id="ineligible-message" class="lead"></p>
+        <button id="portal-btn" type="button" class="btn btn-primary" style="max-width:360px" hidden>Open Stripe Billing Portal &rarr;</button>
+      </div>
+
+      <!-- Shown ONLY when backend confirms eligible === true -->
+      <div id="eligible-panel" hidden>
+        <div class="interval-bar">
+          <div>
+            <h2 id="plans-heading">Choose your ERPYAS plan</h2>
+            <p class="lead" style="margin:0">Prices exclude VAT. Pay in USD, GBP, or EUR at Stripe checkout. Cancel any time.</p>
+          </div>
+          <div class="toggle-group" role="group" aria-label="Billing interval">
+            <button id="toggle-year" type="button" class="toggle-btn" aria-pressed="true">Yearly (1 month free)</button>
+            <button id="toggle-month" type="button" class="toggle-btn" aria-pressed="false">Monthly</button>
+          </div>
+        </div>
+
+        <div id="plan-grid" class="plan-grid"></div>
+
+        <p class="terms-foot">
+          1 credit = 1 page (photo or 1-page PDF = 1 credit; 3-page PDF = 3 credits). CEO Insights included in every plan.
+          Yearly plans deliver your monthly credits every month with 1-month unused carry-over.
+          By continuing, you agree to our <a href="/#refunds">Refund &amp; Cancellation terms</a> and <a href="/#compliance">Compliance &amp; Privacy</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Questions? <a href="mailto:info@erpyas.com">info@erpyas.com</a></span>
+    <span><a href="/">www.erpyas.com</a> &middot; <a href="/#faq">FAQ</a> &middot; <a href="/delete-account.html">Delete account</a></span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  const API_BASE = "https://api.erpyas.com";
+  const FIREBASE_CONFIG = {
+    apiKey: "AIzaSyCTHYDKT2ohimB5efvicNRrqV3lN---jbg",
+    authDomain: "plexiform-crane-480016-r7.firebaseapp.com",
+    projectId: "plexiform-crane-480016-r7",
+    appId: "1:196649529280:web:66151601faccb7d55f2225"
+  };
+  const ALLOWED_STRIPE_HOSTS = new Set(["checkout.stripe.com", "billing.stripe.com"]);
+  const VALID_PLANS = new Set(["starter", "business", "growth", "scale"]);
+
+  const q = new URLSearchParams(window.location.search);
+  const prePlan = (q.get("plan") || "").trim().toLowerCase();
+  const initialPlan = VALID_PLANS.has(prePlan) ? prePlan : "business";
+  const rawInterval = (q.get("interval") || "").trim().toLowerCase();
+  let selectedInterval = rawInterval === "month" ? "month" : "year";
+  const emailHint = (q.get("email") || "").trim().toLowerCase();
+  const wasCanceled = q.get("canceled") === "1";
+
+  let auth = null;
+  let verifiedIdToken = null;
+  let verifiedPlans = [];
+  let busyCheckout = false;
+
+  const alertBox = document.getElementById("alert-box");
+  const statusBox = document.getElementById("status-box");
+  const emailHintBox = document.getElementById("email-hint-box");
+  const gateSection = document.getElementById("gate-section");
+  const plansSection = document.getElementById("plans-section");
+  const eligiblePanel = document.getElementById("eligible-panel");
+  const ineligiblePanel = document.getElementById("ineligible-panel");
+  const ineligibleHeading = document.getElementById("ineligible-heading");
+  const ineligibleMessage = document.getElementById("ineligible-message");
+  const portalBtn = document.getElementById("portal-btn");
+  const planGrid = document.getElementById("plan-grid");
+  const userEmailEl = document.getElementById("user-email");
+  const userAvatarEl = document.getElementById("user-avatar");
+  const toggleYear = document.getElementById("toggle-year");
+  const toggleMonth = document.getElementById("toggle-month");
+  const switchBtn = document.getElementById("switch-account-btn");
+  const googleBtn = document.getElementById("google-signin-btn");
+  const googleBtnLabel = document.getElementById("google-btn-label");
+  const pill1 = document.getElementById("pill-1");
+  const pill2 = document.getElementById("pill-2");
+  const pill3 = document.getElementById("pill-3");
+
+  function showError(msg) {
+    alertBox.textContent = msg;
+    alertBox.hidden = !msg;
+  }
+
+  function showStatus(msg) {
+    statusBox.textContent = msg;
+    statusBox.hidden = !msg;
+  }
+
+  function formatUsd(cents) {
+    const dollars = cents / 100;
+    return "$" + dollars.toLocaleString("en-US", { maximumFractionDigits: 0 });
+  }
+
+  function formatAlt(plan, interval) {
+    const idx = interval === "year" ? 1 : 0;
+    const gbp = (plan.gbp_cents[idx] / 100).toLocaleString("en-GB", { maximumFractionDigits: 0 });
+    const eur = (plan.eur_cents[idx] / 100).toLocaleString("en-US", { maximumFractionDigits: 0 });
+    return "Or £" + gbp + " · €" + eur + " at checkout";
+  }
+
+  function validateStripeUrl(rawUrl) {
+    const parsed = new URL(rawUrl);
+    if (parsed.protocol !== "https:" || !ALLOWED_STRIPE_HOSTS.has(parsed.hostname)) {
+      throw new Error("Unexpected checkout redirect URL.");
+    }
+    return parsed.toString();
+  }
+
+  function setSteps(step) {
+    pill1.className = "step-pill" + (step === 1 ? " active" : " done");
+    pill2.className = "step-pill" + (step === 2 ? " active" : step > 2 ? " done" : "");
+    pill3.className = "step-pill" + (step === 3 ? " active" : "");
+  }
+
+  function updateIntervalUi() {
+    toggleYear.setAttribute("aria-pressed", String(selectedInterval === "year"));
+    toggleMonth.setAttribute("aria-pressed", String(selectedInterval === "month"));
+    renderPlans();
+  }
+
+  function renderPlans() {
+    planGrid.replaceChildren();
+    verifiedPlans.forEach(function (plan) {
+      const card = document.createElement("article");
+      card.className = "plan-card" + (plan.id === initialPlan ? " selected" : "");
+
+      const top = document.createElement("div");
+      const head = document.createElement("div");
+      head.className = "plan-head";
+
+      const title = document.createElement("h3");
+      title.className = "plan-name";
+      title.textContent = plan.name;
+      head.appendChild(title);
+
+      if (plan.id === initialPlan) {
+        const badge = document.createElement("span");
+        badge.className = "badge";
+        badge.textContent = prePlan ? "Selected" : "Popular";
+        head.appendChild(badge);
+      }
+      top.appendChild(head);
+
+      const priceP = document.createElement("p");
+      priceP.className = "plan-price";
+      const cents = selectedInterval === "year" ? plan.yearly_amount_cents : plan.amount_cents;
+      priceP.textContent = formatUsd(cents) + " ";
+      const unit = document.createElement("span");
+      unit.className = "plan-unit";
+      unit.textContent = selectedInterval === "year" ? "/ year" : "/ month";
+      priceP.appendChild(unit);
+      top.appendChild(priceP);
+
+      const alt = document.createElement("p");
+      alt.className = "plan-alt";
+      alt.textContent = formatAlt(plan, selectedInterval);
+      top.appendChild(alt);
+
+      const quota = document.createElement("div");
+      quota.className = "plan-quota";
+      quota.textContent = plan.monthly_quota.toLocaleString("en-US") + " credits / month";
+      top.appendChild(quota);
+
+      const meta = document.createElement("p");
+      meta.className = "plan-meta";
+      meta.textContent = selectedInterval === "year"
+        ? "1 month free · billed yearly"
+        : "Billed monthly · cancel any time";
+      top.appendChild(meta);
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn btn-primary";
+      btn.disabled = busyCheckout;
+      btn.textContent = "Pay with Stripe →";
+      btn.addEventListener("click", function () {
+        startStripeCheckout(plan.id, btn);
+      });
+
+      card.appendChild(top);
+      card.appendChild(btn);
+      planGrid.appendChild(card);
+    });
+  }
+
+  async function freshToken() {
+    if (auth && auth.currentUser) {
+      verifiedIdToken = await auth.currentUser.getIdToken(false);
+    }
+    return verifiedIdToken;
+  }
+
+  async function startStripeCheckout(planId, clickedBtn) {
+    if (busyCheckout) return;
+    const token = await freshToken();
+    if (!token) return;
+    busyCheckout = true;
+    showError("");
+    showStatus("Opening secure Stripe Checkout with your locked Google email…");
+    setSteps(3);
+    renderPlans();
+    if (clickedBtn) clickedBtn.textContent = "Redirecting to Stripe…";
+
+    try {
+      const resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          id_token: token,
+          plan_id: planId,
+          interval: selectedInterval
+        })
+      });
+      const data = await resp.json().catch(function () { return {}; });
+      if (!resp.ok) {
+        const errMsg = data.detail || (data.error && data.error.message) || "Could not start Stripe Checkout.";
+        throw new Error(typeof errMsg === "string" ? errMsg : "Could not start Stripe Checkout.");
+      }
+      window.location.href = validateStripeUrl(data.checkout_url);
+    } catch (err) {
+      busyCheckout = false;
+      setSteps(2);
+      showStatus("");
+      showError(err && err.message ? err.message : "Could not connect to checkout server.");
+      renderPlans();
+    }
+  }
+
+  async function openBillingPortal() {
+    const token = await freshToken();
+    if (!token) return;
+    portalBtn.disabled = true;
+    showError("");
+    showStatus("Opening your Stripe Billing Portal…");
+    try {
+      const resp = await fetch(API_BASE + "/api/v1/stripe/web-portal", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ id_token: token })
+      });
+      const data = await resp.json().catch(function () { return {}; });
+      if (!resp.ok) {
+        throw new Error(data.detail || (data.error && data.error.message) || "Could not open Stripe Billing Portal.");
+      }
+      window.location.href = validateStripeUrl(data.portal_url);
+    } catch (err) {
+      portalBtn.disabled = false;
+      showStatus("");
+      showError(err && err.message ? err.message : "Could not open Stripe Billing Portal.");
+    }
+  }
+
+  async function verifyWithBackend(fbUser) {
+    showError("");
+    showStatus("Verifying your Google account with ERPYAS…");
+    try {
+      const token = await fbUser.getIdToken(true);
+      const resp = await fetch(API_BASE + "/api/v1/stripe/web-status", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ id_token: token })
+      });
+      const data = await resp.json().catch(function () { return {}; });
+      if (!resp.ok) {
+        throw new Error(data.detail || (data.error && data.error.message) || "Google account verification failed.");
+      }
+
+      verifiedIdToken = token;
+      verifiedPlans = Array.isArray(data.plans) ? data.plans : [];
+
+      userEmailEl.textContent = data.email || "";
+      userAvatarEl.replaceChildren();
+      if (data.picture && /^https:\/\/lh[0-9]+\.googleusercontent\.com\//.test(data.picture)) {
+        const img = document.createElement("img");
+        img.src = data.picture;
+        img.alt = "";
+        img.referrerPolicy = "no-referrer";
+        userAvatarEl.appendChild(img);
+      } else {
+        userAvatarEl.textContent = ((data.email || "G")[0] || "G").toUpperCase();
+      }
+
+      gateSection.hidden = true;
+      plansSection.hidden = false;
+      setSteps(2);
+      showStatus("");
+
+      if (data.eligible) {
+        ineligiblePanel.hidden = true;
+        eligiblePanel.hidden = false;
+        updateIntervalUi();
+      } else {
+        eligiblePanel.hidden = true;
+        ineligiblePanel.hidden = false;
+        if (data.reason === "already_subscribed") {
+          const intervalLabel = data.billing_interval === "year" ? "Yearly" : "Monthly";
+          ineligibleHeading.textContent = "You already have an active plan (" + (data.current_plan || "Active") + " · " + intervalLabel + ")";
+        } else if (data.reason === "service_paused") {
+          ineligibleHeading.textContent = "ERPYAS is temporarily paused";
+        } else {
+          ineligibleHeading.textContent = "Checkout unavailable for this account";
+        }
+        ineligibleMessage.textContent = data.message || "Please contact ERPYAS support (info@erpyas.com).";
+        portalBtn.hidden = !data.has_portal;
+        portalBtn.disabled = false;
+      }
+    } catch (err) {
+      verifiedIdToken = null;
+      showStatus("");
+      showError(err && err.message ? err.message : "Could not verify your Google account. Please try again.");
+      googleBtn.disabled = false;
+      googleBtnLabel.textContent = "Continue with Google";
+    }
+  }
+
+  async function signInWithGoogle() {
+    if (!auth) return;
+    googleBtn.disabled = true;
+    googleBtnLabel.textContent = "Opening Google Sign-In…";
+    showError("");
+    const provider = new window.firebase.auth.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
+    try {
+      const result = await auth.signInWithPopup(provider);
+      if (result && result.user) {
+        await verifyWithBackend(result.user);
+      }
+    } catch (err) {
+      const code = (err && err.code) || "";
+      if (code === "auth/popup-blocked" || code === "auth/operation-not-supported-in-this-environment") {
+        showStatus("Redirecting to Google Sign-In…");
+        await auth.signInWithRedirect(provider);
+        return;
+      }
+      googleBtn.disabled = false;
+      googleBtnLabel.textContent = "Continue with Google";
+      if (code === "auth/popup-closed-by-user" || code === "auth/cancelled-popup-request") {
+        showError("Google Sign-In was closed before finishing. Click Continue with Google to try again.");
+      } else {
+        showError((err && err.message) ? err.message : "Google Sign-In failed. Please try again.");
+      }
+    }
+  }
+
+  async function resetToGoogleGate() {
+    verifiedIdToken = null;
+    verifiedPlans = [];
+    busyCheckout = false;
+    plansSection.hidden = true;
+    gateSection.hidden = false;
+    showError("");
+    showStatus("");
+    setSteps(1);
+    googleBtn.disabled = false;
+    googleBtnLabel.textContent = "Continue with Google";
+    if (auth) {
+      try { await auth.signOut(); } catch (e) {}
+    }
+  }
+
+  toggleYear.addEventListener("click", function () {
+    selectedInterval = "year";
+    updateIntervalUi();
+  });
+  toggleMonth.addEventListener("click", function () {
+    selectedInterval = "month";
+    updateIntervalUi();
+  });
+  switchBtn.addEventListener("click", resetToGoogleGate);
+  portalBtn.addEventListener("click", openBillingPortal);
+  googleBtn.addEventListener("click", signInWithGoogle);
+
+  if (wasCanceled) {
+    showStatus("Checkout was cancelled — no payment was taken. Sign in with Google below whenever you are ready.");
+  }
+  if (emailHint && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailHint)) {
+    emailHintBox.textContent = "Tip: Sign in below with " + emailHint + " (the Google account from your ERPYAS app).";
+    emailHintBox.hidden = false;
+  }
+
+  function bootFirebase(attempt) {
+    if (window.firebase && window.firebase.auth) {
+      if (!window.firebase.apps.length) {
+        window.firebase.initializeApp(FIREBASE_CONFIG);
+      }
+      auth = window.firebase.auth();
+      // Keep web checkout ephemeral to this browser tab/session for shared-PC safety.
+      auth.setPersistence(window.firebase.auth.Auth.Persistence.SESSION).catch(function () {});
+      googleBtn.disabled = false;
+      auth.getRedirectResult().then(function (result) {
+        if (result && result.user) {
+          return verifyWithBackend(result.user);
+        }
+        // If returning from Stripe Cancel inside the same tab, auto-restore the verified Google session.
+        if (wasCanceled && auth.currentUser) {
+          return verifyWithBackend(auth.currentUser);
+        }
+      }).catch(function (err) {
+        showError((err && err.message) ? err.message : "Google Sign-In redirect failed.");
+      });
+      return;
+    }
+    if (attempt < 50) {
+      window.setTimeout(function () { bootFirebase(attempt + 1); }, 100);
+    } else {
+      showError("Google Sign-In could not load. Please disable script blockers for gstatic.com and refresh.");
+    }
+  }
+
+  bootFirebase(0);
+})();
+</script>
+</body>
+</html>
