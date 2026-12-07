@@ -20,6 +20,12 @@
   .brand img { width:36px; height:36px; border-radius:50%; }
   h1 { margin:0 0 8px; font-size:1.45rem; line-height:1.25; }
   p { margin:0 0 16px; color:var(--muted); font-size:0.94rem; }
+  .plan-summary {
+    text-align:left; margin:0 0 14px; padding:12px 16px; border-radius:14px;
+    border:1px solid rgba(34,211,238,0.35); background:rgba(8,145,178,0.12);
+    font-size:0.88rem; line-height:1.5; color:#e2e8f0;
+  }
+  .plan-summary strong { color:#fff; }
   .policy-box {
     text-align:left; margin:0 0 16px; padding:14px 16px; border-radius:14px;
     border:1px solid #1e293b; background:#0f172a; font-size:0.86rem; line-height:1.5; color:#cbd5e1;
@@ -64,6 +70,8 @@
   <h1 id="title">Sign in with Google</h1>
   <p id="subtitle">Sign in with your Google or Google Workspace account (the exact email you use in the ERPYAS app) to continue to Stripe Checkout.</p>
 
+  <div id="plan-price-box" class="plan-summary" aria-live="polite"></div>
+
   <section class="policy-box" aria-labelledby="policy-heading">
     <h2 id="policy-heading">Before You Pay — Billing, Cancellation &amp; Refund Summary</h2>
     <ul>
@@ -77,7 +85,7 @@
   <form id="buy-form" novalidate>
     <div class="consent-row">
       <input type="checkbox" id="consent-check" name="accepted_terms" required aria-describedby="consent-err">
-      <label for="consent-check">I have read and agree to the ERPYAS <a href="/terms" target="_blank" rel="noopener">Terms of Service</a>, <a href="/terms#cancellation" target="_blank" rel="noopener">Immediate Cancellation Policy</a>, and <a href="/terms#refunds" target="_blank" rel="noopener">No-Refund Policy</a>.</label>
+      <label for="consent-check">I confirm I am purchasing for business/professional use (or request immediate digital service supply and acknowledge loss of any statutory cancellation right once credits are provisioned), and I agree to the ERPYAS <a href="/terms" target="_blank" rel="noopener">Terms of Service</a>, <a href="/terms#cancellation" target="_blank" rel="noopener">Immediate Cancellation Policy</a>, and <a href="/terms#refunds" target="_blank" rel="noopener">No-Refund Policy</a>.</label>
     </div>
     <p id="consent-err" class="field-err" role="alert" hidden>Please check the box above to confirm you accept the Cancellation &amp; Refund Policy before continuing.</p>
     <button id="google-btn" type="submit" class="google-btn" disabled>
@@ -105,14 +113,20 @@
     projectId: "plexiform-crane-480016-r7",
     appId: "1:196649529280:web:66151601faccb7d55f2225"
   };
-  var VALID_PLANS = { starter: "Starter", business: "Business", growth: "Growth", scale: "Scale" };
+  var PLAN_CATALOG = {
+    starter: { name: "Starter", credits: "100", mo: "$9.90 / month (£8.50 · €9.50)", yr: "$99 / year (£88 · €99)" },
+    business: { name: "Business", credits: "300", mo: "$25 / month (£20 · €23)", yr: "$275 / year (£220 · €253)" },
+    growth: { name: "Growth", credits: "1,000", mo: "$59 / month (£47 · €54)", yr: "$649 / year (£517 · €594)" },
+    scale: { name: "Scale", credits: "3,000", mo: "$179 / month (£143 · €165)", yr: "$2,000 / year (£1,600 · €1,840)" }
+  };
   var ALLOWED_STRIPE_HOSTS = { "checkout.stripe.com": true, "billing.stripe.com": true };
   var q = new URLSearchParams(window.location.search);
   var planId = (q.get("plan") || "").trim().toLowerCase();
-  if (!VALID_PLANS[planId]) {
+  if (!PLAN_CATALOG[planId]) {
     window.location.replace("/#pricing");
     return;
   }
+  var planInfo = PLAN_CATALOG[planId];
   var interval = (q.get("interval") || "").trim().toLowerCase() === "month" ? "month" : "year";
   var auth = null;
   var lastToken = null;
@@ -123,7 +137,13 @@
   var btnLabel = document.getElementById("btn-label");
   var msgBox = document.getElementById("msg-box");
   var portalBtn = document.getElementById("portal-btn");
-  document.getElementById("title").textContent = VALID_PLANS[planId] + " (" + (interval === "year" ? "Yearly" : "Monthly") + ")";
+  var priceBox = document.getElementById("plan-price-box");
+  document.getElementById("title").textContent = planInfo.name + " (" + (interval === "year" ? "Yearly" : "Monthly") + ")";
+  if (priceBox) {
+    priceBox.textContent = "Plan: " + planInfo.name + " — " + (interval === "year" ? planInfo.yr : planInfo.mo) +
+      " (excluding VAT) · " + planInfo.credits + " credits/month · Auto-renews " +
+      (interval === "year" ? "yearly" : "monthly") + " until cancelled.";
+  }
 
   function showMsg(text, isErr) {
     msgBox.textContent = text;
@@ -230,7 +250,11 @@
       }).catch(function () {});
       return;
     }
-    if (n < 50) window.setTimeout(function () { boot(n + 1); }, 100);
+    if (n < 50) {
+      window.setTimeout(function () { boot(n + 1); }, 100);
+    } else {
+      showMsg("Google Sign-In could not load (please refresh the page or check your network/script blocker).", true);
+    }
   }
   boot(0);
 })();

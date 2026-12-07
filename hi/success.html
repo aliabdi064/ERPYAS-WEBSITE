@@ -83,13 +83,14 @@ body {
             <i data-lucide="check" class="w-8 h-8 stroke-[3]"></i>
         </div>
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-semibold uppercase tracking-wider mb-2">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> <span>Stripe से भुगतान सत्यापित</span>
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span id="status-pill">Checkout Submitted via Stripe</span>
         </div>
-        <h1 class="text-3xl sm:text-4xl font-display font-black text-white tracking-tight">
-            सब्सक्रिप्शन चालू!
+        <h1 id="success-headline" class="text-3xl sm:text-4xl font-display font-black text-white tracking-tight">
+            Thank You — Order Received
         </h1>
-        <p class="text-gray-400 text-sm sm:text-base mt-2 max-w-lg mx-auto font-light">
-            स्वचालित ERP इंटेलिजेंस में आपका स्वागत है। आपका कोटा सक्रिय है, और आपकी डिजिटल रसीद तैयार है।
+        <p id="success-subtext" class="text-gray-400 text-sm sm:text-base mt-2 max-w-lg mx-auto font-light">
+            Card payments activate within seconds; bank debits (SEPA/ACH/BACS) activate automatically once Stripe confirms settlement.
         </p>
     </div>
 
@@ -105,8 +106,8 @@ body {
         <div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-2xl bg-black/60 border border-cyan-500/30">
             <div>
                 <div class="text-[11px] font-mono text-gray-400 uppercase tracking-wider mb-1">आपकी 9 अंकों की सहायता कुंजी</div>
-                <div id="customer-service-id" class="text-3xl sm:text-4xl font-mono font-black tracking-widest text-cyan-300">
-                    849-302-119
+                <div id="customer-service-id" class="text-2xl sm:text-3xl font-mono font-black tracking-widest text-cyan-300">
+                    Loading…
                 </div>
             </div>
             <button type="button" onclick="copyServiceId()" id="copy-btn" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-400/40 font-mono font-bold text-xs flex items-center justify-center gap-2 transition-all group no-print cursor-pointer">
@@ -117,7 +118,7 @@ body {
         <div class="mt-4 flex items-start gap-2.5 text-xs text-gray-300 font-light">
             <i data-lucide="info" class="w-4 h-4 text-cyan-400 flex-shrink-0 mt-0.5"></i>
             <p>
-                जब भी आप सहायता को ईमेल या कॉल करें, यह <strong>9 अंकों की ID</strong> बताएँ। हमारी टीम 1 सेकंड से कम में आपका खाता, कोटा और तकनीकी जानकारी देख सकती है।
+                Quote this <strong>9-digit ID</strong> whenever you email <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> so our support team can locate your account and billing records quickly.
             </p>
         </div>
     </div>
@@ -131,16 +132,28 @@ body {
 
         <div class="space-y-3.5 text-xs sm:text-sm font-mono">
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">सब्सक्रिप्शन स्थिति:</span> <span class="text-emerald-400 font-bold inline-flex items-center gap-1.5"> <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> सक्रिय और भुगतान हुआ </span>
+                <span class="text-gray-400">Checkout Status:</span>
+                <span id="sub-status-text" class="text-emerald-400 font-bold inline-flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    SUBMITTED TO STRIPE
+                </span>
+            </div>
+            <div class="flex justify-between items-center text-gray-300" id="plan-row" style="display:none">
+                <span class="text-gray-400">Selected Plan:</span>
+                <span id="receipt-plan" class="text-white font-semibold"></span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
                 <span class="text-gray-400">भुगतान गेटवे:</span> <span class="text-white font-semibold">Stripe एन्क्रिप्टेड (PCI-DSS लेवल 1)</span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Stripe सेशन संदर्भ:</span> <span id="stripe-session-id" class="text-cyan-400 truncate max-w-[200px] sm:max-w-[320px] font-mono"> cs_live_instant_confirmed </span>
+                <span class="text-gray-400">Stripe Session Ref:</span>
+                <span id="stripe-session-id" class="text-cyan-400 truncate max-w-[200px] sm:max-w-[320px] font-mono">
+                    Checking session…
+                </span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">सहायता प्राथमिकता:</span> <span class="text-violet-300 font-bold">24/7 समर्पित लेजर टीम</span>
+                <span class="text-gray-400">Support Contact:</span>
+                <span class="text-violet-300 font-bold">info@erpyas.com</span>
             </div>
         </div>
 
@@ -148,7 +161,7 @@ body {
         <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-3 text-xs text-gray-300 bg-white/[0.02] p-3.5 rounded-xl border border-white/5">
             <i data-lucide="mail-check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
             <div>
-                <strong>Stripe</strong> ने आधिकारिक VAT/टैक्स इनवॉइस और भुगतान पुष्टि अपने-आप आपके ईमेल पर भेज दी है।
+                An official payment receipt and invoice is automatically emailed to your checkout address by <strong>Stripe</strong> once payment clears.
             </div>
         </div>
 
@@ -248,17 +261,40 @@ window.addEventListener("DOMContentLoaded", async () => {
         });
     }
 
-    // Extract Session ID from URL
+    // Extract Session ID & Plan from URL
     const urlParams = new URLSearchParams(window.location.search);
     const sessionId = (urlParams.get("session_id") || "").trim();
+    const planParam = (urlParams.get("plan") || "").trim().toLowerCase();
+    const PLAN_NAMES = { starter: "Starter (100 credits/mo)", business: "Business (300 credits/mo)", growth: "Growth (1,000 credits/mo)", scale: "Scale (3,000 credits/mo)" };
+    if (PLAN_NAMES[planParam]) {
+        const pr = document.getElementById("plan-row");
+        const rp = document.getElementById("receipt-plan");
+        if (pr && rp) {
+            rp.innerText = PLAN_NAMES[planParam];
+            pr.style.display = "flex";
+        }
+    }
 
     const sessionRefEl = document.getElementById("stripe-session-id");
     if (sessionRefEl) {
         sessionRefEl.innerText = sessionId ? sessionId : "Not provided — open from Stripe confirmation link";
     }
 
+    const statusTextEl = document.getElementById("sub-status-text");
+    const pillEl = document.getElementById("status-pill");
+    const headlineEl = document.getElementById("success-headline");
+
     // Compute & Display 9-digit Service ID only when a real Stripe Checkout Session ID is present
     const serviceId = await computeServiceId(sessionId);
+    if (serviceId) {
+        if (statusTextEl) statusTextEl.innerText = "CONFIRMED — ACTIVATING IN APP";
+        if (pillEl) pillEl.innerText = "Stripe Checkout Completed";
+        if (headlineEl) headlineEl.innerText = "Payment Received — Plan Activating";
+    } else {
+        if (statusTextEl) statusTextEl.innerText = "NO SESSION ID PROVIDED";
+        if (pillEl) pillEl.innerText = "Open From Stripe Confirmation";
+        if (headlineEl) headlineEl.innerText = "Check Your ERPYAS App";
+    }
     const serviceIdEl = document.getElementById("customer-service-id");
     if (serviceIdEl) {
         serviceIdEl.innerText = serviceId || "Check Settings → Account & plan in the app";

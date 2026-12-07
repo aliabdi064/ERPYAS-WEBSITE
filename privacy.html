@@ -146,7 +146,7 @@
 
     <main>
       <h1>Privacy Policy</h1>
-      <p class="lead">How ERPYAS collects, uses, stores, and protects your data when you use <a href="https://www.erpyas.com">www.erpyas.com</a> and the ERPYAS mobile application. <span class="meta">Last updated: December 6, 2026.</span></p>
+      <p class="lead">How ERPYAS collects, uses, stores, and protects your data when you use <a href="https://www.erpyas.com">www.erpyas.com</a> and the ERPYAS mobile application. <span class="meta">Last updated: December 7, 2026.</span></p>
 
       <section>
         <h2>1. Who We Are</h2>
@@ -169,7 +169,7 @@
         <h2>3. Invoice Documents &amp; ERPNext Credentials</h2>
         <ul>
           <li><strong>Stateless invoice processing:</strong> Invoice photos and PDFs are processed in volatile memory and delivered directly into <strong>your own ERPNext instance</strong> as Draft Purchase Invoices. ERPYAS does not keep a permanent archive of your invoices.</li>
-          <li><strong>Short-term retry &amp; deduplication cache:</strong> To prevent double-charging or duplicate postings if your network or ERPNext is briefly unreachable, ERPYAS may retain upload responses and extraction results for up to 24 hours, along with cryptographic duplicate-check fingerprints (not the original files).</li>
+          <li><strong>Short-term retry &amp; deduplication cache:</strong> To prevent double-charging or duplicate postings if your network or ERPNext is briefly unreachable, ERPYAS may retain upload idempotency records and transient retry cache entries for up to 7 days, along with cryptographic duplicate-check fingerprints (not the original invoice files).</li>
           <li><strong>ERPNext API keys stay on your device:</strong> Your ERPNext URL and API credentials are stored locally on your phone using hardware-backed encrypted keystore storage. ERPYAS servers never store your ERPNext API keys permanently; they are forwarded only in memory per request over HTTPS and discarded immediately.</li>
         </ul>
       </section>
@@ -199,13 +199,14 @@
           <li><strong>Server logs:</strong> Retained for up to 30 days, then deleted automatically.</li>
           <li><strong>App crash reports:</strong> Retained for up to 90 days, then deleted automatically.</li>
           <li><strong>Active account data:</strong> Kept while your account is active and deleted upon request.</li>
-          <li><strong>Delete your account any time:</strong> You can delete your ERPYAS account immediately in the app (<strong>Settings → Delete my account</strong>) or by email, as explained on our <a href="/delete-account">Delete Your Account</a> page. When deleted, your account profile, credits, and active subscription are removed (a one-way hash of your email is retained solely to prevent repeat free-trial abuse, and Stripe retains statutory tax/payment records).</li>
+          <li><strong>Billing, consent &amp; chargeback-defense records (400 days):</strong> When you purchase a paid plan, we retain verifiable transaction and consent audit records (verified Google email, timestamped Terms &amp; Refund Policy acceptance, checkout IP address and user agent, 9-digit Customer Service ID, connected ERPNext hostname, credit/usage ledger summary, and 3-day renewal notice timestamps) for up to 400 days under legitimate interests / legal defense (UK GDPR Art. 6(1)(f)) to comply with tax/accounting duties and defend against fraudulent payment disputes, even if an account is deleted.</li>
+          <li><strong>Delete your account any time:</strong> You can delete your ERPYAS account immediately in the app (<strong>Settings → Delete my account</strong>) or by email, as explained on our <a href="/delete-account">Delete Your Account</a> page. When deleted, your account profile, credits, and active subscription are removed immediately (a one-way hash of your email is retained solely to prevent repeat free-trial abuse, 400-day billing/consent audit proof is retained for paid accounts as noted above, and Stripe retains statutory tax/payment records).</li>
         </ul>
       </section>
 
       <section>
         <h2>7. Your Privacy Rights &amp; Contact</h2>
-        <p>Depending on your location (including under GDPR and UK GDPR), you may request access to, correction of, or deletion of your personal data, or revoke ERPYAS's access at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account security settings</a>.</p>
+        <p>Depending on your location (including under GDPR and UK GDPR), you may request access to, correction of, or deletion of your personal data, object to processing based on legitimate interests, or revoke ERPYAS's access at any time from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account security settings</a>. UK residents also have the right to lodge a complaint with the Information Commissioner's Office (<a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer">ico.org.uk</a>).</p>
         <p>To exercise your rights or ask a privacy question, contact <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
       </section>
     </main>
