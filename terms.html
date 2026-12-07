@@ -145,50 +145,79 @@
     </header>
 
     <main>
-      <h1>Terms of Service</h1>
-      <p class="lead">Terms governing your use of the ERPYAS website (<a href="https://www.erpyas.com">www.erpyas.com</a>), mobile app, and subscription plans. <span class="meta">Last updated: December 6, 2026.</span></p>
+      <h1>Terms of Service, Cancellation &amp; Refund Policy</h1>
+      <p class="lead">Transparent terms governing your use of the ERPYAS website (<a href="https://www.erpyas.com">www.erpyas.com</a>), mobile app, credits, Stripe subscriptions, cancellations, refunds, and billing disputes. <span class="meta">Policy version: 2026-12-07 · Last updated: December 7, 2026.</span></p>
 
       <section>
-        <h2>1. Accounts &amp; Google Sign-In</h2>
+        <h2>1. Accounts, Google Sign-In &amp; Single-Site License</h2>
         <ul>
           <li>ERPYAS accounts require a verified Google account (personal Gmail or Google Workspace).</li>
-          <li>Each subscription belongs to <strong>one Google email address</strong> and links to <strong>one ERPNext instance</strong>.</li>
-          <li>You must purchase your plan using the same Google email address you use to sign in to the ERPYAS mobile app. Subscriptions and credits cannot be transferred between email addresses.</li>
-          <li>If you choose to share a Google login across multiple team devices, you remain solely responsible for all scans, plan changes, cancellations, or account deletions performed with that account.</li>
+          <li>Each subscription belongs to <strong>one Google email address</strong> and locks to <strong>one ERPNext instance</strong> on first paid use.</li>
+          <li>You must purchase your plan using the exact Google email address you use to sign in to the ERPYAS mobile app. Subscriptions and credits cannot be transferred between email addresses.</li>
+          <li>If you share a Google login across multiple team phones, the account holder remains solely responsible for all uploads, credit usage, plan switches, cancellations, or account deletions performed under that login.</li>
         </ul>
       </section>
 
-      <section>
-        <h2>2. Free Trial &amp; Credits</h2>
+      <section id="credits">
+        <h2>2. Free Trial, Pay-Per-Page Credits &amp; Zero Carryover</h2>
         <ul>
-          <li>Every new ERPYAS account receives a <strong>7-day free trial with 5 invoice credits</strong> and CEO Insights (limit one free trial per email address and per ERPNext instance).</li>
-          <li>Each uploaded page consumes 1 credit as soon as it reaches ERPYAS servers (including duplicates, rejected documents, or failed uploads). Credits are non-refundable once consumed.</li>
-          <li>Monthly plan credits renew on each billing date. Yearly plans are billed annually at a discount with monthly credit grants and one-month carryover of unused credits.</li>
+          <li><strong>Free Trial Before Paying:</strong> Every new ERPYAS account receives a <strong>7-day free trial with 5 credits</strong> and CEO Insights (limit one free trial per email address and per ERPNext website). No credit card is required to evaluate ERPYAS.</li>
+          <li><strong>1 Credit = 1 Page (Consumed on Arrival):</strong> Every uploaded page consumes 1 credit as soon as it reaches ERPYAS servers (a photo or 1-page PDF uses 1 credit; a 2-page PDF uses 2; a 3-page PDF uses 3), regardless of outcome — including created drafts, duplicate invoices, rejected documents, failed ERPNext/AI requests, re-uploaded files, or drafts later removed via 24-hour Undo. Credits are non-refundable once consumed. Only files blocked on-device (such as PDFs over 3 pages) and automatic app retries of the same unfinished upload use 0 extra credits.</li>
+          <li><strong>Monthly Plans:</strong> Credits reset to your plan's monthly quota on each billing date. <strong>Unused credits expire at the end of each month and do not carry over.</strong></li>
+          <li><strong>Yearly Plans:</strong> Billed once per year at a discount (up to 2 months free). To protect accounts and payment processing against unauthorized bulk abuse, yearly plans release <strong>one month's credit allowance every 30 days</strong> starting from the payment date (12 monthly grants per paid year). <strong>Unused credits expire at the end of each 30-day cycle and at year end — they do not carry over to the next month or next year.</strong></li>
+          <li><strong>At 0 Credits:</strong> When your credit balance reaches <strong>0</strong> (on either a monthly or yearly plan), both invoice scanning and <strong>CEO Insights</strong> pause until your next billing renewal or until you purchase a new plan. Scanned files waiting in your phone's Outbox remain safe on your device.</li>
         </ul>
       </section>
 
-      <section>
-        <h2>3. Subscriptions, Cancellation &amp; Refunds</h2>
+      <section id="switching">
+        <h2>3. Plan Switches &amp; Re-Buying at 0 Credits</h2>
         <ul>
-          <li>Plans are sold exclusively on <a href="https://www.erpyas.com/#pricing">www.erpyas.com</a> and processed securely via Stripe. Listed prices exclude applicable VAT/sales taxes.</li>
-          <li>You may cancel at any time in the ERPYAS app (<strong>Settings → Account &amp; plan → Cancel plan</strong>), via the Stripe billing portal, or by emailing <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Your plan remains active until the end of the already-paid billing period with no further renewal charges.</li>
-          <li><strong>Refunds:</strong> Because a free trial is provided to evaluate ERPYAS before paying, completed subscription payments are non-refundable except in cases of billing errors (such as a duplicate charge or a charge after timely cancellation). Please contact <a href="mailto:info@erpyas.com">info@erpyas.com</a> first; disputed chargebacks pause the account until resolved.</li>
+          <li>Plans are sold exclusively on <a href="https://www.erpyas.com/#pricing">www.erpyas.com</a> and processed securely via Stripe (with 3D Secure / SCA verification and billing address validation). Listed prices exclude applicable VAT/sales taxes.</li>
+          <li><strong>Out of Credits? Start Fresh Immediately:</strong> If you reach 0 credits on a monthly or yearly plan, you may immediately buy the <strong>same plan again</strong> or any other monthly/yearly plan on <a href="https://www.erpyas.com/#pricing">www.erpyas.com</a>.</li>
+          <li><strong>Automatic Replacement (Zero Double-Billing):</strong> When you switch plans or purchase a new plan, your previous subscription is <strong>cancelled automatically at Stripe with no proration credit and no double billing</strong>, any remaining time or credits from the old plan end immediately, and your new plan's credits and billing cycle start fresh from the payment date.</li>
+        </ul>
+      </section>
+
+      <section id="cancellation">
+        <h2>4. Immediate Cancellation Policy</h2>
+        <ul>
+          <li>You may cancel your subscription at any time with no lock-in contract: directly in the ERPYAS app (<strong>Settings → Account &amp; plan → Cancel plan</strong>), via Stripe <strong>Manage billing</strong> on <a href="https://www.erpyas.com/#manage-billing">www.erpyas.com</a>, or by emailing <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</li>
+          <li><strong>Cancellation Takes Effect Immediately:</strong> Because ERPYAS plans are credit-based allowances delivered immediately upon payment, cancelling ends your subscription <strong>immediately</strong>. Any remaining unused credits are removed at once, scanning and CEO Insights stop immediately, and <strong>all future recurring charges are permanently stopped</strong>.</li>
+          <li>Cancelling your ERPYAS plan never modifies or deletes invoices already saved inside your ERPNext system.</li>
+        </ul>
+      </section>
+
+      <section id="refunds">
+        <h2>5. Strict No-Refund Policy (Except Billing Errors)</h2>
+        <ul>
+          <li><strong>No Refunds on Completed Payments:</strong> Because every new user receives a <strong>free 7-day / 5-credit trial</strong> to test ERPYAS thoroughly before paying, and because paid credits and cloud/AI processing capacity are provisioned immediately upon checkout, <strong>all completed monthly and yearly subscription payments are final and non-refundable</strong>.</li>
+          <li><strong>No Partial or Prorated Refunds:</strong> Unused credits, unused days after immediate cancellation, or remaining months after switching to a new plan are not refunded or credited.</li>
+          <li><strong>Billing Error Guarantee:</strong> We promptly refund verified billing mistakes — such as an accidental duplicate charge or a charge processed after confirmed cancellation. Email <a href="mailto:info@erpyas.com">info@erpyas.com</a> with your 9-digit Customer Service ID and we will investigate and resolve it quickly.</li>
+        </ul>
+      </section>
+
+      <section id="disputes">
+        <h2>6. Payment Disputes, Chargebacks &amp; Evidence</h2>
+        <ul>
+          <li><strong>Recognize Your Charge:</strong> Payments are processed by <strong>Stripe</strong> for <strong>ERPYAS</strong>, and Stripe automatically emails a receipt/invoice to your verified Google email address with your 9-digit Customer Service ID.</li>
+          <li><strong>Contact Support First:</strong> If you have any billing question or believe an error occurred, please email <a href="mailto:info@erpyas.com">info@erpyas.com</a> before contacting your bank. We resolve genuine billing errors far faster than a bank dispute.</li>
+          <li><strong>Unjustified Chargebacks:</strong> Filing a payment dispute or chargeback immediately pauses your ERPYAS account (scanning, CEO Insights, and future billing) until the dispute is resolved. To protect against friendly fraud and unauthorized chargebacks, ERPYAS retains and submits verifiable transaction evidence to Stripe and the issuing bank, including: your verified Google Sign-In email and account ID, 3D Secure / AVS billing verification, checkout IP address and device details, timestamped acceptance of these Terms &amp; Refund Policy (version <code>2026-12-07</code>), your 9-digit Customer Service ID, connected ERPNext domain, invoice processing usage logs, and cancellation records.</li>
         </ul>
       </section>
 
       <section>
-        <h2>4. Accounting &amp; ERPNext Responsibility</h2>
+        <h2>7. Accounting &amp; ERPNext Responsibility</h2>
         <p>ERPYAS creates <strong>Draft Purchase Invoices</strong> (<code>docstatus: 0</code>) in your ERPNext system and never submits, pays, or deletes submitted accounting entries. You and your accountant remain solely responsible for reviewing drafts, verifying tax and account mappings, and approving financial postings in ERPNext.</p>
       </section>
 
       <section>
-        <h2>5. Privacy &amp; Account Deletion</h2>
-        <p>Your use of ERPYAS is also governed by our <a href="/privacy">Privacy Policy</a>. You may delete your account at any time following the steps on <a href="/delete-account">Delete Your Account</a>.</p>
+        <h2>8. Privacy &amp; Account Deletion</h2>
+        <p>Your use of ERPYAS is also governed by our <a href="/privacy">Privacy Policy</a>. You may delete your account at any time following the steps on <a href="/delete-account">Delete Your Account</a>. Note that deleting an account cancels active subscriptions immediately without refund and does not erase transaction/consent audit records required for tax compliance or chargeback defense.</p>
       </section>
 
       <section>
-        <h2>6. Contact</h2>
-        <p>Questions about these terms or your subscription? Contact <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+        <h2>9. Contact</h2>
+        <p>Questions about these terms, your subscription, or a billing error? Email <a href="mailto:info@erpyas.com">info@erpyas.com</a> and include your 9-digit Customer Service ID if available.</p>
       </section>
     </main>
 

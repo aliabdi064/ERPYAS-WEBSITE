@@ -2756,8 +2756,17 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Prices in US dollars, <strong class="text-gray-200">excluding VAT</strong>. Pay in pounds or euros at checkout: Starter £8.50, Business £20, Growth £47, Scale £143 a month (yearly £88, £220, £517, £1,600). <strong class="text-gray-200">CEO Insights included in every plan.</strong> Yearly plans save over monthly billing (up to 2 months free) and give your credits every month; unused ones carry over one month. 1 credit = 1 page: a photo or a 1-page PDF uses 1 credit, a 3-page PDF 3. Free trial for every new account: 7 days, 5 credits. Need more than 3,000 credits a month? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Contact us</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). New plans are bought here on our website, not in the app; pay with the same email you use in the ERPYAS app. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Prices in US dollars, <strong class="text-gray-200">excluding VAT</strong>. Pay in pounds or euros at checkout: Starter £8.50, Business £20, Growth £47, Scale £143 a month (yearly £88, £220, £517, £1,600). <strong class="text-gray-200">CEO Insights included while you have credits</strong> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Yearly plans save over monthly billing (up to 2 months free) and release one month's credits every 30 days; <strong class="text-gray-200">unused credits expire each month and do not carry over</strong>. 1 credit = 1 page: a photo or a 1-page PDF uses 1 credit, a 3-page PDF 3. Free trial for every new account: 7 days, 5 credits. Need more than 3,000 credits a month? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Contact us</a>.</p>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Already a customer? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Manage billing</a>: switch or upgrade your plan, change your card, download receipts or cancel (sign in with the email you paid with; Stripe sends you a code). Out of credits (0 left)? You can buy the same plan again or any new plan above — your previous subscription cancels automatically with no double charge. You can also cancel in the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>.</div>
+<div id="billing-policy" class="mt-8 max-w-3xl mx-auto rounded-2xl border border-cyan-500/25 bg-slate-900/70 p-5 sm:p-6 text-left text-xs sm:text-sm text-gray-300 leading-relaxed">
+<div class="font-display font-bold text-white text-sm sm:text-base mb-2.5">Clear Cancellation, Credit &amp; Refund Policy</div>
+<ul class="list-disc pl-5 space-y-1.5">
+<li><strong class="text-white">Immediate cancellation:</strong> Cancel anytime in the ERPYAS app (<em>Settings → Account &amp; plan → Cancel plan</em>) or Stripe <em>Manage billing</em>. Cancelling takes effect <strong class="text-white">immediately</strong> — remaining credits are removed at once and you will not be charged again.</li>
+<li><strong class="text-white">No refunds after payment:</strong> Every new account starts with a <strong class="text-white">free 7-day / 5-credit trial</strong> (no card required). Completed monthly and yearly payments are <strong class="text-white">non-refundable</strong> (no partial or prorated refunds). Verified billing errors (such as a duplicate charge or charge after cancellation) are refunded promptly via <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a>.</li>
+<li><strong class="text-white">Credits expire each cycle:</strong> Unused monthly or yearly credits do not carry over to the next month or year. At 0 credits, scanning and CEO Insights pause until renewal or a new plan (starting a new plan replaces the old subscription automatically from payment day).</li>
+<li><strong class="text-white">Need help with a charge?</strong> Email <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> with your 9-digit Customer Service ID before contacting your bank. Read the full <a href="/terms#cancellation" class="text-cyan-400 underline">Cancellation Policy</a> &amp; <a href="/terms#refunds" class="text-cyan-400 underline">Refund Policy</a>.</li>
+</ul>
+</div>
 </div>
 </section>
 
@@ -3177,7 +3186,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>Prices <strong>exclude VAT</strong>. <strong>CEO Insights is included in every plan.</strong> Pay in US dollars, pounds or euros at checkout (card, Google Pay or Apple Pay through Stripe). Need more than 3,000 credits a month? Contact us.</p></div>
+<p>Prices <strong>exclude VAT</strong>. <strong>CEO Insights is included while you have credits</strong> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Pay in US dollars, pounds or euros at checkout (card, Google Pay or Apple Pay through Stripe). Need more than 3,000 credits a month? Contact us.</p></div>
 <details class="faq-item"><summary><span>How does the free trial work?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Every new ERPYAS account gets a <strong>7-day free trial with 5 credits</strong> and CEO Insights. It starts automatically when you first sign in to the app; no card needed. <strong>When it ends</strong> (after 7 days, or earlier when the 5 credits are used up) we email you the plans and a link to choose one. One free trial per email address and per ERPNext. When the trial ends, scanning and CEO Insights pause until you choose a plan; invoices already in ERPNext are not affected.</p></div></details>
 <details class="faq-item"><summary><span>What uses a credit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Every page uses one credit</strong> as soon as it reaches ERPYAS (a photo or a 1-page PDF 1 credit, a 2-page PDF 2, a 3-page PDF 3), whatever happens next:
 - an invoice that becomes a <strong>draft in ERPNext</strong>,
@@ -3187,23 +3196,23 @@ info@erpyas.com
 <p>Credits are <strong>not given back</strong>. PDFs over 3 pages are refused on your phone, with no credit used. <strong>Free:</strong> only what the app blocks on your phone before sending, and the app's own automatic re-send of an upload that did not get through. Sending the same file again yourself uses its credits again. You and your accountant are responsible for what you upload.</p></div></details>
 <details class="faq-item"><summary><span>Do I get credits back if I undo an invoice?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> The <strong>24-hour Undo</strong> (see section 6) removes the draft so you can scan the invoice again, but the credits already used are not returned, because the invoice was already read. Every upload uses its credits as soon as it reaches ERPYAS, even if it fails, the same file sent again too.</p></div></details>
 <details class="faq-item"><summary><span>When does my allowance renew?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
-<li><strong>Monthly plans:</strong> on every billing date.</li>
-<li><strong>Yearly plans:</strong> you pay once a year at a yearly discount (<strong>up to 2 months free</strong>), and get your credits <strong>every month</strong>: for example 300 a month on Business, the first month as soon as you pay. Unused credits carry over to the next month (one month only).</li>
+<li><strong>Monthly plans:</strong> on every billing date. Unused credits expire at the end of each month and do not carry over.</li>
+<li><strong>Yearly plans:</strong> you pay once a year at a yearly discount (<strong>up to 2 months free</strong>), and get your credits <strong>every month</strong>: for example 300 a month on Business, the first month as soon as you pay. <strong>Unused credits expire each month and at year end — they do not carry over to the next month or next year.</strong></li>
 </ul></div></details>
 <details class="faq-item"><summary><span>How do I know how much I have left?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>The <strong>Your plan</strong> box on the app's Upload page shows your plan, credits left and the date it renews or ends; from <strong>three days before</strong> a plan or free trial ends it reminds you. <strong>Settings → Account &amp; plan</strong> shows the same. The app also reminds you when you've used <strong>90%</strong>.</p></div></details>
 <details class="faq-item"><summary><span>What happens when I run out?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
-<li>New uploads pause and the app tells you to choose a bigger plan here on our website.</li>
-<li>Invoices you've already scanned <strong>stay safe on your phone</strong>. Upgrade and they continue.</li>
-<li>Nothing is ever lost.</li>
+<li>At <strong>0 credits</strong>, both scanning and <strong>CEO Insights</strong> pause until your plan renews or you buy a new plan (including the same plan again, monthly or yearly) here on our website.</li>
+<li>Buying a new plan immediately cancels your previous subscription with no double charge and starts your new credits and billing cycle from the payment day.</li>
+<li>Invoices you've already scanned <strong>stay safe on your phone</strong> and continue uploading once you have credits again. Nothing is ever lost.</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>How do I upgrade, change card, download receipts or cancel?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan.
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong> (without starting a second subscription), update your card, download invoices, or cancel.
+- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge).
+- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>switch or upgrade your existing plan</strong>, update your card, download invoices, or cancel.
 - Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p><strong>To cancel</strong>, the easiest way is the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>. See <a href="#refunds">Cancelling and refunds</a>.</p>
 <p>Plans are bought here, not in the app. Buy with the <strong>same email you use in the app</strong> and your plan activates automatically within seconds: open ERPYAS and it is there (<strong>Settings → Account &amp; plan</strong>). Paid before installing the app? Sign in with that email and the plan is waiting for you.</p></div></details>
-<details id="refunds" class="faq-item"><summary><span>Cancelling and refunds</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Cancel any time: in the ERPYAS app (<strong>Settings → Account &amp; plan → Cancel plan</strong>), in <a href="#manage-billing">Manage billing</a> here, or by email to <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Your plan stays active, with its invoices, until the end of the month or year you paid for, and you are not charged again. Changed your mind? Tap <strong>Keep my plan</strong> in the app before that date.</p>
-<p><strong>Refunds:</strong> payments already made are not refunded, because the 7-day free trial with 5 credits is there to try ERPYAS first. We do refund billing mistakes, such as a double charge or a charge after you cancelled: email <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Please cancel in the app or email us rather than asking your bank to reverse a payment: a reversed payment (chargeback) pauses the account until it is settled.</p></div></details>
+<details id="refunds" class="faq-item"><summary><span>Cancelling and refunds</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Cancel any time: in the ERPYAS app (<strong>Settings → Account &amp; plan → Cancel plan</strong>), in <a href="#manage-billing">Manage billing</a> here, or by email to <a href="mailto:info@erpyas.com">info@erpyas.com</a>. <strong>Cancelling takes effect immediately:</strong> remaining credits are removed right away, access stops immediately, and you are not charged again.</p>
+<p><strong>Refunds:</strong> completed subscription payments are <strong>non-refundable</strong> (no partial or prorated refunds), because the 7-day free trial with 5 credits is provided to evaluate ERPYAS before paying. We promptly refund verified billing mistakes, such as a duplicate charge or a charge after confirmed cancellation: email <a href="mailto:info@erpyas.com">info@erpyas.com</a> first with your 9-digit Customer Service ID. Filing an unjustified chargeback pauses your account immediately and submits verified login, consent, and usage logs to Stripe and your bank. Full details: <a href="/terms#refunds">Terms &amp; Refund Policy</a>.</p></div></details>
 <details class="faq-item"><summary><span>Can I pay through Google Play?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>No. ERPYAS plans are sold only here on <strong>www.erpyas.com</strong> through Stripe, at the same price for everyone. You can still pay with <strong>Google Pay</strong> or <strong>Apple Pay</strong>, or with a card. The app sells nothing and shows no prices or payment links (Google Play's rule for apps like ERPYAS); it simply tells you to come to our website.</p></div></details>
 <details class="faq-item"><summary><span>Is payment secure?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes. Payments are handled by <strong>Stripe</strong>. ERPYAS never sees your card details. Every purchase gets a <strong>9-digit Customer Service ID</strong> on your receipt for quick support.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="database"></i>What Arrives in ERPNext?</h3><details class="faq-item"><summary><span>What exactly does ERPYAS create?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3746,31 +3755,76 @@ document.addEventListener("DOMContentLoaded", () => {
 })();
 </script>
 <style>
-  #erpyas-checkout-dialog {
+  #erpyas-checkout-dialog,
+  #erpyas-consent-dialog {
     background: #0b1220;
     color: #f3f4f6;
     border: 1px solid #334155;
     border-radius: 18px;
     padding: 24px;
-    max-width: 440px;
+    max-width: 480px;
     width: calc(100% - 32px);
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
     font-family: Inter, system-ui, -apple-system, sans-serif;
   }
-  #erpyas-checkout-dialog::backdrop {
+  #erpyas-checkout-dialog::backdrop,
+  #erpyas-consent-dialog::backdrop {
     background: rgba(3, 7, 18, 0.78);
     backdrop-filter: blur(4px);
   }
-  #erpyas-checkout-dialog .ecd-title { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: #fff; }
-  #erpyas-checkout-dialog .ecd-body { margin: 0 0 18px; font-size: 0.94rem; line-height: 1.55; color: #cbd5e1; }
-  #erpyas-checkout-dialog .ecd-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
-  #erpyas-checkout-dialog .ecd-btn {
-    min-height: 42px; padding: 8px 16px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; cursor: pointer; border: 1px solid #334155; background: transparent; color: #e2e8f0;
+  #erpyas-checkout-dialog .ecd-title,
+  #erpyas-consent-dialog .ecd-title { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: #fff; }
+  #erpyas-checkout-dialog .ecd-body,
+  #erpyas-consent-dialog .ecd-body { margin: 0 0 14px; font-size: 0.92rem; line-height: 1.55; color: #cbd5e1; }
+  #erpyas-consent-dialog .ec-list {
+    margin: 0 0 14px; padding: 12px 14px 12px 28px; border-radius: 12px;
+    border: 1px solid #1e293b; background: #0f172a; font-size: 0.84rem; line-height: 1.5; color: #cbd5e1;
   }
-  #erpyas-checkout-dialog .ecd-btn-primary {
+  #erpyas-consent-dialog .ec-list li { margin: 4px 0; }
+  #erpyas-consent-dialog .ec-check-row {
+    display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px; margin: 0 0 12px;
+    border-radius: 12px; border: 1px solid #334155; background: #111a2e;
+  }
+  #erpyas-consent-dialog .ec-check-row input[type="checkbox"] {
+    flex: 0 0 auto; width: 20px; height: 20px; margin-top: 2px; accent-color: #22d3ee; cursor: pointer;
+  }
+  #erpyas-consent-dialog .ec-check-row label { font-size: 0.85rem; line-height: 1.45; color: #e2e8f0; cursor: pointer; }
+  #erpyas-consent-dialog a { color: #22d3ee; text-underline-offset: 3px; }
+  #erpyas-consent-dialog .ec-err { margin: 0 0 12px; font-size: 0.84rem; color: #fca5a5; }
+  #erpyas-checkout-dialog .ecd-actions,
+  #erpyas-consent-dialog .ecd-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+  #erpyas-checkout-dialog .ecd-btn,
+  #erpyas-consent-dialog .ecd-btn {
+    min-height: 44px; padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; cursor: pointer; border: 1px solid #334155; background: transparent; color: #e2e8f0;
+  }
+  #erpyas-checkout-dialog .ecd-btn-primary,
+  #erpyas-consent-dialog .ecd-btn-primary {
     border-color: rgba(34, 211, 238, 0.45); background: linear-gradient(135deg, #0891b2, #2563eb); color: #fff;
   }
+  #erpyas-consent-dialog :where(button, input, a):focus-visible,
+  #erpyas-checkout-dialog :where(button, a):focus-visible { outline: 3px solid #22d3ee; outline-offset: 3px; }
 </style>
+<dialog id="erpyas-consent-dialog" aria-labelledby="ec-title">
+  <form id="ec-form" novalidate>
+    <h3 id="ec-title" class="ecd-title">Confirm Plan &amp; Billing Terms</h3>
+    <p id="ec-plan-summary" class="ecd-body"></p>
+    <ul class="ec-list">
+      <li><strong>Credits expire each cycle:</strong> 1 credit = 1 page (consumed on arrival). Unused credits expire monthly (and at year end) with zero carryover. Yearly plans release 1 month's credits every 30 days.</li>
+      <li><strong>Immediate cancellation:</strong> Cancel anytime in the app or Billing Portal — your plan ends immediately, remaining credits are removed, and future charges stop.</li>
+      <li><strong>No refunds:</strong> Completed payments are non-refundable (a free 7-day / 5-credit trial is provided first). Verified billing errors are refunded via <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</li>
+      <li><strong>Same Google email:</strong> Sign in with the exact Google email you use in the ERPYAS app (1 email = 1 ERPNext).</li>
+    </ul>
+    <div class="ec-check-row">
+      <input type="checkbox" id="ec-consent" name="accepted_terms" required aria-describedby="ec-err">
+      <label for="ec-consent">I have read and agree to the ERPYAS <a href="/terms" target="_blank" rel="noopener">Terms of Service</a>, <a href="/terms#cancellation" target="_blank" rel="noopener">Immediate Cancellation Policy</a>, and <a href="/terms#refunds" target="_blank" rel="noopener">No-Refund Policy</a>.</label>
+    </div>
+    <p id="ec-err" class="ec-err" role="alert" hidden>Please check the box above to confirm you accept the Cancellation &amp; Refund Policy before continuing.</p>
+    <div class="ecd-actions">
+      <button id="ec-cancel" type="button" class="ecd-btn">Cancel</button>
+      <button id="ec-continue" type="submit" class="ecd-btn ecd-btn-primary">Continue with Google →</button>
+    </div>
+  </form>
+</dialog>
 <dialog id="erpyas-checkout-dialog" aria-labelledby="ecd-title">
   <h3 id="ecd-title" class="ecd-title"></h3>
   <p id="ecd-body" class="ecd-body"></p>
@@ -3780,9 +3834,16 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 </dialog>
 <script>
-/* i18n:skip — Direct Google Sign-In -> Locked Stripe Checkout (no extra intermediate page) */
+/* i18n:skip — Direct Google Sign-In -> Locked Stripe Checkout with pre-checkout Terms & Refund consent */
 (function () {
   var API_BASE = "https://api.erpyas.com";
+  var TERMS_VERSION = "2026-12-07";
+  var PLAN_LABELS = {
+    starter: { name: "Starter", mo: "$9.90/month (100 credits/month)", yr: "$99/year (100 credits released every 30 days)" },
+    business: { name: "Business", mo: "$25/month (300 credits/month)", yr: "$275/year (300 credits released every 30 days)" },
+    growth: { name: "Growth", mo: "$59/month (1,000 credits/month)", yr: "$649/year (1,000 credits released every 30 days)" },
+    scale: { name: "Scale", mo: "$179/month (3,000 credits/month)", yr: "$2,000/year (3,000 credits released every 30 days)" }
+  };
   var FIREBASE_CONFIG = {
     apiKey: "AIzaSyCTHYDKT2ohimB5efvicNRrqV3lN---jbg",
     authDomain: "plexiform-crane-480016-r7.firebaseapp.com",
@@ -3794,12 +3855,20 @@ document.addEventListener("DOMContentLoaded", () => {
   var auth = null;
   var lastToken = null;
   var busy = false;
+  var pendingChoice = null;
 
   var dlg = document.getElementById("erpyas-checkout-dialog");
   var dlgTitle = document.getElementById("ecd-title");
   var dlgBody = document.getElementById("ecd-body");
   var dlgPortal = document.getElementById("ecd-portal");
   var dlgClose = document.getElementById("ecd-close");
+
+  var consentDlg = document.getElementById("erpyas-consent-dialog");
+  var consentForm = document.getElementById("ec-form");
+  var consentSummary = document.getElementById("ec-plan-summary");
+  var consentBox = document.getElementById("ec-consent");
+  var consentErr = document.getElementById("ec-err");
+  var consentCancel = document.getElementById("ec-cancel");
 
   function showDialog(title, body, portalLabel) {
     if (!dlg) { alert(title + "\n\n" + body); return; }
@@ -3837,7 +3906,13 @@ document.addEventListener("DOMContentLoaded", () => {
       var resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ id_token: token, plan_id: planId, interval: interval })
+        body: JSON.stringify({
+          id_token: token,
+          plan_id: planId,
+          interval: interval,
+          accepted_terms: true,
+          terms_version: TERMS_VERSION
+        })
       });
       var data = await resp.json().catch(function () { return {}; });
       if (resp.ok && data.checkout_url) {
@@ -3859,16 +3934,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  function startDirectGoogleCheckout(planId, interval, triggerEl) {
+  function launchGooglePopup(planId, interval, triggerEl) {
     if (busy) return;
     if (!auth) {
-      // Fallback if Firebase SDK is still loading or blocked.
       window.location.href = "/buy.html?plan=" + encodeURIComponent(planId) + "&interval=" + encodeURIComponent(interval);
       return;
     }
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
-    // Called synchronously inside the click handler so browsers never block the Google Sign-In popup.
+    // Called synchronously inside the submit gesture so browsers never block the Google Sign-In popup.
     auth.signInWithPopup(provider).then(function (result) {
       if (result && result.user) {
         return finishCheckout(result.user, planId, interval, triggerEl);
@@ -3876,7 +3950,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }).catch(function (err) {
       var code = (err && err.code) || "";
       if (code === "auth/popup-blocked" || code === "auth/operation-not-supported-in-this-environment") {
-        try { sessionStorage.setItem(PENDING_KEY, JSON.stringify({ plan: planId, interval: interval })); } catch (e) {}
+        try { sessionStorage.setItem(PENDING_KEY, JSON.stringify({ plan: planId, interval: interval, accepted_terms: true, terms_version: TERMS_VERSION })); } catch (e) {}
         auth.signInWithRedirect(provider);
         return;
       }
@@ -3887,7 +3961,55 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  function startDirectGoogleCheckout(planId, interval, triggerEl) {
+    if (busy) return;
+    if (!consentDlg || !consentForm || !consentBox) {
+      window.location.href = "/buy.html?plan=" + encodeURIComponent(planId) + "&interval=" + encodeURIComponent(interval);
+      return;
+    }
+    pendingChoice = { planId: planId, interval: interval, triggerEl: triggerEl };
+    var info = PLAN_LABELS[(planId || "").toLowerCase()];
+    var detail = info ? (info.name + " — " + (interval === "month" ? info.mo : info.yr)) : (planId + " (" + interval + ")");
+    consentSummary.textContent = "Selected plan: " + detail + " (excluding VAT). Review and confirm the key terms before signing in with Google:";
+    consentBox.checked = false;
+    consentBox.removeAttribute("aria-invalid");
+    if (consentErr) consentErr.hidden = true;
+    if (!consentDlg.open) consentDlg.showModal();
+  }
+
   window.__erpyasDirectGoogleCheckout = startDirectGoogleCheckout;
+
+  if (consentBox) {
+    consentBox.addEventListener("change", function () {
+      if (consentBox.checked) {
+        consentBox.removeAttribute("aria-invalid");
+        if (consentErr) consentErr.hidden = true;
+      }
+    });
+  }
+  if (consentCancel) {
+    consentCancel.addEventListener("click", function () {
+      if (consentDlg && consentDlg.open) consentDlg.close();
+      pendingChoice = null;
+    });
+  }
+  if (consentForm) {
+    consentForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!consentBox.checked) {
+        consentBox.setAttribute("aria-invalid", "true");
+        if (consentErr) consentErr.hidden = false;
+        consentBox.focus();
+        return;
+      }
+      var choice = pendingChoice;
+      pendingChoice = null;
+      if (consentDlg && consentDlg.open) consentDlg.close();
+      if (choice) {
+        launchGooglePopup(choice.planId, choice.interval, choice.triggerEl);
+      }
+    });
+  }
 
   if (dlgClose) dlgClose.addEventListener("click", closeDialog);
   if (dlgPortal) {
@@ -3931,7 +4053,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try { raw = sessionStorage.getItem(PENDING_KEY); sessionStorage.removeItem(PENDING_KEY); } catch (e) {}
         if (!raw) return;
         var pending = JSON.parse(raw);
-        if (pending && pending.plan) {
+        if (pending && pending.plan && pending.accepted_terms) {
           return finishCheckout(res.user, pending.plan, pending.interval || "year", null);
         }
       }).catch(function () {});

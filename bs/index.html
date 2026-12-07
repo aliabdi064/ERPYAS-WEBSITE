@@ -2594,8 +2594,17 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Cijene su u američkim dolarima, <strong class="text-gray-200">bez PDV-a</strong>. Pri plaćanju možete platiti u funtama ili eurima: Starter £8.50, Business £20, Growth £47, Scale £143 mjesečno (godišnje £88, £220, £517, £1,600). <strong class="text-gray-200">CEO uvidi uključeni su u svaki paket.</strong> Godišnji paketi donose uštedu u odnosu na mjesečno plaćanje (do 2 mjeseca besplatno) i daju vam kredite svaki mjesec; neiskorišteni se prenose za jedan mjesec. 1 kredit = 1 stranica: fotografija ili PDF od 1 stranice troši 1 kredit, PDF od 3 stranice 3. Besplatna proba za svaki novi korisnički račun: 7 dana, 5 kredita. Treba vam više od 3,000 kredita mjesečno? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Javite nam se</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Već ste kupac? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Upravljanje naplatom</a>: promijenite ili nadogradite paket, promijenite karticu, preuzmite potvrde ili otkažite (prijavite se adresom e-pošte kojom ste platili; Stripe vam šalje kod). Novi paketi kupuju se ovdje na našoj web-stranici, ne u aplikaciji; platite istom adresom e-pošte koju koristite u aplikaciji ERPYAS. Možete otkazati i u aplikaciji ERPYAS: <strong>Postavke → Korisnički račun i paket → Otkaži paket</strong>.</div>
+<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Cijene su u američkim dolarima, <strong class="text-gray-200">bez PDV-a</strong>. Platite u funtama ili eurima na naplati: Starter £8.50, Business £20, Growth £47, Scale £143 mjesečno (godišnje £88, £220, £517, £1,600). <strong class="text-gray-200">CEO uvidi su uključeni dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi se pauziraju do obnove ili novog paketa). Godišnji paketi štede u odnosu na mjesečne (do 2 mjeseca besplatno) i oslobađaju mjesečne kredite svakih 30 dana; <strong class="text-gray-200">neiskorišteni krediti istječu svaki mjesec i ne prenose se</strong>. 1 kredit = 1 stranica: fotografija ili PDF od 1 stranice = 1 kredit, PDF od 3 stranice = 3. Besplatno probno razdoblje za svaki novi račun: 7 dana, 5 kredita. Trebate više od 3,000 kredita mjesečno? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Kontaktirajte nas</a>.</p>
+<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Već ste korisnik? <a id="manage-billing-link" href="https://billing.stripe.com/p/login/bJeeVe5muceg2rCgza6sw00" target="_blank" rel="noopener" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Upravljaj naplatom</a>: promijenite ili nadogradite paket, promijenite karticu, preuzmite račune ili otkažite (prijavite se e-poštom kojom ste platili; Stripe šalje kod). Nestalo vam je kredita (0 preostalo)? Možete odmah ponovo kupiti isti paket ili bilo koji novi paket iznad — prethodna pretplata se automatski otkazuje bez duple naplate. Možete otkazati i u ERPYAS aplikaciji: <strong>Postavke → Račun i paket → Otkaži paket</strong>.</div>
+<div id="billing-policy" class="mt-8 max-w-3xl mx-auto rounded-2xl border border-cyan-500/25 bg-slate-900/70 p-5 sm:p-6 text-left text-xs sm:text-sm text-gray-300 leading-relaxed">
+<div class="font-display font-bold text-white text-sm sm:text-base mb-2.5">Jasna politika otkazivanja, kredita i povrata novca</div>
+<ul class="list-disc pl-5 space-y-1.5">
+<li><strong class="text-white">Trenutno otkazivanje:</strong> Otkažite bilo kada u ERPYAS aplikaciji (<em>Postavke → Račun i paket → Otkaži paket</em>) ili putem Stripe <em>Upravljaj naplatom</em>. Otkazivanje vrijedi <strong class="text-white">odmah</strong> — preostali krediti se odmah uklanjaju i više vam se neće naplaćivati.</li>
+<li><strong class="text-white">Nema povrata nakon uplate:</strong> Svaki novi račun počinje s <strong class="text-white">besplatnim probnim razdobljem od 7 dana / 5 kredita</strong> (bez kartice). Izvršene mjesečne i godišnje uplate su <strong class="text-white">nepovratne</strong> (nema djelimičnog ni srazmjernog povrata). Potvrđene greške u naplati (poput duple naplate ili naplate nakon otkazivanja) brzo vraćamo putem <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a>.</li>
+<li><strong class="text-white">Krediti istječu u svakom ciklusu:</strong> Neiskorišteni mjesečni ili godišnji krediti ne prenose se u sljedeći mjesec ili godinu. Na 0 kredita skeniranje i CEO uvidi se pauziraju do obnove ili novog paketa (novi paket automatski zamjenjuje staru pretplatu od dana uplate).</li>
+<li><strong class="text-white">Trebate pomoć oko naplate?</strong> Pišite na <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> sa svojim 9-cifrenim ID-om korisničke podrške prije nego što kontaktirate banku. Pročitajte potpunu <a href="/terms#cancellation" class="text-cyan-400 underline">Politiku otkazivanja</a> i <a href="/terms#refunds" class="text-cyan-400 underline">Politiku povrata</a>.</li>
+</ul>
+</div>
 </div>
 </section>
 
@@ -3002,26 +3011,26 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>Cijene su <strong>bez PDV-a</strong>. <strong>CEO uvidi uključeni su u svaki paket.</strong> Plaćate u američkim dolarima, funtama ili eurima pri plaćanju (kartica, Google Pay ili Apple Pay putem Stripea). Treba vam više od 3,000 kredita mjesečno? Javite nam se.</p></div>
+<p>Cijene su <strong>bez PDV-a</strong>. <strong>CEO uvidi su uključeni dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi se pauziraju do obnove ili novog paketa). Platite u dolarima, funtama ili eurima na naplati (kartica, Google Pay ili Apple Pay putem Stripea). Trebate više od 3,000 kredita mjesečno? Kontaktirajte nas.</p></div>
 <details class="faq-item"><summary><span>Kako funkcionira besplatna proba?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Svaki novi ERPYAS korisnički račun dobiva <strong>7-dnevnu besplatnu probu s 5 kredita</strong> i CEO uvide. Počinje automatski kad se prvi put prijavite u aplikaciju; kartica nije potrebna. <strong>Kad istekne</strong> (nakon 7 dana ili ranije, kad se potroši 5 kredita), e-poštom vam šaljemo pakete i link za odabir. Jedna besplatna proba po adresi e-pošte i po ERPNext-u. Kad proba istekne, skeniranje i CEO uvidi pauziraju se dok ne odaberete paket; računi koji su već u ERPNext-u ne diraju se.</p></div></details>
 <details class="faq-item"><summary><span>Što troši kredit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Svaka stranica troši jedan kredit</strong> čim stigne u ERPYAS (fotografija ili PDF od 1 stranice 1 kredit, PDF od 2 stranice 2, PDF od 3 stranice 3), što god se poslije dogodi: - račun koji postane <strong>nacrt u ERPNext-u</strong>, - <strong>duplikat</strong> (npr. nova fotografija računa koji je već u ERPNext-u), - dokument <strong>koji nije prihvaćen</strong> (nije račun, rukom je pisan, nečitljiv je, više računa u jednoj datoteci), - prenos koji <strong>ne uspije</strong> (npr. kad ERPNext, Gemini ili naši serveri nisu dostupni).</p>
 <p>Krediti se <strong>ne vraćaju</strong>. PDF-ovi duži od 3 stranice odbijaju se na vašem telefonu, bez korištenja kredita. <strong>Besplatno:</strong> samo ono što aplikacija blokira na vašem telefonu prije slanja i automatsko ponovno slanje koje sama aplikacija obavlja za prenos koji nije prošao. Ako sami ponovo pošaljete istu datoteku, ponovo se troše njeni krediti. Vi i vaš knjigovođa odgovorni ste za ono što prenesete.</p></div></details>
 <details class="faq-item"><summary><span>Dobivam li kredite nazad ako poništim račun?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Ne.</strong> <strong>Poništavanje u roku od 24 sata</strong> (pogledajte odjeljak 6) uklanja nacrt kako biste mogli ponovo skenirati račun, ali iskorišteni krediti ne vraćaju se, jer je račun već pročitan. Svaki prenos troši svoje kredite čim stigne u ERPYAS, čak i ako ne uspije, pa i ista datoteka ponovo poslana.</p></div></details>
 <details class="faq-item"><summary><span>Kada se moja kvota obnavlja?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
-<li><strong>Mjesečni paketi:</strong> na svaki datum naplate.</li>
-<li><strong>Godišnji paketi:</strong> plaćate jednom godišnje uz godišnji popust (<strong>do 2 mjeseca besplatno</strong>), a kredite dobivate <strong>svaki mjesec</strong>: na primjer 300 mjesečno uz Business, prvi mjesec čim platite. Neiskorišteni krediti prenose se u sljedeći mjesec (samo jedan mjesec).</li>
+<li><strong>Mjesečni paketi:</strong> na svaki datum naplate. Neiskorišteni krediti istječu na kraju svakog mjeseca i ne prenose se.</li>
+<li><strong>Godišnji paketi:</strong> plaćate jednom godišnje uz popust (<strong>do 2 mjeseca besplatno</strong>) i dobivate kredite <strong>svaki mjesec</strong>: na primjer 300 mjesečno na paketu Business, prvi mjesec odmah po uplati. <strong>Neiskorišteni krediti istječu svaki mjesec i na kraju godine — ne prenose se u sljedeći mjesec niti sljedeću godinu.</strong></li>
 </ul></div></details>
 <details class="faq-item"><summary><span>Kako znam koliko mi je ostalo?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Polje <strong>Vaš paket</strong> na stranici Prenesi u aplikaciji prikazuje vaš paket, preostale kredite i datum kad se obnavlja ili ističe; od <strong>tri dana prije</strong> isteka paketa ili besplatne probe podsjeća vas. <strong>Postavke → Korisnički račun i paket</strong> prikazuje isto. Aplikacija vas podsjeća i kad iskoristite <strong>90 %</strong>.</p></div></details>
 <details class="faq-item"><summary><span>Što se događa kad potrošim sve?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
-<li>Novi prenosi pauziraju se, a aplikacija vam kaže da ovdje na našoj web-stranici odaberete veći paket.</li>
-<li>Računi koje ste već skenirali <strong>ostaju sigurno na vašem telefonu</strong>. Nadogradite paket i nastavljaju se.</li>
-<li>Ništa se nikad ne gubi.</li>
+<li>Na <strong>0 kredita</strong>, i skeniranje i <strong>CEO uvidi</strong> se pauziraju dok se paket ne obnovi ili ne kupite novi paket (uključujući isti paket, mjesečni ili godišnji) ovdje na našoj web-stranici.</li>
+<li>Kupovina novog paketa odmah automatski otkazuje prethodnu pretplatu bez duple naplate i pokreće nove kredite i ciklus od dana uplate.</li>
+<li>Fakture koje ste već skenirali <strong>ostaju sigurne na vašem telefonu</strong> i nastavljaju slanje čim ponovo imate kredite. Ništa se nikada ne gubi.</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>Kako nadograditi paket, promijeniti karticu, preuzeti potvrde ili otkazati?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Ovdje na našoj web-stranici: - <a href="#pricing"><strong>Cijene</strong></a> vam omogućuju da pokrenete novi paket. - <a href="#manage-billing"><strong>Upravljanje naplatom</strong></a> otvara vašu sigurnu Stripe stranicu za naplatu da <strong>promijenite ili nadogradite postojeći paket</strong> (bez pokretanja druge pretplate), ažurirate karticu, preuzmete račune ili otkažete. - Ili pišite na <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
+<details class="faq-item"><summary><span>Kako nadograditi paket, promijeniti karticu, preuzeti potvrde ili otkazati?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Ovdje na našoj web-stranici: - <a href="#pricing"><strong>Cijene</strong></a> vam omogućuju pokretanje novog paketa (ili trenutnu kupovinu novog paketa pri 0 kredita — prethodna pretplata se automatski otkazuje bez duple naplate). - <a href="#manage-billing"><strong>Upravljaj naplatom</strong></a> otvara vašu sigurnu Stripe stranicu za <strong>promjenu ili nadogradnju postojećeg paketa</strong>, ažuriranje kartice, preuzimanje računa ili otkazivanje. - Ili pišite na <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p><strong>Za otkazivanje</strong> najlakše je u aplikaciji ERPYAS: <strong>Postavke → Korisnički račun i paket → Otkaži paket</strong>. Pogledajte <a href="#refunds">Otkazivanje i povrat novca</a>.</p>
 <p>Paketi se kupuju ovdje, ne u aplikaciji. Kupite s <strong>istom adresom e-pošte koju koristite u aplikaciji</strong> i vaš paket aktivira se automatski za nekoliko sekundi: otvorite ERPYAS i ondje je (<strong>Postavke → Korisnički račun i paket</strong>). Platili ste prije instaliranja aplikacije? Prijavite se tom adresom e-pošte i paket vas čeka.</p></div></details>
-<details id="refunds" class="faq-item"><summary><span>Otkazivanje i povrat novca</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Otkažite u bilo kojem trenutku: u aplikaciji ERPYAS (<strong>Postavke → Korisnički račun i paket → Otkaži paket</strong>), ovdje u <a href="#manage-billing">Upravljanju naplatom</a> ili e-poštom na <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Vaš paket ostaje aktivan, sa svojim računima, do kraja mjeseca ili godine koju ste platili, i više vam se ne naplaćuje. Predomislili ste se? Dodirnite <strong>Zadrži moj paket</strong> u aplikaciji prije tog datuma.</p>
-<p><strong>Povrat novca:</strong> već izvršena plaćanja ne vraćaju se, jer 7-dnevna besplatna proba s 5 kredita postoji upravo zato da najprije isprobate ERPYAS. Vraćamo novac za greške u naplati, poput dvostruke naplate ili naplate nakon otkazivanja: pišite na <a href="mailto:info@erpyas.com">info@erpyas.com</a>. Molimo otkažite u aplikaciji ili nam pišite umjesto da od banke tražite poništenje plaćanja: poništeno plaćanje (chargeback) pauzira korisnički račun dok se ne riješi.</p></div></details>
+<details id="refunds" class="faq-item"><summary><span>Otkazivanje i povrat novca</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Otkažite bilo kada: u ERPYAS aplikaciji (<strong>Postavke → Račun i paket → Otkaži paket</strong>), u <a href="#manage-billing">Upravljaj naplatom</a> ovdje ili e-poštom na <a href="mailto:info@erpyas.com">info@erpyas.com</a>. <strong>Otkazivanje vrijedi odmah:</strong> preostali krediti se odmah uklanjaju, pristup odmah prestaje i više vam se neće naplaćivati.</p>
+<p><strong>Povrati novca:</strong> izvršene uplate pretplate su <strong>nepovratne</strong> (nema djelimičnog ni srazmjernog povrata), jer je prije uplate osigurano besplatno probno razdoblje od 7 dana s 5 kredita za testiranje ERPYAS-a. Brzo vraćamo potvrđene greške u naplati, poput duple naplate ili naplate nakon potvrđenog otkazivanja: prvo pišite na <a href="mailto:info@erpyas.com">info@erpyas.com</a> sa svojim 9-cifrenim ID-om podrške. Podnošenje neopravdanog spora (chargeback) odmah pauzira račun i dostavlja Stripeu i vašoj banci provjerene zapise prijave, saglasnosti i korištenja. Svi detalji: <a href="/terms#refunds">Uslovi i politika povrata</a>.</p></div></details>
 <details class="faq-item"><summary><span>Mogu li platiti putem Google Playa?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Ne. ERPYAS paketi prodaju se samo ovdje na <strong>www.erpyas.com</strong> putem Stripea, po istoj cijeni za sve. I dalje možete platiti s <strong>Google Pay</strong> ili <strong>Apple Pay</strong>, ili karticom. Aplikacija ništa ne prodaje i ne prikazuje cijene ni linkove za plaćanje (pravilo Google Playa za aplikacije poput ERPYAS-a); samo vam kaže da dođete na našu web-stranicu.</p></div></details>
 <details class="faq-item"><summary><span>Je li plaćanje sigurno?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Da. Plaćanja obrađuje <strong>Stripe</strong>. ERPYAS nikad ne vidi podatke vaše kartice. Svaka kupnja dobiva <strong>9-cifreni ID za korisničku podršku</strong> na vašoj potvrdi, za brzu podršku.</p></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="database"></i>Što stiže u ERPNext?</h3><details class="faq-item"><summary><span>Što tačno ERPYAS izrađuje?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3531,31 +3540,76 @@ document.addEventListener("DOMContentLoaded", () => {
 })();
 </script>
 <style>
-  #erpyas-checkout-dialog {
+  #erpyas-checkout-dialog,
+  #erpyas-consent-dialog {
     background: #0b1220;
     color: #f3f4f6;
     border: 1px solid #334155;
     border-radius: 18px;
     padding: 24px;
-    max-width: 440px;
+    max-width: 480px;
     width: calc(100% - 32px);
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
     font-family: Inter, system-ui, -apple-system, sans-serif;
   }
-  #erpyas-checkout-dialog::backdrop {
+  #erpyas-checkout-dialog::backdrop,
+  #erpyas-consent-dialog::backdrop {
     background: rgba(3, 7, 18, 0.78);
     backdrop-filter: blur(4px);
   }
-  #erpyas-checkout-dialog .ecd-title { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: #fff; }
-  #erpyas-checkout-dialog .ecd-body { margin: 0 0 18px; font-size: 0.94rem; line-height: 1.55; color: #cbd5e1; }
-  #erpyas-checkout-dialog .ecd-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
-  #erpyas-checkout-dialog .ecd-btn {
-    min-height: 42px; padding: 8px 16px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; cursor: pointer; border: 1px solid #334155; background: transparent; color: #e2e8f0;
+  #erpyas-checkout-dialog .ecd-title,
+  #erpyas-consent-dialog .ecd-title { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: #fff; }
+  #erpyas-checkout-dialog .ecd-body,
+  #erpyas-consent-dialog .ecd-body { margin: 0 0 14px; font-size: 0.92rem; line-height: 1.55; color: #cbd5e1; }
+  #erpyas-consent-dialog .ec-list {
+    margin: 0 0 14px; padding: 12px 14px 12px 28px; border-radius: 12px;
+    border: 1px solid #1e293b; background: #0f172a; font-size: 0.84rem; line-height: 1.5; color: #cbd5e1;
   }
-  #erpyas-checkout-dialog .ecd-btn-primary {
+  #erpyas-consent-dialog .ec-list li { margin: 4px 0; }
+  #erpyas-consent-dialog .ec-check-row {
+    display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px; margin: 0 0 12px;
+    border-radius: 12px; border: 1px solid #334155; background: #111a2e;
+  }
+  #erpyas-consent-dialog .ec-check-row input[type="checkbox"] {
+    flex: 0 0 auto; width: 20px; height: 20px; margin-top: 2px; accent-color: #22d3ee; cursor: pointer;
+  }
+  #erpyas-consent-dialog .ec-check-row label { font-size: 0.85rem; line-height: 1.45; color: #e2e8f0; cursor: pointer; }
+  #erpyas-consent-dialog a { color: #22d3ee; text-underline-offset: 3px; }
+  #erpyas-consent-dialog .ec-err { margin: 0 0 12px; font-size: 0.84rem; color: #fca5a5; }
+  #erpyas-checkout-dialog .ecd-actions,
+  #erpyas-consent-dialog .ecd-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+  #erpyas-checkout-dialog .ecd-btn,
+  #erpyas-consent-dialog .ecd-btn {
+    min-height: 44px; padding: 9px 16px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; cursor: pointer; border: 1px solid #334155; background: transparent; color: #e2e8f0;
+  }
+  #erpyas-checkout-dialog .ecd-btn-primary,
+  #erpyas-consent-dialog .ecd-btn-primary {
     border-color: rgba(34, 211, 238, 0.45); background: linear-gradient(135deg, #0891b2, #2563eb); color: #fff;
   }
+  #erpyas-consent-dialog :where(button, input, a):focus-visible,
+  #erpyas-checkout-dialog :where(button, a):focus-visible { outline: 3px solid #22d3ee; outline-offset: 3px; }
 </style>
+<dialog id="erpyas-consent-dialog" aria-labelledby="ec-title">
+  <form id="ec-form" novalidate>
+    <h3 id="ec-title" class="ecd-title">Potvrdite paket i uslove naplate</h3>
+    <p id="ec-plan-summary" class="ecd-body"></p>
+    <ul class="ec-list">
+      <li><strong>Krediti istječu u svakom ciklusu:</strong> 1 kredit = 1 stranica (troši se po prijemu). Neiskorišteni krediti istječu mjesečno (i na kraju godine) bez prenosa. Godišnji paketi oslobađaju 1 mjesec kredita svakih 30 dana.</li>
+      <li><strong>Trenutno otkazivanje:</strong> Otkažite bilo kada u aplikaciji ili portalu za naplatu — paket odmah završava, preostali krediti se uklanjaju i buduće naplate prestaju.</li>
+      <li><strong>Nema povrata:</strong> Izvršene uplate se ne vraćaju (prethodno je osigurano besplatno probno razdoblje od 7 dana / 5 kredita). Potvrđene greške u naplati vraćaju se putem <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</li>
+      <li><strong>Ista Google e-pošta:</strong> Prijavite se tačno onom Google adresom e-pošte koju koristite u ERPYAS aplikaciji (1 e-pošta = 1 ERPNext).</li>
+    </ul>
+    <div class="ec-check-row">
+      <input type="checkbox" id="ec-consent" name="accepted_terms" required aria-describedby="ec-err">
+      <label for="ec-consent">Pročitao/la sam i prihvatam ERPYAS <a href="/terms" target="_blank" rel="noopener">Uslove korištenja</a>, <a href="/terms#cancellation" target="_blank" rel="noopener">Politiku trenutnog otkazivanja</a> i <a href="/terms#refunds" target="_blank" rel="noopener">Politiku bez povrata</a>.</label>
+    </div>
+    <p id="ec-err" class="ec-err" role="alert" hidden>Označite gornje polje da potvrdite da prihvatate Politiku otkazivanja i povrata prije nastavka.</p>
+    <div class="ecd-actions">
+      <button id="ec-cancel" type="button" class="ecd-btn">Odustani</button>
+      <button id="ec-continue" type="submit" class="ecd-btn ecd-btn-primary">Nastavi s Googleom →</button>
+    </div>
+  </form>
+</dialog>
 <dialog id="erpyas-checkout-dialog" aria-labelledby="ecd-title">
   <h3 id="ecd-title" class="ecd-title"></h3>
   <p id="ecd-body" class="ecd-body"></p>
@@ -3565,9 +3619,16 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 </dialog>
 <script>
-/* i18n:skip — Direct Google Sign-In -> Locked Stripe Checkout (no extra intermediate page) */
+/* i18n:skip — Direct Google Sign-In -> Locked Stripe Checkout with pre-checkout Terms & Refund consent */
 (function () {
   var API_BASE = "https://api.erpyas.com";
+  var TERMS_VERSION = "2026-12-07";
+  var PLAN_LABELS = {
+    starter: { name: "Starter", mo: "$9.90/month (100 credits/month)", yr: "$99/year (100 credits released every 30 days)" },
+    business: { name: "Business", mo: "$25/month (300 credits/month)", yr: "$275/year (300 credits released every 30 days)" },
+    growth: { name: "Growth", mo: "$59/month (1,000 credits/month)", yr: "$649/year (1,000 credits released every 30 days)" },
+    scale: { name: "Scale", mo: "$179/month (3,000 credits/month)", yr: "$2,000/year (3,000 credits released every 30 days)" }
+  };
   var FIREBASE_CONFIG = {
     apiKey: "AIzaSyCTHYDKT2ohimB5efvicNRrqV3lN---jbg",
     authDomain: "plexiform-crane-480016-r7.firebaseapp.com",
@@ -3579,12 +3640,20 @@ document.addEventListener("DOMContentLoaded", () => {
   var auth = null;
   var lastToken = null;
   var busy = false;
+  var pendingChoice = null;
 
   var dlg = document.getElementById("erpyas-checkout-dialog");
   var dlgTitle = document.getElementById("ecd-title");
   var dlgBody = document.getElementById("ecd-body");
   var dlgPortal = document.getElementById("ecd-portal");
   var dlgClose = document.getElementById("ecd-close");
+
+  var consentDlg = document.getElementById("erpyas-consent-dialog");
+  var consentForm = document.getElementById("ec-form");
+  var consentSummary = document.getElementById("ec-plan-summary");
+  var consentBox = document.getElementById("ec-consent");
+  var consentErr = document.getElementById("ec-err");
+  var consentCancel = document.getElementById("ec-cancel");
 
   function showDialog(title, body, portalLabel) {
     if (!dlg) { alert(title + "\n\n" + body); return; }
@@ -3622,7 +3691,13 @@ document.addEventListener("DOMContentLoaded", () => {
       var resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ id_token: token, plan_id: planId, interval: interval })
+        body: JSON.stringify({
+          id_token: token,
+          plan_id: planId,
+          interval: interval,
+          accepted_terms: true,
+          terms_version: TERMS_VERSION
+        })
       });
       var data = await resp.json().catch(function () { return {}; });
       if (resp.ok && data.checkout_url) {
@@ -3644,16 +3719,15 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  function startDirectGoogleCheckout(planId, interval, triggerEl) {
+  function launchGooglePopup(planId, interval, triggerEl) {
     if (busy) return;
     if (!auth) {
-      // Fallback if Firebase SDK is still loading or blocked.
       window.location.href = "/buy.html?plan=" + encodeURIComponent(planId) + "&interval=" + encodeURIComponent(interval);
       return;
     }
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
-    // Called synchronously inside the click handler so browsers never block the Google Sign-In popup.
+    // Called synchronously inside the submit gesture so browsers never block the Google Sign-In popup.
     auth.signInWithPopup(provider).then(function (result) {
       if (result && result.user) {
         return finishCheckout(result.user, planId, interval, triggerEl);
@@ -3661,7 +3735,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }).catch(function (err) {
       var code = (err && err.code) || "";
       if (code === "auth/popup-blocked" || code === "auth/operation-not-supported-in-this-environment") {
-        try { sessionStorage.setItem(PENDING_KEY, JSON.stringify({ plan: planId, interval: interval })); } catch (e) {}
+        try { sessionStorage.setItem(PENDING_KEY, JSON.stringify({ plan: planId, interval: interval, accepted_terms: true, terms_version: TERMS_VERSION })); } catch (e) {}
         auth.signInWithRedirect(provider);
         return;
       }
@@ -3672,7 +3746,55 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  function startDirectGoogleCheckout(planId, interval, triggerEl) {
+    if (busy) return;
+    if (!consentDlg || !consentForm || !consentBox) {
+      window.location.href = "/buy.html?plan=" + encodeURIComponent(planId) + "&interval=" + encodeURIComponent(interval);
+      return;
+    }
+    pendingChoice = { planId: planId, interval: interval, triggerEl: triggerEl };
+    var info = PLAN_LABELS[(planId || "").toLowerCase()];
+    var detail = info ? (info.name + " — " + (interval === "month" ? info.mo : info.yr)) : (planId + " (" + interval + ")");
+    consentSummary.textContent = "Selected plan: " + detail + " (excluding VAT). Review and confirm the key terms before signing in with Google:";
+    consentBox.checked = false;
+    consentBox.removeAttribute("aria-invalid");
+    if (consentErr) consentErr.hidden = true;
+    if (!consentDlg.open) consentDlg.showModal();
+  }
+
   window.__erpyasDirectGoogleCheckout = startDirectGoogleCheckout;
+
+  if (consentBox) {
+    consentBox.addEventListener("change", function () {
+      if (consentBox.checked) {
+        consentBox.removeAttribute("aria-invalid");
+        if (consentErr) consentErr.hidden = true;
+      }
+    });
+  }
+  if (consentCancel) {
+    consentCancel.addEventListener("click", function () {
+      if (consentDlg && consentDlg.open) consentDlg.close();
+      pendingChoice = null;
+    });
+  }
+  if (consentForm) {
+    consentForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!consentBox.checked) {
+        consentBox.setAttribute("aria-invalid", "true");
+        if (consentErr) consentErr.hidden = false;
+        consentBox.focus();
+        return;
+      }
+      var choice = pendingChoice;
+      pendingChoice = null;
+      if (consentDlg && consentDlg.open) consentDlg.close();
+      if (choice) {
+        launchGooglePopup(choice.planId, choice.interval, choice.triggerEl);
+      }
+    });
+  }
 
   if (dlgClose) dlgClose.addEventListener("click", closeDialog);
   if (dlgPortal) {
@@ -3716,7 +3838,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try { raw = sessionStorage.getItem(PENDING_KEY); sessionStorage.removeItem(PENDING_KEY); } catch (e) {}
         if (!raw) return;
         var pending = JSON.parse(raw);
-        if (pending && pending.plan) {
+        if (pending && pending.plan && pending.accepted_terms) {
           return finishCheckout(res.user, pending.plan, pending.interval || "year", null);
         }
       }).catch(function () {});

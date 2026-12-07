@@ -15,13 +15,35 @@
   :root { --bg:#030712; --card:#0b1220; --line:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#22d3ee; }
   * { box-sizing: border-box; }
   body { margin:0; min-height:100vh; display:grid; place-items:center; background:var(--bg); color:var(--text); font:16px/1.6 Inter, system-ui, -apple-system, sans-serif; padding:24px 16px; }
-  main { width:100%; max-width:460px; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px 24px; text-align:center; }
-  .brand { display:inline-flex; align-items:center; gap:10px; color:var(--text); text-decoration:none; font-weight:800; margin-bottom:18px; }
+  main { width:100%; max-width:520px; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px 24px; text-align:center; }
+  .brand { display:inline-flex; align-items:center; gap:10px; color:var(--text); text-decoration:none; font-weight:800; margin-bottom:16px; }
   .brand img { width:36px; height:36px; border-radius:50%; }
   h1 { margin:0 0 8px; font-size:1.45rem; line-height:1.25; }
-  p { margin:0 0 20px; color:var(--muted); font-size:0.95rem; }
+  p { margin:0 0 16px; color:var(--muted); font-size:0.94rem; }
+  .policy-box {
+    text-align:left; margin:0 0 16px; padding:14px 16px; border-radius:14px;
+    border:1px solid #1e293b; background:#0f172a; font-size:0.86rem; line-height:1.5; color:#cbd5e1;
+  }
+  .policy-box h2 { margin:0 0 8px; font-size:0.92rem; color:#f8fafc; }
+  .policy-box ul { margin:0; padding-inline-start:1.15rem; }
+  .policy-box li { margin:5px 0; }
+  .policy-box a { color:var(--accent); text-underline-offset:3px; }
+  .consent-row {
+    display:flex; align-items:flex-start; gap:10px; text-align:left; margin:0 0 16px;
+    padding:12px 14px; border-radius:12px; border:1px solid #334155; background:#111a2e;
+  }
+  .consent-row input[type="checkbox"] {
+    flex:0 0 auto; width:20px; height:20px; margin-top:2px; accent-color:var(--accent); cursor:pointer;
+  }
+  .consent-row input[type="checkbox"]:focus-visible,
+  .google-btn:focus-visible,
+  .portal-btn:focus-visible,
+  a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+  .consent-row label { font-size:0.86rem; line-height:1.45; color:#e2e8f0; cursor:pointer; }
+  .consent-row label a { color:var(--accent); text-underline-offset:3px; }
+  .field-err { margin:-8px 0 14px; text-align:left; font-size:0.85rem; color:#fca5a5; }
   .google-btn {
-    display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:48px; width:100%; max-width:300px;
+    display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:48px; width:100%; max-width:340px;
     padding:0 20px; border-radius:999px; border:1px solid #dadce0; background:#fff; color:#1f1f1f;
     font:600 15.5px/1 Roboto, Inter, system-ui, sans-serif; cursor:pointer;
   }
@@ -33,23 +55,41 @@
     border-radius:12px; border:1px solid rgba(34,211,238,0.45); background:linear-gradient(135deg,#0891b2,#2563eb);
     color:#fff; font:700 0.94rem/1 Inter, system-ui, sans-serif; cursor:pointer;
   }
-  .back { display:inline-block; margin-top:20px; color:var(--accent); font-size:0.9rem; text-decoration:none; }
+  .back { display:inline-block; margin-top:18px; color:var(--accent); font-size:0.9rem; text-decoration:none; }
 </style>
 </head>
 <body>
 <main>
   <a class="brand" href="/#pricing"><img src="/img/erpyas-logo-192.webp" alt="ERPYAS logo" width="36" height="36"><span>ERPYAS</span></a>
   <h1 id="title">Sign in with Google</h1>
-  <p id="subtitle">Sign in with your Google or Google Workspace account to open Stripe Checkout directly.</p>
-  <button id="google-btn" type="button" class="google-btn" disabled>
-    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 48 48">
-      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
-      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
-      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
-      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
-    </svg>
-    <span id="btn-label">Continue with Google</span>
-  </button>
+  <p id="subtitle">Sign in with your Google or Google Workspace account (the exact email you use in the ERPYAS app) to continue to Stripe Checkout.</p>
+
+  <section class="policy-box" aria-labelledby="policy-heading">
+    <h2 id="policy-heading">Before You Pay — Billing, Cancellation &amp; Refund Summary</h2>
+    <ul>
+      <li><strong>Credits &amp; zero carryover:</strong> 1 credit = 1 page (consumed on arrival). Unused credits <strong>expire each month</strong> (and at year end) and do not carry over. Yearly plans release 1 month's credits every 30 days.</li>
+      <li><strong>Immediate cancellation:</strong> Cancel anytime in the ERPYAS app (<em>Settings → Account &amp; plan → Cancel plan</em>) or Billing Portal. Cancellation ends your plan <strong>immediately</strong>, removes remaining credits, and stops future charges.</li>
+      <li><strong>No refunds:</strong> Completed payments are <strong>non-refundable</strong> (every new account starts with a free 7-day / 5-credit trial). Verified billing errors are refunded via <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</li>
+      <li><strong>0 credits / new plan:</strong> At 0 credits, scanning &amp; CEO Insights pause; buying a new plan (including the same plan) automatically cancels the previous subscription with no double charge.</li>
+    </ul>
+  </section>
+
+  <form id="buy-form" novalidate>
+    <div class="consent-row">
+      <input type="checkbox" id="consent-check" name="accepted_terms" required aria-describedby="consent-err">
+      <label for="consent-check">I have read and agree to the ERPYAS <a href="/terms" target="_blank" rel="noopener">Terms of Service</a>, <a href="/terms#cancellation" target="_blank" rel="noopener">Immediate Cancellation Policy</a>, and <a href="/terms#refunds" target="_blank" rel="noopener">No-Refund Policy</a>.</label>
+    </div>
+    <p id="consent-err" class="field-err" role="alert" hidden>Please check the box above to confirm you accept the Cancellation &amp; Refund Policy before continuing.</p>
+    <button id="google-btn" type="submit" class="google-btn" disabled>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 48 48">
+        <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+        <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+        <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+        <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+      </svg>
+      <span id="btn-label">Continue with Google to Stripe</span>
+    </button>
+  </form>
   <div id="msg-box" class="msg" role="alert" hidden></div>
   <button id="portal-btn" type="button" class="portal-btn" hidden>Open Stripe Billing Portal &rarr;</button>
   <div><a class="back" href="/#pricing">&larr; Back to Pricing</a></div>
@@ -58,6 +98,7 @@
 (function () {
   "use strict";
   var API_BASE = "https://api.erpyas.com";
+  var TERMS_VERSION = "2026-12-07";
   var FIREBASE_CONFIG = {
     apiKey: "AIzaSyCTHYDKT2ohimB5efvicNRrqV3lN---jbg",
     authDomain: "plexiform-crane-480016-r7.firebaseapp.com",
@@ -75,6 +116,9 @@
   var interval = (q.get("interval") || "").trim().toLowerCase() === "month" ? "month" : "year";
   var auth = null;
   var lastToken = null;
+  var form = document.getElementById("buy-form");
+  var consentBox = document.getElementById("consent-check");
+  var consentErr = document.getElementById("consent-err");
   var btn = document.getElementById("google-btn");
   var btnLabel = document.getElementById("btn-label");
   var msgBox = document.getElementById("msg-box");
@@ -91,6 +135,12 @@
     if (u.protocol !== "https:" || !ALLOWED_STRIPE_HOSTS[u.hostname]) throw new Error("Unexpected checkout redirect URL.");
     return u.toString();
   }
+  consentBox.addEventListener("change", function () {
+    if (consentBox.checked) {
+      consentBox.removeAttribute("aria-invalid");
+      consentErr.hidden = true;
+    }
+  });
   async function goStripe(fbUser) {
     btn.disabled = true;
     btnLabel.textContent = "Opening Stripe…";
@@ -102,7 +152,13 @@
       var resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ id_token: token, plan_id: planId, interval: interval })
+        body: JSON.stringify({
+          id_token: token,
+          plan_id: planId,
+          interval: interval,
+          accepted_terms: true,
+          terms_version: TERMS_VERSION
+        })
       });
       var data = await resp.json().catch(function () { return {}; });
       if (resp.ok && data.checkout_url) {
@@ -116,7 +172,7 @@
       showMsg((err && err.message) || "Could not connect to checkout server.", true);
     }
     btn.disabled = false;
-    btnLabel.textContent = "Continue with Google";
+    btnLabel.textContent = "Continue with Google to Stripe";
   }
   portalBtn.addEventListener("click", async function () {
     if (!lastToken) return;
@@ -133,8 +189,16 @@
     } catch (e) { showMsg((e && e.message) || "Could not open Stripe Billing Portal.", true); }
     portalBtn.disabled = false;
   });
-  btn.addEventListener("click", function () {
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!consentBox.checked) {
+      consentBox.setAttribute("aria-invalid", "true");
+      consentErr.hidden = false;
+      consentBox.focus();
+      return;
+    }
     if (!auth) return;
+    try { sessionStorage.setItem("erpyas_buy_consent", TERMS_VERSION); } catch (err) {}
     var provider = new window.firebase.auth.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
     auth.signInWithPopup(provider).then(function (res) {
@@ -156,7 +220,14 @@
       auth = window.firebase.auth();
       auth.setPersistence(window.firebase.auth.Auth.Persistence.SESSION).catch(function () {});
       btn.disabled = false;
-      auth.getRedirectResult().then(function (r) { if (r && r.user) return goStripe(r.user); }).catch(function () {});
+      auth.getRedirectResult().then(function (r) {
+        var agreed = "";
+        try { agreed = sessionStorage.getItem("erpyas_buy_consent") || ""; } catch (err) {}
+        if (r && r.user && agreed === TERMS_VERSION) {
+          consentBox.checked = true;
+          return goStripe(r.user);
+        }
+      }).catch(function () {});
       return;
     }
     if (n < 50) window.setTimeout(function () { boot(n + 1); }, 100);
