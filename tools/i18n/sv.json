@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe faktureringsportal</1>",
     "Billing Management": "Faktureringshantering",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "Redan kund? Logga in med ditt Google-konto för att byta eller uppgradera plan, uppdatera betalkort, ladda ned kvitton eller avsluta när som helst. Slut på krediter (0 kvar)? Välj valfri plan ovan — din tidigare prenumeration avslutas automatiskt utan dubbel debitering.",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>Öppna Stripe faktureringshantering</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "Du kan också avsluta i ERPYAS-appen: <0>Inställningar → Konto och plan → Avsluta plan</0>."
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "Du kan också avsluta i ERPYAS-appen: <0>Inställningar → Konto och plan → Avsluta plan</0>.",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>Faktureringshantering</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "Skickar dig vidare till Stripe...",

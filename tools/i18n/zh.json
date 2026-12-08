@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe 账单管理门户</1>",
     "Billing Management": "账单管理",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "已经是客户？使用您的 Google 账号登录即可切换或升级套餐、更新付款卡、下载收据或随时取消。额度用完了（剩余 0）？直接在上方选择任意套餐——原有订阅会自动取消，绝不重复扣费。",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>打开 Stripe 账单管理</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "您也可以在 ERPYAS 应用中取消：<0>设置 → 账号与套餐 → 取消套餐</0>。"
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "您也可以在 ERPYAS 应用中取消：<0>设置 → 账号与套餐 → 取消套餐</0>。",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>账单管理</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

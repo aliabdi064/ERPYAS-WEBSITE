@@ -287,6 +287,24 @@ input, select, textarea {
     50% { background-position: 100% 50%; }
     100% { background-position: 0% 50%; }
 }
+#manage-billing {
+    background: linear-gradient(145deg, rgba(15, 23, 42, 0.96), rgba(14, 38, 66, 0.72) 55%, rgba(30, 27, 75, 0.78));
+    box-shadow: 0 24px 54px -16px rgba(6, 182, 212, 0.22), 0 0 0 1px rgba(34, 211, 238, 0.14) inset;
+}
+.billing-cta-btn {
+    min-height: 56px;
+    border-width: 2px;
+    background: linear-gradient(135deg, #0b1120 0%, #17163b 100%);
+    box-shadow: 0 10px 30px -6px rgba(168, 85, 247, 0.42), 0 0 22px rgba(96, 165, 250, 0.28);
+}
+.billing-cta-btn::before {
+    margin: -2px;
+    background: linear-gradient(45deg, #60a5fa, #a855f7, #ec4899, #22d3ee, #60a5fa);
+    background-size: 240% 240%;
+}
+.billing-cta-btn:hover {
+    box-shadow: 0 14px 36px -4px rgba(168, 85, 247, 0.58), 0 0 28px rgba(34, 211, 238, 0.42);
+}
 
 /* Blinking Eye Catcher */
 .eye-catcher-dot {
@@ -1308,13 +1326,16 @@ html.hash-nav footer {
 <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span> Cijene
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="px-3.5 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/5 transition-all">ČPP</button>
-</div>
-<div class="hidden sm:flex items-center gap-3">
-<div class="lang-switch" data-lang-switch></div>
-<button type="button" onclick='scrollToSection("tutorial")' class="hidden md:flex px-3.5 py-2 rounded-full text-sm font-semibold text-gray-200 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyan-400/50 transition-all items-center gap-2">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>Pogledajte vodič</span>
+<button type="button" onclick='scrollToSection("tutorial")' class="px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all font-semibold flex items-center gap-1.5 whitespace-nowrap">
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>Pogledajte vodič</span>
 </button>
-<button type="button" onclick="openEarlyAccessModal()" class="animated-border isolate px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-transform hover:scale-105 active:scale-95 flex items-center gap-2">
+</div>
+<div class="hidden sm:flex items-center gap-2.5">
+<button type="button" onclick='scrollToSection("tutorial")' class="hidden md:flex lg:hidden px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all text-sm font-semibold items-center gap-1.5 whitespace-nowrap">
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>Pogledajte vodič</span>
+</button>
+<div class="lang-switch" data-lang-switch></div>
+<button type="button" onclick="openEarlyAccessModal()" class="animated-border isolate px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-transform hover:scale-105 active:scale-95 flex items-center gap-2 whitespace-nowrap">
 <span>Rani pristup</span> <i data-lucide="arrow-right" class="w-4 h-4 text-cyan-400"></i>
 </button>
 </div>
@@ -2600,13 +2621,13 @@ document.addEventListener("DOMContentLoaded", function() {
 
 </div>
 <p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Cijene su u američkim dolarima, <strong class="text-gray-200">bez PDV-a</strong>. Platite u funtama ili eurima na naplati: Starter £8.50, Business £20, Growth £47, Scale £143 mjesečno (godišnje £88, £220, £517, £1,600). <strong class="text-gray-200">CEO uvidi uključeni su dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi pauziraju se do obnove ili novog paketa). Godišnji paketi štede u odnosu na mjesečne (do 2 mjeseca besplatno) i oslobađaju mjesečne kredite svakih 30 dana; <strong class="text-gray-200">neiskorišteni krediti istječu svaki mjesec i ne prenose se</strong>. 1 kredit = 1 stranica: fotografija ili PDF od 1 stranice = 1 kredit, PDF od 3 stranice = 3. Besplatno probno razdoblje za svaki novi račun: 7 dana, 5 kredita. Trebate više od 3,000 kredita mjesečno? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Kontaktirajte nas</a>.</p>
-<div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 bg-gradient-to-br from-slate-900/95 via-cyan-950/55 to-blue-950/60 p-6 sm:p-8 text-center shadow-2xl shadow-cyan-500/15">
+<div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Stripe portal za naplatu</span>
   </div>
   <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">Upravljanje naplatom</h3>
   <p class="text-sm sm:text-base text-gray-200 leading-relaxed max-w-2xl mx-auto mb-6">Već ste korisnik? Prijavite se svojim Google računom kako biste promijenili ili nadogradili paket, ažurirali karticu, preuzeli račune ili otkazali bilo kada. Ostali ste bez kredita (0 preostalo)? Odaberite bilo koji paket iznad — prethodna pretplata automatski se otkazuje bez dvostruke naplate.</p>
-  <a id="manage-billing-link" href="#manage-billing" data-manage-billing="true" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 min-h-[54px] px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:via-blue-500 hover:to-indigo-500 text-white font-bold text-base sm:text-lg border border-cyan-300/50 shadow-xl shadow-cyan-500/25 transition-all hover:scale-[1.02] active:scale-95 cursor-pointer"> <i data-lucide="external-link" class="w-5 h-5 shrink-0"></i> <span>Otvori Stripe upravljanje naplatom</span> </a>
+  <a id="manage-billing-link" href="#manage-billing" data-manage-billing="true" class="animated-border billing-cta-btn isolate w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-3.5 text-base sm:text-lg font-bold text-white transition-all hover:scale-105 active:scale-95 cursor-pointer"> <i data-lucide="credit-card" class="w-5 h-5 shrink-0 text-cyan-400"></i> <span data-btn-label>Upravljanje naplatom</span> <i data-lucide="arrow-right" class="w-5 h-5 shrink-0 text-cyan-400"></i> </a>
   <p class="mt-4 text-xs sm:text-sm text-gray-300">Možete otkazati i u aplikaciji ERPYAS: <strong class="text-white">Postavke → Račun i paket → Otkaži paket</strong>.</p>
 </div>
 <div id="billing-policy" class="mt-8 max-w-3xl mx-auto rounded-2xl border border-cyan-500/25 bg-slate-900/70 p-5 sm:p-6 text-left text-xs sm:text-sm text-gray-300 leading-relaxed">
@@ -3908,8 +3929,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   async function finishPortal(fbUser, triggerEl) {
     busy = true;
-    var origText = triggerEl ? triggerEl.textContent : null;
-    if (triggerEl) triggerEl.textContent = "Opening Billing Portal…";
+    var labelEl = triggerEl ? (triggerEl.querySelector("[data-btn-label]") || triggerEl) : null;
+    var origText = labelEl ? labelEl.textContent : null;
+    if (labelEl) labelEl.textContent = "Opening Billing Portal…";
     try {
       var token = await fbUser.getIdToken(true);
       lastToken = token;
@@ -3928,7 +3950,7 @@ document.addEventListener("DOMContentLoaded", () => {
       showDialog("Billing Portal unavailable", (err && err.message) || "Could not open Stripe Billing Portal.", "");
     } finally {
       busy = false;
-      if (triggerEl && origText !== null) triggerEl.textContent = origText;
+      if (labelEl && origText !== null) labelEl.textContent = origText;
     }
   }
 

@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>پورتال صورتحساب Stripe</1>",
     "Billing Management": "مدیریت صورتحساب و اشتراک",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "در حال حاضر مشتری هستید؟ با حساب Google خود وارد شوید تا طرح خود را تغییر دهید یا ارتقا دهید، کارت بانکی را به‌روز کنید، رسیدها را دانلود کنید یا هر زمان خواستید لغو کنید. اعتبارتان تمام شده (0 باقی‌مانده)؟ هر طرحی را در بالا انتخاب کنید — اشتراک قبلی شما خودکار بدون شارژ دوباره لغو می‌شود.",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>باز کردن مدیریت صورتحساب Stripe</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "در اپلیکیشن ERPYAS هم می‌توانید لغو کنید: <0>تنظیمات ← حساب و طرح ← لغو طرح</0>."
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "در اپلیکیشن ERPYAS هم می‌توانید لغو کنید: <0>تنظیمات ← حساب و طرح ← لغو طرح</0>.",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>مدیریت صورتحساب و اشتراک</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "در حال انتقال به Stripe...",

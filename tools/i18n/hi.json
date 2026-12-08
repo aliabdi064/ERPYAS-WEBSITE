@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe बिलिंग पोर्टल</1>",
     "Billing Management": "बिलिंग प्रबंधन",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "पहले से ग्राहक हैं? अपना प्लान बदलने या अपग्रेड करने, पेमेंट कार्ड अपडेट करने, रसीदें डाउनलोड करने या कभी भी रद्द करने के लिए अपने Google खाते से साइन इन करें। क्रेडिट खत्म (0 शेष)? ऊपर कोई भी प्लान चुनें — आपकी पिछली सदस्यता बिना दोहरे शुल्क के अपने-आप रद्द हो जाएगी।",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>Stripe बिलिंग प्रबंधन खोलें</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "आप ERPYAS ऐप में भी रद्द कर सकते हैं: <0>सेटिंग्स → खाता और प्लान → प्लान रद्द करें</0>।"
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "आप ERPYAS ऐप में भी रद्द कर सकते हैं: <0>सेटिंग्स → खाता और प्लान → प्लान रद्द करें</0>।",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>बिलिंग प्रबंधन</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "Stripe पर ले जा रहे हैं...",

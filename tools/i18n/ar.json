@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>بوابة فواتير Stripe</1>",
     "Billing Management": "إدارة الفواتير والاشتراك",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "هل أنت عميل حالي؟ سجّل الدخول بحساب Google لتغيير خطتك أو ترقيتها، أو تحديث بطاقة الدفع، أو تنزيل الإيصالات، أو الإلغاء في أي وقت. نفدت أرصدتك (0 متبقٍ)؟ اختر أي خطة أعلاه — يُلغى اشتراكك السابق تلقائيًا دون أي خصم مزدوج.",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>فتح إدارة الفواتير عبر Stripe</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "يمكنك أيضًا الإلغاء من تطبيق ERPYAS: <0>الإعدادات ← الحساب والخطة ← إلغاء الخطة</0>."
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "يمكنك أيضًا الإلغاء من تطبيق ERPYAS: <0>الإعدادات ← الحساب والخطة ← إلغاء الخطة</0>.",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>إدارة الفواتير والاشتراك</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "جارٍ التحويل إلى Stripe...",

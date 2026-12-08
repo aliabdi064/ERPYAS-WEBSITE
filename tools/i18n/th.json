@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>พอร์ทัลการเรียกเก็บเงิน Stripe</1>",
     "Billing Management": "การจัดการการเรียกเก็บเงิน",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "เป็นลูกค้าอยู่แล้วใช่ไหม? ลงชื่อเข้าใช้ด้วยบัญชี Google เพื่อเปลี่ยนหรืออัปเกรดแพ็กเกจ อัปเดตบัตรชำระเงิน ดาวน์โหลดใบเสร็จ หรือยกเลิกได้ทุกเมื่อ เครดิตหมด (เหลือ 0)? เลือกแพ็กเกจใดก็ได้ด้านบน — การสมัครเดิมจะถูกยกเลิกอัตโนมัติโดยไม่เรียกเก็บซ้ำ",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>เปิดการจัดการการเรียกเก็บเงิน Stripe</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "คุณยังยกเลิกได้ในแอป ERPYAS: <0>การตั้งค่า → บัญชีและแพ็กเกจ → ยกเลิกแพ็กเกจ</0>"
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "คุณยังยกเลิกได้ในแอป ERPYAS: <0>การตั้งค่า → บัญชีและแพ็กเกจ → ยกเลิกแพ็กเกจ</0>",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>การจัดการการเรียกเก็บเงิน</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "กำลังไปที่ Stripe...",

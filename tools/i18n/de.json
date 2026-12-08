@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe-Abrechnungsportal</1>",
     "Billing Management": "Abrechnungsverwaltung",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "Bereits Kunde? Melden Sie sich mit Ihrem Google-Konto an, um Ihren Tarif zu wechseln oder hochzustufen, Ihre Zahlungskarte zu aktualisieren, Belege herunterzuladen oder jederzeit zu kündigen. Guthaben aufgebraucht (0 übrig)? Wählen Sie oben einen beliebigen Tarif – Ihr bisheriges Abo wird automatisch ohne Doppelbelastung beendet.",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>Stripe-Abrechnungsverwaltung öffnen</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "Sie können auch in der ERPYAS-App kündigen: <0>Einstellungen → Konto &amp; Tarif → Tarif kündigen</0>."
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "Sie können auch in der ERPYAS-App kündigen: <0>Einstellungen → Konto &amp; Tarif → Tarif kündigen</0>.",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>Abrechnungsverwaltung</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "Weiter zu Stripe...",

@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe Faturalandırma Portalı</1>",
     "Billing Management": "Faturalandırma Yönetimi",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "Zaten müşteri misiniz? Planınızı değiştirmek veya yükseltmek, ödeme kartınızı güncellemek, makbuzları indirmek ya da istediğiniz zaman iptal etmek için Google hesabınızla giriş yapın. Krediniz mi bitti (0 kaldı)? Yukarıdan herhangi bir planı seçin — önceki aboneliğiniz çifte ücret olmadan otomatik iptal edilir.",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>Stripe Faturalandırma Yönetimini Aç</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "ERPYAS uygulamasından da iptal edebilirsiniz: <0>Ayarlar → Hesap ve plan → Planı iptal et</0>."
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "ERPYAS uygulamasından da iptal edebilirsiniz: <0>Ayarlar → Hesap ve plan → Planı iptal et</0>.",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>Faturalandırma Yönetimi</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "Stripe'a yönlendiriliyor...",

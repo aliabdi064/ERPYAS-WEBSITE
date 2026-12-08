@@ -604,8 +604,8 @@
     "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe portal za naplatu</1>",
     "Billing Management": "Upravljanje naplatom",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "Već ste korisnik? Prijavite se svojim Google računom kako biste promijenili ili nadogradili paket, ažurirali karticu, preuzeli račune ili otkazali bilo kada. Ostali ste bez kredita (0 preostalo)? Odaberite bilo koji paket iznad — prethodna pretplata automatski se otkazuje bez dvostruke naplate.",
-    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>Otvori Stripe upravljanje naplatom</2> </0>",
-    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "Možete otkazati i u aplikaciji ERPYAS: <0>Postavke → Račun i paket → Otkaži paket</0>."
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "Možete otkazati i u aplikaciji ERPYAS: <0>Postavke → Račun i paket → Otkaži paket</0>.",
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>Upravljanje naplatom</2> <3/> </0>"
   },
   "js": {
     "Redirecting to Stripe...": "Preusmjeravanje na Stripe...",
