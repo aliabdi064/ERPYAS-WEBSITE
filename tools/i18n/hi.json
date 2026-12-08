@@ -534,7 +534,6 @@
     "Cancel": "रद्द करें",
     "Continue with Google →": "Google के साथ जारी रखें →",
     "<0>Billing &amp; cancellation reminder:</0> Your card statement shows <1>ERPYAS</1> via Stripe. You can cancel anytime in the ERPYAS app (<2>Settings → Account &amp; plan → Cancel plan</2>) — cancelling ends your plan immediately, removes remaining credits, and stops all future charges. Completed payments are non-refundable (except verified billing errors). Need help with a charge? Email <3>info@erpyas.com</3> with your 9-digit ID before contacting your bank. See full <4>Cancellation &amp; Refund Policy</4>.": "<0>बिलिंग और रद्दीकरण अनुस्मारक:</0> आपके कार्ड स्टेटमेंट पर Stripe के माध्यम से <1>ERPYAS</1> दिखेगा। आप कभी भी ERPYAS ऐप (<2>सेटिंग्स → खाता और प्लान → प्लान रद्द करें</2>) में रद्द कर सकते हैं — रद्द करने पर प्लान तुरंत समाप्त होता है, बचे क्रेडिट हट जाते हैं और आगे के सभी शुल्क बंद हो जाते हैं। पूरे भुगतान गैर-वापसीयोग्य हैं (सत्यापित बिलिंग त्रुटियों को छोड़कर)। किसी शुल्क में सहायता चाहिए? बैंक से संपर्क करने से पहले अपने 9-अंकीय ID के साथ <3>info@erpyas.com</3> पर ईमेल करें। पूरी <4>रद्दीकरण और रिफ़ंड नीति</4> देखें।",
-    "Already a customer? <0>Manage billing</0>: sign in with your Google account to switch or upgrade your plan, change your card, download receipts or cancel. Out of credits (0 left)? You can buy the same plan again or any new plan above — your previous subscription cancels automatically with no double charge. You can also cancel in the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>.": "क्या आप पहले से ग्राहक हैं? <0>बिलिंग प्रबंधित करें</0>: प्लान बदलने या अपग्रेड करने, कार्ड बदलने, रसीद डाउनलोड करने या रद्द करने के लिए अपने Google खाते से साइन इन करें। क्रेडिट ख़त्म (0 शेष)? आप ऊपर वही प्लान दोबारा या कोई भी नया प्लान खरीद सकते हैं — आपकी पिछली सदस्यता बिना दोहरे शुल्क के अपने-आप रद्द हो जाएगी। आप ERPYAS ऐप में भी रद्द कर सकते हैं: <1>सेटिंग्स → खाता और प्लान → प्लान रद्द करें</1>।",
     "<0>Review</0> each draft against the attached original. Check held drafts first; the hold comment says why.": "संलग्न मूल बिल से प्रत्येक ड्राफ्ट की <0>समीक्षा करें</0>। पहले रोके गए ड्राफ्ट जाँचें; होल्ड टिप्पणी कारण बताती है।",
     "Buy the same plan again or any new plan on our website (scanned invoices stay saved)": "हमारी वेबसाइट पर वही प्लान दोबारा या कोई नया प्लान खरीदें (स्कैन किए गए इनवॉइस सुरक्षित रहते हैं)",
     "<0>Paid-plan consent &amp; billing audit proof</0> (for paid accounts, up to 400 days): verified Google email, timestamped Terms &amp; Refund Policy acceptance, checkout IP, Customer Service ID, renewal notice timestamps, and dispute-hold flags kept solely for tax/accounting compliance and chargeback defense.": "<0>पेड-प्लान सहमति और बिलिंग ऑडिट प्रमाण</0> (पेड खातों के लिए, अधिकतम 400 दिन): सत्यापित Google ईमेल, समय-चिह्नित शर्तें व रिफंड नीति स्वीकृति, चेकआउट IP, ग्राहक सेवा ID, नवीनीकरण सूचना समय-चिह्न और विवाद-होल्ड फ़्लैग — केवल कर/लेखांकन अनुपालन और चार्जबैक सुरक्षा के लिए रखे जाते हैं।",
@@ -601,7 +600,12 @@
     "Google Gemini Invoice Reading": "Google Gemini इनवॉइस रीडिंग",
     "Verified ERPNext Drafts": "सत्यापित ERPNext ड्राफ्ट्स",
     "Smart Duplicate Protection": "स्मार्ट डुप्लिकेट सुरक्षा",
-    "CEO Mode Live Insights": "CEO मोड लाइव इनसाइट्स"
+    "CEO Mode Live Insights": "CEO मोड लाइव इनसाइट्स",
+    "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe बिलिंग पोर्टल</1>",
+    "Billing Management": "बिलिंग प्रबंधन",
+    "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "पहले से ग्राहक हैं? अपना प्लान बदलने या अपग्रेड करने, पेमेंट कार्ड अपडेट करने, रसीदें डाउनलोड करने या कभी भी रद्द करने के लिए अपने Google खाते से साइन इन करें। क्रेडिट खत्म (0 शेष)? ऊपर कोई भी प्लान चुनें — आपकी पिछली सदस्यता बिना दोहरे शुल्क के अपने-आप रद्द हो जाएगी।",
+    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>Stripe बिलिंग प्रबंधन खोलें</2> </0>",
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "आप ERPYAS ऐप में भी रद्द कर सकते हैं: <0>सेटिंग्स → खाता और प्लान → प्लान रद्द करें</0>।"
   },
   "js": {
     "Redirecting to Stripe...": "Stripe पर ले जा रहे हैं...",

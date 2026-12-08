@@ -534,7 +534,6 @@
     "Cancel": "取消",
     "Continue with Google →": "使用 Google 繼續 →",
     "<0>Billing &amp; cancellation reminder:</0> Your card statement shows <1>ERPYAS</1> via Stripe. You can cancel anytime in the ERPYAS app (<2>Settings → Account &amp; plan → Cancel plan</2>) — cancelling ends your plan immediately, removes remaining credits, and stops all future charges. Completed payments are non-refundable (except verified billing errors). Need help with a charge? Email <3>info@erpyas.com</3> with your 9-digit ID before contacting your bank. See full <4>Cancellation &amp; Refund Policy</4>.": "<0>帳單與取消提醒：</0>您的信用卡帳單將顯示由 Stripe 處理的 <1>ERPYAS</1>。您可隨時在 ERPYAS 應用程式（<2>設定 → 帳戶與方案 → 取消方案</2>）取消——取消會立即終止方案、歸零剩餘額度並停止後續扣款。已完成付款不予退還（經核實的計費錯誤除外）。對扣款有疑問？聯絡銀行前請先附上 9 位 ID 寄信至 <3>info@erpyas.com</3>。查看完整<4>取消與退款政策</4>。",
-    "Already a customer? <0>Manage billing</0>: sign in with your Google account to switch or upgrade your plan, change your card, download receipts or cancel. Out of credits (0 left)? You can buy the same plan again or any new plan above — your previous subscription cancels automatically with no double charge. You can also cancel in the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>.": "已是客戶？<0>管理帳單</0>：使用您的 Google 帳號登入即可切換或升級方案、更換卡片、下載收據或取消訂閱。額度用完（剩餘 0）？您可以在上方重新購買相同方案或任意新方案——原訂閱會自動取消，絕不重複扣款。您也可以在 ERPYAS 應用程式中取消：<1>設定 → 帳戶與方案 → 取消方案</1>。",
     "<0>Review</0> each draft against the attached original. Check held drafts first; the hold comment says why.": "<0>核對</0>每份草稿與所附原件。先查看已暫緩的草稿；暫緩備註會說明原因。",
     "Buy the same plan again or any new plan on our website (scanned invoices stay saved)": "在我們的網站重新購買相同方案或任意新方案（已掃描的發票會保留）",
     "<0>Paid-plan consent &amp; billing audit proof</0> (for paid accounts, up to 400 days): verified Google email, timestamped Terms &amp; Refund Policy acceptance, checkout IP, Customer Service ID, renewal notice timestamps, and dispute-hold flags kept solely for tax/accounting compliance and chargeback defense.": "<0>付費方案同意與帳單稽核證明</0>（僅限付費帳戶，最長保留 400 天）：已驗證的 Google 電子郵件、含時間戳記的條款與退款政策同意紀錄、結帳 IP、客戶服務 ID、續費提醒時間戳記及爭議凍結標記，僅供稅務／會計合規與爭議款抗辯使用。",
@@ -601,7 +600,12 @@
     "Google Gemini Invoice Reading": "Google Gemini 發票識別",
     "Verified ERPNext Drafts": "已校驗 ERPNext 草稿",
     "Smart Duplicate Protection": "智慧防重保護",
-    "CEO Mode Live Insights": "CEO 模式即時洞察"
+    "CEO Mode Live Insights": "CEO 模式即時洞察",
+    "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe 帳單管理入口</1>",
+    "Billing Management": "帳單管理",
+    "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "已經是客戶？使用您的 Google 帳號登入即可切換或升級方案、更新付款卡、下載收據或隨時取消。額度用完了（剩餘 0）？直接在上方選擇任意方案——原有訂閱會自動取消，絕不重複扣款。",
+    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>開啟 Stripe 帳單管理</2> </0>",
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "您也可以在 ERPYAS 應用程式中取消：<0>設定 → 帳號與方案 → 取消方案</0>。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳轉到 Stripe...",

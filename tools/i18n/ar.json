@@ -534,7 +534,6 @@
     "Cancel": "إلغاء",
     "Continue with Google →": "المتابعة عبر Google →",
     "<0>Billing &amp; cancellation reminder:</0> Your card statement shows <1>ERPYAS</1> via Stripe. You can cancel anytime in the ERPYAS app (<2>Settings → Account &amp; plan → Cancel plan</2>) — cancelling ends your plan immediately, removes remaining credits, and stops all future charges. Completed payments are non-refundable (except verified billing errors). Need help with a charge? Email <3>info@erpyas.com</3> with your 9-digit ID before contacting your bank. See full <4>Cancellation &amp; Refund Policy</4>.": "<0>تذكير الفوترة والإلغاء:</0> سيظهر في كشف بطاقتك <1>ERPYAS</1> عبر Stripe. يمكنك الإلغاء في أي وقت من تطبيق ERPYAS (<2>الإعدادات ← الحساب والخطة ← إلغاء الخطة</2>) — ينهي الإلغاء خطتك فورًا ويزيل الأرصدة المتبقية ويوقف جميع الرسوم المستقبلية. المدفوعات المكتملة غير قابلة للاسترداد (باستثناء أخطاء الفوترة المثبتة). هل لديك استفسار عن رسوم؟ راسل <3>info@erpyas.com</3> مع الرقم المكوّن من 9 أرقام قبل التواصل مع البنك. راجع <4>سياسة الإلغاء والاسترداد</4>.",
-    "Already a customer? <0>Manage billing</0>: sign in with your Google account to switch or upgrade your plan, change your card, download receipts or cancel. Out of credits (0 left)? You can buy the same plan again or any new plan above — your previous subscription cancels automatically with no double charge. You can also cancel in the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>.": "هل أنت عميل حالي؟ <0>إدارة الفوترة</0>: سجّل الدخول بحساب Google لتغيير خطتك أو ترقيتها أو تحديث بطاقتك أو تنزيل الإيصالات أو الإلغاء. هل نفد رصيدك (0 متبقٍ)؟ يمكنك شراء نفس الخطة مجددًا أو أي خطة جديدة أعلاه — يُلغى اشتراكك السابق تلقائيًا دون أي رسوم مزدوجة. يمكنك الإلغاء أيضًا من تطبيق ERPYAS: <1>الإعدادات ← الحساب والخطة ← إلغاء الخطة</1>.",
     "<0>Review</0> each draft against the attached original. Check held drafts first; the hold comment says why.": "<0>راجع</0> كل مسودة مقابل الفاتورة الأصلية المرفقة. تحقق من المسودات المعلّقة أولًا؛ يوضح تعليق التعليق السبب.",
     "Buy the same plan again or any new plan on our website (scanned invoices stay saved)": "اشترِ نفس الخطة مجددًا أو أي خطة جديدة على موقعنا (تبقى الفواتير الممسوحة محفوظة)",
     "<0>Paid-plan consent &amp; billing audit proof</0> (for paid accounts, up to 400 days): verified Google email, timestamped Terms &amp; Refund Policy acceptance, checkout IP, Customer Service ID, renewal notice timestamps, and dispute-hold flags kept solely for tax/accounting compliance and chargeback defense.": "<0>إثبات موافقة الخطة المدفوعة وتدقيق الفوترة</0> (للحسابات المدفوعة، حتى 400 يوم): بريد Google المُوثّق، سجل قبول الشروط وسياسة الاسترداد بختم زمني، عنوان IP للدفع، معرّف خدمة العملاء، طوابع إشعارات التجديد، وعلامات تعليق النزاع؛ تُحفظ حصرًا للامتثال الضريبي/المحاسبي والدفاع ضد طلبات استرداد المدفوعات.",
@@ -601,7 +600,12 @@
     "Google Gemini Invoice Reading": "قراءة الفواتير عبر Google Gemini",
     "Verified ERPNext Drafts": "مسودات ERPNext موثّقة",
     "Smart Duplicate Protection": "حماية ذكية من التكرار",
-    "CEO Mode Live Insights": "رؤى وضع المدير الحية"
+    "CEO Mode Live Insights": "رؤى وضع المدير الحية",
+    "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>بوابة فواتير Stripe</1>",
+    "Billing Management": "إدارة الفواتير والاشتراك",
+    "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "هل أنت عميل حالي؟ سجّل الدخول بحساب Google لتغيير خطتك أو ترقيتها، أو تحديث بطاقة الدفع، أو تنزيل الإيصالات، أو الإلغاء في أي وقت. نفدت أرصدتك (0 متبقٍ)؟ اختر أي خطة أعلاه — يُلغى اشتراكك السابق تلقائيًا دون أي خصم مزدوج.",
+    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>فتح إدارة الفواتير عبر Stripe</2> </0>",
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "يمكنك أيضًا الإلغاء من تطبيق ERPYAS: <0>الإعدادات ← الحساب والخطة ← إلغاء الخطة</0>."
   },
   "js": {
     "Redirecting to Stripe...": "جارٍ التحويل إلى Stripe...",

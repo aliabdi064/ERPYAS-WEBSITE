@@ -534,7 +534,6 @@
     "Cancel": "取消",
     "Continue with Google →": "使用 Google 继续 →",
     "<0>Billing &amp; cancellation reminder:</0> Your card statement shows <1>ERPYAS</1> via Stripe. You can cancel anytime in the ERPYAS app (<2>Settings → Account &amp; plan → Cancel plan</2>) — cancelling ends your plan immediately, removes remaining credits, and stops all future charges. Completed payments are non-refundable (except verified billing errors). Need help with a charge? Email <3>info@erpyas.com</3> with your 9-digit ID before contacting your bank. See full <4>Cancellation &amp; Refund Policy</4>.": "<0>账单与取消提醒：</0>您的银行卡账单将显示由 Stripe 处理的 <1>ERPYAS</1>。您可随时在 ERPYAS 应用（<2>设置 → 账户与套餐 → 取消套餐</2>）取消——取消会立即终止套餐、清零剩余额度并停止后续扣费。已完成付款不予退还（经核实的计费错误除外）。对扣款有疑问？联系银行前请先携带 9 位 ID 致信 <3>info@erpyas.com</3>。查看完整<4>取消与退款政策</4>。",
-    "Already a customer? <0>Manage billing</0>: sign in with your Google account to switch or upgrade your plan, change your card, download receipts or cancel. Out of credits (0 left)? You can buy the same plan again or any new plan above — your previous subscription cancels automatically with no double charge. You can also cancel in the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>.": "已是客户？<0>管理账单</0>：使用您的 Google 账号登录即可切换或升级套餐、更换银行卡、下载收据或取消订阅。额度用完（剩余 0）？您可以在上方重新购买相同套餐或任意新套餐——原订阅会自动取消，绝不重复扣款。您也可以在 ERPYAS 应用中取消：<1>设置 → 账户与套餐 → 取消套餐</1>。",
     "<0>Review</0> each draft against the attached original. Check held drafts first; the hold comment says why.": "<0>核对</0>每份草稿与所附原件。先查看已暂缓的草稿；暂缓备注会说明原因。",
     "Buy the same plan again or any new plan on our website (scanned invoices stay saved)": "在我们的网站重新购买相同套餐或任意新套餐（已扫描的发票会保留）",
     "<0>Paid-plan consent &amp; billing audit proof</0> (for paid accounts, up to 400 days): verified Google email, timestamped Terms &amp; Refund Policy acceptance, checkout IP, Customer Service ID, renewal notice timestamps, and dispute-hold flags kept solely for tax/accounting compliance and chargeback defense.": "<0>付费套餐同意与账单审计证明</0>（仅限付费账户，最长保留 400 天）：已验证的 Google 邮箱、带时间戳的条款与退款政策同意记录、结账 IP、客户服务 ID、续费提醒时间戳及争议冻结标记，仅用于税务/会计合规与拒付申诉。",
@@ -601,7 +600,12 @@
     "Google Gemini Invoice Reading": "Google Gemini 发票识别",
     "Verified ERPNext Drafts": "已校验 ERPNext 草稿",
     "Smart Duplicate Protection": "智能防重保护",
-    "CEO Mode Live Insights": "CEO 模式实时洞察"
+    "CEO Mode Live Insights": "CEO 模式实时洞察",
+    "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>Stripe 账单管理门户</1>",
+    "Billing Management": "账单管理",
+    "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "已经是客户？使用您的 Google 账号登录即可切换或升级套餐、更新付款卡、下载收据或随时取消。额度用完了（剩余 0）？直接在上方选择任意套餐——原有订阅会自动取消，绝不重复扣费。",
+    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>打开 Stripe 账单管理</2> </0>",
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "您也可以在 ERPYAS 应用中取消：<0>设置 → 账号与套餐 → 取消套餐</0>。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

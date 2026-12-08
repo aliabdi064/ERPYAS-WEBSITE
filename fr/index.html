@@ -2594,7 +2594,15 @@ document.addEventListener("DOMContentLoaded", function() {
 
 </div>
 <p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Tarifs en dollars US, <strong class="text-gray-200">hors TVA</strong>. Payez en livres ou en euros au paiement : Starter £8.50, Business £20, Growth £47, Scale £143 par mois (annuel £88, £220, £517, £1,600). <strong class="text-gray-200">Aperçus CEO inclus tant que vous avez des crédits</strong> (à 0 crédit, la numérisation et les Aperçus CEO se mettent en pause jusqu'au renouvellement ou à un nouveau forfait). Les forfaits annuels font économiser par rapport au mensuel (jusqu'à 2 mois offerts) et libèrent un mois de crédits tous les 30 jours ; <strong class="text-gray-200">les crédits non utilisés expirent chaque mois et ne sont pas reportés</strong>. 1 crédit = 1 page : une photo ou un PDF de 1 page = 1 crédit, un PDF de 3 pages = 3. Essai gratuit pour chaque nouveau compte : 7 jours, 5 crédits. Besoin de plus de 3,000 crédits par mois ? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Contactez-nous</a>.</p>
-<div id="manage-billing" class="mt-6 text-center text-sm text-gray-300 max-w-3xl mx-auto px-4">Déjà client ? <a id="manage-billing-link" href="#manage-billing" data-manage-billing="true" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200 cursor-pointer">Gérer la facturation</a> : connectez-vous avec votre compte Google pour changer ou faire évoluer votre forfait, modifier votre carte, télécharger vos reçus ou résilier. Plus de crédits (0 restant) ? Vous pouvez racheter le même forfait ou tout nouveau forfait ci-dessus — votre abonnement précédent est résilié automatiquement sans double facturation. Vous pouvez aussi résilier dans l'app ERPYAS : <strong>Réglages → Compte et forfait → Résilier le forfait</strong>.</div>
+<div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 bg-gradient-to-br from-slate-900/95 via-cyan-950/55 to-blue-950/60 p-6 sm:p-8 text-center shadow-2xl shadow-cyan-500/15">
+  <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
+    <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Portail de facturation Stripe</span>
+  </div>
+  <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">Gestion de la facturation</h3>
+  <p class="text-sm sm:text-base text-gray-200 leading-relaxed max-w-2xl mx-auto mb-6">Déjà client ? Connectez-vous avec votre compte Google pour changer ou passer à un forfait supérieur, mettre à jour votre carte, télécharger vos reçus ou résilier à tout moment. Plus de crédits (0 restant) ? Choisissez n'importe quel forfait ci-dessus : votre abonnement précédent est résilié automatiquement sans double facturation.</p>
+  <a id="manage-billing-link" href="#manage-billing" data-manage-billing="true" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 min-h-[54px] px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-600 to-indigo-600 hover:from-cyan-400 hover:via-blue-500 hover:to-indigo-500 text-white font-bold text-base sm:text-lg border border-cyan-300/50 shadow-xl shadow-cyan-500/25 transition-all hover:scale-[1.02] active:scale-95 cursor-pointer"> <i data-lucide="external-link" class="w-5 h-5 shrink-0"></i> <span>Ouvrir la gestion de facturation Stripe</span> </a>
+  <p class="mt-4 text-xs sm:text-sm text-gray-300">Vous pouvez aussi résilier dans l'application ERPYAS : <strong class="text-white">Paramètres → Compte et forfait → Résilier le forfait</strong>.</p>
+</div>
 <div id="billing-policy" class="mt-8 max-w-3xl mx-auto rounded-2xl border border-cyan-500/25 bg-slate-900/70 p-5 sm:p-6 text-left text-xs sm:text-sm text-gray-300 leading-relaxed">
 <div class="font-display font-bold text-white text-sm sm:text-base mb-2.5">Politique claire d'annulation, de crédits et de remboursement</div>
 <ul class="list-disc pl-5 space-y-1.5">
@@ -3551,10 +3559,16 @@ document.addEventListener("DOMContentLoaded", () => {
     box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
     font-family: Inter, system-ui, -apple-system, sans-serif;
   }
+  #erpyas-checkout-dialog:modal,
+  #erpyas-consent-dialog:modal {
+    overscroll-behavior: contain;
+  }
   #erpyas-checkout-dialog::backdrop,
   #erpyas-consent-dialog::backdrop {
     background: rgba(3, 7, 18, 0.78);
     backdrop-filter: blur(4px);
+    overflow: hidden;
+    overscroll-behavior: contain;
   }
   #erpyas-checkout-dialog .ecd-title,
   #erpyas-consent-dialog .ecd-title { margin: 0 0 8px; font-size: 1.15rem; font-weight: 800; color: #fff; }
@@ -3566,15 +3580,47 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   #erpyas-consent-dialog .ec-list li { margin: 4px 0; }
   #erpyas-consent-dialog .ec-check-row {
-    display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px; margin: 0 0 12px;
-    border-radius: 12px; border: 1px solid #334155; background: #111a2e;
+    display: flex; align-items: flex-start; gap: 12px; padding: 14px; margin: 0 0 12px;
+    min-height: 52px; border-radius: 12px; border: 2px solid #ef4444;
+    background: rgba(239, 68, 68, 0.12); cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+  }
+  #erpyas-consent-dialog .ec-check-row:has(input:checked) {
+    border-color: #f87171; background: rgba(220, 38, 38, 0.22);
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.28);
   }
   #erpyas-consent-dialog .ec-check-row input[type="checkbox"] {
-    flex: 0 0 auto; width: 20px; height: 20px; margin-top: 2px; accent-color: #22d3ee; cursor: pointer;
+    -webkit-appearance: none; appearance: none;
+    display: inline-grid; place-content: center;
+    flex: 0 0 auto; inline-size: 26px; block-size: 26px; margin: 1px 0 0;
+    border-radius: 6px; border: 2.5px solid #ef4444;
+    background: rgba(239, 68, 68, 0.18);
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.24);
+    cursor: pointer;
+    transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
   }
-  #erpyas-consent-dialog .ec-check-row label { font-size: 0.85rem; line-height: 1.45; color: #e2e8f0; cursor: pointer; }
-  #erpyas-consent-dialog a { color: #22d3ee; text-underline-offset: 3px; }
-  #erpyas-consent-dialog .ec-err { margin: 0 0 12px; font-size: 0.84rem; color: #fca5a5; }
+  #erpyas-consent-dialog .ec-check-row input[type="checkbox"]::before {
+    content: "";
+    inline-size: 16px; block-size: 16px;
+    background-color: #ffffff;
+    -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'></polyline></svg>") no-repeat center / contain;
+    mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'></polyline></svg>") no-repeat center / contain;
+    transform: scale(0);
+    transition: transform 140ms ease;
+  }
+  #erpyas-consent-dialog .ec-check-row input[type="checkbox"]:checked {
+    background: #dc2626; border-color: #fca5a5;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.42);
+  }
+  #erpyas-consent-dialog .ec-check-row input[type="checkbox"]:checked::before {
+    transform: scale(1);
+  }
+  @media (forced-colors: active) {
+    #erpyas-consent-dialog .ec-check-row input[type="checkbox"]::before { background-color: CanvasText; }
+  }
+  #erpyas-consent-dialog .ec-check-row label { font-size: 0.88rem; line-height: 1.48; color: #f8fafc; font-weight: 500; cursor: pointer; }
+  #erpyas-consent-dialog a { color: #38bdf8; text-underline-offset: 3px; font-weight: 600; }
+  #erpyas-consent-dialog .ec-err { margin: 0 0 12px; font-size: 0.86rem; font-weight: 600; color: #fca5a5; }
   #erpyas-checkout-dialog .ecd-actions,
   #erpyas-consent-dialog .ecd-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
   #erpyas-checkout-dialog .ecd-btn,
@@ -3585,7 +3631,8 @@ document.addEventListener("DOMContentLoaded", () => {
   #erpyas-consent-dialog .ecd-btn-primary {
     border-color: rgba(34, 211, 238, 0.45); background: linear-gradient(135deg, #0891b2, #2563eb); color: #fff;
   }
-  #erpyas-consent-dialog :where(button, input, a):focus-visible,
+  #erpyas-consent-dialog .ec-check-row input[type="checkbox"]:focus-visible { outline: 3px solid #f87171; outline-offset: 3px; }
+  #erpyas-consent-dialog :where(button, a):focus-visible,
   #erpyas-checkout-dialog :where(button, a):focus-visible { outline: 3px solid #22d3ee; outline-offset: 3px; }
 </style>
 <dialog id="erpyas-consent-dialog" aria-labelledby="ec-title">

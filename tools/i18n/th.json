@@ -534,7 +534,6 @@
     "Cancel": "ยกเลิก",
     "Continue with Google →": "ดำเนินการต่อด้วย Google →",
     "<0>Billing &amp; cancellation reminder:</0> Your card statement shows <1>ERPYAS</1> via Stripe. You can cancel anytime in the ERPYAS app (<2>Settings → Account &amp; plan → Cancel plan</2>) — cancelling ends your plan immediately, removes remaining credits, and stops all future charges. Completed payments are non-refundable (except verified billing errors). Need help with a charge? Email <3>info@erpyas.com</3> with your 9-digit ID before contacting your bank. See full <4>Cancellation &amp; Refund Policy</4>.": "<0>การแจ้งเตือนเรื่องการเรียกเก็บเงินและการยกเลิก:</0> ใบแจ้งยอดบัตรของคุณจะแสดง <1>ERPYAS</1> ผ่าน Stripe คุณสามารถยกเลิกได้ทุกเมื่อในแอป ERPYAS (<2>การตั้งค่า → บัญชีและแพ็กเกจ → ยกเลิกแพ็กเกจ</2>) — การยกเลิกจะสิ้นสุดแพ็กเกจทันที ลบเครดิตคงเหลือ และหยุดการเรียกเก็บเงินในอนาคต การชำระเงินที่เสร็จสมบูรณ์ไม่คืนเงิน (ยกเว้นข้อผิดพลาดที่ตรวจสอบแล้ว) ต้องการความช่วยเหลือ? อีเมล <3>info@erpyas.com</3> พร้อมรหัส 9 หลักก่อนติดต่อธนาคาร ดู<4>นโยบายการยกเลิกและการคืนเงิน</4>ฉบับเต็ม",
-    "Already a customer? <0>Manage billing</0>: sign in with your Google account to switch or upgrade your plan, change your card, download receipts or cancel. Out of credits (0 left)? You can buy the same plan again or any new plan above — your previous subscription cancels automatically with no double charge. You can also cancel in the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>.": "เป็นลูกค้าอยู่แล้วหรือไม่? <0>จัดการการเรียกเก็บเงิน</0>: ลงชื่อเข้าใช้ด้วยบัญชี Google ของคุณเพื่อเปลี่ยนหรืออัปเกรดแพ็กเกจ เปลี่ยนบัตร ดาวน์โหลดใบเสร็จ หรือยกเลิก เครดิตหมด (เหลือ 0)? คุณสามารถซื้อแพ็กเกจเดิมอีกครั้งหรือแพ็กเกจใหม่ด้านบนได้เลย — การสมัครสมาชิกเดิมจะถูกยกเลิกอัตโนมัติโดยไม่เรียกเก็บซ้ำ คุณยังยกเลิกในแอป ERPYAS ได้ที่ <1>การตั้งค่า → บัญชีและแพ็กเกจ → ยกเลิกแพ็กเกจ</1>",
     "<0>Review</0> each draft against the attached original. Check held drafts first; the hold comment says why.": "<0>ตรวจสอบ</0>แบบร่างแต่ละฉบับเทียบกับต้นฉบับที่แนบไว้ ดูแบบร่างที่พักไว้ก่อน หมายเหตุการพักจะบอกเหตุผล",
     "Buy the same plan again or any new plan on our website (scanned invoices stay saved)": "ซื้อแพ็กเกจเดิมอีกครั้งหรือแพ็กเกจใหม่บนเว็บไซต์ของเรา (ใบแจ้งหนี้ที่สแกนไว้ยังคงอยู่)",
     "<0>Paid-plan consent &amp; billing audit proof</0> (for paid accounts, up to 400 days): verified Google email, timestamped Terms &amp; Refund Policy acceptance, checkout IP, Customer Service ID, renewal notice timestamps, and dispute-hold flags kept solely for tax/accounting compliance and chargeback defense.": "<0>หลักฐานความยินยอมและการตรวจสอบการเรียกเก็บเงินของแพ็กเกจแบบชำระเงิน</0> (สำหรับบัญชีแบบชำระเงิน สูงสุด 400 วัน): อีเมล Google ที่ยืนยันแล้ว บันทึกการยอมรับข้อกำหนดและนโยบายการคืนเงินพร้อมเวลา IP ขณะชำระเงิน รหัสบริการลูกค้า เวลาที่ส่งแจ้งเตือนการต่ออายุ และสถานะการระงับข้อพิพาท เก็บไว้เพื่อการปฏิบัติตามกฎหมายภาษี/บัญชีและการป้องกันการปฏิเสธรายการเท่านั้น",
@@ -601,7 +600,12 @@
     "Google Gemini Invoice Reading": "อ่านใบแจ้งหนี้ด้วย Google Gemini",
     "Verified ERPNext Drafts": "ฉบับร่าง ERPNext ที่ตรวจสอบแล้ว",
     "Smart Duplicate Protection": "ป้องกันเอกสารซ้ำอัจฉริยะ",
-    "CEO Mode Live Insights": "ข้อมูลผู้บริหารโหมด CEO"
+    "CEO Mode Live Insights": "ข้อมูลผู้บริหารโหมด CEO",
+    "<0/> <1>Stripe Billing Portal</1>": "<0/> <1>พอร์ทัลการเรียกเก็บเงิน Stripe</1>",
+    "Billing Management": "การจัดการการเรียกเก็บเงิน",
+    "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "เป็นลูกค้าอยู่แล้วใช่ไหม? ลงชื่อเข้าใช้ด้วยบัญชี Google เพื่อเปลี่ยนหรืออัปเกรดแพ็กเกจ อัปเดตบัตรชำระเงิน ดาวน์โหลดใบเสร็จ หรือยกเลิกได้ทุกเมื่อ เครดิตหมด (เหลือ 0)? เลือกแพ็กเกจใดก็ได้ด้านบน — การสมัครเดิมจะถูกยกเลิกอัตโนมัติโดยไม่เรียกเก็บซ้ำ",
+    "<0> <1/> <2>Open Stripe Billing Management</2> </0>": "<0> <1/> <2>เปิดการจัดการการเรียกเก็บเงิน Stripe</2> </0>",
+    "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "คุณยังยกเลิกได้ในแอป ERPYAS: <0>การตั้งค่า → บัญชีและแพ็กเกจ → ยกเลิกแพ็กเกจ</0>"
   },
   "js": {
     "Redirecting to Stripe...": "กำลังไปที่ Stripe...",
