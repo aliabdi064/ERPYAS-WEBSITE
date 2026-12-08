@@ -2,6 +2,7 @@
 <html lang="ar" dir="rtl" class="dark scroll-smooth">
 <head>
 <meta charset="UTF-8">
+<script>if(location.hash&&location.hash.length>1){document.documentElement.classList.add("hash-nav");}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -956,6 +957,11 @@ section[id] {
 footer {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 420px;
+}
+html.hash-nav section[id],
+html.hash-nav footer {
+    content-visibility: visible;
+    contain-intrinsic-size: none;
 }
 
 /* iOS Safari (all orientations & iPads via -webkit-touch-callout) & Mobile GPU/Memory Protection.
@@ -3349,7 +3355,7 @@ function selectSelfServePlan(planName, price, volume) {
   }
 }
 
-function scrollToSection(id){const target=document.getElementById(id);if(!target)return;const mobileMenu=document.getElementById("mobile-menu"),menuBtn=document.getElementById("mobile-menu-btn");mobileMenu&&!mobileMenu.classList.contains("hidden")&&(mobileMenu.classList.add("hidden"),menuBtn&&menuBtn.setAttribute("aria-expanded","false")),requestAnimationFrame(()=>{const nav=document.getElementById("navbar"),navHeight=nav?nav.offsetHeight:80,scrollY=window.pageYOffset||window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,elementPosition=target.getBoundingClientRect().top+scrollY,offsetPosition=Math.max(0,elementPosition-navHeight);try{window.scrollTo({top:offsetPosition,behavior:"smooth"})}catch(e){window.scrollTo(0,offsetPosition)}})}function openEarlyAccessModal(){currentSelectedPlan=null;const headline=document.getElementById("modal-headline"),submitBtn=document.getElementById("submit-btn");headline&&(headline.innerHTML='انضم إلى النسخة التجريبية للمؤسسات من <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span>'),submitBtn&&(submitBtn.innerText="اطلب موعد إعداد مميز",refreshIcons());const modal=document.getElementById("early-access-modal");if(modal){modal.classList.remove("hidden"),document.body.style.overflow="hidden";const firstInput=document.getElementById("lead-email");firstInput&&!window.matchMedia("(pointer: coarse)").matches&&setTimeout(()=>firstInput.focus(),80)}}function closeEarlyAccessModal(){const modal=document.getElementById("early-access-modal");modal&&(modal.classList.add("hidden"),document.body.style.overflow=""),currentSelectedPlan=null;const headline=document.getElementById("modal-headline"),submitBtn=document.getElementById("submit-btn");headline&&(headline.innerHTML='انضم إلى النسخة التجريبية للمؤسسات من <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span>'),submitBtn&&(submitBtn.innerText="اطلب موعد إعداد مميز",refreshIcons())}document.addEventListener("touchstart",function(){},{passive:!0});window.addEventListener("load",()=>{refreshIcons();
+function scrollToSection(id){document.documentElement.classList.add("hash-nav");const target=document.getElementById(id);if(!target)return;const mobileMenu=document.getElementById("mobile-menu"),menuBtn=document.getElementById("mobile-menu-btn");mobileMenu&&!mobileMenu.classList.contains("hidden")&&(mobileMenu.classList.add("hidden"),menuBtn&&menuBtn.setAttribute("aria-expanded","false")),requestAnimationFrame(()=>{const nav=document.getElementById("navbar"),navHeight=nav?nav.offsetHeight:80,scrollY=window.pageYOffset||window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,elementPosition=target.getBoundingClientRect().top+scrollY,offsetPosition=Math.max(0,elementPosition-navHeight);try{window.scrollTo({top:offsetPosition,behavior:"smooth"})}catch(e){window.scrollTo(0,offsetPosition)}})}function openEarlyAccessModal(){currentSelectedPlan=null;const headline=document.getElementById("modal-headline"),submitBtn=document.getElementById("submit-btn");headline&&(headline.innerHTML='انضم إلى النسخة التجريبية للمؤسسات من <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span>'),submitBtn&&(submitBtn.innerText="اطلب موعد إعداد مميز",refreshIcons());const modal=document.getElementById("early-access-modal");if(modal){modal.classList.remove("hidden"),document.body.style.overflow="hidden";const firstInput=document.getElementById("lead-email");firstInput&&!window.matchMedia("(pointer: coarse)").matches&&setTimeout(()=>firstInput.focus(),80)}}function closeEarlyAccessModal(){const modal=document.getElementById("early-access-modal");modal&&(modal.classList.add("hidden"),document.body.style.overflow=""),currentSelectedPlan=null;const headline=document.getElementById("modal-headline"),submitBtn=document.getElementById("submit-btn");headline&&(headline.innerHTML='انضم إلى النسخة التجريبية للمؤسسات من <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span>'),submitBtn&&(submitBtn.innerText="اطلب موعد إعداد مميز",refreshIcons())}document.addEventListener("touchstart",function(){},{passive:!0});window.addEventListener("load",()=>{refreshIcons();
 // Spotlight Effect for Glass Cards
 if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     document.querySelectorAll('.spotlight-wrapper, .spotlight-card').forEach(wrapper => {
@@ -3509,12 +3515,46 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   document.querySelectorAll(".play-soon").forEach(function (e) { e.hidden = true; });
 })();
-// A link to a FAQ answer (e.g. www.erpyas.com/#refunds from Stripe's billing page) opens it.
+// Direct hash navigation (e.g. www.erpyas.com/#pricing from the app or #refunds from Stripe)
+// disables content-visibility deferral and realigns after fonts/images settle so phones land
+// squarely on the target section every time.
 (function () {
+  var userMoved = false;
+  function stopAlign() { userMoved = true; }
+  ["touchstart", "wheel", "pointerdown", "keydown"].forEach(function (ev) {
+    window.addEventListener(ev, stopAlign, { passive: true, once: true });
+  });
+  function jumpToTarget(el, id) {
+    if (!el || userMoved) return;
+    if (el.tagName === "DETAILS") { el.open = true; }
+    el.querySelectorAll(".reveal, .reveal-stagger").forEach(function (r) {
+      r.classList.add("is-visible", "active");
+    });
+    var nav = document.getElementById("navbar");
+    var navH = nav ? nav.offsetHeight : 76;
+    var extra = id === "pricing" ? 48 : 0;
+    var y = Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - navH + extra));
+    window.scrollTo({ top: y, behavior: "instant" });
+  }
   function openFromHash() {
     var id = decodeURIComponent(location.hash.slice(1));
-    var el = id ? document.getElementById(id) : null;
-    if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView({ block: "start" }); }
+    if (!id) return;
+    document.documentElement.classList.add("hash-nav");
+    var el = document.getElementById(id);
+    if (!el) return;
+    userMoved = false;
+    requestAnimationFrame(function () {
+      jumpToTarget(el, id);
+      requestAnimationFrame(function () { jumpToTarget(el, id); });
+    });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { jumpToTarget(el, id); }).catch(function () {});
+    }
+    setTimeout(function () { jumpToTarget(el, id); }, 300);
+    setTimeout(function () { jumpToTarget(el, id); }, 800);
+    window.addEventListener("load", function () {
+      requestAnimationFrame(function () { jumpToTarget(el, id); });
+    }, { once: true });
   }
   window.addEventListener("hashchange", openFromHash);
   openFromHash();
