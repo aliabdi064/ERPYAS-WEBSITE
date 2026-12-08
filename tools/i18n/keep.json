@@ -1,8 +1,8 @@
 {
  "_": "English texts that stay as they are in every language: names, plan names, codes and sample data.",
  "keep": [
-  "<0>dashboard.erpyas.local</0>", "<0> ROUNDTRIP: 3.8s </0>", "Gemini", "<0>NODE_STATUS: ONLINE</0>",
-  "<0>SDUI_ROUTER: ACTIVE</0>", "<0>AUTOSCALE: ON</0>", "<0> <1/> erpyas.core / pipeline.overview </0>",
+  "<0>dashboard.erpyas.local</0>", "<0> ROUNDTRIP: &lt;4.5s </0>", "Google Gemini", "<0>NODE_STATUS: ONLINE</0>",
+  "<0>LIVE INSIGHTS: ACTIVE</0>", "<0>AUTOSCALE: ON</0>", "<0> <1/> erpyas / workflow.overview </0>",
   "Apex Logistics Global", "PINV-2026-0842", "Caledonian Freight Ltd", "PINV-2026-0839", "Nordic Timber Supplies",
   "PINV-2026-0831", "£15/hr", "£35/hr", "£60/hr",
   "<0>STARTER</0>", "Starter", "<0>BUSINESS</0>", "Business", "<0>GROWTH</0>", "Growth", "<0>SCALE</0>", "Scale",
