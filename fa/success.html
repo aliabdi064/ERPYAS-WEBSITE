@@ -83,14 +83,13 @@ body {
             <i data-lucide="check" class="w-8 h-8 stroke-[3]"></i>
         </div>
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-semibold uppercase tracking-wider mb-2">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
-            <span id="status-pill">Checkout Submitted via Stripe</span>
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> <span id="status-pill">پرداخت از طریق Stripe ثبت شد</span>
         </div>
         <h1 id="success-headline" class="text-3xl sm:text-4xl font-display font-black text-white tracking-tight">
-            Thank You — Order Received
+            سپاسگزاریم — سفارش دریافت شد
         </h1>
         <p id="success-subtext" class="text-gray-400 text-sm sm:text-base mt-2 max-w-lg mx-auto font-light">
-            Card payments activate within seconds; bank debits (SEPA/ACH/BACS) activate automatically once Stripe confirms settlement.
+            پرداخت با کارت طی چند ثانیه فعال می‌شود؛ برداشت‌های بانکی (SEPA/ACH/BACS) به‌محض تأیید تسویه توسط Stripe به‌طور خودکار فعال می‌شوند.
         </p>
     </div>
 
@@ -107,7 +106,7 @@ body {
             <div>
                 <div class="text-[11px] font-mono text-gray-400 uppercase tracking-wider mb-1">کلید پشتیبانی 9 رقمی شما</div>
                 <div id="customer-service-id" class="text-2xl sm:text-3xl font-mono font-black tracking-widest text-cyan-300">
-                    Loading…
+                    در حال بارگذاری…
                 </div>
             </div>
             <button type="button" onclick="copyServiceId()" id="copy-btn" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-400/40 font-mono font-bold text-xs flex items-center justify-center gap-2 transition-all group no-print cursor-pointer">
@@ -118,7 +117,7 @@ body {
         <div class="mt-4 flex items-start gap-2.5 text-xs text-gray-300 font-light">
             <i data-lucide="info" class="w-4 h-4 text-cyan-400 flex-shrink-0 mt-0.5"></i>
             <p>
-                Quote this <strong>9-digit ID</strong> whenever you email <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> so our support team can locate your account and billing records quickly.
+                هر زمان به <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> ایمیل می‌زنید این <strong>شناسه ۹ رقمی</strong> را ذکر کنید تا تیم پشتیبانی حساب و سوابق صورت‌حساب شما را سریع پیدا کند.
             </p>
         </div>
     </div>
@@ -132,28 +131,19 @@ body {
 
         <div class="space-y-3.5 text-xs sm:text-sm font-mono">
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Checkout Status:</span>
-                <span id="sub-status-text" class="text-emerald-400 font-bold inline-flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    SUBMITTED TO STRIPE
-                </span>
+                <span class="text-gray-400">وضعیت پرداخت:</span> <span id="sub-status-text" class="text-emerald-400 font-bold inline-flex items-center gap-1.5"> <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> ارسال‌شده به STRIPE </span>
             </div>
             <div class="flex justify-between items-center text-gray-300" id="plan-row" style="display:none">
-                <span class="text-gray-400">Selected Plan:</span>
-                <span id="receipt-plan" class="text-white font-semibold"></span>
+                <span class="text-gray-400">طرح انتخابی:</span> <span id="receipt-plan" class="text-white font-semibold"></span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
                 <span class="text-gray-400">درگاه پرداخت:</span> <span class="text-white font-semibold">رمزگذاری‌شده با Stripe (PCI-DSS سطح 1)</span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Stripe Session Ref:</span>
-                <span id="stripe-session-id" class="text-cyan-400 truncate max-w-[200px] sm:max-w-[320px] font-mono">
-                    Checking session…
-                </span>
+                <span class="text-gray-400">مرجع نشست Stripe:</span> <span id="stripe-session-id" class="text-cyan-400 truncate max-w-[200px] sm:max-w-[320px] font-mono"> در حال بررسی نشست… </span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Support Contact:</span>
-                <span class="text-violet-300 font-bold">info@erpyas.com</span>
+                <span class="text-gray-400">تماس پشتیبانی:</span> <span class="text-violet-300 font-bold">info@erpyas.com</span>
             </div>
         </div>
 
@@ -161,7 +151,7 @@ body {
         <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-3 text-xs text-gray-300 bg-white/[0.02] p-3.5 rounded-xl border border-white/5">
             <i data-lucide="mail-check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
             <div>
-                An official payment receipt and invoice is automatically emailed to your checkout address by <strong>Stripe</strong> once payment clears.
+                به‌محض تسویه پرداخت، رسید و فاکتور رسمی پرداخت به‌طور خودکار توسط <strong>Stripe</strong> به ایمیل پرداخت شما ارسال می‌شود.
             </div>
         </div>
 
@@ -277,7 +267,7 @@ window.addEventListener("DOMContentLoaded", async () => {
 
     const sessionRefEl = document.getElementById("stripe-session-id");
     if (sessionRefEl) {
-        sessionRefEl.innerText = sessionId ? sessionId : "Not provided — open from Stripe confirmation link";
+        sessionRefEl.innerText = sessionId ? sessionId : "ارائه نشده — از لینک تأیید Stripe باز کنید";
     }
 
     const statusTextEl = document.getElementById("sub-status-text");
@@ -287,17 +277,17 @@ window.addEventListener("DOMContentLoaded", async () => {
     // Compute & Display 9-digit Service ID only when a real Stripe Checkout Session ID is present
     const serviceId = await computeServiceId(sessionId);
     if (serviceId) {
-        if (statusTextEl) statusTextEl.innerText = "CONFIRMED — ACTIVATING IN APP";
-        if (pillEl) pillEl.innerText = "Stripe Checkout Completed";
-        if (headlineEl) headlineEl.innerText = "Payment Received — Plan Activating";
+        if (statusTextEl) statusTextEl.innerText = "تأیید شد — در حال فعال‌سازی در برنامه";
+        if (pillEl) pillEl.innerText = "پرداخت Stripe تکمیل شد";
+        if (headlineEl) headlineEl.innerText = "پرداخت دریافت شد — طرح در حال فعال‌سازی است";
     } else {
-        if (statusTextEl) statusTextEl.innerText = "NO SESSION ID PROVIDED";
-        if (pillEl) pillEl.innerText = "Open From Stripe Confirmation";
-        if (headlineEl) headlineEl.innerText = "Check Your ERPYAS App";
+        if (statusTextEl) statusTextEl.innerText = "شناسه نشست ارائه نشده است";
+        if (pillEl) pillEl.innerText = "از ایمیل تأیید Stripe باز کنید";
+        if (headlineEl) headlineEl.innerText = "برنامه ERPYAS خود را بررسی کنید";
     }
     const serviceIdEl = document.getElementById("customer-service-id");
     if (serviceIdEl) {
-        serviceIdEl.innerText = serviceId || "Check Settings → Account & plan in the app";
+        serviceIdEl.innerText = serviceId || "در برنامه به تنظیمات ← حساب و طرح بروید";
     }
 
     // Update Support email link with ID in subject

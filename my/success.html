@@ -83,14 +83,13 @@ body {
             <i data-lucide="check" class="w-8 h-8 stroke-[3]"></i>
         </div>
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/70 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-semibold uppercase tracking-wider mb-2">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
-            <span id="status-pill">Checkout Submitted via Stripe</span>
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> <span id="status-pill">Stripe မှတစ်ဆင့် ငွေပေးချေမှု တင်သွင်းပြီးပါပြီ</span>
         </div>
         <h1 id="success-headline" class="text-3xl sm:text-4xl font-display font-black text-white tracking-tight">
-            Thank You — Order Received
+            ကျေးဇူးတင်ပါသည် — အော်ဒါလက်ခံရရှိပါပြီ
         </h1>
         <p id="success-subtext" class="text-gray-400 text-sm sm:text-base mt-2 max-w-lg mx-auto font-light">
-            Card payments activate within seconds; bank debits (SEPA/ACH/BACS) activate automatically once Stripe confirms settlement.
+            ကတ်ငွေပေးချေမှုများသည် စက္ကန့်ပိုင်းအတွင်း အသက်ဝင်ပါသည်; ဘဏ်မှဖြတ်တောက်မှုများ (SEPA/ACH/BACS) သည် Stripe က ငွေရှင်းပြီးကြောင်း အတည်ပြုသည်နှင့် အလိုအလျောက် အသက်ဝင်ပါမည်။
         </p>
     </div>
 
@@ -107,7 +106,7 @@ body {
             <div>
                 <div class="text-[11px] font-mono text-gray-400 uppercase tracking-wider mb-1">သင့် 9 လုံးပါ အကူအညီ key</div>
                 <div id="customer-service-id" class="text-2xl sm:text-3xl font-mono font-black tracking-widest text-cyan-300">
-                    Loading…
+                    ဖွင့်နေသည်…
                 </div>
             </div>
             <button type="button" onclick="copyServiceId()" id="copy-btn" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-400/40 font-mono font-bold text-xs flex items-center justify-center gap-2 transition-all group no-print cursor-pointer">
@@ -118,7 +117,7 @@ body {
         <div class="mt-4 flex items-start gap-2.5 text-xs text-gray-300 font-light">
             <i data-lucide="info" class="w-4 h-4 text-cyan-400 flex-shrink-0 mt-0.5"></i>
             <p>
-                Quote this <strong>9-digit ID</strong> whenever you email <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> so our support team can locate your account and billing records quickly.
+                <a href="mailto:info@erpyas.com" class="text-cyan-400 underline">info@erpyas.com</a> သို့ အီးမေးလ်ပို့တိုင်း ဤ <strong>ဂဏန်း 9 လုံး ID</strong> ကို ထည့်သွင်းဖော်ပြပါ၊ သို့မှသာ ကျွန်ုပ်တို့၏ ပံ့ပိုးရေးအဖွဲ့က သင့်အကောင့်နှင့် ငွေတောင်းခံမှုမှတ်တမ်းများကို လျင်မြန်စွာ ရှာဖွေနိုင်မည်ဖြစ်သည်။
             </p>
         </div>
     </div>
@@ -132,28 +131,19 @@ body {
 
         <div class="space-y-3.5 text-xs sm:text-sm font-mono">
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Checkout Status:</span>
-                <span id="sub-status-text" class="text-emerald-400 font-bold inline-flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    SUBMITTED TO STRIPE
-                </span>
+                <span class="text-gray-400">ငွေပေးချေမှုအခြေအနေ:</span> <span id="sub-status-text" class="text-emerald-400 font-bold inline-flex items-center gap-1.5"> <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> STRIPE သို့ တင်သွင်းပြီး </span>
             </div>
             <div class="flex justify-between items-center text-gray-300" id="plan-row" style="display:none">
-                <span class="text-gray-400">Selected Plan:</span>
-                <span id="receipt-plan" class="text-white font-semibold"></span>
+                <span class="text-gray-400">ရွေးချယ်ထားသော အစီအစဉ်:</span> <span id="receipt-plan" class="text-white font-semibold"></span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
                 <span class="text-gray-400">ငွေပေးချေမှု လမ်းကြောင်း-</span> <span class="text-white font-semibold">Stripe စာဝှက်ထား (PCI-DSS Level 1)</span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Stripe Session Ref:</span>
-                <span id="stripe-session-id" class="text-cyan-400 truncate max-w-[200px] sm:max-w-[320px] font-mono">
-                    Checking session…
-                </span>
+                <span class="text-gray-400">Stripe စက်ရှင်အညွှန်း:</span> <span id="stripe-session-id" class="text-cyan-400 truncate max-w-[200px] sm:max-w-[320px] font-mono"> စက်ရှင်စစ်ဆေးနေသည်… </span>
             </div>
             <div class="flex justify-between items-center text-gray-300">
-                <span class="text-gray-400">Support Contact:</span>
-                <span class="text-violet-300 font-bold">info@erpyas.com</span>
+                <span class="text-gray-400">ပံ့ပိုးရေးဆက်သွယ်ရန်:</span> <span class="text-violet-300 font-bold">info@erpyas.com</span>
             </div>
         </div>
 
@@ -161,7 +151,7 @@ body {
         <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-3 text-xs text-gray-300 bg-white/[0.02] p-3.5 rounded-xl border border-white/5">
             <i data-lucide="mail-check" class="w-5 h-5 text-emerald-400 flex-shrink-0"></i>
             <div>
-                An official payment receipt and invoice is automatically emailed to your checkout address by <strong>Stripe</strong> once payment clears.
+                ငွေပေးချေမှုပြီးမြောက်သည်နှင့် တရားဝင်ငွေပေးချေပြေစာနှင့် ငွေတောင်းခံလွှာကို <strong>Stripe</strong> မှ သင့်ငွေပေးချေအီးမေးလ်သို့ အလိုအလျောက် ပေးပို့ပါမည်။
             </div>
         </div>
 
@@ -277,7 +267,7 @@ window.addEventListener("DOMContentLoaded", async () => {
 
     const sessionRefEl = document.getElementById("stripe-session-id");
     if (sessionRefEl) {
-        sessionRefEl.innerText = sessionId ? sessionId : "Not provided — open from Stripe confirmation link";
+        sessionRefEl.innerText = sessionId ? sessionId : "မပါဝင်ပါ — Stripe အတည်ပြုလင့်ခ်မှ ဖွင့်ပါ";
     }
 
     const statusTextEl = document.getElementById("sub-status-text");
@@ -287,17 +277,17 @@ window.addEventListener("DOMContentLoaded", async () => {
     // Compute & Display 9-digit Service ID only when a real Stripe Checkout Session ID is present
     const serviceId = await computeServiceId(sessionId);
     if (serviceId) {
-        if (statusTextEl) statusTextEl.innerText = "CONFIRMED — ACTIVATING IN APP";
-        if (pillEl) pillEl.innerText = "Stripe Checkout Completed";
-        if (headlineEl) headlineEl.innerText = "Payment Received — Plan Activating";
+        if (statusTextEl) statusTextEl.innerText = "အတည်ပြုပြီး — အက်ပ်တွင် အသက်သွင်းနေသည်";
+        if (pillEl) pillEl.innerText = "Stripe ငွေပေးချေမှု ပြီးမြောက်ပါပြီ";
+        if (headlineEl) headlineEl.innerText = "ငွေပေးချေမှုလက်ခံရရှိပြီး — အစီအစဉ် အသက်သွင်းနေသည်";
     } else {
-        if (statusTextEl) statusTextEl.innerText = "NO SESSION ID PROVIDED";
-        if (pillEl) pillEl.innerText = "Open From Stripe Confirmation";
-        if (headlineEl) headlineEl.innerText = "Check Your ERPYAS App";
+        if (statusTextEl) statusTextEl.innerText = "စက်ရှင် ID မပါဝင်ပါ";
+        if (pillEl) pillEl.innerText = "Stripe အတည်ပြုချက်မှ ဖွင့်ပါ";
+        if (headlineEl) headlineEl.innerText = "သင့် ERPYAS အက်ပ်ကို စစ်ဆေးပါ";
     }
     const serviceIdEl = document.getElementById("customer-service-id");
     if (serviceIdEl) {
-        serviceIdEl.innerText = serviceId || "Check Settings → Account & plan in the app";
+        serviceIdEl.innerText = serviceId || "အက်ပ်တွင် ဆက်တင် → အကောင့်နှင့် အစီအစဉ် ကို စစ်ဆေးပါ";
     }
 
     // Update Support email link with ID in subject
