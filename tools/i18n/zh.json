@@ -605,7 +605,9 @@
     "Billing Management": "账单管理",
     "Already a customer? Sign in with your Google account to switch or upgrade your plan, update your payment card, download receipts, or cancel anytime. Out of credits (0 left)? Choose any plan above — your previous subscription cancels automatically with no double charge.": "已经是客户？使用您的 Google 账号登录即可切换或升级套餐、更新付款卡、下载收据或随时取消。额度用完了（剩余 0）？直接在上方选择任意套餐——原有订阅会自动取消，绝不重复扣费。",
     "You can also cancel in the ERPYAS app: <0>Settings → Account &amp; plan → Cancel plan</0>.": "您也可以在 ERPYAS 应用中取消：<0>设置 → 账号与套餐 → 取消套餐</0>。",
-    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>账单管理</2> <3/> </0>"
+    "<0> <1/> <2>Billing Management</2> <3/> </0>": "<0> <1/> <2>账单管理</2> <3/> </0>",
+    "<0>How do foreign-currency invoices work in ERPNext?</0><1/>": "<0>外币发票在 ERPNext 中如何处理？</0><1/>",
+    "ERPYAS reads the currency printed on each invoice and automatically matches a Payable account in that currency if one exists in your ERPNext Chart of Accounts. If your company receives invoices in other currencies (for example EUR, USD or CNY in a GBP company), either enable <0>Allow multi-currency invoices against single party account</0> in ERPNext (<1>Accounting → Accounts Settings</1>) or create a dedicated Payable account per foreign currency. If ERPNext rejects an invoice due to a currency mismatch, the app shows a currency mismatch notice in your Outbox and the page credit is used as normal.": "ERPYAS 会读取每张发票上印刷的币种；如果您的 ERPNext 会计科目表中已有该币种的应付（Payable）科目，系统会自动匹配。 如果贵公司会收到其他币种的发票（例如 GBP 公司收到 EUR、USD 或 CNY 发票），请在 ERPNext（<1>Accounting → Accounts Settings</1>）中启用 <0>Allow multi-currency invoices against single party account</0>，或为每种外币单独创建一个应付科目。 如果 ERPNext 因货币不匹配拒绝该发票，应用会在发件箱中显示货币不匹配提示，并按正常标准扣除页面额度。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",
