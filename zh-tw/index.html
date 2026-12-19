@@ -3007,6 +3007,7 @@ info@erpyas.com
 <li>增值稅 / 銷售稅、運費和類似費用記為一行稅費。</li>
 </ul>
 <p>這樣草稿與發票金額完全一致。</p></div></details>
+<details class="faq-item"><summary><span>為什麼 ERPYAS 在 ERPNext 中以 &quot;Actual&quot; 類型記帳增值稅，以及按稅率區分的進項稅科目如何運作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 以 <strong>Type = Actual</strong> 記錄供應商增值稅，讓每張草稿與合法紙本發票分毫不差——即使是混合稅率或特殊進位的帳單——也無需設定任何稅務範本。它會自動借記您的增值稅科目（可直接用於 ERPNext 的 <strong>General Ledger</strong> 與 <strong>Purchase Register</strong>）。如果您的會計科目表中設有按稅率區分的進項稅科目（例如 <code>Input VAT 20%</code>、<code>Input VAT 5%</code> 或 <code>Vorsteuer 19%</code>），ERPYAS 會自動將每個票面稅率路由至對應的 Account Head。</p></div></details>
 <details class="faq-item"><summary><span>已付還是未付？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>未付款：每份草稿都按賒帳（稍後付款）記帳，記入供應商的應付帳款科目，即 ERPNext 中的<strong>Credit To</strong>（應付帳款）。掃描前，用<strong>賒帳</strong>按鈕選擇該科目：<strong>預設</strong>（ERPNext 自己的預設科目）或您的某個應付科目。</p></div></details>
 <details class="faq-item"><summary><span>使用哪個費用科目？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
 <li><strong>您選擇的科目</strong>，在掃描按鈕上方的借方標籤中選擇。</li>
