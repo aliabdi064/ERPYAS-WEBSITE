@@ -14,9 +14,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <title>ERPYAS.AI — 企业级自主财务与运营智能</title>
-<meta name="description" content="企业级 AI 中间件，借助 Google Gemini 和 Google Cloud，在 4.5 秒内将纸质单据接入 ERPNext 账簿。">
+<meta name="description" content="基于 Google Cloud 无服务器架构与 Google Gemini 的 AI 驱动 ERP 自动化平台，在 4.5 秒内将纸质和 PDF 发票准确对接至 ERPNext 账簿。">
 <meta property="og:title" content="ERPYAS.AI — 企业级自主财务与运营智能">
-<meta property="og:description" content="企业级 AI 中间件：在 4.5 秒内把纸质单据变成 ERPNext 账簿记录，AI 不做任何数学计算，杜绝算错。">
+<meta property="og:description" content="AI 驱动的 ERP 自动化，4.5 秒内将供应商发票转为经核验的 ERPNext 草稿，全程具备人工监督与双人复核（Maker-Checker）控制。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.erpyas.com/zh/">
 <meta property="og:image" content="https://www.erpyas.com/img/erpyas-og.png">
@@ -1319,7 +1319,7 @@ html.hash-nav footer {
 <button type="button" onclick='window.scrollTo({top:0,behavior:"smooth"})' class="flex items-center gap-2.5 group text-left">
 <img src="/img/erpyas-logo-192.webp" width="44" height="44" fetchpriority="high" decoding="async" alt="ERPYAS 标志" class="w-11 h-11 rounded-full shadow-lg shadow-cyan-500/20 group-hover:shadow-violet-500/35 transition-all duration-300 group-hover:scale-105">
 <div class="flex flex-col">
-<span class="text-2xl font-black tracking-tight flex items-center font-sans"> <span class="text-cyan-400 font-black">ERP</span> <span class="text-violet-400 font-black ml-1.5">YAS</span> <span class="text-cyan-400 font-black ml-1.5">AI</span> </span> <span class="text-[10px] font-mono tracking-widest text-gray-400 uppercase -mt-0.5 font-semibold">企业中间件</span>
+<span class="text-2xl font-black tracking-tight flex items-center font-sans"> <span class="text-cyan-400 font-black">ERP</span> <span class="text-violet-400 font-black ml-1.5">YAS</span> <span class="text-cyan-400 font-black ml-1.5">AI</span> </span> <span class="text-[10px] font-mono tracking-widest text-gray-400 uppercase -mt-0.5 font-semibold">企业级 AI 平台</span>
 </div>
 </button>
 </div>
@@ -1385,7 +1385,7 @@ html.hash-nav footer {
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div class="flex justify-center mb-6">
 <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card mb-2 animate-float">
-<span class="eye-catcher-dot"></span> <span class="text-xs font-mono font-semibold tracking-wider uppercase text-gray-200">新一代自主中间件</span> <span class="text-gray-500">|</span> <span class="text-cyan-400 font-mono font-bold">&lt; 4.5 秒完成账簿校验</span>
+<span class="eye-catcher-dot"></span> <span class="text-xs font-mono font-semibold tracking-wider uppercase text-gray-200">增强型财务智能</span> <span class="text-gray-500">|</span> <span class="text-cyan-400 font-mono font-bold">&lt; 4.5秒账簿核验</span>
 </div>
 </div>
 <div class="hero-animated-statement-wrap is-visible">
@@ -1550,15 +1550,15 @@ html.hash-nav footer {
 </div>
 <div class="glass-card glass-card-hover spotlight-card p-5 rounded-2xl text-center">
 <div class="text-2xl lg:text-3xl font-extrabold text-violet-400 font-mono"><span class="count-target" data-count-to="99.8" data-suffix="%" data-decimals="1">0</span></div>
-<div class="text-xs text-gray-400 font-medium mt-1">多模态结构匹配</div>
+<div class="text-xs text-gray-400 font-medium mt-1">自动化发票精准度</div>
 </div>
 <div class="glass-card glass-card-hover p-5 rounded-2xl text-center col-span-2 sm:col-span-1">
-<div class="text-2xl lg:text-3xl font-extrabold text-amber-400 font-mono">&lt; $<span class="count-target" data-count-to="0.002" data-suffix="" data-decimals="3">0</span></div>
-<div class="text-xs text-gray-400 font-medium mt-1">每次扫描的计算成本</div>
+<div class="text-2xl lg:text-3xl font-extrabold text-amber-400 font-mono"><span class="count-target" data-count-to="20" data-suffix="+" data-decimals="0">0</span></div>
+<div class="text-xs text-gray-400 font-medium mt-1">支持语言数量</div>
 </div>
 </div>
 <div class="mt-12 flex flex-wrap justify-center items-center gap-3 text-xs font-mono text-gray-400 uppercase tracking-wider">
-<span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Gemini</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Cloud 基础设施</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">ERPNext Frappe 框架</span>
+<span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Gemini</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Cloud 基础设施</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">ERPNext 原生集成</span>
 </div>
 </div>
 </div>
@@ -1754,10 +1754,10 @@ html.hash-nav footer {
     <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center mb-6 shadow-sm">
       <i data-lucide="sparkles" class="w-6 h-6 text-cyan-400"></i>
     </div>
-    <div class="text-[11px] font-mono font-bold text-cyan-400 tracking-widest uppercase mb-2">多模态认知层</div>
-    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">语义 AI 提取</h3>
+    <div class="text-[11px] font-mono font-bold text-cyan-400 tracking-widest uppercase mb-2">AI 文档智能</div>
+    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">智能发票识别</h3>
     <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-8">
-      告别脆弱且依赖模板的传统 OCR，ERPYAS 使用 Google Gemini 无需配置模板即可识别多变的供应商版式、多页 PDF 和不完美的单据。
+      由 Google Gemini 驱动，ERPYAS 可直接识别全球各类供应商发票、收据和多页 PDF，无需配置任何模板。
     </p>
   </div>
   <div class="pt-5 border-t border-white/10 flex items-center justify-between text-[11px] font-mono font-bold text-gray-400 uppercase tracking-wide">
@@ -1771,10 +1771,10 @@ html.hash-nav footer {
     <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-6 shadow-sm">
       <i data-lucide="lock" class="w-6 h-6 text-emerald-400"></i>
     </div>
-    <div class="text-[11px] font-mono font-bold text-emerald-400 tracking-widest uppercase mb-2">零留存通道</div>
-    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">加密与财务完整性</h3>
+    <div class="text-[11px] font-mono font-bold text-emerald-400 tracking-widest uppercase mb-2">零存储隐私保护</div>
+    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">人工监督与双人复核</h3>
     <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-8">
-      系统只是一个无状态的通道：提取一结束，敏感的企业单据就立即从服务器内存中消失，确保数据绝对私密。严格的人工把关（HITL）流程保证 AI 只生成草稿，最终的财务决定权和责任始终属于持证的会计人员。
+      ERPYAS 绝不永久归档您的发票。文档在严格的双人复核监督下安全进入您的 ERPNext 草稿区，最终审批与财务权限完全归属您的会计团队。
     </p>
   </div>
   <div class="pt-5 border-t border-white/10 flex items-center justify-between text-[11px] font-mono font-bold text-gray-400 uppercase tracking-wide">
@@ -2667,10 +2667,10 @@ document.addEventListener("DOMContentLoaded", function() {
 <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> 符合 SOC2 与 GDPR 的架构
 </div>
 <h2 class="text-3xl sm:text-5xl font-display font-bold text-white mb-6">
-<div class="section-flare" aria-hidden="true"></div>全球合规与 <br/> <span class="text-gradient">易失性内存保护。</span>
+<div class="section-flare" aria-hidden="true"></div>全球合规与 <br/> <span class="text-gradient">零存储数据隐私。</span>
 </h2>
 <p class="text-gray-300 text-base mb-8 leading-relaxed">
-<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 以 ERPNext 作为最终的账簿权威。我们奉行<strong>绝对无状态原则</strong>：中间件只在易失性内存中处理单据，提取一结束，敏感单据即刻消失。
+<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 以您的 ERPNext 作为唯一财务真实账源。我们严格执行<strong>零存储隐私</strong>模式——敏感的供应商发票直接送达您的 ERPNext 草稿，绝不在我们的服务器上留档。
 </p>
 </div>
 </div>
@@ -2757,7 +2757,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 <div class="glass-card rounded-3xl p-8 sm:p-12 border border-white/10 mb-20 text-center relative overflow-hidden shadow-2xl">
 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 text-xs font-mono font-semibold uppercase tracking-wider mb-4">
-<i data-lucide="layers" class="w-3.5 h-3.5 text-cyan-400"></i> 无状态计算 • 关系型确定性
+<i data-lucide="layers" class="w-3.5 h-3.5 text-cyan-400"></i> 无服务器云端扩展 • 经核验的 ERPNext 账务
 </div>
 <h3 class="text-2xl sm:text-3xl font-display font-bold text-white mb-4">2026 年现代基础设施</h3>
 <p class="text-gray-300 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed mb-8">
@@ -2793,7 +2793,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 <p class="text-cyan-400 font-mono text-xs font-semibold mb-2">创始人、CEO 兼 AI 系统架构师</p>
 <p class="text-gray-300 text-xs leading-relaxed">
-专注于分布式无服务器系统、多模态 AI 中间件和企业会计集成。常驻苏格兰爱丁堡。
+专注于分布式无服务器云系统、增强型 AI 财务自动化与企业级 ERP 集成。总部位于苏格兰爱丁堡。
 </p>
 <a href="mailto:info@erpyas.com" class="inline-flex items-center gap-1.5 text-xs text-cyan-400 hover:text-white mt-3 font-semibold">
 <i data-lucide="mail" class="w-3.5 h-3.5"></i>
@@ -3088,7 +3088,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>谁会处理这些数据？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Google Cloud</strong> 运行 ERPYAS（美国区域）。</li>
 <li><strong>Google Gemini</strong> 负责读取发票。</li>
-<li><strong>Firebase Crashlytics</strong>（Google）接收应用的崩溃报告。</li>
+<li><strong>Google Cloud</strong> 接收匿名应用崩溃报告。</li>
 <li><strong>Stripe</strong> 处理付款。</li>
 </ul>
 <p>数据在传输过程中全程加密（HTTPS）。</p></div></details>
@@ -3114,7 +3114,7 @@ info@erpyas.com
 <img src="/img/erpyas-logo-192.webp" width="36" height="36" alt="ERPYAS 标志" loading="lazy" class="w-9 h-9 rounded-full shadow-lg shadow-blue-500/25"> <span class="text-xl font-display font-bold tracking-tight text-white"> <span class="text-cyan-400 font-black">ERP</span><span class="text-violet-400 font-black">YAS</span><span class="text-cyan-400 font-bold">.AI</span> </span>
 </button>
 <p class="text-gray-400 text-xs leading-relaxed">
-企业级 AI 中间件，在 4.5 秒内把仓库实体单据接入严格的 ERP 关系型数据库。
+AI 驱动的 ERP 自动化平台，4.5 秒内将纸质和 PDF 发票对接至 ERPNext 账簿。
 </p>
 <div class="pt-2 flex items-center space-x-3 text-gray-400">
 <a href="https://www.linkedin.com/company/erpyas/" target="_blank" rel="noopener noreferrer" class="hover:border-white/20 transition-all p-2 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center" aria-label="LinkedIn">
@@ -3172,7 +3172,7 @@ info@erpyas.com
 <p>&copy; 2026 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span><span class="text-cyan-400 font-bold">.AI</span> — 自主财务智能。保留所有权利。</p>
 <nav aria-label="法律条款" class="mt-4 sm:mt-0">
 <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
-<li><a href="/privacy" class="hover:text-gray-300 transition-colors">隐私与无状态数据政策</a></li>
+<li><a href="/privacy" class="hover:text-gray-300 transition-colors">隐私与零存储数据政策</a></li>
 <li><a href="/terms" class="hover:text-gray-300 transition-colors">企业服务条款</a></li>
 <li><a href="/zh/delete-account" class="hover:text-gray-300 transition-colors">删除您的账户</a></li>
 </ul>
@@ -3346,6 +3346,9 @@ document.addEventListener("DOMContentLoaded", () => {
         "数据录入自动化",
         "提升效率",
         "更快获得信息",
+        "增强智能",
+        "人工监督",
+        "双人复核机制",
         "价格有竞争力",
         "快速设置",
         "ERPNext 后端",

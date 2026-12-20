@@ -14,9 +14,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <title>ERPYAS.AI — လုပ်ငန်းကြီးများအတွက် အလိုအလျောက် ဘဏ္ဍာရေးနှင့် လုပ်ငန်းလည်ပတ်မှု ဉာဏ်ရည်</title>
-<meta name="description" content="စက္ကူစာရွက်စာတမ်းများကို 4.5 စက္ကန့်အတွင်း ERPNext စာရင်းဇယားများသို့ ချိတ်ဆက်ပေးသော Google Gemini နှင့် Google Cloud အခြေခံ AI စနစ်။">
+<meta name="description" content="Google Cloud serverless အခြေခံအဆောက်အဦနှင့် Google Gemini ပေါ်တွင် တည်ဆောက်ထားပြီး စက္ကူနှင့် PDF ငွေတောင်းခံလွှာများကို ၄.၅ စက္ကန့်အတွင်း ERPNext စာရင်းများသို့ ချိတ်ဆက်ပေးသည့် AI ERP အလိုအလျောက်စနစ်။">
 <meta property="og:title" content="ERPYAS.AI — လုပ်ငန်းကြီးများအတွက် အလိုအလျောက် ဘဏ္ဍာရေးနှင့် လုပ်ငန်းလည်ပတ်မှု ဉာဏ်ရည်">
-<meta property="og:description" content="AI တွက်ချက်မှု အမှား လုံးဝမရှိဘဲ စက္ကူ စာရွက်စာတမ်းများကို ERPNext စာရင်းဇယားများနှင့် 4.5 စက္ကန့်အောက်တွင် ချိတ်ဆက်ပေးသော လုပ်ငန်းကြီးအဆင့် AI မစ်ဒယ်ဝဲ။">
+<meta property="og:description" content="လူသားကြီးကြပ်မှုနှင့် Maker-Checker ထိန်းချုပ်မှုဖြင့် ပေးသွင်းသူငွေတောင်းခံလွှာများကို ၄.၅ စက္ကန့်အတွင်း စစ်ဆေးပြီး ERPNext မူကြမ်းများအဖြစ် ပြောင်းလဲပေးသည့် AI ERP အလိုအလျောက်စနစ်။">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.erpyas.com/my/">
 <meta property="og:image" content="https://www.erpyas.com/img/erpyas-og.png">
@@ -1319,7 +1319,7 @@ html.hash-nav footer {
 <button type="button" onclick='window.scrollTo({top:0,behavior:"smooth"})' class="flex items-center gap-2.5 group text-left">
 <img src="/img/erpyas-logo-192.webp" width="44" height="44" fetchpriority="high" decoding="async" alt="ERPYAS လိုဂို" class="w-11 h-11 rounded-full shadow-lg shadow-cyan-500/20 group-hover:shadow-violet-500/35 transition-all duration-300 group-hover:scale-105">
 <div class="flex flex-col">
-<span class="text-2xl font-black tracking-tight flex items-center font-sans"> <span class="text-cyan-400 font-black">ERP</span> <span class="text-violet-400 font-black ml-1.5">YAS</span> <span class="text-cyan-400 font-black ml-1.5">AI</span> </span> <span class="text-[10px] font-mono tracking-widest text-gray-400 uppercase -mt-0.5 font-semibold">လုပ်ငန်းကြီး မစ်ဒယ်ဝဲ</span>
+<span class="text-2xl font-black tracking-tight flex items-center font-sans"> <span class="text-cyan-400 font-black">ERP</span> <span class="text-violet-400 font-black ml-1.5">YAS</span> <span class="text-cyan-400 font-black ml-1.5">AI</span> </span> <span class="text-[10px] font-mono tracking-widest text-gray-400 uppercase -mt-0.5 font-semibold">လုပ်ငန်းသုံး AI ပလက်ဖောင်း</span>
 </div>
 </button>
 </div>
@@ -1385,7 +1385,7 @@ html.hash-nav footer {
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div class="flex justify-center mb-6">
 <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card mb-2 animate-float">
-<span class="eye-catcher-dot"></span> <span class="text-xs font-mono font-semibold tracking-wider uppercase text-gray-200">မျိုးဆက်သစ် အလိုအလျောက် မစ်ဒယ်ဝဲ</span> <span class="text-gray-500">|</span> <span class="text-cyan-400 font-mono font-bold">စာရင်းဇယားတွင် အတည်ပြုချိန် &lt; 4.5 စက္ကန့်</span>
+<span class="eye-catcher-dot"></span> <span class="text-xs font-mono font-semibold tracking-wider uppercase text-gray-200">အဆင့်မြှင့်တင်ထားသော ငွေကြေးဉာဏ်ရည်</span> <span class="text-gray-500">|</span> <span class="text-cyan-400 font-mono font-bold">&lt; 4.5s စာရင်းစစ်ဆေးမှု</span>
 </div>
 </div>
 <div class="hero-animated-statement-wrap is-visible">
@@ -1550,15 +1550,15 @@ html.hash-nav footer {
 </div>
 <div class="glass-card glass-card-hover spotlight-card p-5 rounded-2xl text-center">
 <div class="text-2xl lg:text-3xl font-extrabold text-violet-400 font-mono"><span class="count-target" data-count-to="99.8" data-suffix="%" data-decimals="1">0</span></div>
-<div class="text-xs text-gray-400 font-medium mt-1">ပုံစံစုံ schema ကိုက်ညီမှု</div>
+<div class="text-xs text-gray-400 font-medium mt-1">အလိုအလျောက် ငွေတောင်းခံလွှာ တိကျမှု</div>
 </div>
 <div class="glass-card glass-card-hover p-5 rounded-2xl text-center col-span-2 sm:col-span-1">
-<div class="text-2xl lg:text-3xl font-extrabold text-amber-400 font-mono">&lt; $<span class="count-target" data-count-to="0.002" data-suffix="" data-decimals="3">0</span></div>
-<div class="text-xs text-gray-400 font-medium mt-1">စကင်န်တစ်ခုလျှင် တွက်ချက်မှု ကုန်ကျစရိတ်</div>
+<div class="text-2xl lg:text-3xl font-extrabold text-amber-400 font-mono"><span class="count-target" data-count-to="20" data-suffix="+" data-decimals="0">0</span></div>
+<div class="text-xs text-gray-400 font-medium mt-1">ပံ့ပိုးထားသော ဘာသာစကားများ</div>
 </div>
 </div>
 <div class="mt-12 flex flex-wrap justify-center items-center gap-3 text-xs font-mono text-gray-400 uppercase tracking-wider">
-<span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Gemini</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Cloud အခြေခံ အဆောက်အအုံ</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">ERPNext Frappe Framework</span>
+<span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Gemini</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">Google Cloud အခြေခံအဆောက်အဦ</span> <span class="text-gray-600">•</span> <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 shadow-sm">ERPNext တိုက်ရိုက်ချိတ်ဆက်မှု</span>
 </div>
 </div>
 </div>
@@ -1754,10 +1754,10 @@ html.hash-nav footer {
     <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center mb-6 shadow-sm">
       <i data-lucide="sparkles" class="w-6 h-6 text-cyan-400"></i>
     </div>
-    <div class="text-[11px] font-mono font-bold text-cyan-400 tracking-widest uppercase mb-2">ပုံစံစုံ အာရုံခံ အလွှာ</div>
-    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">AI ဖြင့် အဓိပ္ပာယ်အလိုက် ဒေတာ ထုတ်ယူခြင်း</h3>
+    <div class="text-[11px] font-mono font-bold text-cyan-400 tracking-widest uppercase mb-2">AI စာရွက်စာတမ်း ဉာဏ်ရည်</div>
+    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">စမတ် ငွေတောင်းခံလွှာ ဖတ်ရှုမှု</h3>
     <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-8">
-      ပုံစံခွက်ပေါ် မူတည်သည့် OCR အဟောင်းများအစား ERPYAS သည် ပုံစံခွက် ကြိုတင်သတ်မှတ်စရာမလိုဘဲ အမျိုးမျိုးသော ပေးသွင်းသူပုံစံများ၊ စာမျက်နှာများစွာပါ PDF များနှင့် မပြည့်စုံသော စာရွက်စာတမ်းများကို ဖတ်ရန် Google Gemini ကို အသုံးပြုသည်။
+      Google Gemini ဖြင့် မောင်းနှင်ထားသော ERPYAS သည် ပုံစံခွက် (template) တပ်ဆင်ရန် မလိုဘဲ ကမ္ဘာလုံးဆိုင်ရာ ပေးသွင်းသူငွေတောင်းခံလွှာများ၊ ပြေစာများနှင့် စာမျက်နှာများစွာပါ PDF များကို ဖတ်ရှုနိုင်သည်။
     </p>
   </div>
   <div class="pt-5 border-t border-white/10 flex items-center justify-between text-[11px] font-mono font-bold text-gray-400 uppercase tracking-wide">
@@ -1771,10 +1771,10 @@ html.hash-nav footer {
     <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-6 shadow-sm">
       <i data-lucide="lock" class="w-6 h-6 text-emerald-400"></i>
     </div>
-    <div class="text-[11px] font-mono font-bold text-emerald-400 tracking-widest uppercase mb-2">ဒေတာ မသိမ်းသော လမ်းကြောင်း</div>
-    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">စာဝှက်ရေးနှင့် ဘဏ္ဍာရေး တိကျမှု</h3>
+    <div class="text-[11px] font-mono font-bold text-emerald-400 tracking-widest uppercase mb-2">သိမ်းဆည်းမှုမရှိသော ကိုယ်ရေးလုံခြုံမှု</div>
+    <h3 class="text-xl font-display font-bold text-white mb-4 tracking-tight">လူသားကြီးကြပ်မှုနှင့် Maker-Checker</h3>
     <p class="text-gray-300 text-sm sm:text-base leading-relaxed mb-8">
-      စနစ်သည် အခြေအနေ မသိမ်းသော လမ်းကြောင်းအဖြစ်သာ အလုပ်လုပ်သည်- ထုတ်ယူမှု ပြီးသည်နှင့် ကုမ္ပဏီ၏ အရေးကြီး စာရွက်စာတမ်းများသည် ဆာဗာ မှတ်ဉာဏ်မှ ချက်ချင်း ပျောက်သွားပြီး ဒေတာ ကိုယ်ရေးလုံခြုံမှု အပြည့်ရှိသည်။ လူကို လုပ်ငန်းစဉ်တွင် ထားသော (HITL) တင်းကျပ်သည့် ပရိုတိုကောကြောင့် AI သည် မူကြမ်းများကိုသာ ဖန်တီးနိုင်ပြီး နောက်ဆုံး ဘဏ္ဍာရေး အခွင့်အာဏာနှင့် တာဝန်ယူမှုသည် လက်မှတ်ရ စာရင်းကိုင်များထံတွင် ရှိနေဆဲ ဖြစ်သည်။
+      ERPYAS သည် သင့်ငွေတောင်းခံလွှာများကို အမြဲတမ်း သိမ်းဆည်းထားခြင်း လုံးဝမပြုလုပ်ပါ။ စာရွက်စာတမ်းများကို တင်းကျပ်သော Maker-Checker ကြီးကြပ်မှုအောက်တွင် သင့် ERPNext ထဲသို့ မူကြမ်းအဖြစ် လုံခြုံစွာ ပို့ဆောင်ပေးပြီး နောက်ဆုံးအတည်ပြုခွင့်မှာ သင့်စာရင်းကိုင်အဖွဲ့ထံတွင်သာ ရှိပါသည်။
     </p>
   </div>
   <div class="pt-5 border-t border-white/10 flex items-center justify-between text-[11px] font-mono font-bold text-gray-400 uppercase tracking-wide">
@@ -2667,10 +2667,10 @@ document.addEventListener("DOMContentLoaded", function() {
 <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> SOC2 နှင့် GDPR အတွက် အသင့်ဖြစ်သော ဗိသုကာ
 </div>
 <h2 class="text-3xl sm:text-5xl font-display font-bold text-white mb-6">
-<div class="section-flare" aria-hidden="true"></div>ကမ္ဘာလုံးဆိုင်ရာ စည်းမျဉ်း လိုက်နာမှုနှင့် <br/> <span class="text-gradient">ယာယီ မှတ်ဉာဏ်တွင် ကာကွယ်ခြင်း</span>
+<div class="section-flare" aria-hidden="true"></div>ကမ္ဘာလုံးဆိုင်ရာ လိုက်နာမှုနှင့် <br/> <span class="text-gradient">သိမ်းဆည်းမှုမရှိသော ဒေတာလုံခြုံမှု။</span>
 </h2>
 <p class="text-gray-300 text-base mb-8 leading-relaxed">
-<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> သည် ERPNext ကို စာရင်းဇယား၏ အမြင့်ဆုံး အခွင့်အာဏာအဖြစ် သုံးသည်။ ကျွန်ုပ်တို့သည် <strong>အခြေအနေ လုံးဝ မသိမ်းသော မူ</strong>ကို တင်းကျပ်စွာ လိုက်နာသည်- မစ်ဒယ်ဝဲသည် စာရွက်စာတမ်းများကို ယာယီ မှတ်ဉာဏ်တွင်သာ လုပ်ဆောင်သဖြင့် အရေးကြီး စာရွက်စာတမ်းများသည် ထုတ်ယူမှု ပြီးသည်နှင့် ချက်ချင်း ပျောက်သွားသည်။
+<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> သည် သင့် ERPNext ကို တစ်ခုတည်းသော ငွေကြေးအမှန်တရား အရင်းအမြစ်အဖြစ် အားကိုးသည်။ ကျွန်ုပ်တို့သည် တင်းကျပ်သော <strong>သိမ်းဆည်းမှုမရှိသော ကိုယ်ရေးလုံခြုံမှု</strong> ပုံစံကို ကျင့်သုံးပြီး အရေးကြီးသော ငွေတောင်းခံလွှာများကို သင့် ERPNext မူကြမ်းသို့ တိုက်ရိုက်ပေးပို့ကာ ကျွန်ုပ်တို့ဆာဗာတွင် လုံးဝမသိမ်းဆည်းပါ။
 </p>
 </div>
 </div>
@@ -2757,7 +2757,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 <div class="glass-card rounded-3xl p-8 sm:p-12 border border-white/10 mb-20 text-center relative overflow-hidden shadow-2xl">
 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 text-xs font-mono font-semibold uppercase tracking-wider mb-4">
-<i data-lucide="layers" class="w-3.5 h-3.5 text-cyan-400"></i> အခြေအနေ မသိမ်းသော တွက်ချက်မှု • ဆက်စပ် သေချာမှု
+<i data-lucide="layers" class="w-3.5 h-3.5 text-cyan-400"></i> Serverless Cloud စကေး • စစ်ဆေးပြီး ERPNext စာရင်းကိုင်မှု
 </div>
 <h3 class="text-2xl sm:text-3xl font-display font-bold text-white mb-4">2026 ခေတ်မီ အခြေခံ အဆောက်အအုံ</h3>
 <p class="text-gray-300 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed mb-8">
@@ -2793,7 +2793,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 <p class="text-cyan-400 font-mono text-xs font-semibold mb-2">တည်ထောင်သူ CEO နှင့် AI စနစ် ဗိသုကာ</p>
 <p class="text-gray-300 text-xs leading-relaxed">
-ဖြန့်ဝေထားသော serverless စနစ်များ၊ ပုံစံစုံ AI မစ်ဒယ်ဝဲနှင့် လုပ်ငန်းကြီး စာရင်းကိုင် စနစ် ပေါင်းစည်းမှုတွင် ကျွမ်းကျင်သည်။ စကော့တလန်၊ အက်ဒင်ဘာရာတွင် အခြေစိုက်သည်။
+ဖြန့်ဝေထားသော serverless cloud စနစ်များ၊ အဆင့်မြှင့် AI ငွေကြေးအလိုအလျောက်စနစ်နှင့် လုပ်ငန်းသုံး ERP ချိတ်ဆက်မှုများတွင် ကျွမ်းကျင်သူ။ စကော့တလန်နိုင်ငံ အယ်ဒင်ဘာရာမြို့တွင် အခြေစိုက်သည်။
 </p>
 <a href="mailto:info@erpyas.com" class="inline-flex items-center gap-1.5 text-xs text-cyan-400 hover:text-white mt-3 font-semibold">
 <i data-lucide="mail" class="w-3.5 h-3.5"></i>
@@ -3088,7 +3088,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>ဒေတာကို ဘယ်သူက လုပ်ဆောင်သလဲ။</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Google Cloud</strong> က ERPYAS ကို လည်ပတ်စေသည် (အမေရိကန် ဒေသ)။</li>
 <li><strong>Google Gemini</strong> က ငွေတောင်းခံလွှာများကို ဖတ်သည်။</li>
-<li><strong>Firebase Crashlytics</strong> (Google) က အက်ပ် ပျက်ကျမှု အစီရင်ခံစာများကို လက်ခံသည်။</li>
+<li><strong>Google Cloud</strong> သည် အမည်မဖော်သော အက်ပ်ပျက်ကျမှု အစီရင်ခံစာများကို လက်ခံသည်။</li>
 <li><strong>Stripe</strong> က ငွေပေးချေမှုများကို ကိုင်တွယ်သည်။</li>
 </ul>
 <p>ဒေတာကို ပို့ဆောင်စဉ် (HTTPS) အစမှ အဆုံး စာဝှက်ထားသည်။</p></div></details>
@@ -3114,7 +3114,7 @@ info@erpyas.com
 <img src="/img/erpyas-logo-192.webp" width="36" height="36" alt="ERPYAS လိုဂို" loading="lazy" class="w-9 h-9 rounded-full shadow-lg shadow-blue-500/25"> <span class="text-xl font-display font-bold tracking-tight text-white"> <span class="text-cyan-400 font-black">ERP</span><span class="text-violet-400 font-black">YAS</span><span class="text-cyan-400 font-bold">.AI</span> </span>
 </button>
 <p class="text-gray-400 text-xs leading-relaxed">
-ဂိုဒေါင် စက္ကူ စာရွက်စာတမ်းများကို တင်းကျပ်သော ERP ဆက်စပ် ဒေတာဘေ့စ်များနှင့် 4.5 စက္ကန့်အောက်တွင် ချိတ်ဆက်ပေးသော လုပ်ငန်းကြီးအဆင့် AI မစ်ဒယ်ဝဲ။
+စက္ကူနှင့် PDF ငွေတောင်းခံလွှာများကို ၄.၅ စက္ကန့်အတွင်း ERPNext စာရင်းများသို့ ချိတ်ဆက်ပေးသည့် AI ERP အလိုအလျောက်စနစ်။
 </p>
 <div class="pt-2 flex items-center space-x-3 text-gray-400">
 <a href="https://www.linkedin.com/company/erpyas/" target="_blank" rel="noopener noreferrer" class="hover:border-white/20 transition-all p-2 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center" aria-label="LinkedIn">
@@ -3172,7 +3172,7 @@ info@erpyas.com
 <p>&copy; 2026 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span><span class="text-cyan-400 font-bold">.AI</span> — အလိုအလျောက် ဘဏ္ဍာရေး ဉာဏ်ရည်။ မူပိုင်ခွင့် အားလုံး ရယူထားသည်။</p>
 <nav aria-label="ဥပဒေရေးရာ" class="mt-4 sm:mt-0">
 <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
-<li><a href="/privacy" class="hover:text-gray-300 transition-colors">ကိုယ်ရေးလုံခြုံမှုနှင့် အခြေအနေမသိမ်းသော ဒေတာ မူဝါဒ</a></li>
+<li><a href="/privacy" class="hover:text-gray-300 transition-colors">ကိုယ်ရေးလုံခြုံမှုနှင့် သိမ်းဆည်းမှုမရှိသော ဒေတာမူဝါဒ</a></li>
 <li><a href="/terms" class="hover:text-gray-300 transition-colors">လုပ်ငန်းကြီးများအတွက် ဝန်ဆောင်မှု စည်းကမ်းချက်များ</a></li>
 <li><a href="/my/delete-account" class="hover:text-gray-300 transition-colors">သင့်အကောင့်ကို ဖျက်ရန်</a></li>
 </ul>
@@ -3346,6 +3346,9 @@ document.addEventListener("DOMContentLoaded", () => {
         "အလိုအလျောက် ဒေတာထည့်သွင်းမှု",
         "ထိရောက်မှု မြင့်မား",
         "ထိုးထွင်းသိမြင်မှု ပိုမြန်",
+        "အဆင့်မြှင့် ဉာဏ်ရည်တု",
+        "လူသားကြီးကြပ်မှု",
+        "Maker-Checker ထိန်းချုပ်မှု",
         "ယှဉ်ပြိုင်နိုင်သော စျေးနှုန်း",
         "အမြန် တပ်ဆင်ခြင်း",
         "ERPNext နောက်ခံစနစ်",
