@@ -609,7 +609,8 @@
     "Specializing in distributed serverless cloud systems, augmented AI finance automation, and enterprise ERP integrations. Based in Edinburgh, Scotland.": "专注于分布式无服务器云系统、增强型 AI 财务自动化与企业级 ERP 集成。总部位于苏格兰爱丁堡。",
     "<0>Google Cloud</0> receives anonymous app crash reports.": "<0>Google Cloud</0> 接收匿名应用崩溃报告。",
     "AI-powered ERP automation bridging physical and PDF invoices with ERPNext ledgers in under 4.5 seconds.": "AI 驱动的 ERP 自动化平台，4.5 秒内将纸质和 PDF 发票对接至 ERPNext 账簿。",
-    "<0>Privacy &amp; Zero-Storage Data Policy</0>": "<0>隐私与零存储数据政策</0>"
+    "<0>Privacy &amp; Zero-Storage Data Policy</0>": "<0>隐私与零存储数据政策</0>",
+    "<0>See the 5-min setup video on YouTube — Click here</0> <1/>": "<0>在 YouTube 观看 5 分钟快速设置视频 — 点击这里</0> <1/>"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

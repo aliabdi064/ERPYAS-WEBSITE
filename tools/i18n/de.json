@@ -609,7 +609,8 @@
     "Specializing in distributed serverless cloud systems, augmented AI finance automation, and enterprise ERP integrations. Based in Edinburgh, Scotland.": "Spezialisiert auf verteilte serverlose Cloud-Systeme, Augmented-AI-Finanzautomatisierung und Enterprise-ERP-Integrationen. Ansässig in Edinburgh, Schottland.",
     "<0>Google Cloud</0> receives anonymous app crash reports.": "<0>Google Cloud</0> empfängt anonyme App-Absturzberichte.",
     "AI-powered ERP automation bridging physical and PDF invoices with ERPNext ledgers in under 4.5 seconds.": "KI-gestützte ERP-Automatisierung, die Papier- und PDF-Rechnungen in unter 4,5 Sekunden mit ERPNext verbindet.",
-    "<0>Privacy &amp; Zero-Storage Data Policy</0>": "<0>Datenschutz &amp; Zero-Storage-Richtlinie</0>"
+    "<0>Privacy &amp; Zero-Storage Data Policy</0>": "<0>Datenschutz &amp; Zero-Storage-Richtlinie</0>",
+    "<0>See the 5-min setup video on YouTube — Click here</0> <1/>": "<0>5-Minuten-Einrichtungsvideo auf YouTube ansehen — Hier klicken</0> <1/>"
   },
   "js": {
     "Redirecting to Stripe...": "Weiter zu Stripe...",

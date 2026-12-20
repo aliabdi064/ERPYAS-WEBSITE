@@ -609,7 +609,8 @@
     "Specializing in distributed serverless cloud systems, augmented AI finance automation, and enterprise ERP integrations. Based in Edinburgh, Scotland.": "Специјализован за дистрибуиране serverless клауд системе, унапређену AI финансијску аутоматизацију и пословне ERP интеграције. Седиште у Единбургу, Шкотска.",
     "<0>Google Cloud</0> receives anonymous app crash reports.": "<0>Google Cloud</0> прима анонимне извештаје о падовима апликације.",
     "AI-powered ERP automation bridging physical and PDF invoices with ERPNext ledgers in under 4.5 seconds.": "AI ERP аутоматизација која повезује папирне и PDF фактуре са ERPNext књигама за мање од 4,5 секунде.",
-    "<0>Privacy &amp; Zero-Storage Data Policy</0>": "<0>Политика приватности без складиштења</0>"
+    "<0>Privacy &amp; Zero-Storage Data Policy</0>": "<0>Политика приватности без складиштења</0>",
+    "<0>See the 5-min setup video on YouTube — Click here</0> <1/>": "<0>Погледајте видео за подешавање за 5 мин на YouTube-у — Кликните овде</0> <1/>"
   },
   "js": {
     "Redirecting to Stripe...": "Преусмеравам вас на Stripe...",
