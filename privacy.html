@@ -155,7 +155,7 @@
 
       <section>
         <h2>2. Google Sign-In &amp; Google User Data</h2>
-        <p>ERPYAS uses Google Sign-In (via Firebase Authentication) to authenticate users in the ERPYAS mobile app and on our website checkout.</p>
+        <p>ERPYAS uses Google Sign-In to authenticate users in the ERPYAS mobile app and on our website checkout.</p>
         <ul>
           <li><strong>Data accessed from Google:</strong> Only basic account identity scopes (<code>openid</code>, <code>email</code>, <code>profile</code>): your verified Google email address, display name, and profile photo URL.</li>
           <li><strong>No access to other Google data:</strong> ERPYAS does <strong>not</strong> request or access your Gmail messages, Google Drive files, Google Calendar, Contacts, or any other Google Workspace content.</li>
@@ -187,7 +187,7 @@
         <h2>5. Subprocessors &amp; Infrastructure</h2>
         <p>We rely on the following infrastructure partners to run ERPYAS, with all traffic encrypted in transit via HTTPS/TLS:</p>
         <ul>
-          <li><strong>Google Cloud &amp; Firebase (USA region):</strong> Backend hosting (Cloud Run), authentication (Firebase Auth), account storage (Cloud Firestore), and app crash diagnostics (Firebase Crashlytics).</li>
+          <li><strong>Google Cloud (USA region):</strong> Serverless cloud hosting, authentication, account data storage, and app crash diagnostics.</li>
           <li><strong>Google Gemini:</strong> Transient AI extraction of uploaded purchase invoices.</li>
           <li><strong>Stripe:</strong> Payment checkout, invoicing, and subscription billing portal.</li>
         </ul>
