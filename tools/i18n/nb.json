@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "Live tall kontrollert direkte mot hovedboken i ERPNext for «${val}». Resultater oppdatert.",
     "Augmented Intelligence": "Forsterket Intelligens",
     "Human Oversight": "Menneskelig Tilsyn",
-    "Maker-Checker": "Maker-Checker-kontroll"
+    "Maker-Checker": "Maker-Checker-kontroll",
+    "Snap. Scan. Sync": "Ta bilde. Skann. Synk",
+    "Phone Invoice Capture": "Fakturafangst på mobil",
+    "Direct ERPNext Sync": "Direkte ERPNext-synk",
+    "Fast CEO Reports": "Raske CEO-rapporter",
+    "Instant Barcode Recall": "Umiddelbar strekkodeoppslag",
+    "Barcode Item Recall": "Vareoppslag med strekkode",
+    "Auto Supplier Detection": "Automatisk leverandørgjenkjenning",
+    "Smart Supplier Handling": "Smart leverandørhåndtering",
+    "In-App Item & Supplier Edit": "Rediger varer og leverandører i appen",
+    "Instant Search Anywhere": "Lynraskt søk overalt"
   }
 }

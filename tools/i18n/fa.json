@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "اعداد زنده مستقیماً از دفتر کل ERPNext شما برای «${val}» بررسی شد. نتایج به‌روز شد.",
     "Augmented Intelligence": "هوش تقویت‌شده",
     "Human Oversight": "نظارت انسانی",
-    "Maker-Checker": "کنترل دومرحله‌ای (Maker-Checker)"
+    "Maker-Checker": "کنترل دومرحله‌ای (Maker-Checker)",
+    "Snap. Scan. Sync": "عکس. اسکن. همگام‌سازی",
+    "Phone Invoice Capture": "ثبت فاکتور با گوشی",
+    "Direct ERPNext Sync": "همگام‌سازی مستقیم با ERPNext",
+    "Fast CEO Reports": "گزارش‌های فوری مدیرعامل",
+    "Instant Barcode Recall": "فراخوانی فوری با بارکد",
+    "Barcode Item Recall": "فراخوانی کالا با بارکد",
+    "Auto Supplier Detection": "تشخیص خودکار تأمین‌کننده",
+    "Smart Supplier Handling": "مدیریت هوشمند تأمین‌کنندگان",
+    "In-App Item & Supplier Edit": "ویرایش کالا و تأمین‌کننده در اپلیکیشن",
+    "Instant Search Anywhere": "جستجوی فوری در همه‌جا"
   }
 }

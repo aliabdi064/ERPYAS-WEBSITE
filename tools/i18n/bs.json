@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "Brojke uživo provjerene direktno u glavnoj knjizi vašeg ERPNext-a za \"${val}\". Rezultati ažurirani.",
     "Augmented Intelligence": "Proširena inteligencija",
     "Human Oversight": "Ljudski nadzor",
-    "Maker-Checker": "Maker-Checker kontrola"
+    "Maker-Checker": "Maker-Checker kontrola",
+    "Snap. Scan. Sync": "Slikaj. Skeniraj. Sinhronizuj",
+    "Phone Invoice Capture": "Snimanje faktura telefonom",
+    "Direct ERPNext Sync": "Direktna ERPNext sinhronizacija",
+    "Fast CEO Reports": "Brzi CEO izvještaji",
+    "Instant Barcode Recall": "Trenutno učitavanje barkodom",
+    "Barcode Item Recall": "Učitavanje artikala barkodom",
+    "Auto Supplier Detection": "Automatsko prepoznavanje dobavljača",
+    "Smart Supplier Handling": "Pametno upravljanje dobavljačima",
+    "In-App Item & Supplier Edit": "Uređivanje artikala i dobavljača u aplikaciji",
+    "Instant Search Anywhere": "Trenutna pretraga svugdje"
   }
 }

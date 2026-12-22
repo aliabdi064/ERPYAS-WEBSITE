@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "Cifras en vivo comprobadas directamente en el libro mayor de su ERPNext para \"${val}\". Resultados actualizados.",
     "Augmented Intelligence": "Inteligencia Aumentada",
     "Human Oversight": "Supervisión Humana",
-    "Maker-Checker": "Control Maker-Checker"
+    "Maker-Checker": "Control Maker-Checker",
+    "Snap. Scan. Sync": "Foto. Escaneo. Sincronía",
+    "Phone Invoice Capture": "Captura móvil de facturas",
+    "Direct ERPNext Sync": "Sincronización directa ERPNext",
+    "Fast CEO Reports": "Informes rápidos para CEO",
+    "Instant Barcode Recall": "Lectura instantánea de códigos",
+    "Barcode Item Recall": "Búsqueda de artículos por código",
+    "Auto Supplier Detection": "Detección automática de proveedores",
+    "Smart Supplier Handling": "Gestión inteligente de proveedores",
+    "In-App Item & Supplier Edit": "Edición en app de ítems y proveedores",
+    "Instant Search Anywhere": "Búsqueda instantánea en todo"
   }
 }

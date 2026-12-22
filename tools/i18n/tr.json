@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "\"${val}\" için canlı rakamlar doğrudan ERPNext defterinizden kontrol edildi. Sonuçlar güncellendi.",
     "Augmented Intelligence": "Artırılmış Zeka",
     "Human Oversight": "İnsan Gözetimi",
-    "Maker-Checker": "Maker-Checker Kontrolü"
+    "Maker-Checker": "Maker-Checker Kontrolü",
+    "Snap. Scan. Sync": "Çek. Tara. Eşitle",
+    "Phone Invoice Capture": "Telefondan Fatura Yakalama",
+    "Direct ERPNext Sync": "Doğrudan ERPNext Eşitleme",
+    "Fast CEO Reports": "Hızlı CEO Raporları",
+    "Instant Barcode Recall": "Anında Barkod Çağırma",
+    "Barcode Item Recall": "Barkodla Ürün Çağırma",
+    "Auto Supplier Detection": "Otomatik Tedarikçi Algılama",
+    "Smart Supplier Handling": "Akıllı Tedarikçi Yönetimi",
+    "In-App Item & Supplier Edit": "Uygulama İçi Ürün ve Tedarikçi Düzenleme",
+    "Instant Search Anywhere": "Her Yerde Anında Arama"
   }
 }

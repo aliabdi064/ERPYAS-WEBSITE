@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "\"${val}\" के लिए लाइव आँकड़े सीधे आपके ERPNext लेजर से जाँचे गए। परिणाम अपडेट किए गए।",
     "Augmented Intelligence": "ऑगमेंटेड इंटेलिजेंस",
     "Human Oversight": "मानवीय निगरानी",
-    "Maker-Checker": "मेकर-चेकर नियंत्रण"
+    "Maker-Checker": "मेकर-चेकर नियंत्रण",
+    "Snap. Scan. Sync": "फ़ोटो लें. स्कैन करें. सिंक करें",
+    "Phone Invoice Capture": "फ़ोन से इनवॉइस कैप्चर",
+    "Direct ERPNext Sync": "सीधा ERPNext सिंक",
+    "Fast CEO Reports": "तेज़ CEO रिपोर्ट्स",
+    "Instant Barcode Recall": "तुरंत बारकोड रिकॉल",
+    "Barcode Item Recall": "बारकोड आइटम रिकॉल",
+    "Auto Supplier Detection": "ऑटो सप्लायर पहचान",
+    "Smart Supplier Handling": "स्मार्ट सप्लायर प्रबंधन",
+    "In-App Item & Supplier Edit": "ऐप में आइटम और सप्लायर संपादन",
+    "Instant Search Anywhere": "कहीं भी तुरंत खोजें"
   }
 }

@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "已直接針對您的 ERPNext 總帳核驗「${val}」的即時數據。結果已更新。",
     "Augmented Intelligence": "增強智慧",
     "Human Oversight": "人工監督",
-    "Maker-Checker": "雙人覆核機制"
+    "Maker-Checker": "雙人覆核機制",
+    "Snap. Scan. Sync": "拍攝 · 掃描 · 同步",
+    "Phone Invoice Capture": "手機發票擷取",
+    "Direct ERPNext Sync": "直連 ERPNext 同步",
+    "Fast CEO Reports": "極速 CEO 報表",
+    "Instant Barcode Recall": "即時條碼調取",
+    "Barcode Item Recall": "條碼品項調取",
+    "Auto Supplier Detection": "自動辨識供應商",
+    "Smart Supplier Handling": "智慧供應商處理",
+    "In-App Item & Supplier Edit": "App 內編輯品項與供應商",
+    "Instant Search Anywhere": "隨時隨地即時搜尋"
   }
 }

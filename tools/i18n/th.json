@@ -702,6 +702,16 @@
     "Live figures checked directly against your ERPNext ledger for \"${val}\". Results updated.": "ตรวจสอบตัวเลขเรียลไทม์ตรงจากบัญชีแยกประเภท ERPNext สำหรับ \"${val}\" แล้ว อัปเดตผลลัพธ์แล้ว",
     "Augmented Intelligence": "ปัญญาเสริมศักยภาพ",
     "Human Oversight": "การกำกับดูแลโดยมนุษย์",
-    "Maker-Checker": "ระบบ Maker-Checker"
+    "Maker-Checker": "ระบบ Maker-Checker",
+    "Snap. Scan. Sync": "ถ่าย สแกน ซิงก์ทันที",
+    "Phone Invoice Capture": "บันทึกใบแจ้งหนี้ผ่านมือถือ",
+    "Direct ERPNext Sync": "ซิงก์ตรงเข้า ERPNext",
+    "Fast CEO Reports": "รายงาน CEO รวดเร็วทันใจ",
+    "Instant Barcode Recall": "เรียกข้อมูลบาร์โค้ดทันที",
+    "Barcode Item Recall": "เรียกสินค้าด้วยบาร์โค้ด",
+    "Auto Supplier Detection": "ตรวจจับซัพพลายเออร์อัตโนมัติ",
+    "Smart Supplier Handling": "จัดการซัพพลายเออร์อัจฉริยะ",
+    "In-App Item & Supplier Edit": "แก้ไขสินค้าและซัพพลายเออร์ในแอป",
+    "Instant Search Anywhere": "ค้นหาทันใจได้ทุกที่"
   }
 }
