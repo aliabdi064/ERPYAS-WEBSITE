@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<html lang="ar" dir="rtl" class="scroll-smooth">
 <head>
 <meta charset="UTF-8">
 <script>if(location.hash&&location.hash.length>1){document.documentElement.classList.add("hash-nav");}</script>
@@ -23,7 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.erpyas.com/img/erpyas-og.png">
 <link rel="canonical" href="https://www.erpyas.com/ar/">
-<meta name="theme-color" content="#030712">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="dns-prefetch" href="https://unpkg.com">
@@ -1295,6 +1295,1365 @@ html.hash-nav footer {
 </style>
 <!-- i18n:head --><link rel="stylesheet" href="/css/lang-switch.css"><script src="/js/lang-switch.js" defer></script><!-- /i18n:head --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap"><style>body,.font-sans,.font-display{font-family:Inter,'Noto Sans Arabic',system-ui,sans-serif!important}.font-mono{font-family:'JetBrains Mono','Fira Code','Noto Sans Arabic',monospace!important}[dir=rtl] .text-left{text-align:right}[dir=rtl] .text-right{text-align:left}[dir=rtl] [class*=space-x-]>:not([hidden])~:not([hidden]){--tw-space-x-reverse:1!important}[dir=rtl] ol,[dir=rtl] ul{padding-right:1.25rem;padding-left:0}[dir=rtl] ul.list-none,[dir=rtl] ol.list-none{padding-right:0}[dir=rtl] pre,[dir=rtl] code,[dir=rtl] kbd,[dir=rtl] #code-snippet,[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}[dir=rtl] pre,[dir=rtl] #code-snippet{text-align:left}[dir=rtl] .brand-ltr,[dir=rtl] #navbar .font-black.flex{direction:ltr}[dir=rtl] input[type=email]{direction:ltr;text-align:right}[dir=rtl] #billing-toggle{direction:ltr;transform:scaleX(-1)}[dir=rtl] *{letter-spacing:0!important}</style>
 <!-- i18n:alternates --><link rel="alternate" hreflang="en" href="https://www.erpyas.com/"><link rel="alternate" hreflang="zh" href="https://www.erpyas.com/zh/"><link rel="alternate" hreflang="hi" href="https://www.erpyas.com/hi/"><link rel="alternate" hreflang="ar" href="https://www.erpyas.com/ar/"><link rel="alternate" hreflang="de" href="https://www.erpyas.com/de/"><link rel="alternate" hreflang="fa" href="https://www.erpyas.com/fa/"><link rel="alternate" hreflang="es" href="https://www.erpyas.com/es/"><link rel="alternate" hreflang="pt" href="https://www.erpyas.com/pt/"><link rel="alternate" hreflang="fr" href="https://www.erpyas.com/fr/"><link rel="alternate" hreflang="tr" href="https://www.erpyas.com/tr/"><link rel="alternate" hreflang="zh-TW" href="https://www.erpyas.com/zh-tw/"><link rel="alternate" hreflang="pt-BR" href="https://www.erpyas.com/pt-br/"><link rel="alternate" hreflang="nb" href="https://www.erpyas.com/nb/"><link rel="alternate" hreflang="sv" href="https://www.erpyas.com/sv/"><link rel="alternate" hreflang="sr" href="https://www.erpyas.com/sr/"><link rel="alternate" hreflang="sr-Latn" href="https://www.erpyas.com/sr-latn/"><link rel="alternate" hreflang="hr" href="https://www.erpyas.com/hr/"><link rel="alternate" hreflang="bs" href="https://www.erpyas.com/bs/"><link rel="alternate" hreflang="th" href="https://www.erpyas.com/th/"><link rel="alternate" hreflang="my" href="https://www.erpyas.com/my/"><link rel="alternate" hreflang="x-default" href="https://www.erpyas.com/"><!-- /i18n:alternates -->
+
+<style id="erpyas-executive-light-theme">
+/* ==========================================================================
+   ERPYAS Executive Light Theme — Option 1 (White + Ink Black + 1 Subtle Accent)
+   Logo colors preserved strictly as original brand mark.
+   Zero text or structural changes; full WCAG AA/AAA contrast on light surfaces.
+   ========================================================================== */
+:root {
+  --bg-color: #ffffff;
+  --bg-void: #ffffff;
+  --bg-canvas: #f8fafc;
+  --surface: #ffffff;
+  --surface-alt: #f8fafc;
+  --surface-subtle: #f1f5f9;
+  --ink: #09090b;
+  --ink-strong: #0f172a;
+  --ink-body: #334155;
+  --ink-muted: #475569;
+  --ink-subtle: #64748b;
+  --border: #cbd5e1;
+  --border-card: #94a3b8;
+  --border-strong: #64748b;
+  --accent: #4f46e5;         /* 1 subtle brand accent (Royal Indigo harmonizing with logo violet) */
+  --accent-dark: #4338ca;
+  --accent-deep: #312e81;
+  --accent-soft: #eef2ff;
+  --accent-border: #818cf8;
+  --logo-cyan: #0891b2;      /* Exact logo cyan adapted for crisp legibility on white */
+  --logo-violet: #6d28d9;    /* Exact logo violet adapted for crisp legibility on white */
+  --positive: #047857;
+  --positive-soft: #ecfdf5;
+  --positive-border: #34d399;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --danger-border: #f87171;
+  --glass-bg: #ffffff;
+  --glass-border: #94a3b8;
+  color-scheme: light;
+}
+
+html, body {
+  background-color: #ffffff !important;
+  color: var(--ink-body) !important;
+}
+
+::selection {
+  background: #e0e7ff;
+  color: #09090b;
+}
+
+/* Clean native light scrollbar */
+::-webkit-scrollbar-track { background: #f8fafc !important; }
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1 !important;
+  border: 2px solid #f8fafc !important;
+  border-radius: 999px !important;
+}
+::-webkit-scrollbar-thumb:hover { background: #94a3b8 !important; }
+
+/* ── Strip cyberpunk/crypto visual noise completely ─────────────────────── */
+.mesh-bg,
+.mesh-blob,
+.glow-sphere,
+.section-flare,
+.cyber-grid-floor,
+.holo-ring,
+.geo-shape-cube,
+.geo-shape-hex,
+.geo-shape-diamond,
+.math-geo-svg,
+.scan-beam-wrap,
+.hero-laser-shine,
+.hero-scan-beam,
+.aurora-bg,
+.signal-pipeline,
+#hero-geometry-canvas,
+.term-cursor {
+  display: none !important;
+}
+.animate-ping,
+.animate-pulse,
+.animate-pulse-slow,
+.animate-float,
+.cta-shimmer::after {
+  animation: none !important;
+}
+.animate-ping {
+  display: none !important;
+}
+
+/* Subtle top reading progress line */
+.scroll-progress {
+  height: 2px !important;
+  background: linear-gradient(90deg, #09090b, #4f46e5) !important;
+  box-shadow: none !important;
+  animation: none !important;
+}
+
+/* Subtle editorial accounting-grid hero backdrop */
+header.bg-grid-pattern {
+  background-color: #ffffff !important;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(79, 70, 229, 0.06), transparent 65%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 48px 48px, 48px 48px !important;
+}
+
+/* ── Alternating section rhythm (White <-> Alabaster) ───────────────────── */
+section[id] {
+  border-top: 1px solid var(--border) !important;
+}
+#capabilities,
+#copilot,
+#tutorial,
+#pricing,
+#roadmap {
+  background-color: #ffffff !important;
+}
+#architecture,
+#showcase,
+#roi-calculator,
+#compliance,
+#faq {
+  background-color: #f8fafc !important;
+}
+
+/* ── Navbar (Crisp frosted white, logo preserved as focal brand mark) ───── */
+#navbar {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-bottom: 1px solid var(--border) !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03) !important;
+}
+#navbar button,
+#navbar a {
+  color: var(--ink-body);
+}
+#navbar .text-gray-300,
+#navbar .text-gray-200 {
+  color: var(--ink-body) !important;
+}
+#navbar .text-gray-400 {
+  color: var(--ink-subtle) !important;
+}
+#navbar button:hover {
+  color: var(--ink) !important;
+}
+#navbar .hover\:bg-white\/10:hover,
+#navbar .hover\:bg-white\/5:hover {
+  background-color: #f1f5f9 !important;
+}
+/* Pricing & Watch Tutorial pills in nav — restrained monochrome with crisp border */
+#navbar button[onclick*="pricing"],
+#navbar button[onclick*="tutorial"] {
+  background: #ffffff !important;
+  color: var(--ink-strong) !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05) !important;
+}
+#navbar button[onclick*="pricing"]:hover,
+#navbar button[onclick*="tutorial"]:hover {
+  background: #f8fafc !important;
+  border-color: var(--ink-strong) !important;
+  color: var(--ink) !important;
+}
+#navbar button[onclick*="pricing"] .rounded-full {
+  background-color: var(--accent) !important;
+}
+#navbar button[onclick*="tutorial"] svg,
+#navbar button[onclick*="tutorial"] i {
+  color: var(--accent) !important;
+}
+/* Navbar logo image keeps crisp medallion look */
+#navbar img[alt="ERPYAS logo"] {
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.14) !important;
+}
+/* Preserve true logo colors STRICTLY on ERPYAS logo & wordmarks (ERP cyan · YAS violet · AI cyan) */
+#navbar button span.text-cyan-400,
+footer span.text-cyan-400,
+span.text-cyan-400.font-extrabold {
+  color: var(--logo-cyan) !important;
+}
+#navbar button span.text-violet-400,
+footer span.text-violet-400,
+span.text-violet-400.font-extrabold {
+  color: var(--logo-violet) !important;
+}
+
+/* Primary executive button in navbar & anywhere using .animated-border */
+.animated-border {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 2px 8px rgba(9, 9, 11, 0.14) !important;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+.animated-border::before {
+  display: none !important;
+}
+.animated-border:hover {
+  background: #1e293b !important;
+  border-color: #1e293b !important;
+  box-shadow: 0 6px 18px rgba(9, 9, 11, 0.2) !important;
+}
+.animated-border span,
+.animated-border svg,
+.animated-border i {
+  color: #ffffff !important;
+}
+
+/* Language switcher light theme */
+.lang-btn {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  color: var(--ink-strong) !important;
+}
+.lang-btn:hover,
+.lang-switch.is-open .lang-btn {
+  background: #f8fafc !important;
+  border-color: var(--ink-strong) !important;
+  color: var(--ink) !important;
+}
+.lang-btn:focus-visible {
+  outline: 2px solid var(--accent) !important;
+}
+.lang-flag {
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.14) !important;
+}
+.lang-menu {
+  background: #ffffff !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 20px 44px -12px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(15, 23, 42, 0.04) !important;
+}
+.lang-item {
+  color: var(--ink-strong) !important;
+}
+.lang-item:hover,
+.lang-item:focus-visible {
+  background: #f1f5f9 !important;
+  color: var(--ink) !important;
+}
+.lang-item[aria-current="true"] {
+  background: var(--accent-soft) !important;
+  color: var(--accent-dark) !important;
+  font-weight: 600 !important;
+}
+.lang-item[aria-current="true"]::after {
+  background: var(--accent) !important;
+  box-shadow: none !important;
+}
+
+/* Mobile menu light */
+#mobile-menu-btn {
+  background: #ffffff !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--ink-strong) !important;
+}
+#mobile-menu {
+  background: #ffffff !important;
+  border-bottom: 1px solid var(--border) !important;
+  box-shadow: 0 16px 32px -12px rgba(15, 23, 42, 0.12) !important;
+}
+#mobile-menu .mobile-link {
+  color: var(--ink-strong) !important;
+}
+#mobile-menu .mobile-link:hover {
+  background: #f1f5f9 !important;
+  color: var(--ink) !important;
+}
+#mobile-menu button[onclick*="pricing"] {
+  background: var(--accent-soft) !important;
+  border-color: var(--accent-border) !important;
+  color: var(--accent-dark) !important;
+}
+#mobile-menu button[onclick*="pricing"] span:last-child {
+  background: #ffffff !important;
+  color: var(--accent-dark) !important;
+  border: 1px solid var(--accent-border);
+}
+
+/* ── Global Light Typography & Card Surfaces ────────────────────────────── */
+.text-white { color: var(--ink) !important; }
+.text-gray-200, .text-gray-300 { color: var(--ink-body) !important; }
+.text-gray-400 { color: var(--ink-muted) !important; }
+.text-gray-500, .text-gray-600 { color: var(--ink-subtle) !important; }
+.scroll-illuminate,
+.scroll-illuminate.illuminated {
+  color: var(--ink-muted) !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Crisp white surfaces & clearly defined architectural borders */
+.glass-card {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 10px 28px -14px rgba(15, 23, 42, 0.1) !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  .glass-card:hover,
+  .glass-card-hover:hover {
+    transform: translateY(-2px) !important;
+    border-color: var(--border-strong) !important;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08), 0 18px 36px -14px rgba(15, 23, 42, 0.14) !important;
+  }
+}
+.spotlight-wrapper::before,
+.spotlight-card::after {
+  display: none !important;
+}
+
+/* Override dark borders/dividers cleanly */
+.border-white\/5,
+.border-white\/10,
+.border-white\/15,
+.border-slate-800,
+.border-slate-800\/80 {
+  border-color: var(--border) !important;
+}
+.divide-slate-800 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--border) !important;
+}
+
+/* Unify decorative accent colors to subtle monochrome + 1 Royal Indigo accent */
+.text-cyan-200,
+.text-cyan-300,
+.text-cyan-400,
+.text-blue-200,
+.text-blue-300,
+.text-blue-400,
+.text-violet-200,
+.text-violet-300,
+.text-violet-400,
+.text-purple-200,
+.text-purple-300,
+.text-purple-400,
+.text-amber-200,
+.text-amber-300,
+.text-amber-400 {
+  color: var(--accent-dark) !important;
+}
+/* Re-assert exact logo wordmark colors STRICTLY on logo/brand marks above the unified accent override */
+#navbar button span.text-cyan-400,
+footer span.text-cyan-400,
+span.text-cyan-400.font-extrabold {
+  color: var(--logo-cyan) !important;
+}
+#navbar button span.text-violet-400,
+footer span.text-violet-400,
+span.text-violet-400.font-extrabold {
+  color: var(--logo-violet) !important;
+}
+/* Keep small decorative indicator dots subtle indigo or positive green (no neon cyan) */
+.bg-cyan-400,
+.bg-blue-400 {
+  background-color: var(--accent) !important;
+}
+/* Restrained accounting-positive forest green (non-neon) */
+.text-emerald-200,
+.text-emerald-300,
+.text-emerald-400 {
+  color: var(--positive) !important;
+}
+
+/* Unified crisp eyebrow pills */
+.bg-cyan-950\/80,
+.bg-cyan-950\/70,
+.bg-cyan-950\/60,
+.bg-cyan-950,
+.bg-blue-950\/60,
+.bg-blue-950,
+.bg-violet-950\/60,
+.bg-purple-950,
+.bg-emerald-950\/80,
+.bg-emerald-950\/60,
+.bg-emerald-950,
+.bg-slate-900 {
+  background-color: var(--accent-soft) !important;
+  border-color: var(--accent-border) !important;
+  color: var(--accent-dark) !important;
+  box-shadow: none !important;
+}
+/* Keep positive/verified pills in muted forest green */
+.bg-emerald-950\/80.text-emerald-400,
+.bg-emerald-950.text-emerald-300,
+.bg-emerald-950\/60.text-emerald-300,
+.bg-emerald-500\/15.text-emerald-300 {
+  background-color: var(--positive-soft) !important;
+  border-color: var(--positive-border) !important;
+  color: var(--positive) !important;
+}
+
+/* Subtle neutral inner cards & icon chips */
+.bg-white\/5,
+.bg-white\/\[0\.03\],
+.bg-cyan-500\/10,
+.bg-cyan-500\/15,
+.bg-cyan-500\/20,
+.bg-blue-500\/15,
+.bg-blue-600\/30,
+.bg-emerald-500\/10,
+.bg-emerald-500\/15,
+.bg-violet-500\/10,
+.bg-violet-600\/20,
+.bg-violet-600\/30,
+.bg-purple-500\/15,
+.bg-slate-800 {
+  background-color: #f8fafc !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+}
+/* Also normalize Cards 2, 5, 6 pastel icon tiles into crisp uniform light tiles */
+.bg-blue-50.border-blue-200,
+.bg-violet-50.border-violet-200,
+.bg-amber-50.border-amber-200 {
+  background-color: #f8fafc !important;
+  border-color: var(--border) !important;
+}
+.bg-blue-50 .text-blue-600,
+.bg-violet-50 .text-violet-600,
+.bg-amber-50 .text-amber-600,
+.text-blue-600,
+.text-violet-600,
+.text-amber-600 {
+  color: var(--accent-dark) !important;
+}
+.bg-violet-50.text-violet-700,
+.bg-amber-50.text-amber-700,
+.bg-emerald-50.text-emerald-600 {
+  background-color: #f1f5f9 !important;
+  border-color: var(--border) !important;
+  color: var(--ink-strong) !important;
+}
+.bg-emerald-50 .bg-emerald-500 {
+  background-color: var(--positive) !important;
+}
+
+/* Text gradients: sharp executive ink-to-indigo (no rainbow) */
+.text-gradient,
+.text-gradient-flow {
+  background: linear-gradient(120deg, #09090b 0%, #4338ca 65%, #4f46e5 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  animation: none !important;
+}
+
+/* ── Hero Section ───────────────────────────────────────────────────────── */
+.eye-catcher-dot {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: var(--positive) !important;
+  box-shadow: none !important;
+  animation: none !important;
+}
+
+/* Hero Statement Card — Architectural Executive Banner */
+.hero-animated-statement-card {
+  border-radius: 20px !important;
+  padding: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 18px 40px -20px rgba(15, 23, 42, 0.14) !important;
+  animation: none !important;
+  overflow: hidden !important;
+}
+.hero-animated-statement-card::before {
+  content: "";
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, #09090b 0%, #4f46e5 55%, #0891b2 100%);
+}
+.hero-animated-statement-inner {
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  border-radius: 0 !important;
+}
+.hud-corner {
+  border-color: #cbd5e1 !important;
+  width: 10px !important;
+  height: 10px !important;
+}
+.hero-animated-statement-card:hover .hud-corner {
+  border-color: var(--accent) !important;
+  box-shadow: none !important;
+  width: 12px !important;
+  height: 12px !important;
+}
+.hero-tagline {
+  background: var(--accent-soft) !important;
+  border: 1px solid var(--accent-border) !important;
+  box-shadow: none !important;
+  color: var(--accent-dark) !important;
+}
+.hero-tagline-dot,
+.hero-tagline-text::before {
+  background: var(--accent) !important;
+  box-shadow: none !important;
+}
+.hero-statement-line,
+.hero-part-1,
+.hero-part-2,
+.hero-part-3,
+.hero-part-4 {
+  background-image: none !important;
+  -webkit-text-fill-color: var(--ink) !important;
+  color: var(--ink) !important;
+  animation: none !important;
+}
+.hero-part-2,
+.hero-part-4 {
+  -webkit-text-fill-color: #1e293b !important;
+  color: #1e293b !important;
+}
+.hero-animated-statement-inner .mt-6 > div {
+  background: #f8fafc !important;
+  border-color: var(--border) !important;
+  color: var(--ink-strong) !important;
+  box-shadow: none !important;
+}
+.hero-animated-statement-inner .mt-6 svg,
+.hero-animated-statement-inner .mt-6 i {
+  color: var(--accent) !important;
+}
+
+/* ── ERPYAS in 30 Seconds (.how30) ──────────────────────────────────────── */
+.how30-title { color: var(--ink) !important; }
+.how30-title span {
+  background: none !important;
+  -webkit-text-fill-color: var(--ink) !important;
+  color: var(--ink) !important;
+}
+.how30-sub { color: var(--ink-muted) !important; }
+.how30-step {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 20px -12px rgba(15, 23, 42, 0.1) !important;
+  transition: border-color 0.2s ease, transform 0.2s ease !important;
+}
+.how30-step:hover {
+  border-color: var(--border-strong) !important;
+  transform: translateY(-2px);
+}
+.how30-num {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  font-variant-numeric: tabular-nums;
+}
+.how30-step h3 { color: var(--ink) !important; }
+.how30-step p { color: var(--ink-body) !important; }
+.how30-step p strong { color: var(--ink) !important; }
+.how30-benefit {
+  background: #f8fafc !important;
+  border: 1px solid var(--border-card) !important;
+  border-inline-start: 3px solid var(--accent) !important;
+  color: var(--ink-body) !important;
+}
+.how30-benefit i,
+.how30-benefit svg { color: var(--accent) !important; }
+.how30-benefit b { color: var(--ink) !important; }
+
+/* Ticker pill above H1 */
+#pain-point-label { color: var(--ink-muted) !important; }
+#pain-point-ticker { color: var(--accent-dark) !important; }
+#pain-point-ticker.ticker-bulk { color: var(--positive) !important; }
+#pain-point-label.ticker-bulk { color: var(--positive) !important; }
+
+/* Hero Primary & Secondary CTA Buttons */
+header button[onclick="openEarlyAccessModal()"] {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 8px 24px -6px rgba(9, 9, 11, 0.28) !important;
+}
+header button[onclick="openEarlyAccessModal()"]:hover {
+  background: #1e293b !important;
+}
+header button[onclick="openEarlyAccessModal()"] svg,
+header button[onclick="openEarlyAccessModal()"] i,
+header button[onclick="openEarlyAccessModal()"] span {
+  color: #ffffff !important;
+}
+header button[onclick*='scrollToSection("showcase")'] {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05) !important;
+}
+header button[onclick*='scrollToSection("showcase")']:hover {
+  background: #f8fafc !important;
+  border-color: var(--ink) !important;
+}
+
+/* Google Play CTA block */
+.play-badge {
+  background: #09090b !important;
+  border: 1px solid #09090b !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 24px -10px rgba(9, 9, 11, 0.35) !important;
+}
+.play-badge .play-small { color: #d4d4d8 !important; }
+.play-badge .play-big { color: #ffffff !important; }
+.play-free { color: var(--ink) !important; }
+.play-sub { color: var(--ink-muted) !important; }
+.play-soon { color: var(--accent-dark) !important; }
+
+/* ── Hero Live Ingestion Cockpit (Clean Light Executive Workbench) ──────── */
+header .spotlight-content.bg-\[\#0A0A0A\] {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 20px 50px -20px rgba(15, 23, 42, 0.14) !important;
+}
+header .spotlight-content .bg-white\/\[0\.03\] {
+  background: #f8fafc !important;
+  border: 1px solid var(--border-card) !important;
+}
+header .spotlight-content .border-cyan-500\/30 {
+  border-color: var(--accent-border) !important;
+  background: #f5f7ff !important;
+}
+header .spotlight-content .bg-white\/5 {
+  background: #ffffff !important;
+  border: 1px solid var(--border) !important;
+}
+header .spotlight-content .bg-emerald-950\/20 {
+  background: var(--positive-soft) !important;
+  border-color: var(--positive-border) !important;
+}
+header .spotlight-content .bg-brand-600,
+.bg-brand-600 {
+  background-color: var(--ink) !important;
+  color: #ffffff !important;
+}
+.bg-brand-600:hover {
+  background-color: #1e293b !important;
+}
+.bg-brand-600 span,
+.bg-brand-600 svg,
+.bg-brand-600 i {
+  color: #ffffff !important;
+}
+/* Hero 5 KPI Stat Cards */
+.count-target {
+  text-shadow: none !important;
+  font-variant-numeric: tabular-nums;
+}
+header .grid.grid-cols-2 > .glass-card > div:first-child {
+  color: var(--ink) !important;
+}
+
+/* ── Capabilities Section ───────────────────────────────────────────────── */
+#capabilities .w-14.h-14 {
+  flex-shrink: 0 !important;
+}
+#capabilities .border-l-4.border-cyan-500 {
+  border-left-color: var(--accent) !important;
+  background: var(--accent-soft) !important;
+}
+#capabilities .border-l-4.border-cyan-500 p {
+  color: var(--ink) !important;
+}
+/* Keep Journal Entry Code Mockup razor-sharp dark obsidian like a real ledger console */
+#journal-code-view,
+#journal-photo-view {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 18px 38px -14px rgba(15, 23, 42, 0.35) !important;
+}
+#journal-code-view .text-white { color: #ffffff !important; }
+#journal-code-view .text-gray-200 { color: #e2e8f0 !important; }
+#journal-code-view .text-gray-400 { color: #94a3b8 !important; }
+#journal-code-view .border-white\/10 { border-color: rgba(255, 255, 255, 0.12) !important; }
+#journal-code-view .border-white\/30,
+#journal-code-view .border-white\/40 { border-color: rgba(255, 255, 255, 0.28) !important; }
+#journal-code-view .text-red-500 { color: #f87171 !important; border-color: #f87171 !important; }
+/* Journal tabs on light card */
+#journal-tab-code,
+#journal-tab-photo {
+  color: var(--ink-muted) !important;
+}
+#journal-tab-code.bg-white\/15,
+#journal-tab-photo.bg-white\/15 {
+  background-color: var(--ink) !important;
+  color: #ffffff !important;
+}
+/* Card 7 — The Architectural Verdict: Executive Obsidian Callout Card for visual contrast! */
+#capabilities .bg-gradient-to-br.from-brand-950\/60 {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 20px 44px -16px rgba(15, 23, 42, 0.28) !important;
+}
+#capabilities .bg-gradient-to-br.from-brand-950\/60 h3 { color: #ffffff !important; }
+#capabilities .bg-gradient-to-br.from-brand-950\/60 p { color: #cbd5e1 !important; }
+#capabilities .bg-gradient-to-br.from-brand-950\/60 .w-12.h-12 {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+#capabilities .bg-gradient-to-br.from-brand-950\/60 .text-cyan-400 { color: #a5b4fc !important; }
+#capabilities .bg-gradient-to-br.from-brand-950\/60 span.text-cyan-400.font-extrabold { color: #38bdf8 !important; }
+#capabilities .bg-gradient-to-br.from-brand-950\/60 span.text-violet-400.font-extrabold { color: #c4b5fd !important; }
+#capabilities .bg-gradient-to-br.from-brand-950\/60 .border-slate-800 { border-color: rgba(255, 255, 255, 0.14) !important; }
+
+/* ── Workflow Comparison Table (#architecture) — Crisp Executive Light ──── */
+.wf-compare-card {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 20px 48px -20px rgba(15, 23, 42, 0.12) !important;
+}
+.wf-compare-card::before {
+  height: 3px !important;
+  background: linear-gradient(90deg, #09090b 0%, #4f46e5 65%, #0891b2 100%) !important;
+}
+.wf-compare-scroll:focus-visible {
+  outline: 2px solid var(--accent) !important;
+}
+.wf-compare-table th,
+.wf-compare-table td {
+  border-bottom: 1px solid var(--border) !important;
+}
+.wf-compare-table thead th.wf-col-dim {
+  background: #f8fafc !important;
+  color: var(--ink-muted) !important;
+}
+.wf-compare-table thead th.wf-col-trad {
+  background: #f8fafc !important;
+  color: var(--ink-muted) !important;
+  border-inline-start: 1px solid var(--border) !important;
+}
+.wf-compare-table thead th.wf-col-erpyas {
+  background: #0f172a !important;
+  color: #ffffff !important;
+  border-inline-start: 1px solid #0f172a !important;
+}
+.wf-compare-table tbody th.wf-col-dim {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+}
+.wf-compare-table tbody td.wf-col-trad {
+  background: #ffffff !important;
+  color: var(--ink-muted) !important;
+  border-inline-start: 1px solid var(--border) !important;
+}
+.wf-compare-table tbody td.wf-col-erpyas {
+  background: #f5f7ff !important;
+  color: var(--ink-strong) !important;
+  border-inline-start: 2px solid var(--accent) !important;
+}
+.wf-compare-table tbody td.wf-col-erpyas strong {
+  color: var(--ink) !important;
+  font-weight: 700 !important;
+}
+.wf-compare-table tbody tr:hover th.wf-col-dim,
+.wf-compare-table tbody tr:hover td.wf-col-trad {
+  background: #f8fafc !important;
+}
+.wf-compare-table tbody tr:hover td.wf-col-erpyas {
+  background: #eef2ff !important;
+}
+.wf-trust-note {
+  background: #f8fafc !important;
+  border-top: 1px solid var(--border) !important;
+  color: var(--ink-body) !important;
+}
+.wf-trust-note strong {
+  color: var(--ink) !important;
+}
+
+/* ── Executive CEO Co-Pilot (#copilot) — Clean Light CFO Dashboard ──────── */
+#copilot .bg-\[\#0A0A0A\],
+#copilot .bg-\[\#0A0A0A\]\/70,
+#copilot .bg-\[\#0A0A0A\]\/40 {
+  background: #ffffff !important;
+}
+#copilot .lg\:col-span-5 {
+  background: #f8fafc !important;
+  border-color: var(--border) !important;
+}
+#copilot .lg\:col-span-7 {
+  background: #ffffff !important;
+}
+#copilot .query-btn.active {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+}
+#copilot .query-btn:not(.active) {
+  background: #ffffff !important;
+  color: var(--ink-body) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+#copilot .query-btn:not(.active):hover {
+  background: #f1f5f9 !important;
+  color: var(--ink) !important;
+}
+#copilot #user-bubble > div:first-child {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+}
+#copilot #chat-messages .bg-white\/5 {
+  background: #ffffff !important;
+  border: 1px solid var(--border) !important;
+  color: var(--ink-body) !important;
+}
+#copilot #chat-input {
+  background: #ffffff !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--ink) !important;
+}
+#copilot #chat-input::placeholder {
+  color: var(--ink-subtle) !important;
+}
+#copilot #chat-input:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+}
+#copilot #widget-kpi-grid > div {
+  background: #f8fafc !important;
+  border: 1px solid var(--border-card) !important;
+}
+#copilot #widget-kpi-grid .font-mono.font-black,
+#copilot #widget-kpi-grid .text-2xl {
+  font-variant-numeric: tabular-nums;
+  color: var(--ink) !important;
+}
+#copilot #widget-table-container .font-mono.font-bold {
+  color: var(--ink) !important;
+  font-variant-numeric: tabular-nums;
+}
+#copilot #widget-table-container {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+}
+#copilot #widget-table-container .grid.text-gray-400 {
+  background: #f8fafc !important;
+  color: var(--ink-muted) !important;
+}
+#copilot #widget-table-container .hover\:bg-white\/5:hover {
+  background: #f8fafc !important;
+}
+
+/* ── Mobile Edge Showcase (#showcase) ───────────────────────────────────── */
+#showcase .border-blue-500\/30,
+#showcase .border-cyan-500\/30,
+#showcase .border-violet-500\/30 {
+  border-color: var(--border-card) !important;
+  background: #f8fafc !important;
+}
+.app-shot-frame {
+  border-radius: 2rem !important;
+  padding: 7px !important;
+  background: #0f172a !important;
+  box-shadow: 0 24px 48px -18px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(15, 23, 42, 0.08) !important;
+}
+.app-shot-frame img {
+  border-radius: calc(2rem - 7px) !important;
+}
+.app-shot figcaption {
+  color: var(--ink-strong) !important;
+  font-weight: 600 !important;
+}
+
+/* Unified Solid Ink-Black Action Buttons across sections */
+#showcase button[onclick="openEarlyAccessModal()"],
+#roi-calculator button[onclick="openEarlyAccessModal()"],
+footer button[onclick="openEarlyAccessModal()"],
+#early-access-modal #submit-btn,
+#mobile-menu button[onclick="openEarlyAccessModal()"] {
+  background: var(--ink) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 6px 18px -6px rgba(9, 9, 11, 0.28) !important;
+}
+#showcase button[onclick="openEarlyAccessModal()"]:hover,
+#roi-calculator button[onclick="openEarlyAccessModal()"]:hover,
+footer button[onclick="openEarlyAccessModal()"]:hover,
+#early-access-modal #submit-btn:hover {
+  background: #1e293b !important;
+}
+
+/* ── Video Tutorial (#tutorial) ─────────────────────────────────────────── */
+.video-frame {
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 28px 60px -22px rgba(15, 23, 42, 0.24) !important;
+}
+.video-play {
+  background: #09090b !important;
+  border: 2px solid rgba(255, 255, 255, 0.85) !important;
+  box-shadow: 0 16px 36px rgba(9, 9, 11, 0.45) !important;
+}
+.video-frame.has-video:hover .video-play {
+  background: #dc2626 !important;
+  box-shadow: 0 20px 44px rgba(220, 38, 38, 0.4) !important;
+}
+.yt-channel-btn {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 8px 22px -8px rgba(9, 9, 11, 0.28) !important;
+}
+.yt-channel-btn:hover,
+.yt-channel-btn:focus-visible {
+  background: #1e293b !important;
+  box-shadow: 0 14px 30px -8px rgba(9, 9, 11, 0.35) !important;
+  filter: none !important;
+}
+
+/* ── ROI Calculator (#roi-calculator) ───────────────────────────────────── */
+input[type="range"]::-webkit-slider-runnable-track {
+  background: #e2e8f0 !important;
+}
+input[type="range"]::-moz-range-track {
+  background: #e2e8f0 !important;
+}
+input[type="range"]::-webkit-slider-thumb {
+  background: #ffffff !important;
+  border: 2.5px solid var(--ink) !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2) !important;
+}
+input[type="range"]::-moz-range-thumb {
+  background: #ffffff !important;
+  border: 2.5px solid var(--ink) !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.2) !important;
+}
+/* Right savings summary box — crisp Executive Obsidian card so ROI numbers stand out */
+#roi-calculator .bg-gradient-to-br {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 20px 44px -16px rgba(15, 23, 42, 0.28) !important;
+}
+#roi-calculator .bg-gradient-to-br .text-cyan-300 { color: #a5b4fc !important; }
+#roi-calculator .bg-gradient-to-br .text-white,
+#roi-calculator .bg-gradient-to-br #calc-savings,
+#roi-calculator .bg-gradient-to-br #calc-hours-saved { color: #ffffff !important; font-variant-numeric: tabular-nums; }
+#roi-calculator .bg-gradient-to-br .text-emerald-400 { color: #6ee7b7 !important; }
+#roi-calculator .bg-gradient-to-br .text-cyan-400 { color: #a5b4fc !important; }
+#roi-calculator .bg-gradient-to-br .text-gray-400 { color: #94a3b8 !important; }
+#roi-calculator .bg-gradient-to-br .border-white\/10 { border-color: rgba(255, 255, 255, 0.14) !important; }
+#roi-calculator .bg-gradient-to-br button[onclick="openEarlyAccessModal()"] {
+  background: #ffffff !important;
+  color: #09090b !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+}
+#roi-calculator .bg-gradient-to-br button[onclick="openEarlyAccessModal()"]:hover {
+  background: #f1f5f9 !important;
+}
+
+/* ── Pricing Section (#pricing) ─────────────────────────────────────────── */
+#billing-toggle.bg-cyan-600 { background-color: var(--ink) !important; }
+#billing-toggle.bg-gray-600 { background-color: #cbd5e1 !important; }
+#billing-toggle:focus { box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.25) !important; }
+#billing-knob i, #billing-knob svg { color: var(--ink) !important; }
+#label-monthly.text-white,
+#label-yearly.text-white { color: var(--ink) !important; }
+#label-monthly.text-gray-400,
+#label-yearly.text-gray-400 { color: var(--ink-subtle) !important; }
+
+/* SAVE YEARLY badge */
+#pricing .from-green-500\/20 {
+  background: var(--positive-soft) !important;
+  border: 1px solid var(--positive-border) !important;
+  color: var(--positive) !important;
+  box-shadow: none !important;
+}
+
+/* Free Trial Card */
+.trial-card {
+  padding: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 16px 40px -18px rgba(15, 23, 42, 0.12) !important;
+  overflow: hidden;
+}
+.trial-inner {
+  background: #ffffff !important;
+  border-radius: 24px !important;
+}
+.trial-step {
+  background: #f8fafc !important;
+  border: 1px solid var(--border-card) !important;
+}
+.trial-num {
+  background: var(--ink) !important;
+  color: #ffffff !important;
+}
+.trial-title { color: var(--ink) !important; }
+.trial-text { color: var(--ink-body) !important; }
+.trial-text strong { color: var(--ink) !important; }
+
+/* Mandatory Google Sign-In alert — clean readable crimson callout */
+#pricing .bg-red-950\/40 {
+  background: var(--danger-soft) !important;
+  border: 1px solid var(--danger-border) !important;
+  color: #7f1d1d !important;
+}
+#pricing .bg-red-950\/40 strong {
+  color: #991b1b !important;
+}
+
+/* 4 Pricing Cards — Unified Crisp White + Featured Royal Indigo on Business */
+.price-amount {
+  color: var(--ink) !important;
+  font-variant-numeric: tabular-nums;
+}
+.price-subtext {
+  color: var(--ink-muted) !important;
+}
+.quota {
+  background: #f8fafc !important;
+  border-color: var(--border-card) !important;
+}
+.quota-num { color: var(--ink) !important; font-variant-numeric: tabular-nums; }
+.quota-sub { color: var(--ink-muted) !important; text-shadow: none !important; font-weight: 500 !important; font-size: 0.88rem !important; }
+
+/* Remove per-tier rainbow tints & green corner blur */
+#pricing .grid > .glass-card {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 10px 28px -14px rgba(15, 23, 42, 0.1) !important;
+}
+#pricing .grid > .glass-card .blur-3xl { display: none !important; }
+#pricing .grid > .glass-card h3 { color: var(--ink) !important; }
+/* Highlight ONLY Most Popular (2nd card — Business) with disciplined Indigo border */
+#pricing .grid > .glass-card.border-2 {
+  border: 2px solid var(--accent) !important;
+  box-shadow: 0 16px 40px -16px rgba(79, 70, 229, 0.22) !important;
+}
+#pricing .grid > .glass-card.border-2 span.bg-cyan-500\/20 {
+  background: var(--accent-soft) !important;
+  border-color: var(--accent-border) !important;
+  color: var(--accent-dark) !important;
+}
+#pricing .grid > .glass-card.border-2 > .bg-cyan-500 {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+}
+/* Pricing CTA Buttons: Monthly = crisp outlined secondary, Yearly = solid executive Ink Black (Business = Royal Indigo) */
+#pricing a.btn-mo {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+  border: 1.5px solid var(--ink) !important;
+  box-shadow: none !important;
+}
+#pricing a.btn-mo:hover {
+  background: #f8fafc !important;
+}
+#pricing a.btn-yr {
+  background: var(--ink) !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 6px 18px -6px rgba(9, 9, 11, 0.28) !important;
+}
+#pricing a.btn-yr:hover {
+  background: #1e293b !important;
+}
+#pricing .border-2 a.btn-yr {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 8px 22px -6px rgba(79, 70, 229, 0.4) !important;
+}
+#pricing .border-2 a.btn-yr:hover {
+  background: var(--accent-dark) !important;
+}
+
+/* Manage Billing & Policy boxes */
+#manage-billing {
+  background: #f8fafc !important;
+  border: 1.5px solid var(--border-card) !important;
+  box-shadow: 0 12px 32px -16px rgba(15, 23, 42, 0.1) !important;
+}
+#manage-billing .billing-cta-btn {
+  background: var(--ink) !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 8px 20px -6px rgba(9, 9, 11, 0.28) !important;
+}
+#manage-billing .billing-cta-btn:hover {
+  background: #1e293b !important;
+}
+#billing-policy {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  color: var(--ink-body) !important;
+}
+#billing-policy strong { color: var(--ink) !important; }
+#billing-policy a,
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
+
+/* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
+#roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
+#roadmap .border-t-4.border-blue-500 { border-top-color: var(--accent) !important; }
+#roadmap .border-t-4.border-purple-500 { border-top-color: #94a3b8 !important; }
+
+/* Keep the 4 partner stack cards dark obsidian plaques so their white-letter SVG logos look razor-sharp */
+.logo-card {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 8px 20px -10px rgba(15, 23, 42, 0.28) !important;
+}
+.logo-card:hover {
+  border-color: var(--accent) !important;
+  box-shadow: 0 14px 30px -10px rgba(15, 23, 42, 0.35) !important;
+}
+
+/* ── FAQ Section (#faq) ─────────────────────────────────────────────────── */
+.faq-group-title { color: var(--ink) !important; }
+.faq-group-title i,
+.faq-group-title svg { color: var(--accent) !important; }
+.faq-item {
+  background: #ffffff !important;
+  border: 1px solid var(--border-card) !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+.faq-item[open] {
+  border-color: var(--accent) !important;
+  box-shadow: 0 8px 24px -14px rgba(15, 23, 42, 0.14);
+}
+.faq-item summary { color: var(--ink) !important; }
+.faq-item summary:focus-visible { outline: 2px solid var(--accent) !important; }
+.faq-chevron { color: var(--ink-subtle) !important; }
+.faq-item[open] .faq-chevron { color: var(--accent) !important; }
+.faq-answer,
+.faq-intro { color: var(--ink-body) !important; }
+.faq-answer strong,
+.faq-intro strong { color: var(--ink) !important; }
+.faq-answer a,
+.faq-intro a { color: var(--accent-dark) !important; }
+.faq-answer code,
+.faq-intro code {
+  background: #f1f5f9 !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--border);
+}
+.faq-answer th,
+.faq-intro th {
+  background: #f8fafc !important;
+  color: var(--ink) !important;
+  border-color: var(--border) !important;
+}
+.faq-answer td,
+.faq-intro td {
+  background: #ffffff !important;
+  color: var(--ink-body) !important;
+  border-color: var(--border) !important;
+}
+.faq-answer th.faq-col-erpyas {
+  background: #0f172a !important;
+  color: #ffffff !important;
+  border-color: #0f172a !important;
+}
+.faq-answer td.faq-col-erpyas {
+  background: #f5f7ff !important;
+  color: var(--ink-strong) !important;
+  border-color: var(--accent-border) !important;
+}
+
+/* ── Right Ledger Rail (.ledger-rail) ───────────────────────────────────── */
+.ledger-dot {
+  background: #e2e8f0 !important;
+  border-color: #cbd5e1 !important;
+}
+.ledger-item.is-passed .ledger-dot {
+  background: var(--ink-strong) !important;
+  border-color: var(--ink-strong) !important;
+  box-shadow: none !important;
+}
+.ledger-item.is-active .ledger-dot {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.18) !important;
+}
+.ledger-track { background: #e2e8f0 !important; }
+.ledger-track::after { background: var(--accent) !important; }
+.ledger-label {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12) !important;
+}
+
+/* ── Footer (Crisp light monochrome with thin top border) ───────────────── */
+footer {
+  background: #ffffff !important;
+  border-top: 1px solid var(--border) !important;
+  color: var(--ink-body) !important;
+}
+footer h5 { color: var(--ink) !important; }
+footer button:hover,
+footer a:hover { color: var(--ink) !important; }
+footer .bg-white\/5 {
+  background: #f8fafc !important;
+  border: 1px solid var(--border) !important;
+  color: var(--ink-body) !important;
+}
+footer .bg-white\/5:hover {
+  border-color: var(--border-strong) !important;
+  background: #f1f5f9 !important;
+}
+footer nav[aria-label="Legal"] ul {
+  gap: 0.5rem 1.5rem !important;
+}
+
+/* ── Modals, Dialogs & Cookie Notice (Crisp Light Mode + Accessible Focus) */
+#early-access-modal {
+  background: rgba(15, 23, 42, 0.45) !important;
+}
+#early-access-modal > .glass-card {
+  background: #ffffff !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 24px 60px -16px rgba(15, 23, 42, 0.25) !important;
+}
+#early-access-modal input,
+#early-access-modal select {
+  background: #ffffff !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--ink) !important;
+}
+#early-access-modal input:focus,
+#early-access-modal select:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+}
+#early-access-modal button[onclick="closeEarlyAccessModal()"] {
+  background: #f8fafc !important;
+  color: var(--ink-muted) !important;
+  border-color: var(--border) !important;
+}
+#early-access-modal button[onclick="closeEarlyAccessModal()"]:hover {
+  background: #f1f5f9 !important;
+  color: var(--ink) !important;
+}
+
+#erpyas-checkout-dialog,
+#erpyas-consent-dialog {
+  background: #ffffff !important;
+  color: var(--ink-body) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 24px 60px -12px rgba(15, 23, 42, 0.25) !important;
+}
+#erpyas-checkout-dialog::backdrop,
+#erpyas-consent-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.5) !important;
+}
+#erpyas-checkout-dialog .ecd-title,
+#erpyas-consent-dialog .ecd-title { color: var(--ink) !important; }
+#erpyas-checkout-dialog .ecd-body,
+#erpyas-consent-dialog .ecd-body { color: var(--ink-body) !important; }
+#erpyas-consent-dialog .ec-list {
+  background: #f8fafc !important;
+  border: 1px solid var(--border) !important;
+  color: var(--ink-body) !important;
+}
+#erpyas-consent-dialog .ec-check-row {
+  background: var(--danger-soft) !important;
+  border-color: #dc2626 !important;
+}
+#erpyas-consent-dialog .ec-check-row:has(input:checked) {
+  background: #fee2e2 !important;
+  border-color: #b91c1c !important;
+}
+#erpyas-consent-dialog .ec-check-row input[type="checkbox"] {
+  background: #ffffff !important;
+  border-color: #dc2626 !important;
+}
+#erpyas-consent-dialog .ec-check-row input[type="checkbox"]:checked {
+  background: #dc2626 !important;
+  border-color: #b91c1c !important;
+}
+#erpyas-consent-dialog .ec-check-row label { color: var(--ink) !important; }
+#erpyas-consent-dialog a { color: var(--accent-dark) !important; }
+#erpyas-consent-dialog .ec-err { color: #b91c1c !important; }
+#erpyas-checkout-dialog .ecd-btn,
+#erpyas-consent-dialog .ecd-btn {
+  background: #ffffff !important;
+  border: 1px solid var(--border-strong) !important;
+  color: var(--ink) !important;
+}
+#erpyas-checkout-dialog .ecd-btn-primary,
+#erpyas-consent-dialog .ecd-btn-primary {
+  background: var(--ink) !important;
+  border-color: var(--ink) !important;
+  color: #ffffff !important;
+}
+#erpyas-consent-dialog :where(button, a):focus-visible,
+#erpyas-checkout-dialog :where(button, a):focus-visible {
+  outline: 3px solid var(--accent) !important;
+}
+
+#cookie-pop {
+  background: #ffffff !important;
+  color: var(--ink-body) !important;
+  border: 1px solid var(--border-strong) !important;
+  box-shadow: 0 18px 44px -12px rgba(15, 23, 42, 0.2) !important;
+}
+#cookie-pop::before {
+  background: linear-gradient(90deg, #09090b, #4f46e5) !important;
+}
+#cookie-pop p { color: var(--ink-body) !important; }
+#cookie-pop a { color: var(--accent-dark) !important; text-decoration-color: var(--accent-border) !important; }
+#cookie-pop .cookie-cool {
+  background: var(--ink) !important;
+  border-color: var(--ink) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+#cookie-pop .cookie-cool:hover { background: #1e293b !important; }
+#cookie-pop .cookie-dont {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--border-strong) !important;
+}
+#cookie-pop .cookie-dont:hover { background: #f8fafc !important; }
+
+/* Mobile & iOS override parity (prevent old dark media queries from flipping cards back to navy!) */
+@media (max-width: 1024px), (pointer: coarse) {
+  .glass-card,
+  .hero-animated-statement-inner {
+    background: #ffffff !important;
+  }
+  .logo-card {
+    background: #0f172a !important;
+  }
+  #navbar {
+    background: rgba(255, 255, 255, 0.96) !important;
+  }
+}
+@supports (-webkit-touch-callout: none) {
+  .glass-card,
+  .hero-animated-statement-inner {
+    background: #ffffff !important;
+  }
+  .logo-card {
+    background: #0f172a !important;
+  }
+  #navbar {
+    background: rgba(255, 255, 255, 0.96) !important;
+  }
+}
+
+/* Forced Colors (Windows High Contrast) safe fallback per Modern Web Guidance */
+@media (forced-colors: active) {
+  .wf-compare-table thead th.wf-col-erpyas,
+  .animated-border,
+  .how30-num,
+  .trial-num {
+    border: 1px solid ButtonText !important;
+  }
+  :where(a, button, summary, [tabindex="0"]):focus-visible {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px !important;
+  }
+}
+</style>
+
 </head>
 <body class="antialiased selection:bg-brand-500 selection:text-white">
 <!-- Background Mesh Gradients -->
