@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>စာရင်းဇယား ချိန်ကိုက်မှု 4.5 စက္ကန့်အောက်</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>စက္ကန့် 30 အတွင်း ERPYAS</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "စက္ကူ ငွေတောင်းခံလွှာမှ သင့် ERPNext ရှိ စစ်ဆေးရန် အသင့် မူကြမ်းသို့",
-    "Snap or upload": "ဓာတ်ပုံရိုက် သို့မဟုတ် အပ်လုဒ်လုပ်ပါ",
     "AI reads it": "AI က ဖတ်ပေးသည်",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "ပေးသွင်းသူ၊ ငွေတောင်းခံလွှာ နံပါတ်၊ ရက်စွဲ၊ <0>စာကြောင်းတိုင်း</0>၊ လျှော့စျေးနှင့် စုစုပေါင်း",
     "Draft in ERPNext": "ERPNext တွင် မူကြမ်း",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "မူရင်း စာရွက်စာတမ်း ပူးတွဲလျက် <0>အဝယ်ငွေတောင်းခံလွှာ မူကြမ်း</0> သည် သင့် ERPNext တွင် ပေါ်လာသည်",
     "You stay in control": "သင် ထိန်းချုပ်မှု အပြည့်ရှိနေဆဲ",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "သင့်စာရင်းကိုင်က စစ်ဆေးပြီး အတည်ပြုသည်။ ERPYAS သည် မည်သည့်အရာကိုမျှ <0>ဘယ်တော့မှ အတည်မပြု၊ မပေးချေပါ</0>",
     "Everyone in the business benefits": "လုပ်ငန်းရှိ လူတိုင်း အကျိုးရှိသည်",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>အခမဲ့ စမ်းသပ်ကာလ ဘယ်လို အလုပ်လုပ်သလဲ။</0><1/>",
     "This email already had its free trial": "ဤအီးမေးလ်သည် အခမဲ့ စမ်းသပ်ကာလကို သုံးပြီးဖြစ်သည်။",
     "Choose a plan": "အစီအစဉ်တစ်ခု ရွေးပါ",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "ERPYAS အက်ပ်တွင် ငွေတောင်းခံလွှာ၏ <0>PDF သို့မဟုတ် ပုံ</0>ကို ဓာတ်ပုံရိုက်ပါ သို့မဟုတ် အပ်လုဒ်လုပ်ပါ၊ သို့မဟုတ် <1>တစ်ကြိမ်လျှင် PDF သို့မဟုတ် ပုံ 50 အထိ</1>။",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>စာချုပ် လိုသလား။</0> မလိုပါ။ လစဉ် သို့မဟုတ် နှစ်စဉ်၊ ERPYAS အက်ပ်တွင်၊ <1><2>ငွေတောင်းခံမှု စီမံရန်</2></1> တွင် သို့မဟုတ် info@erpyas.com သို့ အီးမေးလ်ဖြင့် မည်သည့်အချိန်တွင်မဆို ပယ်ဖျက်နိုင်သည်။",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>ပယ်ဖျက်ရန်</0> အလွယ်ဆုံးမှာ ERPYAS အက်ပ်တွင် ဖြစ်သည်- <1>ဆက်တင်များ → အကောင့်နှင့် အစီအစဉ် → အစီအစဉ်ကို ပယ်ဖျက်ရန်</1>။ <2>ပယ်ဖျက်ခြင်းနှင့် ငွေပြန်အမ်းခြင်း</2> ကို ကြည့်ပါ။",
     "<0>Cancelling and refunds</0><1/>": "<0>ပယ်ဖျက်ခြင်းနှင့် ငွေပြန်အမ်းခြင်း</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "ပေါ့ပ်အပ်မှ <0>API Secret ကို ချက်ချင်း ကူးယူပါ</0> (နောက်တစ်ကြိမ် ထပ်မပြပါ)။ ဖောင်ပေါ်ရှိ <1>API Key</1> ကိုလည်း ကူးယူပါ။",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "သင့်ဘရောက်ဇာမှ ERPNext <0>ဝဘ်ဆိုက်လိပ်စာ (ဒိုမိန်း)</0> ကို ကူးယူပါ — ဥပမာ <1>https://yourcompany.frappe.cloud</1> (အဆုံးတွင် <2>/desk/setup/home</2> မပါဘဲ ပင်မဒိုမိန်းသာ) — ထို့နောက် သုံးခုလုံးကို ERPYAS အက်ပ်တွင် ထည့်ပါ။",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "ကျွန်ုပ်တို့ဝဘ်ဆိုက်တွင်: - <0><1>ဈေးနှုန်းများ</1></0> ဖြင့် အစီအစဉ်အသစ် စတင်နိုင်သည် (ခရက်ဒစ် 0 ဖြစ်ချိန်တွင်လည်း ချက်ချင်းအသစ်ဝယ်နိုင်ပြီး အဟောင်းကို နှစ်ထပ်မကောက်ခံဘဲ အလိုအလျောက် ပယ်ဖျက်ပေးသည်)။ - <2><3>ငွေတောင်းခံမှု စီမံရန်</3></2> သည် <4>ငွေပေးချေကတ်ပြင်ဆင်ရန်၊ ပြေစာ/ဘောက်ချာဒေါင်းလုဒ်လုပ်ရန် သို့မဟုတ် ပယ်ဖျက်ရန်</4> လုံခြုံသော Stripe စာမျက်နှာကို ဖွင့်ပေးပါသည်။ အစီအစဉ်ပြောင်းရန် လက်ရှိအစီအစဉ်ကို အရင်ပယ်ဖျက်ပြီး (ချက်ချင်းရပ်တန့်ပြီး အချိုးကျတွက်ချက်မှုမရှိပါ) တူညီသောအီးမေးလ်ဖြင့် <5><6>စျေးနှုန်းများ</6></5> တွင် အစီအစဉ်အသစ်ကို ရွေးချယ်ပါ။ - သို့မဟုတ် <7>info@erpyas.com</7> သို့ အီးမေးလ်ပို့ပါ။",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "ကတ်၊ Apple Pay နှင့် Google Pay ငွေပေးချေမှုများသည် စက္ကန့်ပိုင်းအတွင်း အသက်ဝင်ပါသည်။"
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "ကတ်၊ Apple Pay နှင့် Google Pay ငွေပေးချေမှုများသည် စက္ကန့်ပိုင်းအတွင်း အသက်ဝင်ပါသည်။",
+    "Snap, upload or share": "ဓာတ်ပုံရိုက်၊ အပ်လုဒ်လုပ် သို့မဟုတ် မျှဝေပါ",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "ဓာတ်ပုံရိုက်ပါ၊ အပ်လုဒ်လုပ်ပါ သို့မဟုတ် <0>PDF သို့မဟုတ် ပုံ</0> ကို ERPYAS အက်ပ်သို့ တိုက်ရိုက်မျှဝေပါ — သို့မဟုတ် <1>PDF သို့မဟုတ် ပုံ ၅၀ အထိ တစ်ပြိုင်နက်</1> ပို့ပါ။",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "ပေးသွင်းသူ၊ ဘောင်ချာနံပါတ်၊ ရက်စွဲ၊ <0>ပစ္စည်းစာရင်းတစ်ခုချင်း</0>၊ VAT နှင့် စုစုပေါင်း။",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "မူရင်းဖိုင်ပူးတွဲလျက် ERPNext တွင် <0>အဝယ်ဘောင်ချာမူကြမ်း</0> ရောက်ရှိလာပါမည် — ကတ်တလောက်မှ ပစ္စည်းများချိတ်ဆက်ရန် ဘားကုဒ်စကန်ဖတ်ပါ သို့မဟုတ် ရှာဖွေပါ၊ တစ်ခုချင်း သို့မဟုတ် အစုလိုက်အတွက် ပေးသွင်းသူကို တစ်ချက်နှိပ်ရုံဖြင့် တိုက်ဆိုင်သတ်မှတ်ပါ။"
   },
   "js": {
     "Redirecting to Stripe...": "Stripe သို့ သွားနေသည်...",

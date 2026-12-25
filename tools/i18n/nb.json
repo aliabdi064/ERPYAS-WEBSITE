@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>Under 4,5 s til hovedboken</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>ERPYAS på 30 sekunder</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "Fra en papirfaktura til et utkast klart til kontroll i ERPNext.",
-    "Snap or upload": "Ta bilde eller last opp",
     "AI reads it": "AI-en leser den",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "Leverandør, fakturanummer, dato, <0>hver linje</0>, rabatter og totalen.",
     "Draft in ERPNext": "Utkast i ERPNext",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "Et <0>utkast til innkjøpsfaktura</0> dukker opp i ERPNext med originaldokumentet vedlagt.",
     "You stay in control": "Du har kontrollen",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "Regnskapsføreren kontrollerer og sender den inn. ERPYAS <0>sender aldri inn og betaler aldri</0> noe på egen hånd.",
     "Everyone in the business benefits": "Hele bedriften har nytte av det",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>Hvordan virker den gratis prøveperioden?</0><1/>",
     "This email already had its free trial": "Denne e-postadressen har allerede hatt sin gratis prøveperiode",
     "Choose a plan": "Velg et abonnement",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "Ta et bilde eller last opp en <0>PDF eller et bilde</0> av fakturaen i ERPYAS-appen, eller <1>opptil 50 PDF-er eller bilder på en gang</1>.",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>Bindingstid?</0> Nei. Månedlig eller årlig, si opp når som helst i ERPYAS-appen, i <1><2>Administrer betaling</2></1> eller på e-post til info@erpyas.com.",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>For å si opp</0> er det enklest å bruke ERPYAS-appen: <1>Innstillinger → Konto og abonnement → Si opp abonnementet</1>. Se <2>Oppsigelse og refusjon</2>.",
     "<0>Cancelling and refunds</0><1/>": "<0>Oppsigelse og refusjon</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "<0>Kopier API Secret umiddelbart</0> fra popup-vinduet (den vises aldri igjen), sammen med <1>API Key</1> i skjemaet.",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "Kopier ERPNext-<0>nettadressen (domenet)</0> fra nettleseren — f.eks. <1>https://yourcompany.frappe.cloud</1> (bare hoveddomenet, uten <2>/desk/setup/home</2> til slutt) — og lim alle tre inn i ERPYAS-appen.",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "Her på nettstedet vårt: - <0><1>Priser</1></0> lar deg starte et nytt abonnement (eller kjøpe nytt umiddelbart ved 0 kreditter — ditt forrige abonnement sies opp automatisk uten dobbeltbelastning). - <2><3>Administrer fakturering</3></2> åpner den sikre Stripe-siden for å <4>oppdatere betalingskortet, laste ned fakturaer/kvitteringer eller avslutte</4>. For å bytte plan avslutter du nåværende plan først (avsluttes umiddelbart, ingen delvis avregning) og velger ny plan under <5><6>Priser</6></5> med samme e-post. - Eller send e-post til <7>info@erpyas.com</7>.",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Betalinger med kort, Apple Pay og Google Pay aktiveres i løpet av sekunder."
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Betalinger med kort, Apple Pay og Google Pay aktiveres i løpet av sekunder.",
+    "Snap, upload or share": "Ta bilde, last opp eller del",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "Ta et bilde, last opp eller del en <0>PDF eller et bilde</0> direkte til ERPYAS-appen — eller send <1>opptil 50 PDF-er eller bilder samtidig</1>.",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "Leverandør, fakturanummer, dato, <0>hver varelinje</0>, MVA og totalbeløp.",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "Et <0>utkast til inngående faktura</0> lander i ERPNext med originalfilen vedlagt — skann strekkoder eller søk for å koble varer fra katalogen, og match leverandører for ett utkast eller hele bunten med ett trykk."
   },
   "js": {
     "Redirecting to Stripe...": "Sender deg videre til Stripe...",

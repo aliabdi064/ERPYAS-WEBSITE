@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>ثبت در دفاتر زیر 4.5 ثانیه</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>ERPYAS در 30 ثانیه</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "از فاکتور کاغذی تا یک پیش‌نویس آماده‌ی بررسی در ERPNext شما.",
-    "Snap or upload": "عکس بگیرید یا بارگذاری کنید",
     "AI reads it": "هوش مصنوعی آن را می‌خواند",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "تأمین‌کننده، شماره‌ی فاکتور، تاریخ، <0>همه‌ی ردیف‌ها</0>، تخفیف‌ها و جمع کل.",
     "Draft in ERPNext": "پیش‌نویس در ERPNext",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "یک <0>فاکتور خرید پیش‌نویس</0> با سند اصلی پیوست‌شده در ERPNext شما ظاهر می‌شود.",
     "You stay in control": "کنترل دست شماست",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "حسابدار شما آن را بررسی و ثبت می‌کند. ERPYAS <0>هرگز خودش چیزی را ثبت یا پرداخت نمی‌کند</0>.",
     "Everyone in the business benefits": "همه‌ی کسب‌وکار سود می‌برد",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>آزمایش رایگان چگونه کار می‌کند؟</0><1/>",
     "This email already had its free trial": "این ایمیل پیش‌تر آزمایش رایگانش را داشته است",
     "Choose a plan": "یک طرح انتخاب کنید",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "در اپ ERPYAS از فاکتور عکس بگیرید یا آن را به صورت <0>PDF یا تصویر</0> بارگذاری کنید، یا <1>تا 50 PDF یا تصویر را یک‌جا</1> بفرستید.",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>قرارداد؟</0> نه. ماهانه یا سالانه، هر زمان در اپ ERPYAS، در <1><2>مدیریت پرداخت</2></1> یا با ایمیل به info@erpyas.com لغو کنید.",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>برای لغو</0>، ساده‌ترین راه اپ ERPYAS است: <1>تنظیمات ← حساب و طرح ← لغو طرح</1>. ببینید: <2>لغو و بازپرداخت</2>.",
     "<0>Cancelling and refunds</0><1/>": "<0>لغو و بازپرداخت</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "<0>API Secret را فوراً کپی کنید</0> (دیگر نمایش داده نخواهد شد)، همراه با <1>API Key</1> نمایش داده‌شده در فرم.",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "<0>آدرس وب‌سایت (دامنه)</0> ERPNext خود را از مرورگر کپی کنید — مثلاً <1>https://yourcompany.frappe.cloud</1> (فقط دامنه اصلی، بدون <2>/desk/setup/home</2> در انتها) — و هر سه را در اپلیکیشن ERPYAS وارد کنید.",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "در همین وب‌سایت: - بخش <0><1>قیمت‌ها</1></0> برای شروع طرح جدید (یا خرید فوری طرح تازه هنگام رسیدن به 0 اعتبار — اشتراک قبلی خودکار بدون کسر دوگانه لغو می‌شود). - <2><3>مدیریت صورتحساب</3></2> صفحه امن Stripe شما را برای <4>به‌روزرسانی کارت، دانلود فاکتورها/رسیدها یا لغو</4> باز می‌کند. برای تغییر پلن، ابتدا پلن فعلی را لغو کنید (فوراً بدون محاسبه نسبی پایان می‌یابد) و سپس پلن جدید خود را از بخش <5><6>قیمت‌ها</6></5> با همان ایمیل انتخاب کنید. - یا به <7>info@erpyas.com</7> ایمیل بزنید.",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "پرداخت با کارت، Apple Pay و Google Pay ظرف چند ثانیه فعال می‌شود."
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "پرداخت با کارت، Apple Pay و Google Pay ظرف چند ثانیه فعال می‌شود.",
+    "Snap, upload or share": "عکاسی، بارگذاری یا اشتراک‌گذاری",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "عکس بگیرید، بارگذاری کنید یا <0>PDF یا تصویر</0> را مستقیماً با اپلیکیشن ERPYAS به اشتراک بگذارید — یا <1>تا ۵۰ فایل PDF یا تصویر را هم‌زمان</1> بفرستید.",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "تأمین‌کننده، شماره فاکتور، تاریخ، <0>تک‌تک اقلام</0>، مالیات بر ارزش افزوده (VAT) و جمع کل.",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "<0>پیش‌نویس فاکتور خرید</0> همراه با فایل اصلی در ERPNext ثبت می‌شود — بارکد اسکن کنید یا جستجو کنید تا کالاها به کاتالوگ متصل شوند و تأمین‌کننده را برای یک فاکتور یا کل دسته با یک لمس تطبیق دهید."
   },
   "js": {
     "Redirecting to Stripe...": "در حال انتقال به Stripe...",

@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>4.5 秒內同步帳簿</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>30 秒瞭解 ERPYAS</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "從紙質發票到 ERPNext 中待審核的草稿。",
-    "Snap or upload": "拍照或上傳",
     "AI reads it": "AI 讀取",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "供應商、發票號、日期、<0>每一行明細</0>、折扣和總額。",
     "Draft in ERPNext": "ERPNext 中的草稿",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "ERPNext 中會出現一張<0>採購發票草稿</0>，並附上原始單據。",
     "You stay in control": "由您掌控",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "由您的會計審核並提交。ERPYAS <0>從不自行提交或付款</0>。",
     "Everyone in the business benefits": "企業上下都受益",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>免費試用如何運作？</0><1/>",
     "This email already had its free trial": "此電子郵件已用過免費試用",
     "Choose a plan": "選擇方案",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "在 ERPYAS 應用中給發票拍照，或上傳 <0>PDF 或圖片</0>；也可以<1>一次上傳最多 50 個 PDF 或圖片</1>。",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>需要籤合同嗎？</0>不需要。按月或按年，隨時可在 ERPYAS 應用或<1><2>管理帳單</2></1>中取消，或發郵件至 info@erpyas.com。",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>如需取消</0>，最簡單的方法是在 ERPYAS 應用中：<1>設定 → 帳戶和方案 → 取消方案</1>。另見<2>取消與退款</2>。",
     "<0>Cancelling and refunds</0><1/>": "<0>取消與退款</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "在彈出視窗中<0>立即複製 API Secret</0>（之後不會再顯示），並同時複製表單上的 <1>API Key</1>。",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "從瀏覽器複製您的 ERPNext <0>網站網址（網域）</0> — 例如 <1>https://yourcompany.frappe.cloud</1>（只需主網域，不含末尾的 <2>/desk/setup/home</2>）— 然後將這三項貼上到 ERPYAS App。",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "在本網站上：- <0><1>定價</1></0>可開啟新方案（額度歸 0 時也可立即重新購買新方案，舊訂閱會自動取消，絕不重複扣款）。- <2><3>管理帳單</3></2>會開啟安全的 Stripe 帳單頁面，用於<4>更新付款卡、下載發票/收據或取消訂閱</4>。如需更換方案，請先取消目前方案（立即生效，無按比例折算），再用同一電子郵件在<5><6>定價</6></5>頁面選擇新方案。 - 或寄信至 <7>info@erpyas.com</7>。",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "刷卡、Apple Pay 與 Google Pay 付款將於數秒內啟用。"
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "刷卡、Apple Pay 與 Google Pay 付款將於數秒內啟用。",
+    "Snap, upload or share": "拍照、上傳或分享",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "拍照、上傳或直接將 <0>PDF 或圖片</0>分享至 ERPYAS App — 或一次傳送<1>最多 50 份 PDF 或圖片</1>。",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "供應商、發票號碼、日期、<0>每一行明細</0>、營業稅（VAT）與總計。",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "附帶原始檔案的<0>採購發票草稿</0>會自動進入 ERPNext — 掃描條碼或搜尋即可連結目錄品項，並一鍵為單張草稿或整批發票配對供應商。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳轉到 Stripe...",

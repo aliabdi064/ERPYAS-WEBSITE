@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>Registro en menos de 4,5 s</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>ERPYAS en 30 segundos</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "De una factura en papel a un borrador listo para revisar en su ERPNext.",
-    "Snap or upload": "Foto o subida",
     "AI reads it": "La IA la lee",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "Proveedor, número de factura, fecha, <0>cada línea</0>, descuentos y total.",
     "Draft in ERPNext": "Borrador en ERPNext",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "Aparece un <0>borrador de factura de compra</0> en su ERPNext con el documento original adjunto.",
     "You stay in control": "Usted mantiene el control",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "Su contable la revisa y la valida. ERPYAS <0>nunca valida ni paga</0> nada por su cuenta.",
     "Everyone in the business benefits": "Toda la empresa sale ganando",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>¿Cómo funciona la prueba gratuita?</0><1/>",
     "This email already had its free trial": "Este correo ya tuvo su prueba gratuita",
     "Choose a plan": "Elija un plan",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "Haga una foto o suba un <0>PDF o una imagen</0> de la factura en la app ERPYAS, o <1>hasta 50 PDF o imágenes a la vez</1>.",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>¿Permanencia?</0> No. Mensual o anual, cancele cuando quiera en la app ERPYAS, en <1><2>Gestionar la facturación</2></1> o por correo a info@erpyas.com.",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>Para cancelar</0>, lo más fácil es la app ERPYAS: <1>Ajustes → Cuenta y plan → Cancelar plan</1>. Vea <2>Cancelación y reembolsos</2>.",
     "<0>Cancelling and refunds</0><1/>": "<0>Cancelación y reembolsos</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "<0>Copia el API Secret inmediatamente</0> desde la ventana emergente (no se volverá a mostrar), junto con el <1>API Key</1> del formulario.",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "Copia la <0>dirección web (dominio)</0> de tu ERPNext desde el navegador — por ejemplo <1>https://yourcompany.frappe.cloud</1> (solo el dominio principal, sin <2>/desk/setup/home</2> al final) — y pega los tres en la app de ERPYAS.",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "Aquí en nuestra web: - <0><1>Precios</1></0> le permite iniciar un nuevo plan (o comprar uno al instante al llegar a 0 créditos — la suscripción anterior se cancela automáticamente sin doble cobro). - <2><3>Gestionar facturación</3></2> abre tu página segura de Stripe para <4>actualizar tu tarjeta, descargar facturas/recibos o cancelar</4>. Para cambiar de plan, cancela primero tu plan actual (termina de inmediato, sin prorrateos) y elige tu nuevo plan en <5><6>Precios</6></5> con el mismo correo. - O escriba a <7>info@erpyas.com</7>.",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Los pagos con tarjeta, Apple Pay y Google Pay se activan en segundos."
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Los pagos con tarjeta, Apple Pay y Google Pay se activan en segundos.",
+    "Snap, upload or share": "Fotografía, sube o comparte",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "Toma una foto, sube o comparte un <0>PDF o imagen</0> directamente a la app ERPYAS — o envía <1>hasta 50 PDFs o imágenes a la vez</1>.",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "Proveedor, número de factura, fecha, <0>cada línea</0>, IVA y el total.",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "Un <0>borrador de factura de compra</0> llega a ERPNext con el archivo original adjunto — escanea códigos de barras o busca para vincular artículos de tu catálogo, y asigna proveedores para un borrador o todo el lote con un toque."
   },
   "js": {
     "Redirecting to Stripe...": "Redirigiendo a Stripe...",

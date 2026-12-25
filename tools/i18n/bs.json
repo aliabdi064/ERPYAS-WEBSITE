@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>Sinhronizacija s glavnom knjigom za manje od 4,5 s</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>ERPYAS u 30 sekundi</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "Od papirnatog računa do nacrta spremnog za provjeru u vašem ERPNext-u.",
-    "Snap or upload": "Fotografišite ili prenesite",
     "AI reads it": "AI ga čita",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "Dobavljač, broj računa, datum, <0>svaka stavka</0>, popusti i ukupni iznos.",
     "Draft in ERPNext": "Nacrt u ERPNext-u",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "U vašem ERPNext-u pojavljuje se <0>nacrt ulaznog računa</0> s priloženim izvornim dokumentom.",
     "You stay in control": "Vi zadržavate kontrolu",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "Vaš knjigovođa ga provjerava i potvrđuje. ERPYAS <0>nikad sam ne potvrđuje niti plaća</0> ništa.",
     "Everyone in the business benefits": "Koristi ima cijela firma",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>Kako funkcionira besplatna proba?</0><1/>",
     "This email already had its free trial": "Ova adresa e-pošte već je iskoristila besplatnu probu",
     "Choose a plan": "Odaberite paket",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "Fotografišite ili prenesite <0>PDF ili sliku</0> računa u aplikaciji ERPYAS, ili <1>do 50 PDF-ova ili slika odjednom</1>.",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>Ugovor?</0> Ne. Mjesečno ili godišnje, otkažite u bilo kojem trenutku u aplikaciji ERPYAS, u <1><2>Upravljanju naplatom</2></1> ili e-poštom na info@erpyas.com.",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>Za otkazivanje</0> najlakše je u aplikaciji ERPYAS: <1>Postavke → Korisnički račun i paket → Otkaži paket</1>. Pogledajte <2>Otkazivanje i povrat novca</2>.",
     "<0>Cancelling and refunds</0><1/>": "<0>Otkazivanje i povrat novca</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "<0>Odmah kopirajte API Secret</0> iz skočnog prozora (neće biti ponovo prikazan), zajedno s <1>API Key</1> na formi.",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "Kopirajte svoju ERPNext <0>web adresu (domenu)</0> iz pregledača — npr. <1>https://yourcompany.frappe.cloud</1> (samo glavnu domenu, bez <2>/desk/setup/home</2> na kraju) — i zalijepite sva tri u ERPYAS aplikaciju.",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "Ovdje na našoj web-stranici: - <0><1>Cijene</1></0> vam omogućuju pokretanje novog paketa (ili trenutnu kupovinu novog paketa pri 0 kredita — prethodna pretplata se automatski otkazuje bez duple naplate). - <2><3>Upravljaj naplatom</3></2> otvara vašu sigurnu Stripe stranicu za <4>ažuriranje kartice, preuzimanje računa/potvrda ili otkazivanje</4>. Za promjenu paketa prvo otkažite trenutni paket (prestaje odmah, bez proporcionalnog obračuna) i odaberite novi paket pod <5><6>Cijene</6></5> s istim e-mailom. - Ili pišite na <7>info@erpyas.com</7>.",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Plaćanja karticom, putem Apple Pay i Google Pay aktiviraju se za nekoliko sekundi."
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Plaćanja karticom, putem Apple Pay i Google Pay aktiviraju se za nekoliko sekundi.",
+    "Snap, upload or share": "Slikaj, učitaj ili podijeli",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "Uslikajte, učitajte ili podijelite <0>PDF ili sliku</0> direktno u ERPYAS aplikaciju — ili pošaljite <1>do 50 PDF-ova ili slika odjednom</1>.",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "Dobavljač, broj fakture, datum, <0>svaka stavka</0>, PDV i ukupan iznos.",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "<0>Nacrt ulazne fakture</0> stiže u ERPNext s priloženim originalnim dokumentom — skenirajte barkod ili pretražite da povežete artikle iz kataloga i uskladite dobavljače za jedan nacrt ili cijelu seriju jednim dodirom."
   },
   "js": {
     "Redirecting to Stripe...": "Preusmjeravanje na Stripe...",

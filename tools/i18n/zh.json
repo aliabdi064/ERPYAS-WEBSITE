@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>4.5 秒内同步账簿</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>30 秒了解 ERPYAS</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "从纸质发票到 ERPNext 中待审核的草稿。",
-    "Snap or upload": "拍照或上传",
     "AI reads it": "AI 读取",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "供应商、发票号、日期、<0>每一行明细</0>、折扣和总额。",
     "Draft in ERPNext": "ERPNext 中的草稿",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "ERPNext 中会出现一张<0>采购发票草稿</0>，并附上原始单据。",
     "You stay in control": "由您掌控",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "由您的会计审核并提交。ERPYAS <0>从不自行提交或付款</0>。",
     "Everyone in the business benefits": "企业上下都受益",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>免费试用如何运作？</0><1/>",
     "This email already had its free trial": "此邮箱已用过免费试用",
     "Choose a plan": "选择套餐",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "在 ERPYAS 应用中给发票拍照，或上传 <0>PDF 或图片</0>；也可以<1>一次上传最多 50 个 PDF 或图片</1>。",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>需要签合同吗？</0>不需要。按月或按年，随时可在 ERPYAS 应用或<1><2>管理账单</2></1>中取消，或发邮件至 info@erpyas.com。",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>如需取消</0>，最简单的方法是在 ERPYAS 应用中：<1>设置 → 账户和套餐 → 取消套餐</1>。另见<2>取消与退款</2>。",
     "<0>Cancelling and refunds</0><1/>": "<0>取消与退款</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "在弹窗中<0>立即复制 API Secret</0>（之后不会再显示），并同时复制表单上显示的 <1>API Key</1>。",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "从浏览器复制您的 ERPNext <0>网站地址（域名）</0> — 例如 <1>https://yourcompany.frappe.cloud</1>（只需主域名，不要带末尾的 <2>/desk/setup/home</2>）— 然后将这三项粘贴到 ERPYAS 应用中。",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "在本网站上：- <0><1>定价</1></0>可开启新套餐（额度归 0 时也可立即重新购买新套餐，旧订阅会自动取消，绝不重复扣费）。- <2><3>管理账单</3></2>会打开安全的 Stripe 账单页面，用于<4>更新付款卡、下载发票/收据或取消订阅</4>。如需更换套餐，请先取消当前套餐（立即生效，无按比例折算），再用同一邮箱在<5><6>定价</6></5>页面选择新套餐。 - 或发送邮件至 <7>info@erpyas.com</7>。",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "银行卡、Apple Pay 和 Google Pay 付款将在数秒内生效。"
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "银行卡、Apple Pay 和 Google Pay 付款将在数秒内生效。",
+    "Snap, upload or share": "拍照、上传或分享",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "拍照、上传或直接将 <0>PDF 或图片</0>分享到 ERPYAS 应用 — 或一次发送<1>最多 50 份 PDF 或图片</1>。",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "供应商、发票号码、日期、<0>每一行明细</0>、增值税（VAT）与总计。",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "附带原始文件的<0>采购发票草稿</0>会自动进入 ERPNext — 扫码或搜索即可关联目录物料，并一键为单张草稿或整批发票匹配供应商。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

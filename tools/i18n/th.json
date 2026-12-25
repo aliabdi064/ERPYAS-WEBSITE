@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>ซิงค์บัญชีแยกประเภทในไม่ถึง 4.5 วินาที</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>ERPYAS ใน 30 วินาที</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "จากใบแจ้งหนี้กระดาษ สู่ฉบับร่างที่พร้อมตรวจสอบใน ERPNext ของคุณ",
-    "Snap or upload": "ถ่ายรูปหรืออัปโหลด",
     "AI reads it": "AI อ่านให้",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "ผู้ขาย เลขที่ใบแจ้งหนี้ วันที่ <0>ทุกรายการ</0> ส่วนลด และยอดรวม",
     "Draft in ERPNext": "ฉบับร่างใน ERPNext",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "<0>ฉบับร่างใบแจ้งหนี้ซื้อ</0> จะปรากฏใน ERPNext ของคุณ พร้อมแนบเอกสารต้นฉบับ",
     "You stay in control": "คุณยังควบคุมได้เต็มที่",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "ผู้ทำบัญชีของคุณตรวจสอบและยืนยัน ERPYAS <0>ไม่เคยยืนยันหรือชำระเงิน</0> อะไรเองเลย",
     "Everyone in the business benefits": "ทุกคนในธุรกิจได้ประโยชน์",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>การทดลองใช้ฟรีทำงานอย่างไร?</0><1/>",
     "This email already had its free trial": "อีเมลนี้เคยใช้สิทธิ์ทดลองใช้ฟรีแล้ว",
     "Choose a plan": "เลือกแพ็กเกจ",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "ถ่ายรูปหรืออัปโหลด<0>PDF หรือรูปภาพ</0>ของใบแจ้งหนี้ในแอป ERPYAS หรือ<1>ครั้งละไม่เกิน 50 PDF หรือรูปภาพ</1>",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>สัญญา?</0> ไม่มี รายเดือนหรือรายปี ยกเลิกได้ทุกเมื่อในแอป ERPYAS ใน<1><2>จัดการการเรียกเก็บเงิน</2></1> หรือทางอีเมลที่ info@erpyas.com",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>วิธียกเลิก</0>ที่ง่ายที่สุดคือในแอป ERPYAS: <1>การตั้งค่า → บัญชีผู้ใช้และแพ็กเกจ → ยกเลิกแพ็กเกจ</1> ดู<2>การยกเลิกและการคืนเงิน</2>",
     "<0>Cancelling and refunds</0><1/>": "<0>การยกเลิกและการคืนเงิน</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "<0>คัดลอก API Secret ทันที</0>จากหน้าต่างป๊อปอัป (จะไม่แสดงอีก) พร้อมกับ <1>API Key</1> ที่แสดงในแบบฟอร์ม",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "คัดลอก<0>ที่อยู่เว็บไซต์ (โดเมน)</0> ERPNext จากเบราว์เซอร์ — เช่น <1>https://yourcompany.frappe.cloud</1> (เฉพาะโดเมนหลัก ไม่ต้องใส่ <2>/desk/setup/home</2> ต่อท้าย) — แล้ววางทั้งสามรายการในแอป ERPYAS",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "บนเว็บไซต์ของเรา: - <0><1>ราคา</1></0> ใช้เริ่มแพ็กเกจใหม่ (หรือซื้อใหม่ทันทีเมื่อเครดิตเหลือ 0 — แพ็กเกจเดิมจะถูกยกเลิกอัตโนมัติโดยไม่เรียกเก็บเงินซ้ำ) - <2><3>จัดการการเรียกเก็บเงิน</3></2> เปิดหน้า Stripe ที่ปลอดภัยสำหรับ <4>อัปเดตบัตรชำระเงิน ดาวน์โหลดใบแจ้งหนี้/ใบเสร็จ หรือยกเลิก</4> หากต้องการเปลี่ยนแพ็กเกจ ให้ยกเลิกแพ็กเกจปัจจุบันก่อน (สิ้นสุดทันที ไม่มีคำนวณเฉลี่ยตามสัดส่วน) แล้วเลือกแพ็กเกจใหม่ที่ <5><6>ราคา</6></5> ด้วยอีเมลเดิม - หรือส่งอีเมลไปที่ <7>info@erpyas.com</7>",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "การชำระเงินด้วยบัตร Apple Pay และ Google Pay จะเปิดใช้งานภายในไม่กี่วินาที"
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "การชำระเงินด้วยบัตร Apple Pay และ Google Pay จะเปิดใช้งานภายในไม่กี่วินาที",
+    "Snap, upload or share": "ถ่ายรูป อัปโหลด หรือแชร์",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "ถ่ายรูป อัปโหลด หรือแชร์<0>ไฟล์ PDF หรือรูปภาพ</0>ตรงเข้าสู่แอป ERPYAS — หรือส่งได้<1>สูงสุด 50 ไฟล์ PDF หรือรูปภาพในครั้งเดียว</1>",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "ผู้ขาย เลขที่ใบแจ้งหนี้ วันที่ <0>ทุกรายการสินค้า</0> ภาษีมูลค่าเพิ่ม (VAT) และยอดรวม",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "<0>ร่างใบแจ้งหนี้ซื้อ</0>จะถูกส่งเข้า ERPNext พร้อมแนบไฟล์ต้นฉบับ — สแกนบาร์โค้ดหรือค้นหาเพื่อเชื่อมสินค้าจากแคตตาล็อก และจับคู่ผู้ขายสำหรับใบเดียวหรือทั้งชุดได้ในแตะเดียว"
   },
   "js": {
     "Redirecting to Stripe...": "กำลังไปที่ Stripe...",

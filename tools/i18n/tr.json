@@ -29,11 +29,8 @@
     "<0/> <1>Sub-4.5s Ledger Sync</1>": "<0/> <1>4,5 Saniyenin Altında Defter Eşitleme</1>",
     "<0>ERPYAS in 30 Seconds</0>": "<0>30 Saniyede ERPYAS</0>",
     "From a paper invoice to a ready-to-check draft in your ERPNext.": "Kâğıt bir faturadan ERPNext'inizde kontrol edilmeye hazır bir taslağa.",
-    "Snap or upload": "Çekin veya yükleyin",
     "AI reads it": "Yapay zekâ okur",
-    "Supplier, invoice number, date, <0>every line item</0>, discounts and the total.": "Tedarikçi, fatura numarası, tarih, <0>her satır</0>, indirimler ve toplam.",
     "Draft in ERPNext": "ERPNext'te taslak",
-    "A <0>draft Purchase Invoice</0> appears in your ERPNext with the original document attached.": "ERPNext'inizde, orijinal belge ekli bir <0>taslak Purchase Invoice</0> görünür.",
     "You stay in control": "Kontrol sizde kalır",
     "Your accountant checks and submits it. ERPYAS <0>never submits or pays</0> anything on its own.": "Muhasebeciniz kontrol eder ve gönderir. ERPYAS kendi başına <0>asla göndermez veya ödemez</0>.",
     "Everyone in the business benefits": "İşletmedeki herkes kazanır",
@@ -461,7 +458,6 @@
     "<0>How does the free trial work?</0><1/>": "<0>Ücretsiz deneme nasıl çalışır?</0><1/>",
     "This email already had its free trial": "Bu e-posta ücretsiz denemesini zaten kullandı",
     "Choose a plan": "Bir plan seçin",
-    "Take a photo or upload a <0>PDF or image</0> of the invoice in the ERPYAS app, or <1>up to 50 PDFs or images at once</1>.": "ERPYAS uygulamasında faturanın fotoğrafını çekin veya bir <0>PDF ya da görselini</0> yükleyin; ya da <1>bir seferde en fazla 50 PDF veya görsel</1>.",
     "<0>Contract?</0> No. Monthly or yearly, cancel any time in the ERPYAS app, in <1><2>Manage billing</2></1> or by email to info@erpyas.com.": "<0>Sözleşme mi?</0> Hayır. Aylık veya yıllık; ERPYAS uygulamasında, <1><2>Faturalandırmayı yönet</2></1> bölümünde veya info@erpyas.com adresine e-postayla istediğiniz zaman iptal edin.",
     "<0>To cancel</0>, the easiest way is the ERPYAS app: <1>Settings → Account &amp; plan → Cancel plan</1>. See <2>Cancelling and refunds</2>.": "<0>İptal etmenin</0> en kolay yolu ERPYAS uygulamasıdır: <1>Ayarlar → Hesap ve plan → Planı iptal et</1>. <2>İptal ve iadeler</2> bölümüne bakın.",
     "<0>Cancelling and refunds</0><1/>": "<0>İptal ve iadeler</0><1/>",
@@ -616,7 +612,11 @@
     "<0>Copy the API Secret immediately</0> from the popup (it will never be shown again), along with the <1>API Key</1> displayed on the form.": "Açılan penceredeki <0>API Secret’ı hemen kopyalayın</0> (bir daha gösterilmez) ve formdaki <1>API Key</1> değerini de alın.",
     "Copy your ERPNext <0>website address (domain)</0> from your browser — for example <1>https://yourcompany.frappe.cloud</1> (just the main domain, without <2>/desk/setup/home</2> at the end) — and paste all three into the ERPYAS app.": "Tarayıcınızdan ERPNext <0>web sitesi adresinizi (alan adını)</0> kopyalayın — örneğin <1>https://yourcompany.frappe.cloud</1> (sonunda <2>/desk/setup/home</2> olmadan yalnızca ana alan adı) — ve üçünü de ERPYAS uygulamasına yapıştırın.",
     "Here on our website: - <0><1>Pricing</1></0> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge). - <2><3>Manage billing</3></2> opens your secure Stripe billing page to <4>update your payment card, download invoices/receipts, or cancel</4>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <5><6>Pricing</6></5> with the same email. - Or email <7>info@erpyas.com</7>.": "Web sitemizde: - <0><1>Fiyatlandırma</1></0> yeni bir plan başlatmanızı sağlar (0 krediye ulaştığınızda hemen yeni plan alabilirsiniz — önceki aboneliğiniz çifte ücret olmadan otomatik iptal edilir). - <2><3>Faturalandırmayı yönet</3></2> güvenli Stripe sayfanızı açarak <4>kartınızı güncellemenizi, fatura/makbuz indirmenizi veya iptal etmenizi</4> sağlar. Plan değiştirmek için önce mevcut planınızı iptal edin (hemen sona erer, orantılı ücretlendirme yoktur) ve aynı e-postayla <5><6>Fiyatlandırma</6></5> bölümünden yeni planınızı seçin. - Veya <7>info@erpyas.com</7> adresine yazın.",
-    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Kart, Apple Pay ve Google Pay ödemeleri saniyeler içinde etkinleşir."
+    "Card, Apple Pay, and Google Pay payments activate within seconds.": "Kart, Apple Pay ve Google Pay ödemeleri saniyeler içinde etkinleşir.",
+    "Snap, upload or share": "Fotoğraf çekin, yükleyin veya paylaşın",
+    "Take a photo, upload, or share a <0>PDF or image</0> directly to the ERPYAS app — or send <1>up to 50 PDFs or images at once</1>.": "Bir <0>PDF veya görseli</0> fotoğraflayın, yükleyin ya da doğrudan ERPYAS uygulamasıyla paylaşın — veya <1>tek seferde 50’ye kadar PDF ya da görsel</1> gönderin.",
+    "Supplier, invoice number, date, <0>every line item</0>, VAT and the total.": "Tedarikçi, fatura numarası, tarih, <0>her satır kalemi</0>, KDV ve toplam tutar.",
+    "A <0>draft Purchase Invoice</0> lands in ERPNext with the original file attached — scan barcodes or search to link items from your catalogue, and match suppliers for one draft or the whole batch in one tap.": "Orijinal dosyası ekli bir <0>taslak Satın Alma Faturası</0> ERPNext’e düşer — kataloğunuzdan ürün bağlamak için barkod tarayın veya arayın, tedarikçileri tek taslak ya da tüm parti için tek dokunuşla eşleştirin."
   },
   "js": {
     "Redirecting to Stripe...": "Stripe'a yönlendiriliyor...",
