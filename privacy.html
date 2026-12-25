@@ -8,15 +8,18 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <meta name="description" content="ERPYAS Privacy Policy: how ERPYAS accesses, uses, stores, protects, and deletes account and Google Sign-In data.">
-  <meta name="theme-color" content="#030712">
+  <meta name="theme-color" content="#ffffff">
   <style>
     :root {
-      --bg: #030712;
-      --card: #0b1220;
-      --line: #1f2937;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --accent: #22d3ee;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --line: #94a3b8;
+      --divider: #cbd5e1;
+      --ink: #09090b;
+      --text: #334155;
+      --muted: #475569;
+      --accent: #4338ca;
+      color-scheme: light;
     }
     * { box-sizing: border-box; }
     body {
@@ -33,6 +36,7 @@
     a {
       color: var(--accent);
       text-underline-offset: 3px;
+      font-weight: 500;
     }
     :where(a:any-link, button):focus-visible {
       outline: 3px solid var(--accent);
@@ -51,7 +55,7 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      color: var(--text);
+      color: var(--ink);
       text-decoration: none;
       font-weight: 800;
       letter-spacing: 0.2px;
@@ -61,6 +65,7 @@
       width: 36px;
       height: 36px;
       border-radius: 50%;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.14);
     }
     nav ul {
       display: flex;
@@ -78,18 +83,29 @@
       display: inline-block;
     }
     nav a:hover, nav a[aria-current="page"] {
-      color: var(--text);
+      color: var(--ink);
+      font-weight: 700;
     }
     h1 {
       font-size: 1.95rem;
       line-height: 1.25;
       margin: 0 0 8px;
+      color: var(--ink);
     }
     h2 {
       font-size: 1.15rem;
       line-height: 1.35;
       margin: 0 0 10px;
-      color: #ffffff;
+      color: var(--ink);
+    }
+    strong { color: var(--ink); }
+    code {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 0.05rem 0.35rem;
+      font-size: 0.88em;
+      color: var(--ink);
     }
     .lead {
       color: var(--muted);
@@ -98,9 +114,10 @@
     section {
       background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 22px;
       margin: 0 0 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
     }
     p { margin: 0 0 12px; }
     p:last-child { margin-bottom: 0; }
@@ -117,7 +134,7 @@
     footer {
       margin-top: 32px;
       padding-top: 20px;
-      border-top: 1px solid var(--line);
+      border-top: 1px solid var(--divider);
       color: var(--muted);
       font-size: 0.88rem;
       display: flex;

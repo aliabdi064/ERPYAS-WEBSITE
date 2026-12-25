@@ -7,27 +7,37 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="description" content="So löschen Sie Ihr ERPYAS-Konto und seine Daten: in der App oder per E-Mail.">
-<meta name="theme-color" content="#030712">
+<meta name="theme-color" content="#ffffff">
 <style>
-  :root { --bg:#030712; --card:#0b1220; --line:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#22d3ee; --danger:#f87171; }
+  :root { --bg:#f8fafc; --card:#ffffff; --line:#94a3b8; --ink:#09090b; --text:#334155; --muted:#475569; --accent:#4338ca; --danger:#b91c1c; color-scheme:light; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
   main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
-  a { color:var(--accent); }
+  a { color:var(--accent); text-underline-offset:3px; font-weight:500; }
+  :where(a:any-link, button):focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:6px; }
   header { display:flex; align-items:center; gap:10px; margin-bottom:28px; }
-  header img { width:36px; height:36px; border-radius:50%; }
-  header a { color:var(--text); text-decoration:none; font-weight:800; letter-spacing:.2px; }
-  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 8px; }
-  h2 { font-size:1.15rem; margin:0 0 10px; }
+  header img { width:36px; height:36px; border-radius:50%; box-shadow:0 2px 8px rgba(15,23,42,.14); }
+  header a { color:var(--ink); text-decoration:none; font-weight:800; letter-spacing:.2px; }
+  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 8px; color:var(--ink); }
+  h2 { font-size:1.15rem; margin:0 0 10px; color:var(--ink); }
+  strong { color:var(--ink); }
   .lead { color:var(--muted); margin:0 0 28px; }
-  section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:0 0 16px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; margin:0 0 16px; box-shadow:0 1px 3px rgba(15,23,42,.05); }
   ol, ul { margin:0; padding-left:1.25rem; }
-  li { margin:4px 0; }
-  .mail { display:inline-block; margin-top:10px; padding:10px 16px; border-radius:10px; background:#0e7490; color:#fff; text-decoration:none; font-weight:700; }
+  li { margin:5px 0; }
+  .mail { display:inline-block; margin-top:10px; padding:10px 18px; border-radius:10px; background:#09090b; color:#fff; text-decoration:none; font-weight:700; }
+  .mail:hover { background:#1e293b; }
   .note { color:var(--muted); font-size:.92rem; }
   .kept li::marker { color:var(--muted); }
   .gone li::marker { color:var(--danger); }
-  footer { margin-top:28px; color:var(--muted); font-size:.85rem; }
+  footer { margin-top:28px; padding-top:18px; border-top:1px solid #cbd5e1; color:var(--muted); font-size:.88rem; }
+  .lang-btn { background:#ffffff !important; border:1px solid #94a3b8 !important; color:#09090b !important; }
+  .lang-btn:hover, .lang-switch.is-open .lang-btn { background:#f1f5f9 !important; border-color:#64748b !important; color:#09090b !important; }
+  .lang-menu { background:#ffffff !important; border:1px solid #94a3b8 !important; box-shadow:0 20px 44px -12px rgba(15,23,42,.18) !important; }
+  .lang-item { color:#0f172a !important; }
+  .lang-item:hover, .lang-item:focus-visible { background:#f1f5f9 !important; color:#09090b !important; }
+  .lang-item[aria-current="true"] { background:#eef2ff !important; color:#4338ca !important; }
+  .lang-item[aria-current="true"]::after { background:#4f46e5 !important; box-shadow:none !important; }
 </style>
 <!-- i18n:head --><link rel="stylesheet" href="/css/lang-switch.css"><script src="/js/lang-switch.js" defer></script><!-- /i18n:head -->
 <!-- i18n:alternates --><link rel="alternate" hreflang="en" href="https://www.erpyas.com/delete-account"><link rel="alternate" hreflang="zh" href="https://www.erpyas.com/zh/delete-account"><link rel="alternate" hreflang="hi" href="https://www.erpyas.com/hi/delete-account"><link rel="alternate" hreflang="ar" href="https://www.erpyas.com/ar/delete-account"><link rel="alternate" hreflang="de" href="https://www.erpyas.com/de/delete-account"><link rel="alternate" hreflang="fa" href="https://www.erpyas.com/fa/delete-account"><link rel="alternate" hreflang="es" href="https://www.erpyas.com/es/delete-account"><link rel="alternate" hreflang="pt" href="https://www.erpyas.com/pt/delete-account"><link rel="alternate" hreflang="fr" href="https://www.erpyas.com/fr/delete-account"><link rel="alternate" hreflang="tr" href="https://www.erpyas.com/tr/delete-account"><link rel="alternate" hreflang="zh-TW" href="https://www.erpyas.com/zh-tw/delete-account"><link rel="alternate" hreflang="pt-BR" href="https://www.erpyas.com/pt-br/delete-account"><link rel="alternate" hreflang="nb" href="https://www.erpyas.com/nb/delete-account"><link rel="alternate" hreflang="sv" href="https://www.erpyas.com/sv/delete-account"><link rel="alternate" hreflang="sr" href="https://www.erpyas.com/sr/delete-account"><link rel="alternate" hreflang="sr-Latn" href="https://www.erpyas.com/sr-latn/delete-account"><link rel="alternate" hreflang="hr" href="https://www.erpyas.com/hr/delete-account"><link rel="alternate" hreflang="bs" href="https://www.erpyas.com/bs/delete-account"><link rel="alternate" hreflang="th" href="https://www.erpyas.com/th/delete-account"><link rel="alternate" hreflang="my" href="https://www.erpyas.com/my/delete-account"><link rel="alternate" hreflang="x-default" href="https://www.erpyas.com/delete-account"><!-- /i18n:alternates -->

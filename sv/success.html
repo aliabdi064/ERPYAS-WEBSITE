@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="sv" dir="ltr" class="dark scroll-smooth">
+<html lang="sv" dir="ltr" class="scroll-smooth">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -8,49 +8,80 @@
     <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="description" content="Ditt ERPYAS-abonnemang är aktiverat. Se det digitala kvittot och ditt 9-siffriga kundservice-ID.">
 <meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#030712">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script src="https://unpkg.com/lucide@latest" defer></script>
 <style>
+:root { color-scheme: light; }
 body {
-    background-color: #030712;
-    color: #f3f4f6;
+    background-color: #f8fafc;
+    color: #334155;
     font-family: 'Inter', sans-serif;
     min-height: 100vh;
 }
 .cyber-grid {
-    background-size: 40px 40px;
-    background-image: 
-        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+    background-image:
+        linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
 }
+.success-ambient-blur { display: none !important; }
 .glow-card {
-    background: rgba(15, 23, 42, 0.65);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border: 1px solid #94a3b8 !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 14px 32px -18px rgba(15, 23, 42, 0.12) !important;
 }
-@media (max-width: 1024px), (pointer: coarse) {
-    .glow-card { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(15, 23, 42, 0.92); }
-    .success-ambient-blur { display: none !important; }
+.glow-emerald, .glow-cyan { box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 14px 32px -18px rgba(15, 23, 42, 0.12) !important; }
+.text-white { color: #09090b !important; }
+.text-gray-300 { color: #334155 !important; }
+.text-gray-400, .text-gray-500 { color: #475569 !important; }
+.text-cyan-300, .text-cyan-400, .text-violet-300 { color: #4338ca !important; }
+.text-emerald-300, .text-emerald-400 { color: #047857 !important; }
+.text-amber-400 { color: #b45309 !important; }
+/* Preserve exact logo mark colors in header */
+header a .font-display { color: #0891b2 !important; }
+header a .font-display > .text-cyan-400 { color: #6d28d9 !important; }
+header a .font-display > .text-emerald-400 { color: #475569 !important; }
+header a.px-4 { background: #ffffff !important; border: 1px solid #94a3b8 !important; color: #09090b !important; }
+header a.px-4:hover { background: #f1f5f9 !important; border-color: #64748b !important; }
+header a.px-4 svg, header a.px-4 i { color: #09090b !important; }
+/* Status badges & panels */
+.bg-emerald-500\/15, .bg-emerald-950\/70, .bg-emerald-500\/10 {
+    background-color: #ecfdf5 !important; border-color: #34d399 !important; color: #047857 !important; box-shadow: none !important;
 }
-@supports (-webkit-touch-callout: none) {
-    .glow-card { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: rgba(15, 23, 42, 0.92); }
-    .success-ambient-blur { display: none !important; }
-}
-.glow-emerald {
-    box-shadow: 0 0 50px -10px rgba(16, 185, 129, 0.3);
-}
-.glow-cyan {
-    box-shadow: 0 0 50px -10px rgba(6, 182, 212, 0.3);
-}
+.bg-black\/60 { background: #f8fafc !important; border: 1px solid #94a3b8 !important; }
+#customer-service-id { color: #09090b !important; font-variant-numeric: tabular-nums; }
+#copy-btn { background: #09090b !important; color: #ffffff !important; border: 1px solid #09090b !important; }
+#copy-btn:hover { background: #1e293b !important; }
+#copy-btn svg, #copy-btn i, #copy-btn span { color: #ffffff !important; }
+.border-white\/10, .border-white\/5 { border-color: #cbd5e1 !important; }
+.bg-white\/\[0\.02\], .bg-white\/\[0\.03\] { background: #f8fafc !important; border: 1px solid #cbd5e1 !important; }
+.bg-cyan-500\/\[0\.06\] { background: #eef2ff !important; border: 1px solid #818cf8 !important; color: #1e293b !important; }
+.animate-pulse { animation: none !important; }
+/* Action buttons */
+button[onclick="window.print()"] { background: #ffffff !important; border: 1.5px solid #94a3b8 !important; color: #09090b !important; }
+button[onclick="window.print()"]:hover { background: #f1f5f9 !important; border-color: #64748b !important; }
+button[onclick="window.print()"] svg, button[onclick="window.print()"] i { color: #09090b !important; }
+#support-link { background: #09090b !important; background-image: none !important; border: 1px solid #09090b !important; color: #ffffff !important; box-shadow: 0 6px 18px -6px rgba(9,9,11,.28) !important; }
+#support-link:hover { background: #1e293b !important; }
+#support-link svg, #support-link i, #support-link span { color: #ffffff !important; }
+/* Language switcher light overrides */
+.lang-btn { background:#ffffff !important; border:1px solid #94a3b8 !important; color:#09090b !important; }
+.lang-btn:hover, .lang-switch.is-open .lang-btn { background:#f1f5f9 !important; border-color:#64748b !important; color:#09090b !important; }
+.lang-menu { background:#ffffff !important; border:1px solid #94a3b8 !important; box-shadow:0 20px 44px -12px rgba(15,23,42,.18) !important; }
+.lang-item { color:#0f172a !important; }
+.lang-item:hover, .lang-item:focus-visible { background:#f1f5f9 !important; color:#09090b !important; }
+.lang-item[aria-current="true"] { background:#eef2ff !important; color:#4338ca !important; }
+.lang-item[aria-current="true"]::after { background:#4f46e5 !important; box-shadow:none !important; }
 @media print {
     .no-print { display: none !important; }
     body { background: white !important; color: black !important; }
-    .glow-card { background: white !important; border: 1px solid #ccc !important; color: black !important; }
+    .glow-card { background: white !important; border: 1px solid #ccc !important; color: black !important; box-shadow: none !important; }
     .print-text-dark { color: #111827 !important; }
 }
 </style>
