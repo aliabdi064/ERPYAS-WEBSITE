@@ -9,6 +9,8 @@
   "<0>Starter</0>", "<0>Business</0>", "<0>Growth</0>", "<0>Scale</0>",
   "Alireza Abdi", "Alireza Abdi LinkedIn", "<0> <1/> info@erpyas.com </0>", "LinkedIn", "YouTube", "HD · 1080p60", "ERPNext / Frappe",
   "you@company.com", "ERPNext (Frappe)", "SAP Business One / S/4HANA", "Microsoft Dynamics 365", "Oracle NetSuite",
-  "<0/><1>ERPYAS</1>", "ERP<0>YAS</0><1>Cloud</1>"
+  "<0/><1>ERPYAS</1>", "ERP<0>YAS</0><1>Cloud</1>",
+  "<0>EAN-13</0>", "<0>EAN-8</0>", "<0>UPC-A</0>", "<0>UPC-E</0>", "<0>Code 128</0>", "<0>Code 39</0>",
+  "<0>Code 93</0>", "<0>ITF</0>", "<0>Codabar</0>", "<0>QR Code</0>", "<0>Data Matrix</0>", "<0>PDF417</0>", "<0>Aztec</0>"
  ]
 }
