@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ html.hash-nav footer {
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>လုပ်ဆောင်ပုံ</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>ရိုးရှင်းပြီး ယုံကြည်စိတ်ချရ- <br/> <span class="text-gradient">စမတ် ဖတ်ရှုမှု။ တိကျသော စာရင်းကိုင်။</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 SAP၊ Oracle နှင့် ERPNext ကဲ့သို့ ERP စနစ်များသည် သန့်ရှင်းတိကျသော မှတ်တမ်းများ လိုအပ်သော်လည်း နေ့စဉ်ငွေတောင်းခံလွှာများမှာ ပုံစံအမျိုးမျိုးဖြင့် ရောက်လာသည်။ <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> က ယင်းကို ရိုးရှင်းစွာ ချိတ်ဆက်ပေးသည်- Google Gemini က စာရွက်ကို ဖတ်ပြီး ERPNext က စာရင်းကိုင် ထိန်းချုပ်မှုအပြည့် ယူသည်။
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ AI မော်ဒယ်များ မှားယွင်းနိုင်�
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">အဆင့်မြင့် ခြုံငုံသုံးသပ်ချက်</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>ကူးယူရန်</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">လုပ်ငန်းစဉ် နှိုင်းယှဉ်ချက်</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">သမားရိုးကျ 2 ဆင့် ထည့်သွင်းခြင်း နှင့် ERPYAS ဖြင့် တိုက်ရိုက် အဝယ်ငွေတောင်းခံလွှာများ</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">နေ့စဉ်ဘေလ် 80–95% တွင် နှစ်ထပ်ကိုင်တွယ်မှုကို ကျော်လွှားပါ — ERPNext စာရင်းကိုင်တိကျမှုအပြည့်အစုံ၊ စတော့ထိန်းချုပ်မှုနှင့် Maker-Checker လူသားကြီးကြပ်မှုကို ဆက်လက်ထိန်းသိမ်းထားပါ။</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">နှိုင်းယှဉ်ချက်</th>
+<th scope="col" class="wf-col-trad">သမားရိုးကျ လုပ်ငန်းစဉ်- အဝယ်ပစ္စည်းလက်ခံလွှာ → အဝယ်ငွေတောင်းခံလွှာ</th>
+<th scope="col" class="wf-col-erpyas">ခေတ်မီ တိုက်ရိုက်လုပ်ငန်းစဉ်- ERPYAS ဖြင့် အဝယ်ငွေတောင်းခံလွှာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">မည်သူနှင့် သင့်တော်သနည်း</th>
+<td class="wf-col-trad">ဘေလ်များမရောက်မီ ရက်ပိုင်း သို့မဟုတ် သီတင်းပတ်ပိုင်းအလိုတွင် ကုန်တင်ကားများ ကုန်ချသော တရားဝင်ပစ္စည်းလက်ခံဆိပ်ကမ်းပါ ဂိုဒေါင်ကြီးများ။</td>
+<td class="wf-col-erpyas">အသေးစား၊ အလတ်စားနှင့် ပမာဏများသော ERPNext လုပ်ငန်းများ — လက်ကားရောင်းဝယ်သူများ၊ ဖြန့်ချိသူများ၊ လက်လီဆိုင်များ၊ အလုပ်ရုံများ၊ ဟိုတယ်နှင့် စားသောက်ဆိုင်လုပ်ငန်းများ၊ ဝန်ဆောင်မှုကုမ္ပဏီများနှင့် စာရင်းကိုင်အဖွဲ့များ။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">ငွေတောင်းခံလွှာများ ERPNext ထဲသို့ ဝင်ရောက်ပုံ</th>
+<td class="wf-col-trad">သီးခြားစာရွက်စာတမ်း 2 ခု (အဝယ်ပစ္စည်းလက်ခံလွှာ ပြီးမှ အဝယ်ငွေတောင်းခံလွှာ) တွင် ဒက်စ်တော့ပ်မှ 100% ကိုယ်တိုင်စာရိုက်ထည့်သွင်းခြင်း။</td>
+<td class="wf-col-erpyas">WhatsApp၊ Gmail၊ Outlook သို့မဟုတ် Gallery မှ တိုက်ရိုက် <strong>ရိုက်ကူး၊ အပ်လုဒ်လုပ် သို့မဟုတ် မျှဝေပါ</strong> — တစ်သုတ်လျှင် ဘေလ် 1 မှ 50 စောင်အထိ သန့်ရှင်းသော ERPNext မူကြမ်းများအဖြစ် အလိုအလျောက် ပြောင်းလဲပေးသည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">စတော့အပ်ဒိတ်လုပ်ခြင်း (ပစ္စည်းလက်ခံလွှာ မလို)</th>
+<td class="wf-col-trad">အဝယ်ပစ္စည်းလက်ခံလွှာကို အရင်ဖန်တီးအတည်ပြုပြီးမှ နောက်ပိုင်းတွင် အဝယ်ငွေတောင်းခံလွှာထဲသို့ ဆွဲယူရန် လိုအပ်သည်။</td>
+<td class="wf-col-erpyas">အဝယ်ငွေတောင်းခံလွှာပေါ်တွင် <strong>Update Stock</strong> ကို အမှန်ခြစ်ထားသည့်အခါ (Buying Settings မှ ခွင့်ပြုထားလျှင်) <strong>စတော့စာရင်းချုပ်၊ ကုန်ပစ္စည်းတန်ဖိုးတွက်ချက်မှု၊ VAT နှင့် ပေးရန်ရှိငွေတို့ကို တစ်ဆင့်တည်းဖြင့်</strong> အပ်ဒိတ်လုပ်ပေးသည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">မြန်နှုန်းနှင့် အသုတ်လိုက် စွမ်းဆောင်ရည်</th>
+<td class="wf-col-trad">နှေးကွေးပြီး အဆင့်များသော ကိုယ်တိုင်ထည့်သွင်းမှု (ပုံမှန်အားဖြင့် စာကြောင်းများသော ဘေလ်တစ်စောင်လျှင် 5–8 မိနစ်၊ စာရေးတစ်ဦးလျှင် တစ်နေ့ ~25–40 စောင်)။</td>
+<td class="wf-col-erpyas"><strong>ဘေလ်တစ်စောင်လျှင် စက္ကန့်ပိုင်း</strong>၊ <strong>ငွေတောင်းခံလွှာ 50 စောင်</strong>အထိ အစုလိုက်ကို နောက်ကွယ်တွင် တည်ငြိမ်သောနှုန်းဖြင့် ချောမွေ့စွာ လုပ်ဆောင်ပေးသောကြောင့် သင့် ERPNext သည် တစ်ဖွဲ့လုံးအတွက် မြန်ဆန်နေမြဲဖြစ်သည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">ဘားကုဒ်/QR နှင့် အမှိုက်မရှုပ်သော ကတ်တလောက်</th>
+<td class="wf-col-trad">ဒက်စ်တော့ပ်တွင် ကိုယ်တိုင်ရှာဖွေခြင်း သို့မဟုတ် ဈေးကြီးသော RF လက်ကိုင်စက်များ၊ အလျင်လိုသော ဝန်ထမ်းများက ပစ္စည်း သို့မဟုတ် ပေးသွင်းသူများကို မတော်တဆ ထပ်ဖန်တီးမိနိုင်သည်။</td>
+<td class="wf-col-erpyas"><strong>အမှိုက်မရှုပ်သော ကတ်တလောက်-</strong> ပစ္စည်းများ သို့မဟုတ် ရှုပ်ထွေးသော ပေးသွင်းသူများကို ဘယ်တော့မှ အလိုအလျောက် မဖန်တီးပါ။ တိကျသော SKU၊ ဘားကုဒ်၊ အစိတ်အပိုင်းနံပါတ်နှင့် အတည်ပြုပြီး မှတ်တမ်းများကို အလိုအလျောက် တိုက်ဆိုင်ပေးသည် — ထို့အပြင် ချက်ချင်း <strong>13 မျိုးစုံ ဖုန်းဘားကုဒ်/QR စကန်ဖတ်ခြင်း</strong> နှင့် <strong>1 ချက်နှိပ် အသုတ်လိုက် ပေးသွင်းသူတိုက်ဆိုင်ခြင်း</strong> ပါဝင်သည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">တိကျသော VAT နှင့် တွက်ချက်မှု စစ်ဆေးခြင်း</th>
+<td class="wf-col-trad">အခွန်ပုံစံကို ကိုယ်တိုင်ရွေးချယ်ပြီး တစ်ကြောင်းချင်း ကိုယ်တိုင်စစ်ဆေးရခြင်း၊ ရောနှောနေသော သို့မဟုတ် စံမဟုတ်သော နှုန်းထားများကို တွက်ချက်မှုမှားယွင်းလွယ်သည်။</td>
+<td class="wf-col-erpyas"><strong>တင်းကျပ်သော စာရင်းကိုင်စစ်ဆေးမှုများပါ အဆင့်မြှင့်တင်ထားသော ဉာဏ်ရည်-</strong> စာကြောင်းတိုင်းကို ဖတ်ရှုပြီး နှုန်းထားအလိုက် ပုံနှိပ်ထားသည့် တိကျသော <strong>VAT</strong> ကို ကူးယူကာ (နှုန်းထားရောနှော၊ စံမဟုတ် သို့မဟုတ် VAT ပါဝင်ပြီး ဘေလ်များအပါအဝင်) စုစုပေါင်းကို တစ်ပြားမလွဲ စစ်ဆေးအတည်ပြုသည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">လူသားကြီးကြပ်မှု၊ ထပ်တူစစ်ဆေးမှုနှင့် ပြန်ရုပ်သိမ်းခြင်း</th>
+<td class="wf-col-trad">ထပ်တူများ သို့မဟုတ် အမှားများကို ရှာရန် မျက်စိဖြင့်ကိုယ်တိုင်စစ်ဆေးမှုအပေါ် မှီခိုရခြင်း၊ အမှားပြင်ရန် မူကြမ်းများနှင့် ပူးတွဲဖိုင်များကို တစ်ခုချင်း ဖျက်ရသည်။</td>
+<td class="wf-col-erpyas"><strong>အလွှာ 3 ထပ် ထပ်တူကာကွယ်မှု</strong>သည် နှစ်ထပ်ဘေလ်သွင်းခြင်းကို အလိုအလျောက် တားဆီးပေးသည်၊ မသေချာသော ဘေလ်များသည် စာရင်းအစစ်များကို ထိန်းသိမ်းထားပြီး ရှင်းလင်းသောအကြောင်းပြချက်များဖြင့် <strong>HELD FOR REVIEW</strong> ဟု မှတ်သားပေးသည်၊ <strong>အရေးပေါ် 24 နာရီ ပြန်ရုပ်သိမ်းခြင်း</strong>က တစ်ချက်နှိပ်ရုံဖြင့် မူကြမ်းများကို ပြန်ဖျက်နိုင်ပြီး ERPYAS သည် <strong>မည်သည့်အခါမျှ အလိုအလျောက် အတည်မပြု သို့မဟုတ် ငွေမပေးချေပါ</strong>။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">မိုဘိုင်း၊ အော့ဖ်လိုင်းနှင့် ဖုန်းများစွာသုံး အဖွဲ့များ</th>
+<td class="wf-col-trad">ရုံးကွန်ပျူတာများ၊ တည်ငြိမ်သော Wi-Fi သို့မဟုတ် ဈေးကြီးသော သီးသန့်ဟာ့ဒ်ဝဲများအပေါ် မှီခိုရခြင်း။</td>
+<td class="wf-col-erpyas">သာမန် Android စမတ်ဖုန်းများပေါ်တွင် <strong>အော့ဖ်လိုင်းဦးစားပေး ထွက်စာပုံး</strong> (လိုင်းလုံးဝမရှိချိန် စကန်များကို တန်းစီသိမ်းထားပြီး ပြန်ချိတ်သည်နှင့် အလိုအလျောက် ချိန်ကိုက်သည်)၊ <strong>ကုမ္ပဏီများစွာ ပြောင်းလဲသုံးစွဲခြင်း</strong>၊ <strong>ဘာသာစကား 20 မျိုး</strong> နှင့် ဖုန်းများစွာမှ တိုက်ရိုက်မြင်နိုင်မှုတို့ဖြင့် အလုပ်လုပ်သည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">စာရင်းစစ်လမ်းကြောင်းနှင့် အမှုဆောင် CEO မုဒ်</th>
+<td class="wf-col-trad">စာရိုက်ပြီးနောက် စက္ကူဘေလ်များကို ကိုယ်တိုင်စကန်ဖတ် အပ်လုဒ်လုပ်ရခြင်း၊ အမှုဆောင်များသည် ဒက်စ်တော့ပ် ERP အစီရင်ခံစာများတွင် လိုက်ရှာကြည့်ရခြင်း။</td>
+<td class="wf-col-erpyas"><strong>ERPNext မူကြမ်းအတွင်း၌ မူရင်းဓာတ်ပုံ သို့မဟုတ် PDF ကို ဘေးချင်းယှဉ် အလိုအလျောက် ပူးတွဲပေးသည်</strong> (~20 စက္ကန့် မျက်မြင်စစ်ဆေး → Submit ပေါ် 1 ချက်နှိပ်)၊ ထို့အပြင် သင့် ERPNext စာရင်းချုပ်မှ တိုက်ရိုက် အရှုံးအမြတ်စာရင်း၊ ငွေသားစီးဆင်းမှု၊ ရရန်ရှိငွေ၊ ပေးရန်ရှိငွေနှင့် ပေးဆောင်ရမည့် VAT ကို ချက်ချင်းကြည့်နိုင်သည့် <strong>တပ်ဆင်ပြီး CEO မုဒ်</strong> ပါဝင်သည်။</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">တပ်ဆင်မှု၊ ကိုယ်ရေးလုံခြုံမှုနှင့် ကုန်ကျစရိတ်</th>
+<td class="wf-col-trad">ကိုယ်တိုင်စာရင်းသွင်းမှု ကုန်ကျစရိတ်မြင့်မားခြင်း (ပုံမှန်အားဖြင့် ငွေတောင်းခံလွှာတစ်စောင်လျှင် <strong>$10–$15+</strong>) သို့မဟုတ် IT တပ်ဆင်မှုလိုအပ်သော ဈေးကြီးသည့် OCR အပိုဆောင်းစနစ်ဟောင်းများ။</td>
+<td class="wf-col-erpyas"><strong>ပလပ်အင် မလိုအပ်ဘဲ</strong> မိနစ်ပိုင်းအတွင်း Frappe Cloud / ERPNext 16 နှင့် ချိတ်ဆက်နိုင်ပြီး <strong>ERPYAS ဆာဗာများပေါ်တွင် ငွေတောင်းခံလွှာ လုံးဝမသိမ်းဆည်းပါ</strong>၊ <strong>7 ရက် အခမဲ့ စမ်းသပ်သုံးစွဲခွင့် (5 ခရက်ဒစ်၊ ကတ်မလို)</strong> နှင့် <strong>$9.90/လ (100 ခရက်ဒစ်)</strong> မှစတင်သော အစီအစဉ်များရှိသည်။</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">စုစုပေါင်း အမြန်နှုန်း- <strong class="text-white">&lt; 4.5s ပုံမှန်</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">မိုဘိုင်း ဖမ်းယူမှု</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">ERPNext မူကြမ်း</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>အမှန်တကယ်လိုအပ်မှသာ အဝယ်ပစ္စည်းလက်ခံလွှာကို ဆက်သုံးပါ-</strong> ကုန်ပစ္စည်းများသည် ငွေတောင်းခံလွှာမတိုင်မီ ရက်ပိုင်းကြိုရောက်လာသည့်အခါ၊ ဆိပ်ကမ်း/ဂိုဒေါင်အဝင် အရည်အသွေးစစ်ဆေးမှု လိုအပ်သည့်အခါ သို့မဟုတ် တင်းကျပ်သော 3-way PO တိုက်ဆိုင်မှု လိုက်နာရသည့်အခါ စတော့နှစ်ခါမတွက်မိစေရန်နှင့် <em>လက်ခံပြီး ဘေလ်မဖြတ်ရသေးသော စတော့ (Stock Received But Not Billed)</em> ကို သန့်ရှင်းစွာ ရှင်းလင်းနိုင်ရန် ERPNext ၏ အဝယ်ပစ္စည်းလက်ခံလွှာ → အဝယ်ငွေတောင်းခံလွှာ လုပ်ငန်းစဉ်ကို ဆက်သုံးပါ။ ပစ္စည်းပို့ဆောင်မှုနှင့်အတူ သို့မဟုတ် အနီးကပ်ရောက်လာသည့် နေ့စဉ်ဘေလ် 80–95% အတွက် <strong>ERPYAS တိုက်ရိုက် အဝယ်ငွေတောင်းခံလွှာများ</strong> ကို အသုံးပြုပါ။
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>မူရင်း ငွေတောင်းခံလွှာ ဖိုင်ကို ပူးတွဲထားသည်</strong>၊ ထို့ကြောင့် စာရင်းစစ်သည် မူရင်းနှင့် တစ်ချက်နှိပ်ရုံ အကွာတွင် အမြဲ ရှိသည်။</li>
 <li><strong>မူကြမ်း စုစုပေါင်းသည် ငွေတောင်းခံလွှာ စုစုပေါင်းနှင့် အမြဲ ကိုက်ညီသည်။</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">သမားရိုးကျ အဝယ်ပစ္စည်းလက်ခံလွှာ → အဝယ်ငွေတောင်းခံလွှာ နှင့် ERPYAS ဖြင့် တိုက်ရိုက် အဝယ်ငွေတောင်းခံလွှာ- မည်သို့ ကွာခြားသနည်း။</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>လုပ်ငန်းအများစုသည် ပေးသွင်းသူငွေတောင်းခံလွှာများကို ပစ္စည်းပို့ဆောင်မှုနှင့်အတူ — သို့မဟုတ် ဝန်ဆောင်မှု၊ ရေမီး၊ သယ်ယူပို့ဆောင်ရေး၊ ပြုပြင်ရေးနှင့် နေ့စဉ်အသုံးစရိတ်များအတွက် — လက်ခံရရှိကြရာ အဝယ်ပစ္စည်းလက်ခံလွှာနှင့် အဝယ်ငွေတောင်းခံလွှာ နှစ်ခုလုံး ထည့်သွင်းခြင်းသည် အကျိုးထူးမရှိဘဲ ကိုယ်တိုင်လုပ်ရသောအလုပ်ကို နှစ်ဆတိုးစေသည်။ ERPYAS သည် ERPNext စာရင်းကိုင်စည်းမျဉ်းအပြည့်အစုံကို လိုက်နာလျက် ERPNext အတွင်း တိုက်ရိုက် စစ်ဆေးပြီး <strong>အဝယ်ငွေတောင်းခံလွှာ မူကြမ်း</strong> တစ်ခုတည်းအဖြစ် ရိုးရှင်းမြန်ဆန်စေသည်-</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">နှိုင်းယှဉ်ချက်</th><th scope="col">သမားရိုးကျ လုပ်ငန်းစဉ်- အဝယ်ပစ္စည်းလက်ခံလွှာ → အဝယ်ငွေတောင်းခံလွှာ</th><th scope="col" class="faq-col-erpyas">ခေတ်မီ တိုက်ရိုက်လုပ်ငန်းစဉ်- ERPYAS ဖြင့် အဝယ်ငွေတောင်းခံလွှာ</th></tr></thead><tbody><tr><td><strong>အသင့်တော်ဆုံး ဝယ်ယူမှုများ</strong></td><td>ခွဲပို့/နောက်ကျပို့ဆောင်မှုများ၊ ဆိပ်ကမ်း/ဂိုဒေါင်အဝင် အရည်အသွေးစစ်ဆေးမှုများ၊ ပမာဏမကြည့်ဘဲ ဂိုဒေါင်လက်ခံစစ်ဆေးမှုနှင့် တင်းကျပ်သော 3-way PO တိုက်ဆိုင်မှု။</td><td class="faq-col-erpyas">ပစ္စည်းပို့ဆောင်မှုနှင့်အတူ ငွေတောင်းခံလွှာပါသော ဂိုဒေါင်စတော့နှင့် စတော့မဟုတ်သော ဘေလ်အားလုံး (ကုန်စည်ပို့ဆောင်ခ၊ ရေမီးခ၊ ယာဉ်ပြုပြင်ခ၊ ဆော့ဖ်ဝဲ၊ ထုပ်ပိုးပစ္စည်း၊ ရုံးနှင့် လုပ်ငန်းလည်ပတ်စရိတ်များ)။</td></tr><tr><td><strong>စတော့အပ်ဒိတ်လုပ်ခြင်း (ပစ္စည်းလက်ခံလွှာ မလို)</strong></td><td>အဝယ်ပစ္စည်းလက်ခံလွှာကို အရင်ဖန်တီးအတည်ပြုပြီးမှ နောက်ပိုင်းတွင် အဝယ်ငွေတောင်းခံလွှာထဲသို့ ဆွဲယူရန် လိုအပ်သည် (<em>လက်ခံပြီး ဘေလ်မဖြတ်ရသေးသော စတော့ (Stock Received But Not Billed)</em> ကို ရှင်းလင်းလျက်)။</td><td class="faq-col-erpyas">အဝယ်ငွေတောင်းခံလွှာပေါ်တွင် <strong>Update Stock</strong> ကို အမှန်ခြစ်ထားသည့်အခါ (Buying Settings မှ ခွင့်ပြုထားလျှင်) <strong>စတော့စာရင်းချုပ်၊ ကုန်ပစ္စည်းတန်ဖိုးတွက်ချက်မှု၊ VAT နှင့် ပေးရန်ရှိငွေတို့ကို တစ်ဆင့်တည်းဖြင့်</strong> အပ်ဒိတ်လုပ်ပေးသည်။</td></tr><tr><td><strong>ဖမ်းယူမှုလမ်းကြောင်းများနှင့် အသုတ်လိုက်ပမာဏ</strong></td><td>ဒက်စ်တော့ပ်ဘရောက်ဆာတွင် တစ်ကြိမ်လျှင် ဘေလ်တစ်စောင်ချင်း ကိုယ်တိုင်စာရိုက်ထည့်ခြင်း။</td><td class="faq-col-erpyas"><strong>ဖုန်းကင်မရာဖြင့် ရိုက်ကူးပါ၊ PDF/ပုံများ အပ်လုဒ်လုပ်ပါ သို့မဟုတ် WhatsApp၊ Gmail၊ Outlook သို့မဟုတ် Gallery မှ တိုက်ရိုက်မျှဝေပါ</strong> — <strong>တစ်သုတ်လျှင် ငွေတောင်းခံလွှာ 50 စောင်အထိ</strong> (တစ်စောင်လျှင် 1–3 မျက်နှာ)။</td></tr><tr><td><strong>SKU၊ ဘားကုဒ်/QR နှင့် အလိုအလျောက်လေ့လာမှု</strong></td><td>ဒက်စ်တော့ပ်တွင် ကိုယ်တိုင်ရှာဖွေခြင်း သို့မဟုတ် ဈေးကြီးသော RF လက်ကိုင်စက်များ (ဥပမာ Zebra/Honeywell)။</td><td class="faq-col-erpyas"><strong>100% တိကျသော SKU၊ ဘားကုဒ်၊ ထုတ်လုပ်သူ/ပေးသွင်းသူ အစိတ်အပိုင်းနံပါတ်၊ တိကျသောအမည် သို့မဟုတ် တသမတ်တည်း အတည်ပြုထားသော မှတ်တမ်း</strong>အပေါ် အခြေခံ၍ ထပ်ခါတလဲလဲဝယ်သော ပစ္စည်းများကို အလိုအလျောက် ချိတ်ဆက်ပေးသည် — ထို့အပြင် တပ်ဆင်ပြီး <strong>13 မျိုးစုံ ဘားကုဒ်/QR စကန်ဖတ်ခြင်း</strong> ပါဝင်သည်။</td></tr><tr><td><strong>ပစ္စည်းနှင့် ပေးသွင်းသူ ပင်မစာရင်း ကာကွယ်မှု</strong></td><td>ဝန်ထမ်းများသည် ပစ္စည်း/ပေးသွင်းသူတိုင်းကို ကြိုတင်ကိုယ်တိုင်ဖန်တီးထားရမည် သို့မဟုတ်ပါက ကတ်တလောက်တွင် ရှုပ်ထွေးသောထပ်တူများ ဖြစ်ပေါ်နိုင်သည်။</td><td class="faq-col-erpyas"><strong>အမှိုက်မရှုပ်သော ကတ်တလောက်-</strong> ပစ္စည်းများကို ဘယ်တော့မှ အလိုအလျောက် မဖန်တီး သို့မဟုတ် မပြောင်းလဲပါ၊ မသေချာသော ပေးသွင်းသူများကို <strong>1 ချက်နှိပ် အသုတ်လိုက်လုပ်ဆောင်ချက်များ</strong>ဖြင့် <code>Unknown_supplier</code> အောက်တွင် သပ်ရပ်စွာ စုစည်းပေးသည် (အားလုံးအတွက် <code>Unknown_supplier</code> သတ်မှတ်ခြင်း၊ အသစ်အားလုံးဖန်တီးခြင်း၊ အကြံပြုချက်များလက်ခံခြင်း သို့မဟုတ် တစ်ခုချင်းတိုက်ဆိုင်ခြင်း)။</td></tr><tr><td><strong>VAT၊ ငွေကြေးနှင့် တွက်ချက်မှု တိကျခြင်း</strong></td><td>အခွန်ပုံစံကို ကိုယ်တိုင်ရွေးချယ်ပြီး တစ်ယူနစ်နှုန်းထား ထည့်သွင်းရခြင်း၊ ရောနှောနေသော သို့မဟုတ် ပုံမှန်မဟုတ်သော နှုန်းထားများကို တွက်ချက်မှုမှားယွင်းလွယ်သည်။</td><td class="faq-col-erpyas">AI က ဘေလ်ကို ဖတ်ရှုပြီး ERPYAS ၏ တပ်ဆင်ပြီး စာရင်းကိုင်စည်းမျဉ်းများက စုစုပေါင်းများကို စစ်ဆေးအတည်ပြုကာ <strong>နှုန်းထားအလိုက် ပုံနှိပ်ထားသည့် တိကျသော VAT</strong> ကို စာရင်းသွင်းသည် (<code>Type = Actual</code> ဖြင့် နှုန်းထားအလိုက် Input VAT စာရင်းခေါင်းများသို့ အလိုအလျောက် ပို့ဆောင်သည်)၊ VAT ပါဝင်ပြီး ပြေစာများကို အသားတင်တန်ဖိုးပြန်တွက်ပေးသည်၊ VAT မှတ်ပုံမတင်ထားသော ကုမ္ပဏီများကို ကိုင်တွယ်ပေးပြီး တိုင်းတာမှုယူနစ် မကိုက်ညီမှုများကို ဘေးကင်းစွာ သတိပေးသည်။</td></tr><tr><td><strong>Maker-Checker ထိန်းချုပ်မှုနှင့် 24 နာရီ ပြန်ရုပ်သိမ်းခြင်း</strong></td><td>ကိုယ်တိုင်ထည့်သွင်းခြင်းနှင့် အသုတ်တစ်ခု မှားယွင်းပါက ကိုယ်တိုင်ပြန်ရှင်းလင်းရခြင်း။</td><td class="faq-col-erpyas"><strong>ဖွဲ့စည်းပုံအရ လူသားကြီးကြပ်မှု-</strong> ERPYAS သည် မူကြမ်းများသာ ဖန်တီးသည် (ဘယ်တော့မှ အတည်မပြု၊ ငွေမပေးချေပါ)၊ ~20 စက္ကန့်အတွင်း မျက်မြင်စစ်ဆေးနိုင်ရန် မူရင်းဓာတ်ပုံ/PDF ကို ဘေးချင်းယှဉ် ပူးတွဲပေးပြီး တစ်စောင်ချင်း သို့မဟုတ် အသုတ်လိုက်အတွက် <strong>အရေးပေါ် 24 နာရီ ပြန်ရုပ်သိမ်းခြင်း</strong> ပါဝင်သည် (အတည်ပြုပြီး/ပေးချေပြီး ဘေလ်များကို အမြဲတမ်း သော့ခတ်ထားသည်)။</td></tr><tr><td><strong>အဝယ်ပစ္စည်းလက်ခံလွှာကို မည်သည့်အချိန်တွင် ဆက်သုံးမည်နည်း</strong></td><td>ကုန်ပစ္စည်းများ ငွေတောင်းခံလွှာမတိုင်မီ ရက်ပိုင်းကြိုရောက်လာသည့်အခါ၊ တရားဝင် အရည်အသွေးစစ်ဆေးမှု / ပယ်ချကုန်ဂိုဒေါင်များ လိုအပ်သည့်အခါ သို့မဟုတ် တင်းကျပ်သော 3-way PO ခြေရာခံမှု ကျင့်သုံးသည့်အခါ မရှိမဖြစ်လိုအပ်သည်။</td><td class="faq-col-erpyas">အဝယ်ပစ္စည်းလက်ခံလွှာ ဖန်တီးထားပြီးသော ပို့ဆောင်မှုများတွင် ချိတ်ဆက်မှုမရှိသော တိုက်ရိုက် အဝယ်ငွေတောင်းခံလွှာ ဖန်တီးမည့်အစား ERPNext အတွင်း ထိုလက်ခံလွှာမှ ငွေတောင်းခံလွှာကို ဆွဲယူဖန်တီးပါ (သို့မှသာ စတော့နှစ်ခါမတွက်မိဘဲ <em>လက်ခံပြီး ဘေလ်မဖြတ်ရသေးသော စတော့ (Stock Received But Not Billed)</em> ကို သန့်ရှင်းစွာ ရှင်းလင်းနိုင်မည်)။</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>ပေးသွင်းသူနှင့် ပစ္စည်းများကို ဖန်တီးပေးသလား။</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>မဖန်တီးပါ၊ ဘယ်တော့မှ။</strong> သင့်ပေးသွင်းသူ စာရင်းနှင့် ပစ္စည်း ကတ်တလောက်သည် သင် ထိန်းထားသည့်အတိုင်း ရှိနေမည်။ ERPYAS သည် 100% သေချာမှသာ ရှိပြီးသား မှတ်တမ်းကို <em>ရွေး</em>ရုံသာ-</p>
 <ul>
 <li><strong>ပစ္စည်းများ-</strong> 100% အတိအကျတူညီမှသာ ချိတ်ဆက်သည် (Item Code၊ ဘားကုဒ်၊ ထုတ်လုပ်သူကုဒ်၊ ပေးသွင်းသူကုဒ်၊ အမည်အတိအကျ သို့မဟုတ် ထိုပေးသွင်းသူ၏ ယခင်အတည်ပြုပြီး ငွေတောင်းခံလွှာများ)။ မဟုတ်ပါက ပစ္စည်းမပါဘဲ ပုံနှိပ်အမည်အတိုင်းထားသည်။ <strong>နောက်တစ်ကြိမ် အလိုအလျောက်တိုက်ဆိုင်ရန် အကြံပြုချက်-</strong> <strong>ERPYAS Outbox ("Link Item")</strong> အတွင်း၌ ပစ္စည်းချိတ်ဆက်ပြီး ERPNext တွင် <strong>Submit</strong> နှိပ်ပါ — ထိုအခါ ပုံနှိပ်အမည်ကို ထိန်းသိမ်းပေးပြီး ထိုပေးသွင်းသူ၏ နောက်လာမည့် ဘေလ်များကို အလိုအလျောက်ချိတ်ဆက်ပေးမည် (~15 မိနစ် cache ပြန်လည်စစ်ဆေးချိန်)၊ သို့မဟုတ် ERPNext Item ထဲတွင် ပေးသွင်းသူကုဒ်ကို သိမ်းဆည်းပါ။ (ERPNext ဝဘ်ဇယားထဲ၌ တိုက်ရိုက် Item ရွေးပါက ပုံနှိပ် <code>Item Name</code> ပြောင်းသွားသဖြင့် ကုဒ်မသိမ်းထားလျှင် မှတ်တမ်းအလိုအလျောက်တိုက်ဆိုင်မှု အလုပ်မလုပ်ပါ။)</li>

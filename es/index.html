@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ Diseñado para eliminar la fricción administrativa, con un cumplimiento contabl
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>Cómo funciona</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>Simple y fiable: <br/> <span class="text-gradient">Lectura inteligente. Contabilidad estricta.</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 Los ERP como SAP, Oracle y ERPNext exigen registros limpios y exactos, mientras que las facturas diarias llegan en cualquier formato. <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> tiende ese puente de forma sencilla: Google Gemini lee el documento y ERPNext mantiene el control total de la contabilidad.
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ Su teléfono limpia y prepara automáticamente cada documento antes de la lectur
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">VISIÓN GENERAL</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>Copiar</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">COMPARATIVA DE FLUJOS DE TRABAJO</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">Registro tradicional en 2 pasos frente a Facturas de compra directas con ERPYAS</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">Evite el doble registro en el 80–95% de las facturas diarias — manteniendo la integridad contable total de ERPNext, el control de stock y la supervisión humana Maker-Checker.</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">Dimensión</th>
+<th scope="col" class="wf-col-trad">Flujo tradicional: Recibo de compra → Factura de compra</th>
+<th scope="col" class="wf-col-erpyas">Flujo directo moderno: Factura de compra con ERPYAS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">Para quién encaja</th>
+<td class="wf-col-trad">Grandes almacenes con muelles de recepción formales donde los camiones descargan días o semanas antes de que lleguen las facturas.</td>
+<td class="wf-col-erpyas">Empresas de ERPNext pequeñas, medianas y de alto volumen — mayoristas, distribuidores, comercios minoristas, talleres, hostelería, empresas de servicios y equipos contables.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Cómo entran las facturas en ERPNext</th>
+<td class="wf-col-trad">100% tecleo manual en escritorio en 2 documentos separados (Recibo de compra y después Factura de compra).</td>
+<td class="wf-col-erpyas"><strong>Fotografíe, suba o comparta</strong> directamente desde WhatsApp, Gmail, Outlook o la Galería — de 1 a 50 facturas por lote se convierten automáticamente en borradores limpios en ERPNext.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Actualización de inventario (sin recibo previo)</th>
+<td class="wf-col-trad">Exige crear y validar primero un Recibo de compra y después traerlo a una Factura de compra.</td>
+<td class="wf-col-erpyas">Actualiza el <strong>Libro mayor de inventario, la valoración de existencias, el IVA y las Cuentas por pagar en un solo paso</strong> cuando se marca <strong>Update Stock</strong> en la Factura de compra (cuando la configuración de Compras lo permite).</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Velocidad y capacidad por lotes</th>
+<td class="wf-col-trad">Entrada manual lenta en varios pasos (normalmente 5–8 minutos por factura de varias líneas; ~25–40 facturas/día por administrativo).</td>
+<td class="wf-col-erpyas"><strong>Segundos por factura</strong>; lotes de hasta <strong>50 facturas</strong> se procesan en segundo plano a ritmo constante para que su ERPNext siga siendo rápido para todo su equipo.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Código de barras/QR y catálogo sin contaminación</th>
+<td class="wf-col-trad">Búsqueda manual en escritorio o costosos terminales portátiles RF industriales; el personal con prisa puede crear accidentalmente artículos o proveedores duplicados.</td>
+<td class="wf-col-erpyas"><strong>Catálogo sin contaminación:</strong> nunca crea automáticamente artículos ni proveedores desordenados. Empareja automáticamente SKU exactos, códigos de barras, referencias y el historial aprobado — además de <strong>escaneo móvil instantáneo de códigos de barras/QR en 13 formatos</strong> y <strong>emparejamiento masivo de proveedores en 1 toque</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Verificación exacta de IVA y cálculos</th>
+<td class="wf-col-trad">Selección manual de plantillas fiscales y revisión manual línea por línea; es fácil calcular mal tipos mixtos o no estándar.</td>
+<td class="wf-col-erpyas"><strong>Inteligencia Aumentada con estrictos controles contables:</strong> lee cada línea, copia el <strong>IVA</strong> impreso exacto por tipo (incluidas facturas mixtas, no estándar o con IVA incluido) y verifica los totales al céntimo.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Supervisión humana, duplicados y deshacer</th>
+<td class="wf-col-trad">Depende de revisiones visuales manuales para detectar duplicados o errores; corregir fallos implica borrar borradores y adjuntos uno por uno.</td>
+<td class="wf-col-erpyas"><strong>Protección contra duplicados en 3 capas</strong> detiene automáticamente la doble facturación; las facturas dudosas conservan cuentas reales y se marcan como <strong>HELD FOR REVIEW</strong> con motivos claros; <strong>Deshacer de emergencia en 24 horas</strong> revierte borradores con un toque, mientras ERPYAS <strong>nunca valida ni paga automáticamente</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Equipos móviles, sin conexión y con varios teléfonos</th>
+<td class="wf-col-trad">Atado a PC de oficina, Wi-Fi estable o costoso hardware dedicado.</td>
+<td class="wf-col-erpyas">Funciona en smartphones Android estándar con <strong>Bandeja de salida Offline-First</strong> (ponga escaneos en cola sin señal; sincronización automática al reconectar), <strong>cambio multiempresa</strong>, <strong>20 idiomas</strong> y visibilidad en vivo en varios teléfonos.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Pista de auditoría y Modo CEO ejecutivo</th>
+<td class="wf-col-trad">Escaneo y carga manual de facturas en papel después de teclearlas; los directivos deben buscar entre informes del ERP de escritorio.</td>
+<td class="wf-col-erpyas">Adjunta automáticamente la <strong>foto original o el PDF lado a lado dentro del borrador de ERPNext</strong> (revisión visual de ~20 segundos → 1 clic en Validar), además del <strong>Modo CEO integrado</strong> para consultar al instante resultados (P&amp;L), flujo de caja, cuentas por cobrar, cuentas por pagar e IVA a pagar directamente desde su libro mayor de ERPNext.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Configuración, privacidad y coste</th>
+<td class="wf-col-trad">Alto coste de contabilidad manual (normalmente <strong>$10–$15+</strong> por factura) o costosos complementos OCR heredados que requieren configuración de TI.</td>
+<td class="wf-col-erpyas">Se conecta a Frappe Cloud / ERPNext 16 en minutos <strong>sin necesidad de plugins</strong>, con <strong>cero almacenamiento de facturas en servidores de ERPYAS</strong>, una <strong>prueba gratuita de 7 días (5 créditos, sin tarjeta)</strong> y planes desde <strong>$9.90/mes (100 créditos)</strong>.</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">Velocidad total: <strong class="text-white">&lt; 4,5 s habitual</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">Captura móvil</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">Borrador ERPNext</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>Conserve los Recibos de compra cuando realmente los necesite:</strong> cuando la mercancía llegue días antes de la factura, requiera inspección de calidad en muelle o siga una conciliación estricta a 3 vías con orden de compra, siga usando el flujo Recibo de compra → Factura de compra de ERPNext para no duplicar el inventario y saldar limpiamente <em>Stock recibido pero no facturado</em>. Use las <strong>Facturas de compra directas de ERPYAS</strong> para el 80–95% de las facturas cotidianas que llegan junto con la entrega o alrededor de ella.
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li>El <strong>archivo original de la factura adjunto</strong>, para que los auditores estén siempre a un clic del documento de origen.</li>
 <li><strong>El total del borrador siempre coincide con el total de la factura.</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">Recibo de compra → Factura de compra tradicional frente a Factura de compra directa con ERPYAS: ¿cómo se comparan?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>La mayoría de las empresas reciben las facturas de proveedores junto con la entrega — o por servicios, suministros, fletes, reparaciones y gastos cotidianos — donde registrar tanto un Recibo de compra como una Factura de compra duplica el trabajo manual sin aportar valor. ERPYAS simplifica esto en un único <strong>Borrador de factura de compra</strong> verificado directamente en ERPNext, respetando al completo todas las reglas contables de ERPNext:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">Dimensión</th><th scope="col">Flujo tradicional: Recibo de compra → Factura de compra</th><th scope="col" class="faq-col-erpyas">Flujo directo moderno: Factura de compra con ERPYAS</th></tr></thead><tbody><tr><td><strong>Compras más adecuadas</strong></td><td>Envíos parciales o diferidos, inspecciones de calidad en muelle, recepción ciega en almacén y conciliación estricta a 3 vías con orden de compra.</td><td class="faq-col-erpyas">Existencias de almacén con factura junto a la entrega, además de todas las facturas sin stock (fletes, suministros, reparaciones de vehículos, software, embalaje, oficina y gastos operativos).</td></tr><tr><td><strong>Actualización de inventario (sin recibo previo)</strong></td><td>Exige crear y validar primero un Recibo de compra y después traerlo a una Factura de compra (saldando <em>Stock recibido pero no facturado</em>).</td><td class="faq-col-erpyas">Actualiza el <strong>Libro mayor de inventario, la valoración de existencias, el IVA y las Cuentas por pagar en un solo paso</strong> cuando se marca <strong>Update Stock</strong> en la Factura de compra (cuando la configuración de Compras lo permite).</td></tr><tr><td><strong>Canales de captura y volumen por lote</strong></td><td>Una factura a la vez tecleada manualmente en un navegador de escritorio.</td><td class="faq-col-erpyas"><strong>Fotografíe con la cámara del teléfono, suba PDF/imágenes o comparta directamente desde WhatsApp, Gmail, Outlook o la Galería</strong> — hasta <strong>50 facturas por lote</strong> (de 1–3 páginas cada una).</td></tr><tr><td><strong>SKU, código de barras/QR y autoaprendizaje</strong></td><td>Búsqueda manual en escritorio o costosos terminales portátiles RF industriales (p. ej., Zebra/Honeywell).</td><td class="faq-col-erpyas">Vincula automáticamente productos recurrentes por <strong>SKU 100% exacto, código de barras, número de pieza del fabricante/proveedor, nombre exacto o historial aprobado coherente</strong> — además de <strong>escaneo integrado de códigos de barras/QR en 13 formatos</strong>.</td></tr><tr><td><strong>Protección de maestros de artículos y proveedores</strong></td><td>El personal debe crear previamente cada artículo y proveedor a mano o arriesgarse a duplicados desordenados en el catálogo.</td><td class="faq-col-erpyas"><strong>Catálogo sin contaminación:</strong> nunca crea ni altera artículos automáticamente; los proveedores dudosos se agrupan ordenadamente en <code>Unknown_supplier</code> con <strong>acciones por lote en 1 toque</strong> (asignar <code>Unknown_supplier</code> a todos, crear todos como nuevos, aceptar sugerencias o emparejar uno por uno).</td></tr><tr><td><strong>Precisión de IVA, divisas y cálculos</strong></td><td>Selección manual de plantillas fiscales e ingreso de tarifas unitarias; es fácil calcular mal tipos mixtos o inusuales.</td><td class="faq-col-erpyas">La IA lee la factura; las reglas contables integradas de ERPYAS verifican los totales, registran el <strong>IVA impreso exacto por tipo</strong> (<code>Type = Actual</code>, dirigiendo automáticamente a las cuentas de IVA soportado de cada tipo), desglosan a neto los recibos con IVA incluido, gestionan empresas no registradas en IVA y señalan de forma segura discrepancias de unidad de medida.</td></tr><tr><td><strong>Control Maker-Checker y Deshacer en 24 horas</strong></td><td>Entrada manual y limpieza manual si un lote sale mal.</td><td class="faq-col-erpyas"><strong>Supervisión humana por diseño:</strong> ERPYAS solo crea borradores (nunca valida ni paga), adjunta la foto o el PDF original lado a lado para una revisión visual de ~20 segundos e incluye <strong>Deshacer de emergencia en 24 horas</strong> para borradores individuales o lotes completos (las facturas validadas o pagadas permanecen bloqueadas de forma permanente).</td></tr><tr><td><strong>Cuándo conservar los Recibos de compra</strong></td><td>Esencial cuando la mercancía llega días antes de la factura, se requieren Inspección de calidad formal / Almacenes de rechazos o se exige un control estricto de órdenes de compra a 3 vías.</td><td class="faq-col-erpyas">En entregas donde ya se creó un Recibo de compra, genere la factura desde ese recibo en ERPNext en lugar de crear una Factura de compra directa sin vincular (para no duplicar el inventario y saldar limpiamente <em>Stock recibido pero no facturado</em>).</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>¿Creará proveedores y artículos por mí?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No, nunca.</strong> Su lista de proveedores y su catálogo de artículos quedan exactamente como los mantiene. ERPYAS solo <em>elige</em> un registro existente cuando está 100% seguro:</p>
 <ul>
 <li><strong>Artículos:</strong> se vinculan solo con coincidencia 100% exacta (código de artículo, código de barras, número de pieza del fabricante, número de pieza del proveedor, nombre exacto o facturas anteriores validadas de forma coherente de ese proveedor). De lo contrario, la línea conserva el nombre impreso sin artículo. <strong>Consejo para vinculación automática la próxima vez:</strong> vincule la línea desde <strong>Bandeja de salida de ERPYAS («Vincular artículo»)</strong> y luego pulse <strong>Submit</strong> en ERPNext para que ERPYAS conserve el nombre impreso y vincule automáticamente las próximas facturas de ese proveedor (actualización de caché ~15 min), o guarde el código del proveedor en la ficha del artículo en ERPNext. (Elegir un artículo directamente en la tabla web de ERPNext sobrescribe el <code>Item Name</code> impreso, por lo que el historial no se activará salvo que el código esté guardado en el artículo.)</li>

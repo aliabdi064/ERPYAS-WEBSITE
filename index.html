@@ -1231,6 +1231,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1990,19 +2017,19 @@ Engineered to eliminate administrative friction while upholding ironclad account
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>How It Works</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>Simple &amp; Reliable: <br/>
 <span class="text-gradient">Smart Reading. Strict Accounting.</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 ERPs like SAP, Oracle, and ERPNext demand clean, accurate records, while everyday invoices arrive in every format. <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> bridges this gap simply: Google Gemini reads the document, and ERPNext keeps full control of the accounting.
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -2037,52 +2064,79 @@ Your phone automatically cleans and prepares each document before secure cloud r
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">HIGH-LEVEL OVERVIEW</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i>
-<span>Copy</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">WORKFLOW COMPARISON</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">Traditional 2-Step Entry vs. Direct Purchase Invoices with ERPYAS</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">Skip double handling on 80–95% of everyday bills — keep full ERPNext accounting integrity, stock control, and Maker-Checker human oversight.</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">Dimension</th>
+<th scope="col" class="wf-col-trad">Traditional Workflow: Purchase Receipt → Purchase Invoice</th>
+<th scope="col" class="wf-col-erpyas">Modern Direct Workflow: Purchase Invoice with ERPYAS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">Who It Fits</th>
+<td class="wf-col-trad">Large warehouses with formal receiving docks where trucks unload days or weeks before bills arrive.</td>
+<td class="wf-col-erpyas">Small, medium, and high-volume ERPNext businesses — wholesalers, distributors, retail shops, workshops, hospitality, service firms, and accounting teams.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">How Invoices Enter ERPNext</th>
+<td class="wf-col-trad">100% manual desktop typing across 2 separate documents (Purchase Receipt then Purchase Invoice).</td>
+<td class="wf-col-erpyas"><strong>Snap, upload, or share</strong> directly from WhatsApp, Gmail, Outlook, or Gallery — 1 to 50 bills per batch turn into clean ERPNext Drafts automatically.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Updating Stock (No Receipt Needed)</th>
+<td class="wf-col-trad">Requires creating and submitting a Purchase Receipt first, then pulling it into a Purchase Invoice later.</td>
+<td class="wf-col-erpyas">Updates <strong>Stock Ledger, inventory valuation, VAT, and Accounts Payable in one single step</strong> when <strong>Update Stock</strong> is ticked on the Purchase Invoice (where Buying Settings permit).</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Speed &amp; Batch Throughput</th>
+<td class="wf-col-trad">Slow, multi-step manual entry (typically 5–8 minutes per multi-line bill; ~25–40 bills/day per clerk).</td>
+<td class="wf-col-erpyas"><strong>Seconds per bill</strong>; stacks of up to <strong>50 invoices</strong> process smoothly in the background at a steady pace so your ERPNext stays fast for your whole team.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Barcode/QR &amp; Zero-Pollution Catalogue</th>
+<td class="wf-col-trad">Manual desktop search or expensive rugged RF handhelds; rushed staff can accidentally create duplicate items or suppliers.</td>
+<td class="wf-col-erpyas"><strong>Zero-pollution catalogue:</strong> never auto-creates items or messy suppliers. Auto-matches exact SKUs, barcodes, part numbers, and approved history — plus instant <strong>13-format phone barcode/QR scanning</strong> and <strong>1-tap batch supplier matching</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Exact VAT &amp; Math Verification</th>
+<td class="wf-col-trad">Manual tax template selection and manual line-by-line checking; easy to miscalculate mixed or non-standard rates.</td>
+<td class="wf-col-erpyas"><strong>Augmented Intelligence with strict accounting checks:</strong> reads every line, copies exact printed <strong>VAT</strong> per rate (including mixed, non-standard, or VAT-inclusive bills), and verifies totals to the penny.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Human Oversight, Duplicates &amp; Undo</th>
+<td class="wf-col-trad">Relies on manual eye checks to spot duplicates or errors; fixing mistakes means deleting drafts and attachments one by one.</td>
+<td class="wf-col-erpyas"><strong>3-layer duplicate protection</strong> stops double-billing automatically; uncertain bills keep real accounts and are marked <strong>HELD FOR REVIEW</strong> with clear reasons; <strong>Emergency 24-Hour Undo</strong> rolls back drafts in one tap while ERPYAS <strong>never auto-submits or pays</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Mobile, Offline &amp; Multi-Phone Teams</th>
+<td class="wf-col-trad">Tied to office PCs, stable Wi-Fi, or costly dedicated hardware.</td>
+<td class="wf-col-erpyas">Works on standard Android smartphones with an <strong>Offline-First Outbox</strong> (queue scans with zero signal; auto-syncs on reconnect), <strong>multi-company switching</strong>, <strong>20 languages</strong>, and live multi-phone visibility.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Audit Trail &amp; Executive CEO Mode</th>
+<td class="wf-col-trad">Manual scanning and uploading of paper bills after typing; executives must dig through desktop ERP reports.</td>
+<td class="wf-col-erpyas">Automatically attaches the <strong>original photo or PDF side-by-side inside the ERPNext Draft</strong> (~20-second visual check → 1 click on Submit), plus <strong>built-in CEO Mode</strong> for instant live P&amp;L, Cash Flow, Receivables, Payables, and VAT Payable directly from your ERPNext ledger.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Setup, Privacy &amp; Cost</th>
+<td class="wf-col-trad">High manual bookkeeping cost (typically <strong>$10–$15+</strong> per invoice) or pricey legacy OCR add-ons requiring IT setup.</td>
+<td class="wf-col-erpyas">Connects to Frappe Cloud / ERPNext 16 in minutes with <strong>no plugin required</strong>, <strong>zero invoice storage on ERPYAS servers</strong>, a <strong>7-day free trial (5 credits, no card)</strong>, and plans starting at <strong>$9.90/month (100 credits)</strong>.</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-<span class="text-gray-400 font-mono">End-to-End Speed: <strong class="text-white">&lt; 4.5s Typical</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">Mobile Capture</strong></span>
-<span><strong class="text-cyan-400">Google Gemini</strong></span>
-<span><strong class="text-cyan-400">ERPNext Draft</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>Keep Purchase Receipts when you actually need them:</strong> When goods arrive days before the invoice, require dockside quality inspection, or follow strict 3-way PO matching, keep using ERPNext's Purchase Receipt → Purchase Invoice flow so stock isn't double-counted and <em>Stock Received But Not Billed</em> clears cleanly. Use <strong>ERPYAS Direct Purchase Invoices</strong> for the 80–95% of everyday bills where the invoice arrives with or right around the delivery.
 </div>
 </div>
 </div>
@@ -3190,6 +3244,7 @@ info@erpyas.com
 <li>The <strong>original invoice file attached</strong>, so auditors are always one click from the source.</li>
 <li><strong>The draft's total always matches the invoice total.</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">Traditional Purchase Receipt → Purchase Invoice vs. Direct Purchase Invoice with ERPYAS: how do they compare?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Most businesses receive supplier invoices together with deliveries — or for services, utilities, freight, repairs, and everyday expenses — where entering both a Purchase Receipt and a Purchase Invoice doubles manual work without adding value. ERPYAS streamlines this into a single, verified <strong>Draft Purchase Invoice</strong> directly in ERPNext while respecting full ERPNext accounting rules:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">Dimension</th><th scope="col">Traditional Workflow: Purchase Receipt → Purchase Invoice</th><th scope="col" class="faq-col-erpyas">Modern Direct Workflow: Purchase Invoice with ERPYAS</th></tr></thead><tbody><tr><td><strong>Best-Fit Purchases</strong></td><td>Split/delayed shipments, dockside quality inspections, blind warehouse receiving, and strict 3-way PO matching.</td><td class="faq-col-erpyas">Invoice-with-delivery warehouse stock plus all non-stock bills (freight, utilities, vehicle repairs, software, packaging, office &amp; operating expenses).</td></tr><tr><td><strong>Updating Stock (No Receipt Needed)</strong></td><td>Requires creating and submitting a Purchase Receipt first, then pulling it into a Purchase Invoice later (clearing <em>Stock Received But Not Billed</em>).</td><td class="faq-col-erpyas">Updates <strong>Stock Ledger, inventory valuation, VAT, and Accounts Payable in one single step</strong> when <strong>Update Stock</strong> is ticked on the Purchase Invoice (where Buying Settings permit).</td></tr><tr><td><strong>Capture Channels &amp; Batch Volume</strong></td><td>One bill at a time typed manually on a desktop browser.</td><td class="faq-col-erpyas"><strong>Snap with phone camera, upload PDFs/images, or Share directly from WhatsApp, Gmail, Outlook, or Gallery</strong> — up to <strong>50 invoices per batch</strong> (1–3 pages each).</td></tr><tr><td><strong>SKU, Barcode/QR &amp; Auto-Learning</strong></td><td>Manual desktop search or expensive rugged RF handhelds (e.g. Zebra/Honeywell).</td><td class="faq-col-erpyas">Auto-links repeat products on <strong>100% exact SKU, barcode, manufacturer/supplier part number, exact name, or consistent approved history</strong> — plus built-in <strong>13-format barcode/QR scanning</strong>.</td></tr><tr><td><strong>Item &amp; Supplier Master Protection</strong></td><td>Staff must pre-create every item/supplier manually or risk messy duplicates in the catalogue.</td><td class="faq-col-erpyas"><strong>Zero-pollution catalogue:</strong> never auto-creates or alters Items; uncertain suppliers group neatly under <code>Unknown_supplier</code> with <strong>1-tap batch actions</strong> (assign <code>Unknown_supplier</code> for all, create all new, accept suggestions, or match one by one).</td></tr><tr><td><strong>VAT, Currency &amp; Math Accuracy</strong></td><td>Manual tax template selection and unit-rate entry; easy to miscalculate mixed or unusual rates.</td><td class="faq-col-erpyas">AI reads the bill; ERPYAS's built-in accounting rules verify totals, post <strong>exact printed VAT per rate</strong> (<code>Type = Actual</code>, routing rate-specific Input VAT heads automatically), restate VAT-inclusive receipts net, handle non-VAT-registered companies, and flag unit-of-measure mismatches safely.</td></tr><tr><td><strong>Maker-Checker Control &amp; 24-Hour Undo</strong></td><td>Manual entry and manual cleanup if a batch goes wrong.</td><td class="faq-col-erpyas"><strong>Human Oversight by design:</strong> ERPYAS only creates Drafts (never submits or pays), attaches the original photo/PDF side-by-side for a ~20-second visual check, and includes <strong>Emergency 24-Hour Undo</strong> for single drafts or whole batches (submitted/paid bills stay permanently locked).</td></tr><tr><td><strong>When to Keep Purchase Receipts</strong></td><td>Essential when goods arrive days before the invoice, formal Quality Inspection / Rejected Warehouses are required, or strict 3-way PO tracking is enforced.</td><td class="faq-col-erpyas">On deliveries where a Purchase Receipt was already created, pull the invoice from that receipt in ERPNext instead of creating an unlinked Direct Purchase Invoice (so stock isn't double-counted and <em>Stock Received But Not Billed</em> clears cleanly).</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>Will it create suppliers and items for me?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No, never.</strong> Your supplier list and item catalogue stay exactly as you keep them. ERPYAS only <em>selects</em> an existing record when it is 100% certain:</p>
 <ul>
 <li><strong>Items:</strong> linked only on a 100% exact match (Item Code, Barcode, Manufacturer Part No, Supplier Part Number, exact name, or consistent earlier submitted invoices from that supplier). Otherwise the line keeps the printed name with no item. <strong>Tip for automatic matching next time:</strong> link the line inside <strong>ERPYAS Outbox ("Link Item")</strong> and then click <strong>Submit</strong> in ERPNext so ERPYAS preserves the printed line name and auto-links future bills from that supplier (~15-minute cache refresh) — or save the vendor's part code on your ERPNext Item master. (Picking an Item directly inside ERPNext's web table overwrites the printed <code>Item Name</code>, so history recall will not trigger unless the code is saved on the Item.)</li>

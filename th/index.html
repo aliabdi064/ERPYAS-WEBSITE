@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ html.hash-nav footer {
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>วิธีการทำงาน</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>เรียบง่ายและเชื่อถือได้: <br/> <span class="text-gradient">การอ่านอัจฉริยะ การบัญชีที่แม่นยำ</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 ระบบ ERP อย่าง SAP, Oracle และ ERPNext ต้องการข้อมูลที่สะอาดและแม่นยำ ขณะที่ใบแจ้งหนี้ประจำวันมาในทุกรูปแบบ <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> เชื่อมช่องว่างนี้อย่างเรียบง่าย: Google Gemini อ่านเอกสาร และ ERPNext คงการควบคุมทางบัญชีไว้อย่างสมบูรณ์
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ SME เสียเวลาหลายชั่วโมงไปกับก�
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">ภาพรวมระดับสูง</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>คัดลอก</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">เปรียบเทียบเวิร์กโฟลว์</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">การบันทึก 2 ขั้นตอนแบบดั้งเดิม เทียบกับใบแจ้งหนี้ซื้อโดยตรงด้วย ERPYAS</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">ลดการทำงานซ้ำซ้อนได้ 80–95% ของบิลประจำวัน — โดยยังคงความถูกต้องทางบัญชี การควบคุมสต็อก และการกำกับดูแลแบบ Maker-Checker ของ ERPNext ไว้ครบถ้วน</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">มิติการเปรียบเทียบ</th>
+<th scope="col" class="wf-col-trad">เวิร์กโฟลว์แบบดั้งเดิม: ใบรับสินค้าซื้อ → ใบแจ้งหนี้ซื้อ</th>
+<th scope="col" class="wf-col-erpyas">เวิร์กโฟลว์ตรงสมัยใหม่: ใบแจ้งหนี้ซื้อด้วย ERPYAS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">เหมาะกับใคร</th>
+<td class="wf-col-trad">คลังสินค้าขนาดใหญ่ที่มีท่ารับสินค้าอย่างเป็นทางการ ซึ่งรถบรรทุกขนถ่ายสินค้าลงก่อนที่บิลจะมาถึงหลายวันหรือหลายสัปดาห์</td>
+<td class="wf-col-erpyas">ธุรกิจที่ใช้ ERPNext ขนาดเล็ก กลาง และปริมาณเอกสารสูง — ทั้งค้าส่ง ผู้จัดจำหน่าย ร้านค้าปลีก ศูนย์ซ่อม ธุรกิจโรงแรมและร้านอาหาร บริษัทบริการ และทีมบัญชี</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">วิธีที่ใบแจ้งหนี้เข้าสู่ ERPNext</th>
+<td class="wf-col-trad">พิมพ์ข้อมูลด้วยมือ 100% บนคอมพิวเตอร์ตั้งโต๊ะข้ามเอกสาร 2 ฉบับแยกกัน (ใบรับสินค้าซื้อ แล้วจึงทำใบแจ้งหนี้ซื้อ)</td>
+<td class="wf-col-erpyas"><strong>ถ่ายภาพ อัปโหลด หรือแชร์</strong> โดยตรงจาก WhatsApp, Gmail, Outlook หรือแกลเลอรี — 1 ถึง 50 บิลต่อชุดจะกลายเป็นฉบับร่าง ERPNext ที่สะอาดเรียบร้อยโดยอัตโนมัติ</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">การอัปเดตสต็อก (ไม่ต้องใช้ใบรับสินค้าซื้อ)</th>
+<td class="wf-col-trad">ต้องสร้างและยืนยันใบรับสินค้าซื้อก่อน แล้วจึงดึงข้อมูลไปสร้างใบแจ้งหนี้ซื้อในภายหลัง</td>
+<td class="wf-col-erpyas">อัปเดต<strong>บัญชีแยกประเภทสต็อก การตีมูลค่าสินค้าคงคลัง VAT และเจ้าหนี้การค้าในขั้นตอนเดียว</strong> เมื่อติ๊กเลือก <strong>Update Stock</strong> บนใบแจ้งหนี้ซื้อ (หากการตั้งค่าการจัดซื้อ Buying Settings อนุญาต)</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">ความเร็วและปริมาณการประมวลผลเป็นชุด</th>
+<td class="wf-col-trad">บันทึกข้อมูลด้วยมือหลายขั้นตอนและล่าช้า (โดยทั่วไป 5–8 นาทีต่อบิลที่มีหลายรายการ ~25–40 บิล/วันต่อพนักงานหนึ่งคน)</td>
+<td class="wf-col-erpyas"><strong>เพียงไม่กี่วินาทีต่อบิล</strong> กองเอกสารสูงสุด <strong>50 ใบแจ้งหนี้</strong> ประมวลผลเบื้องหลังอย่างราบรื่นในจังหวะคงที่ เพื่อให้ ERPNext ของคุณยังคงเร็วสำหรับทุกคนในทีม</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">บาร์โค้ด/QR และแคตตาล็อกปลอดข้อมูลขยะ</th>
+<td class="wf-col-trad">ค้นหาด้วยมือบนคอมพิวเตอร์ตั้งโต๊ะ หรือใช้อุปกรณ์สแกนพกพา RF แบบทนทานราคาแพง พนักงานที่เร่งรีบอาจเผลอสร้างสินค้าหรือผู้ขายซ้ำได้</td>
+<td class="wf-col-erpyas"><strong>แคตตาล็อกปลอดข้อมูลขยะ:</strong> ไม่เคยสร้างสินค้าหรือผู้ขายซ้ำซ้อนโดยอัตโนมัติ จับคู่ SKU บาร์โค้ด หมายเลขชิ้นส่วน และประวัติที่อนุมัติแล้วอย่างแม่นยำอัตโนมัติ — พร้อม<strong>การสแกนบาร์โค้ด/QR 13 รูปแบบผ่านมือถือ</strong>ทันที และ<strong>การจับคู่ผู้ขายทั้งชุดใน 1 แตะ</strong></td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">ความแม่นยำของ VAT และการตรวจสอบตัวเลข</th>
+<td class="wf-col-trad">เลือกเทมเพลตภาษีด้วยมือและตรวจเช็กทีละบรรทัด คำนวณผิดพลาดได้ง่ายเมื่อเจอบิลหลายอัตราภาษีหรืออัตราที่ไม่ใช่มาตรฐาน</td>
+<td class="wf-col-erpyas"><strong>ปัญญาเสริมประสิทธิภาพ (Augmented Intelligence) พร้อมการตรวจสอบทางบัญชีอย่างเข้มงวด:</strong> อ่านทุกรายการ คัดลอกยอด <strong>VAT</strong> ตามที่พิมพ์ไว้ในบิลอย่างแม่นยำตามแต่ละอัตรา (รวมถึงบิลหลายอัตรา อัตราพิเศษ หรือบิลที่รวม VAT) และตรวจสอบยอดรวมตรงเป๊ะทุกสตางค์</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">การกำกับดูแลโดยมนุษย์ เอกสารซ้ำ และการยกเลิก</th>
+<td class="wf-col-trad">ต้องอาศัยการตรวจดูด้วยตาเพื่อหาบิลซ้ำหรือข้อผิดพลาด หากต้องการแก้ไขต้องลบฉบับร่างและไฟล์แนบทีละรายการ</td>
+<td class="wf-col-erpyas"><strong>ระบบป้องกันเอกสารซ้ำ 3 ชั้น</strong> หยุดการบันทึกบิลซ้ำโดยอัตโนมัติ บิลที่ไม่แน่ใจยังคงใช้ผังบัญชีจริงและถูกระบุสถานะ <strong>HELD FOR REVIEW</strong> พร้อมเหตุผลชัดเจน <strong>ยกเลิกฉุกเฉินภายใน 24 ชั่วโมง</strong> ย้อนกลับฉบับร่างได้ในแตะเดียว ขณะที่ ERPYAS <strong>ไม่เคยยืนยันหรือชำระเงินอัตโนมัติ</strong></td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">มือถือ การทำงานออฟไลน์ และทีมที่ใช้หลายเครื่อง</th>
+<td class="wf-col-trad">ยึดติดกับคอมพิวเตอร์ในออฟฟิศ Wi-Fi ที่เสถียร หรือฮาร์ดแวร์เฉพาะทางราคาแพง</td>
+<td class="wf-col-erpyas">ใช้งานได้บนสมาร์ทโฟน Android ทั่วไป พร้อม<strong>กล่องขาออกออฟไลน์ (Offline-First Outbox)</strong> (ต่อคิวสแกนได้แม้ไม่มีสัญญาณ ซิงก์อัตโนมัติเมื่อเชื่อมต่ออีกครั้ง) <strong>การสลับหลายบริษัท</strong> <strong>20 ภาษา</strong> และการมองเห็นสถานะแบบเรียลไทม์ร่วมกันหลายเครื่อง</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">ประวัติการตรวจสอบ (Audit Trail) และโหมดผู้บริหาร CEO</th>
+<td class="wf-col-trad">สแกนและอัปโหลดบิลกระดาษด้วยมือหลังจากพิมพ์ข้อมูลเสร็จ ผู้บริหารต้องเข้าไปค้นหารายงานใน ERP บนคอมพิวเตอร์เอง</td>
+<td class="wf-col-erpyas">แนบ<strong>ภาพถ่ายหรือ PDF ต้นฉบับคู่กันภายในฉบับร่าง ERPNext</strong> โดยอัตโนมัติ (ตรวจดูด้วยตา ~20 วินาที → คลิกยืนยัน Submit 1 ครั้ง) พร้อม<strong>โหมด CEO ในตัว</strong> สำหรับดูงบกำไรขาดทุน (P&amp;L) กระแสเงินสด ลูกหนี้การค้า เจ้าหนี้การค้า และภาษีมูลค่าเพิ่มค้างจ่ายแบบเรียลไทม์ตรงจากบัญชี ERPNext ของคุณ</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">การติดตั้ง ความเป็นส่วนตัว และค่าใช้จ่าย</th>
+<td class="wf-col-trad">ต้นทุนการลงบัญชีด้วยมือสูง (โดยทั่วไป <strong>$10–$15+</strong> ต่อใบแจ้งหนี้) หรือส่วนเสริม OCR แบบเก่าที่มีราคาแพงและต้องให้ฝ่าย IT ติดตั้ง</td>
+<td class="wf-col-erpyas">เชื่อมต่อกับ Frappe Cloud / ERPNext 16 ได้ภายในไม่กี่นาที <strong>ไม่ต้องติดตั้งปลั๊กอิน</strong> <strong>ไม่มีการเก็บใบแจ้งหนี้บนเซิร์ฟเวอร์ ERPYAS</strong> พร้อม<strong>ทดลองใช้ฟรี 7 วัน (5 เครดิต ไม่ต้องใช้บัตร)</strong> และแพ็กเกจเริ่มต้นที่ <strong>$9.90/เดือน (100 เครดิต)</strong></td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">ความเร็วครบกระบวนการ: <strong class="text-white">&lt; 4.5 วินาทีโดยทั่วไป</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">สแกนบนมือถือ</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">ฉบับร่าง ERPNext</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>เก็บขั้นตอนใบรับสินค้าซื้อไว้ใช้เมื่อจำเป็นจริง ๆ:</strong> เมื่อสินค้ามาถึงก่อนใบแจ้งหนี้หลายวัน ต้องมีการตรวจสอบคุณภาพหน้าท่าสินค้า หรือใช้การเทียบเอกสาร 3 ทาง (3-way PO matching) อย่างเคร่งครัด ให้ใช้ขั้นตอนใบรับสินค้าซื้อ → ใบแจ้งหนี้ซื้อของ ERPNext ต่อไป เพื่อไม่ให้สต็อกถูกนับซ้ำและให้บัญชี <em>สินค้าที่รับแล้วแต่ยังไม่วางบิล (Stock Received But Not Billed)</em> เคลียร์ยอดได้อย่างสมบูรณ์ ส่วนบิลทั่วไป 80–95% ที่ใบแจ้งหนี้มาพร้อมหรือใกล้เคียงกับการส่งมอบ ให้ใช้ <strong>ใบแจ้งหนี้ซื้อโดยตรงของ ERPYAS</strong>
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>แนบไฟล์ใบแจ้งหนี้ต้นฉบับ</strong> ผู้ตรวจสอบบัญชีจึงอยู่ห่างจากต้นฉบับเพียงคลิกเดียวเสมอ</li>
 <li><strong>ยอดรวมของฉบับร่างตรงกับยอดรวมของใบแจ้งหนี้เสมอ</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">ใบรับสินค้าซื้อ → ใบแจ้งหนี้ซื้อแบบดั้งเดิม เทียบกับใบแจ้งหนี้ซื้อโดยตรงด้วย ERPYAS แตกต่างกันอย่างไร?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ธุรกิจส่วนใหญ่ได้รับใบแจ้งหนี้ผู้ขายมาพร้อมกับการส่งมอบสินค้า — หรือเป็นค่าบริการ ค่าน้ำค่าไฟ ค่าขนส่ง ค่าซ่อมบำรุง และค่าใช้จ่ายทั่วไป — ซึ่งการกรอกทั้งใบรับสินค้าซื้อและใบแจ้งหนี้ซื้อทำให้เสียเวลาทำงานซ้ำซ้อนเป็นสองเท่าโดยไม่เพิ่มคุณค่า ERPYAS ลดขั้นตอนให้เหลือเพียง <strong>ฉบับร่างใบแจ้งหนี้ซื้อ</strong> ที่ผ่านการตรวจสอบแล้วใบเดียวตรงเข้า ERPNext พร้อมเคารพกฎทางบัญชีของ ERPNext ครบทุกข้อ:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">มิติการเปรียบเทียบ</th><th scope="col">เวิร์กโฟลว์แบบดั้งเดิม: ใบรับสินค้าซื้อ → ใบแจ้งหนี้ซื้อ</th><th scope="col" class="faq-col-erpyas">เวิร์กโฟลว์ตรงสมัยใหม่: ใบแจ้งหนี้ซื้อด้วย ERPYAS</th></tr></thead><tbody><tr><td><strong>รายการซื้อที่เหมาะสมที่สุด</strong></td><td>การส่งสินค้าแบบแบ่งงวดหรือล่าช้า การตรวจสอบคุณภาพหน้าท่าสินค้า การรับสินค้าเข้าคลังแบบไม่แสดงยอดสั่งซื้อ (blind receiving) และการเทียบเอกสาร 3 ทาง (3-way PO matching) อย่างเคร่งครัด</td><td class="faq-col-erpyas">สินค้าคงคลังที่ใบแจ้งหนี้มาพร้อมการส่งมอบ รวมถึงบิลที่ไม่ใช่สต็อกทั้งหมด (ค่าขนส่ง ค่าน้ำค่าไฟ ค่าซ่อมยานพาหนะ ซอฟต์แวร์ บรรจุภัณฑ์ ค่าใช้จ่ายสำนักงานและค่าดำเนินงาน)</td></tr><tr><td><strong>การอัปเดตสต็อก (ไม่ต้องใช้ใบรับสินค้าซื้อ)</strong></td><td>ต้องสร้างและยืนยันใบรับสินค้าซื้อก่อน แล้วจึงดึงข้อมูลไปสร้างใบแจ้งหนี้ซื้อภายหลัง (เพื่อเคลียร์บัญชี <em>สินค้าที่รับแล้วแต่ยังไม่วางบิล (Stock Received But Not Billed)</em>)</td><td class="faq-col-erpyas">อัปเดต<strong>บัญชีแยกประเภทสต็อก การตีมูลค่าสินค้าคงคลัง VAT และเจ้าหนี้การค้าในขั้นตอนเดียว</strong> เมื่อติ๊กเลือก <strong>Update Stock</strong> บนใบแจ้งหนี้ซื้อ (หากการตั้งค่าการจัดซื้อ Buying Settings อนุญาต)</td></tr><tr><td><strong>ช่องทางการนำเข้าเอกสารและปริมาณต่อชุด</strong></td><td>พิมพ์ด้วยมือทีละใบผ่านเบราว์เซอร์บนคอมพิวเตอร์ตั้งโต๊ะ</td><td class="faq-col-erpyas"><strong>ถ่ายด้วยกล้องมือถือ อัปโหลด PDF/รูปภาพ หรือแชร์ตรงจาก WhatsApp, Gmail, Outlook หรือแกลเลอรี</strong> — สูงสุด <strong>50 ใบแจ้งหนี้ต่อชุด</strong> (ใบละ 1–3 หน้า)</td></tr><tr><td><strong>SKU, บาร์โค้ด/QR และการเรียนรู้อัตโนมัติ</strong></td><td>ค้นหาด้วยมือบนคอมพิวเตอร์ตั้งโต๊ะ หรือใช้อุปกรณ์สแกนพกพา RF แบบทนทานราคาแพง (เช่น Zebra/Honeywell)</td><td class="faq-col-erpyas">เชื่อมโยงสินค้าที่ซื้อซ้ำโดยอัตโนมัติจาก <strong>SKU บาร์โค้ด หมายเลขชิ้นส่วนผู้ผลิต/ผู้ขาย ชื่อที่ตรงทุกตัวอักษร หรือประวัติที่อนุมัติแล้วอย่างสม่ำเสมอแบบตรง 100%</strong> — พร้อม<strong>การสแกนบาร์โค้ด/QR 13 รูปแบบ</strong>ในตัว</td></tr><tr><td><strong>การปกป้องข้อมูลหลักของสินค้าและผู้ขาย</strong></td><td>พนักงานต้องสร้างข้อมูลสินค้า/ผู้ขายทุกรายล่วงหน้าด้วยมือ มิฉะนั้นจะเสี่ยงเกิดข้อมูลซ้ำซ้อนรกรุงรังในแคตตาล็อก</td><td class="faq-col-erpyas"><strong>แคตตาล็อกปลอดข้อมูลขยะ:</strong> ไม่เคยสร้างหรือแก้ไขสินค้าโดยอัตโนมัติ ผู้ขายที่ไม่แน่ใจจะถูกจัดกลุ่มอย่างเป็นระเบียบภายใต้ <code>Unknown_supplier</code> พร้อม<strong>คำสั่งจัดการทั้งชุดใน 1 แตะ</strong> (กำหนด <code>Unknown_supplier</code> ให้ทั้งหมด สร้างใหม่ทั้งหมด ยอมรับคำแนะนำ หรือจับคู่ทีละราย)</td></tr><tr><td><strong>ความแม่นยำด้าน VAT สกุลเงิน และการคำนวณ</strong></td><td>เลือกเทมเพลตภาษีและกรอกราคาต่อหน่วยด้วยมือ คำนวณผิดพลาดได้ง่ายเมื่อเจอบิลหลายอัตราภาษีหรืออัตราที่ผิดปกติ</td><td class="faq-col-erpyas">AI อ่านข้อมูลบิล กฎทางบัญชีในตัวของ ERPYAS ตรวจสอบยอดรวม บันทึก<strong>ยอด VAT ตามที่พิมพ์ไว้ในบิลอย่างแม่นยำตามแต่ละอัตรา</strong> (<code>Type = Actual</code> พร้อมแยกผังบัญชีภาษีซื้อตามอัตราภาษีให้อัตโนมัติ) แยกยอดสุทธิจากบิลที่รวม VAT รองรับบริษัทที่ไม่ได้จดทะเบียน VAT และแจ้งเตือนความไม่ตรงกันของหน่วยนับอย่างปลอดภัย</td></tr><tr><td><strong>การควบคุมแบบ Maker-Checker และยกเลิกภายใน 24 ชั่วโมง</strong></td><td>บันทึกข้อมูลด้วยมือและต้องตามลบแก้ไขด้วยมือทีละรายการหากเกิดข้อผิดพลาดทั้งชุด</td><td class="faq-col-erpyas"><strong>ออกแบบให้มีมนุษย์กำกับดูแลทุกขั้นตอน:</strong> ERPYAS สร้างเฉพาะฉบับร่าง (ไม่เคยยืนยันหรือชำระเงิน) แนบภาพถ่าย/PDF ต้นฉบับคู่กันเพื่อให้ตรวจดูด้วยตาใน ~20 วินาที และมาพร้อม <strong>ยกเลิกฉุกเฉินภายใน 24 ชั่วโมง</strong> สำหรับฉบับร่างรายใบหรือทั้งชุด (บิลที่ยืนยัน/ชำระเงินแล้วจะถูกล็อกถาวร)</td></tr><tr><td><strong>เมื่อใดควรใช้ใบรับสินค้าซื้อต่อไป</strong></td><td>จำเป็นเมื่อสินค้ามาถึงก่อนใบแจ้งหนี้หลายวัน ต้องมีการตรวจสอบคุณภาพ (Quality Inspection) / คลังสินค้าที่ถูกปฏิเสธอย่างเป็นทางการ หรือบังคับใช้การติดตามใบสั่งซื้อ 3 ทาง (3-way PO) อย่างเคร่งครัด</td><td class="faq-col-erpyas">สำหรับการส่งมอบที่มีการสร้างใบรับสินค้าซื้อไว้แล้ว ให้ดึงใบแจ้งหนี้จากใบรับสินค้าซื้อนั้นใน ERPNext แทนการสร้างใบแจ้งหนี้ซื้อโดยตรงที่ไม่ได้เชื่อมโยงกัน (เพื่อไม่ให้สต็อกถูกนับซ้ำและให้บัญชี <em>สินค้าที่รับแล้วแต่ยังไม่วางบิล (Stock Received But Not Billed)</em> เคลียร์ยอดได้อย่างสมบูรณ์)</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>ระบบจะสร้างผู้ขายและสินค้าให้หรือไม่?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>ไม่ ไม่เคยเลย</strong> รายชื่อผู้ขายและแค็ตตาล็อกสินค้าของคุณคงเดิมตามที่คุณดูแล ERPYAS เพียง<em>เลือก</em>ระเบียนที่มีอยู่เมื่อแน่ใจ 100% เท่านั้น:</p>
 <ul>
 <li><strong>สินค้า:</strong> จะเชื่อมโยงเฉพาะเมื่อตรงกัน 100% เท่านั้น (รหัสสินค้า บาร์โค้ด รหัสผู้ผลิต รหัสสินค้าของผู้ขาย ชื่อที่ตรงกันทุกประการ หรือใบแจ้งหนี้ที่อนุมัติแล้วก่อนหน้าของผู้ขายรายนั้น) มิฉะนั้นจะเก็บชื่อตามที่พิมพ์ไว้โดยไม่ใส่รหัสสินค้า <strong>เคล็ดลับให้จับคู่อัตโนมัติในครั้งถัดไป:</strong> เชื่อมรายการใน <strong>กล่องขาออก ERPYAS ("เชื่อมสินค้า")</strong> แล้วกด <strong>Submit</strong> ใน ERPNext เพื่อเก็บชื่อที่พิมพ์ไว้และจับคู่ใบแจ้งหนี้ถัดไปของผู้ขายรายนี้อัตโนมัติ (อัปเดตแคช ~15 นาที) — หรือบันทึกรหัสสินค้าของผู้ขายไว้ในข้อมูลหลัก Item ใน ERPNext (การเลือกสินค้าในตารางเว็บ ERPNext โดยตรงจะเขียนทับ <code>Item Name</code> ที่พิมพ์ไว้ ทำให้ระบบประวัติไม่ทำงานเว้นแต่จะบันทึกรหัสไว้ใน Item)</li>

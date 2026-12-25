@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ html.hash-nav footer {
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>كيف يعمل</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>بسيط وموثوق: <br/> <span class="text-gradient">قراءة ذكية. محاسبة صارمة.</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 تتطلب أنظمة مثل SAP وOracle وERPNext سجلات نظيفة ودقيقة، بينما تصل الفواتير اليومية بكل الأشكال. يسدّ <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> هذه الفجوة ببساطة: Google Gemini يقرأ المستند، وERPNext يحتفظ بالتحكم الكامل في المحاسبة.
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ html.hash-nav footer {
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">نظرة عامة</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>نسخ</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">مقارنة سير العمل</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">الإدخال التقليدي من خطوتين مقابل فواتير الشراء المباشرة مع ERPYAS</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">تجنّب الإدخال المزدوج في 80–95% من الفواتير اليومية — مع الحفاظ الكامل على سلامة محاسبة ERPNext ومراقبة المخزون والإشراف البشري بنظام المُعِد والمُراجع.</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">المعيار</th>
+<th scope="col" class="wf-col-trad">سير العمل التقليدي: إيصال الشراء ← فاتورة الشراء</th>
+<th scope="col" class="wf-col-erpyas">سير العمل المباشر الحديث: فاتورة الشراء مع ERPYAS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">لمن يناسب</th>
+<td class="wf-col-trad">المستودعات الكبيرة ذات أرصفة الاستلام الرسمية حيث تُفرّغ الشاحنات قبل وصول الفواتير بأيام أو أسابيع.</td>
+<td class="wf-col-erpyas">شركات ERPNext الصغيرة والمتوسطة وعالية الحجم — تجار الجملة والموزعون ومتاجر التجزئة والورش والضيافة وشركات الخدمات وفرق المحاسبة.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">كيف تدخل الفواتير إلى ERPNext</th>
+<td class="wf-col-trad">إدخال يدوي 100% على الحاسوب عبر مستندين منفصلين (إيصال الشراء ثم فاتورة الشراء).</td>
+<td class="wf-col-erpyas"><strong>التقط أو ارفع أو شارك</strong> مباشرة من WhatsApp أو Gmail أو Outlook أو المعرض — لتتحول 1 إلى 50 فاتورة في كل دُفعة تلقائياً إلى مسودات نظيفة في ERPNext.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">تحديث المخزون (دون الحاجة إلى إيصال استلام)</th>
+<td class="wf-col-trad">يتطلب إنشاء واعتماد إيصال شراء أولاً، ثم سحبه إلى فاتورة شراء لاحقاً.</td>
+<td class="wf-col-erpyas">يحدّث <strong>دفتر المخزون وتقييم المخزون وضريبة القيمة المضافة والذمم الدائنة في خطوة واحدة</strong> عند تفعيل خيار <strong>Update Stock</strong> في فاتورة الشراء (حيث تسمح إعدادات الشراء بذلك).</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">السرعة وإنتاجية الدُفعات</th>
+<td class="wf-col-trad">إدخال يدوي بطيء ومتعدد الخطوات (عادةً 5–8 دقائق لكل فاتورة متعددة البنود؛ ~25–40 فاتورة يومياً لكل موظف).</td>
+<td class="wf-col-erpyas"><strong>ثوانٍ لكل فاتورة</strong>؛ وتُعالج حزم تصل إلى <strong>50 فاتورة</strong> بسلاسة في الخلفية وبوتيرة مستقرة ليبقى ERPNext سريعاً لجميع أفراد فريقك.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">الباركود/QR ودليل الأصناف النظيف بلا فوضى</th>
+<td class="wf-col-trad">بحث يدوي على الحاسوب أو أجهزة مسح RF صناعية باهظة الثمن؛ وقد ينشئ الموظفون المستعجلون أصنافاً أو موردين مكررين عن طريق الخطأ.</td>
+<td class="wf-col-erpyas"><strong>دليل أصناف نظيف بلا فوضى:</strong> لا ينشئ تلقائياً أصنافاً أو موردين مكررين أبداً. يطابق تلقائياً رموز SKU والباركود وأرقام القطع والسجل المعتمد بدقة — إضافةً إلى <strong>مسح فوري للباركود ورموز QR بـ 13 تنسيقاً عبر الهاتف</strong> و<strong>مطابقة دُفعة الموردين بنقرة واحدة</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">التحقق الدقيق من الضريبة والحسابات</th>
+<td class="wf-col-trad">اختيار يدوي لقوالب الضرائب وفحص يدوي بنداً ببند؛ مما يسهّل حدوث أخطاء في النسب المختلطة أو غير القياسية.</td>
+<td class="wf-col-erpyas"><strong>ذكاء معزّز بفحوصات محاسبية صارمة:</strong> يقرأ كل بند، وينسخ <strong>ضريبة القيمة المضافة</strong> المطبوعة بدقة لكل نسبة (بما في ذلك الفواتير ذات النسب المختلطة أو غير القياسية أو الشاملة للضريبة)، ويتحقق من الإجماليات حتى آخر جزء عشري.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">الإشراف البشري والتكرار والتراجع</th>
+<td class="wf-col-trad">يعتمد على الفحص البصري اليدوي لاكتشاف التكرارات أو الأخطاء؛ وإصلاح الأخطاء يعني حذف المسودات والمرفقات واحدة تلو الأخرى.</td>
+<td class="wf-col-erpyas"><strong>حماية ثلاثية الطبقات من التكرار</strong> تمنع الفوترة المزدوجة تلقائياً؛ وتحتفظ الفواتير غير المؤكدة بحساباتها الحقيقية وتُوسم بعبارة <strong>HELD FOR REVIEW</strong> مع أسباب واضحة؛ كما يتيح <strong>التراجع الطارئ خلال 24 ساعة</strong> إلغاء المسودات بنقرة واحدة بينما <strong>لا يعتمد ERPYAS الفواتير ولا يدفعها تلقائياً أبداً</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">الهاتف والعمل دون اتصال وفرق الهواتف المتعددة</th>
+<td class="wf-col-trad">مرتبط بأجهزة حاسوب مكتبية أو شبكة Wi-Fi مستقرة أو أجهزة مخصصة مكلفة.</td>
+<td class="wf-col-erpyas">يعمل على هواتف Android الذكية العادية مع <strong>صندوق صادر يعمل دون اتصال أولاً</strong> (ضع عمليات المسح في قائمة الانتظار بلا إشارة؛ ويتم التزامن تلقائياً عند عودة الاتصال)، و<strong>التبديل بين الشركات المتعددة</strong>، و<strong>20 لغة</strong>، ومتابعة فورية عبر هواتف متعددة.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">سجل التدقيق ووضع المدير التنفيذي</th>
+<td class="wf-col-trad">مسح ورفع يدوي للفواتير الورقية بعد إدخالها؛ وعلى المديرين البحث مطولاً داخل تقارير ERP على الحاسوب.</td>
+<td class="wf-col-erpyas">يرفق تلقائياً <strong>الصورة الأصلية أو ملف PDF جنباً إلى جنب داخل مسودة ERPNext</strong> (مراجعة بصرية في ~20 ثانية ← نقرة واحدة على اعتماد)، إضافةً إلى <strong>وضع المدير المدمج</strong> لعرض الأرباح والخسائر والتدفق النقدي والذمم المدينة والذمم الدائنة وضريبة القيمة المضافة المستحقة مباشرةً ولحظياً من دفاتر ERPNext.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">الإعداد والخصوصية والتكلفة</th>
+<td class="wf-col-trad">تكلفة مسك دفاتر يدوية مرتفعة (عادةً <strong>$10–$15+</strong> لكل فاتورة) أو إضافات OCR تقليدية مكلفة تتطلب إعداداً تقنياً من فريق تقنية المعلومات.</td>
+<td class="wf-col-erpyas">يتصل بـ Frappe Cloud / ERPNext 16 خلال دقائق <strong>دون الحاجة إلى أي إضافة (Plugin)</strong>، و<strong>دون تخزين أي فواتير على خوادم ERPYAS</strong>، مع <strong>تجربة مجانية لمدة 7 أيام (5 أرصدة، دون بطاقة)</strong>، وخطط تبدأ من <strong>$9.90 شهرياً (100 رصيد)</strong>.</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">السرعة الكاملة: <strong class="text-white">&lt; 4.5 ثوانٍ عادةً</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">التقاط بالهاتف</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">مسودة ERPNext</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>احتفظ بإيصالات الشراء عندما تحتاجها فعلاً:</strong> عندما تصل البضائع قبل الفاتورة بأيام، أو تتطلب فحص جودة على رصيف الاستلام، أو تخضع لمطابقة ثلاثية صارمة لأوامر الشراء (3-way PO)، استمر في استخدام مسار إيصال الشراء ← فاتورة الشراء في ERPNext حتى لا يُحتسب المخزون مرتين ويُسوّى حساب <em>المخزون المستلم غير المفوتر</em> بدقة. واستخدم <strong>فواتير الشراء المباشرة من ERPYAS</strong> لنسبة 80–95% من الفواتير اليومية التي تصل فيها الفاتورة مع التسليم أو بالتزامن معه.
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>ملف الفاتورة الأصلي مرفقاً</strong>، ليكون المدققون دائماً على بعد نقرة من المصدر.</li>
 <li><strong>إجمالي المسودة يطابق دائماً إجمالي الفاتورة.</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">إيصال الشراء ← فاتورة الشراء التقليدي مقابل فاتورة الشراء المباشرة مع ERPYAS: كيف تتم المقارنة؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>تستلم معظم الشركات فواتير الموردين مع التسليم — أو مقابل الخدمات والمرافق والشحن والإصلاحات والمصروفات اليومية — حيث يضاعف إدخال كل من إيصال الشراء وفاتورة الشراء العمل اليدوي دون قيمة مضافة. يبسط ERPYAS هذا المسار في <strong>مسودة فاتورة شراء</strong> واحدة ومتحقق منها مباشرةً في ERPNext مع الالتزام التام بجميع قواعد المحاسبة في ERPNext:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">المعيار</th><th scope="col">سير العمل التقليدي: إيصال الشراء ← فاتورة الشراء</th><th scope="col" class="faq-col-erpyas">سير العمل المباشر الحديث: فاتورة الشراء مع ERPYAS</th></tr></thead><tbody><tr><td><strong>المشتريات الأنسب</strong></td><td>الشحنات المجزأة أو المتأخرة، وفحوصات الجودة على رصيف الاستلام، والاستلام الأعمى في المستودع، والمطابقة الثلاثية الصارمة لأوامر الشراء (3-way PO).</td><td class="faq-col-erpyas">مخزون المستودعات الذي تصل فاتورته مع التسليم، إضافةً إلى جميع الفواتير غير المخزنية (الشحن والمرافق وإصلاح المركبات والبرمجيات والتغليف والمصروفات المكتبية والتشغيلية).</td></tr><tr><td><strong>تحديث المخزون (دون الحاجة إلى إيصال استلام)</strong></td><td>يتطلب إنشاء واعتماد إيصال شراء أولاً، ثم سحبه إلى فاتورة شراء لاحقاً (لتسوية حساب <em>المخزون المستلم غير المفوتر</em>).</td><td class="faq-col-erpyas">يحدّث <strong>دفتر المخزون وتقييم المخزون وضريبة القيمة المضافة والذمم الدائنة في خطوة واحدة</strong> عند تفعيل خيار <strong>Update Stock</strong> في فاتورة الشراء (حيث تسمح إعدادات الشراء بذلك).</td></tr><tr><td><strong>قنوات الالتقاط وحجم الدُفعات</strong></td><td>إدخال فاتورة واحدة في كل مرة يدوياً عبر متصفح الحاسوب.</td><td class="faq-col-erpyas"><strong>التقط بكاميرا الهاتف، أو ارفع ملفات PDF والصور، أو شارك مباشرة من WhatsApp أو Gmail أو Outlook أو المعرض</strong> — حتى <strong>50 فاتورة في الدُفعة الواحدة</strong> (1–3 صفحات لكل فاتورة).</td></tr><tr><td><strong>رمز الصنف (SKU) والباركود/QR والتعلم التلقائي</strong></td><td>بحث يدوي على الحاسوب أو أجهزة مسح RF صناعية باهظة الثمن (مثل Zebra/Honeywell).</td><td class="faq-col-erpyas">يربط المنتجات المتكررة تلقائياً عبر <strong>مطابقة 100% لرمز SKU أو الباركود أو رقم قطعة المصنّع/المورد أو الاسم المطابق أو السجل المعتمد المتسق</strong> — إضافةً إلى <strong>مسح مدمج للباركود ورموز QR بـ 13 تنسيقاً</strong>.</td></tr><tr><td><strong>حماية سجل الأصناف والموردين</strong></td><td>يجب على الموظفين إنشاء كل صنف ومورد مسبقاً يدوياً وإلا واجهوا تكرارات فوضوية في الدليل.</td><td class="faq-col-erpyas"><strong>دليل أصناف نظيف بلا فوضى:</strong> لا ينشئ الأصناف أو يعدّلها تلقائياً أبداً؛ ويُجمَّع الموردون غير المؤكدين بدقة تحت <code>Unknown_supplier</code> مع <strong>إجراءات جماعية بنقرة واحدة</strong> (تعيين <code>Unknown_supplier</code> للكل، أو إنشاء الكل كجدد، أو قبول الاقتراحات، أو المطابقة واحداً تلو الآخر).</td></tr><tr><td><strong>دقة ضريبة القيمة المضافة والعملات والحسابات</strong></td><td>اختيار يدوي لقوالب الضرائب وإدخال أسعار الوحدات يدوياً؛ مما يسهّل حدوث أخطاء في النسب المختلطة أو غير المعتادة.</td><td class="faq-col-erpyas">يقرأ الذكاء الاصطناعي الفاتورة؛ وتتحقق قواعد المحاسبة المدمجة في ERPYAS من الإجماليات وترحّل <strong>ضريبة القيمة المضافة المطبوعة بدقة لكل نسبة</strong> (<code>Type = Actual</code>، مع توجيه حسابات ضريبة المدخلات الخاصة بكل نسبة تلقائياً)، وتعيد احتساب الإيصالات الشاملة للضريبة بصافي المبلغ، وتدعم الشركات غير المسجلة في ضريبة القيمة المضافة، وتنبّه بأمان عند اختلاف وحدات القياس.</td></tr><tr><td><strong>رقابة المُعِد والمُراجع والتراجع خلال 24 ساعة</strong></td><td>إدخال يدوي وتنظيف يدوي إذا حدث خطأ في أي دُفعة.</td><td class="faq-col-erpyas"><strong>إشراف بشري مدمج بالتصميم:</strong> ينشئ ERPYAS مسودات فقط (لا يعتمد ولا يدفع أبداً)، ويرفق الصورة أو ملف PDF الأصلي جنباً إلى جنب لإجراء مراجعة بصرية في ~20 ثانية، ويشمل <strong>التراجع الطارئ خلال 24 ساعة</strong> لمسودة واحدة أو لدُفعات كاملة (أما الفواتير المعتمدة أو المدفوعة فتبقى مقفلة بشكل دائم).</td></tr><tr><td><strong>متى تحتفظ بإيصالات الشراء</strong></td><td>ضروري عندما تصل البضائع قبل الفاتورة بأيام، أو عند اشتراط فحص الجودة الرسمي / مستودعات المرفوضات، أو تطبيق تتبع ثلاثي صارم لأوامر الشراء (3-way PO).</td><td class="faq-col-erpyas">في التسليمات التي أُنشئ لها إيصال شراء مسبقاً، اسحب الفاتورة من ذلك الإيصال داخل ERPNext بدلاً من إنشاء فاتورة شراء مباشرة غير مرتبطة (حتى لا يُحتسب المخزون مرتين ويُسوّى حساب <em>المخزون المستلم غير المفوتر</em> بدقة).</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>هل ينشئ موردين وأصنافاً نيابة عني؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>لا، أبداً.</strong> تبقى قائمة مورديك ودليل أصنافك كما تديرهما تماماً. لا <em>يختار</em> ERPYAS سجلاً موجوداً إلا إذا كان متأكداً بنسبة 100%:</p>
 <ul>
 <li><strong>الأصناف:</strong> تُربط فقط عند وجود مطابقة تامة بنسبة 100% (كود الصنف أو الباركود أو رقم قطعة المصنّع أو رقم قطعة المورد أو الاسم المطابق تمامًا أو فواتير سابقة معتمدة بشكل متسق من نفس المورد). وإلا يحتفظ البند بالاسم المطبوع دون صنف. <strong>نصيحة للمطابقة التلقائية في المرة القادمة:</strong> اربط البند داخل <strong>صندوق الصادر في ERPYAS («ربط صنف»)</strong> ثم اضغط <strong>Submit</strong> في ERPNext ليحفظ ERPYAS الاسم المطبوع ويربط الفواتير القادمة من هذا المورد تلقائيًا (تحديث الذاكرة المؤقتة ~15 دقيقة) — أو احفظ رمز القطعة في بطاقة الصنف داخل ERPNext. (اختيار صنف مباشرةً داخل جدول ويب ERPNext يستبدل <code>Item Name</code> المطبوع، لذا لن يعمل التذكّر التلقائي إلا إذا كان الرمز محفوظًا على الصنف.)</li>

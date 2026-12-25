@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ html.hash-nav footer {
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>工作原理</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>简单可靠：<br/> <span class="text-gradient">智能识别，严谨记账。</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 SAP、Oracle 和 ERPNext 等 ERP 系统要求整洁准确的记录，而日常发票格式千差万别。<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 用简单方式弥合差距：Google Gemini 负责读取单据，ERPNext 全面掌控账务。
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">总体概览</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>复制</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">工作流对比</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">传统 2 步录入 vs. 使用 ERPYAS 直接创建采购发票</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">在 80–95% 的日常账单上告别重复录入 — 完整保留 ERPNext 会计严谨性、库存控制及双人复核（Maker-Checker）人工监督。</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">对比维度</th>
+<th scope="col" class="wf-col-trad">传统工作流：采购收货单 → 采购发票</th>
+<th scope="col" class="wf-col-erpyas">现代直通工作流：使用 ERPYAS 创建采购发票</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">适用对象</th>
+<td class="wf-col-trad">拥有正式收货码头的大型仓库，货车卸货时间比账单到达早几天甚至几周。</td>
+<td class="wf-col-erpyas">中小型及高单量 ERPNext 企业 — 批发商、分销商、零售店、维修厂、酒店餐饮、服务机构及会计团队。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">发票如何进入 ERPNext</th>
+<td class="wf-col-trad">在桌面端对 2 份独立单据（先做采购收货单，再做采购发票）进行 100% 手工录入。</td>
+<td class="wf-col-erpyas">直接从 WhatsApp、Gmail、Outlook 或相册<strong>拍摄、上传或分享</strong> — 每批 1 至 50 张账单自动转化为整洁的 ERPNext 草稿。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">更新库存（无需收货单）</th>
+<td class="wf-col-trad">需先创建并提交采购收货单，之后再拉取生成采购发票。</td>
+<td class="wf-col-erpyas">在采购发票上勾选 <strong>Update Stock</strong> 时（在采购设置允许的情况下），<strong>一步同步更新库存总账、存货估价、增值税和应付账款</strong>。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">速度与批量吞吐量</th>
+<td class="wf-col-trad">缓慢的多步骤手工录入（多行账单通常需 5–8 分钟/张；每名文员每天 ~25–40 张）。</td>
+<td class="wf-col-erpyas"><strong>每张账单仅需数秒</strong>；最多 <strong>50 张发票</strong>成叠在后台以平稳节奏顺畅处理，让整个团队的 ERPNext 始终保持流畅高速。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">条码/二维码与零污染目录</th>
+<td class="wf-col-trad">桌面端人工搜索或昂贵的工业级 RF 手持终端；员工忙碌时很容易误建重复的物料或供应商。</td>
+<td class="wf-col-erpyas"><strong>零污染目录：</strong>绝不自动创建物料或杂乱的供应商。自动精准匹配 SKU、条码、料号及已审核历史记录 — 并支持即时 <strong>13 种格式的手机条码/二维码扫描</strong>与<strong>一键批量匹配供应商</strong>。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">精准增值税与数学核验</th>
+<td class="wf-col-trad">手工选择税务模板并逐行核对；遇到混合税率或非标准税率时极易算错。</td>
+<td class="wf-col-erpyas"><strong>结合严格会计校验的增强智能：</strong>逐行读取明细，按税率精准抄录票面打印的<strong>增值税（VAT）</strong>（包括混合税率、非标准税率或含税账单），并将合计金额精确核对到分。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">人工监督、防重与撤销</th>
+<td class="wf-col-trad">依赖人工肉眼排查重复或错误；一旦出错，只能逐张删除草稿和附件。</td>
+<td class="wf-col-erpyas"><strong>3 层防重保护</strong>自动拦截重复入账；存疑账单保留真实会计科目并标记为 <strong>HELD FOR REVIEW</strong> 且注明清晰原因；<strong>24 小时紧急撤销</strong>可一键回滚草稿，且 ERPYAS <strong>从不自动提交或付款</strong>。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">移动端、离线与多手机团队协作</th>
+<td class="wf-col-trad">受限于办公室 PC、稳定的 Wi-Fi 或昂贵的专用硬件。</td>
+<td class="wf-col-erpyas">支持普通 Android 智能手机，内置<strong>离线优先发件箱</strong>（无信号时照常排队扫描，恢复联网自动同步）、<strong>多公司切换</strong>、<strong>20 种语言</strong>以及多手机实时协同可见。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">审计追踪与高管 CEO 模式</th>
+<td class="wf-col-trad">录入后仍需手工扫描并上传纸质账单；高管必须自行翻查桌面端 ERP 报表。</td>
+<td class="wf-col-erpyas">自动将<strong>原始照片或 PDF 并排附在 ERPNext 草稿内</strong>（~20 秒目视核对 → 1 次点击即可提交），并配备<strong>内置 CEO 模式</strong>，直接从您的 ERPNext 总账即时查看实时损益表（P&amp;L）、现金流、应收账款、应付账款及应付增值税。</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">部署、隐私与成本</th>
+<td class="wf-col-trad">高昂的人工记账成本（通常每张发票 <strong>$10–$15+</strong>），或需要 IT 部署的昂贵传统 OCR 插件。</td>
+<td class="wf-col-erpyas">几分钟内即可连接 Frappe Cloud / ERPNext 16，<strong>无需任何插件</strong>，<strong>ERPYAS 服务器零存储发票</strong>，提供 <strong>7 天免费试用（5 个额度，无需绑卡）</strong>，套餐起价仅 <strong>$9.90/月（100 个额度）</strong>。</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">端到端速度：<strong class="text-white">通常 &lt; 4.5 秒</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">移动拍摄</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">ERPNext 草稿</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>在真正需要时保留采购收货单：</strong>当货物比发票早到数天、需要收货码头质检，或执行严格的 3 单（PO）匹配时，请继续使用 ERPNext 的“采购收货单 → 采购发票”流程，避免库存重复计入并确保<em>已收货未开票库存（Stock Received But Not Billed）</em>清晰核销。对于发票随货到达或相近时间到达的 80–95% 日常账单，请使用 <strong>ERPYAS 直接采购发票</strong>。
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>附上原始发票文件</strong>，审计人员一键即可查看原件。</li>
 <li><strong>草稿的总额始终与发票总额一致。</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">传统“采购收货单 → 采购发票”流程与 ERPYAS 直接采购发票相比如何？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>大多数企业的供应商发票都是随货到达——或是服务、水电、运费、维修及日常费用账单——既录采购收货单又录采购发票只会让人工工作量翻倍而毫无额外价值。ERPYAS 在完全遵循 ERPNext 会计规则的前提下，将其精简为 ERPNext 中一张经过核验的<strong>采购发票草稿</strong>：</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">对比维度</th><th scope="col">传统工作流：采购收货单 → 采购发票</th><th scope="col" class="faq-col-erpyas">现代直通工作流：使用 ERPYAS 创建采购发票</th></tr></thead><tbody><tr><td><strong>最适用的采购场景</strong></td><td>分批/延迟发货、收货码头质检、仓库盲收以及严格的 3 单（PO）匹配。</td><td class="faq-col-erpyas">发票随货到达的仓库库存，以及所有非库存类账单（运费、水电费、车辆维修、软件、包装、办公及运营费用）。</td></tr><tr><td><strong>更新库存（无需收货单）</strong></td><td>需先创建并提交采购收货单，之后再拉取生成采购发票（核销<em>已收货未开票库存（Stock Received But Not Billed）</em>）。</td><td class="faq-col-erpyas">在采购发票上勾选 <strong>Update Stock</strong> 时（在采购设置允许的情况下），<strong>一步同步更新库存总账、存货估价、增值税和应付账款</strong>。</td></tr><tr><td><strong>采集渠道与批量处理能力</strong></td><td>在桌面浏览器中每次手工录入一张账单。</td><td class="faq-col-erpyas"><strong>用手机相机拍摄、上传 PDF/图片，或直接从 WhatsApp、Gmail、Outlook 或相册分享</strong> — <strong>每批最多 50 张发票</strong>（每张 1–3 页）。</td></tr><tr><td><strong>SKU、条码/二维码与自动学习</strong></td><td>桌面端人工搜索，或昂贵的工业级 RF 手持终端（如 Zebra/Honeywell）。</td><td class="faq-col-erpyas">基于 <strong>100% 精准的 SKU、条码、制造商/供应商料号、精确名称或一致的已审批历史记录</strong>自动关联复购商品 — 并内置 <strong>13 种格式的条码/二维码扫描</strong>。</td></tr><tr><td><strong>物料与供应商主数据保护</strong></td><td>员工必须提前手动创建每个物料/供应商，否则目录极易产生杂乱的重复记录。</td><td class="faq-col-erpyas"><strong>零污染目录：</strong>绝不自动创建或修改物料；无法确定的供应商会整齐归类到 <code>Unknown_supplier</code> 下，并提供<strong>一键批量操作</strong>（全部指定为 <code>Unknown_supplier</code>、全部新建、采纳建议或逐一匹配）。</td></tr><tr><td><strong>增值税、币种与核算精度</strong></td><td>手工选择税务模板并输入单价；遇到混合税率或非常规税率时很容易算错。</td><td class="faq-col-erpyas">AI 读取账单；ERPYAS 内置的会计规则核验合计金额，按<strong>各税率精准过账票面增值税</strong>（<code>Type = Actual</code>，自动路由至对应税率的进项增值税科目），将含税票据折算为不含税净额，支持非增值税注册公司，并安全标记计量单位不匹配项。</td></tr><tr><td><strong>双人复核（Maker-Checker）控制与 24 小时撤销</strong></td><td>手工录入，且一旦某个批次出错就只能人工清理。</td><td class="faq-col-erpyas"><strong>原生人工监督设计：</strong>ERPYAS 仅创建草稿（从不提交或付款），并将原始照片/PDF 并排附加以便 ~20 秒快速目视核对，同时支持针对单张草稿或整批次的<strong>24 小时紧急撤销</strong>（已提交/已付款的账单将永久锁定）。</td></tr><tr><td><strong>何时保留采购收货单</strong></td><td>在货物早于发票数天到达、需要正式质量检验 / 拒收仓库，或强制执行严格 3 单（PO）追踪时必不可少。</td><td class="faq-col-erpyas">对于已经创建了采购收货单的交货，请在 ERPNext 中直接从该收货单拉取生成发票，而不要创建未关联的直接采购发票（以免库存重复计入，并确保<em>已收货未开票库存（Stock Received But Not Billed）</em>清晰核销）。</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>它会帮我创建供应商和物料吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会，绝不会。</strong> 您的供应商列表和物料目录完全保持原样。ERPYAS 只有在 100% 确定时才会<em>选择</em>已有记录：</p>
 <ul>
 <li><strong>物料：</strong>仅在 100% 精确匹配时才自动关联（物料编码、条形码、制造商料号、供应商料号、完全一致的名称，或该供应商此前已提交发票中一致关联的物料）。否则该行保留打印名称，不填物料。<strong>下次自动匹配技巧：</strong>在 <strong>ERPYAS 发件箱（“关联物料”）</strong> 中关联该行，然后在 ERPNext 中点击 <strong>Submit</strong>，这样 ERPYAS 会保留打印行名称并自动关联该供应商后续发票（约 15 分钟缓存刷新）——或在 ERPNext 物料主数据中保存供应商料号。（直接在 ERPNext 网页表格中手选物料会覆盖打印的 <code>Item Name</code>，除非料号已保存在物料中，否则历史自动匹配不会触发。）</li>

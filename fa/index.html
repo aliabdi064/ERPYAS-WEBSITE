@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ html.hash-nav footer {
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>چگونه کار می‌کند</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>ساده و مطمئن: <br/> <span class="text-gradient">خوانش هوشمند. حسابداری دقیق.</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 سیستم‌هایی مثل SAP، Oracle و ERPNext ثبت‌های تمیز و دقیق می‌خواهند، در حالی که فاکتورهای روزمره در هر قالبی می‌رسند. <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> این شکاف را ساده پر می‌کند: Google Gemini سند را می‌خواند و ERPNext کنترل کامل حسابداری را حفظ می‌کند.
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ html.hash-nav footer {
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">نمای کلی</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>کپی</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">مقایسه‌ی روند کار</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">ثبت سنتی 2 مرحله‌ای در برابر فاکتورهای خرید مستقیم با ERPYAS</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">در 80–95% فاکتورهای روزمره از دوباره‌کاری صرف‌نظر کنید — با حفظ کامل یکپارچگی حسابداری ERPNext، کنترل موجودی و نظارت انسانی کنترل دومرحله‌ای.</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">معیار</th>
+<th scope="col" class="wf-col-trad">روند سنتی: رسید خرید ← فاکتور خرید</th>
+<th scope="col" class="wf-col-erpyas">روند مستقیم مدرن: فاکتور خرید با ERPYAS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">مناسب چه کسانی است</th>
+<td class="wf-col-trad">انبارهای بزرگ با سکوهای تحویل رسمی که کامیون‌ها روزها یا هفته‌ها پیش از رسیدن فاکتور بار خود را تخلیه می‌کنند.</td>
+<td class="wf-col-erpyas">کسب‌وکارهای کوچک، متوسط و پرحجم ERPNext — عمده‌فروشان، توزیع‌کنندگان، فروشگاه‌های خرده‌فروش، کارگاه‌ها، هتلداری و رستوران‌داری، شرکت‌های خدماتی و تیم‌های حسابداری.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">نحوه‌ی ورود فاکتورها به ERPNext</th>
+<td class="wf-col-trad">تایپ 100% دستی روی دسکتاپ در 2 سند جداگانه (ابتدا رسید خرید و سپس فاکتور خرید).</td>
+<td class="wf-col-erpyas"><strong>عکس بگیرید، بارگذاری کنید یا به اشتراک بگذارید</strong> مستقیم از WhatsApp، Gmail، Outlook یا گالری — از 1 تا 50 فاکتور در هر دسته خودکار به پیش‌نویس‌های مرتب ERPNext تبدیل می‌شوند.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">به‌روزرسانی موجودی انبار (بدون نیاز به رسید)</th>
+<td class="wf-col-trad">مستلزم ساخت و ثبت نهایی رسید خرید در ابتدا و سپس تبدیل آن به فاکتور خرید در مرحله‌ی بعد است.</td>
+<td class="wf-col-erpyas"><strong>دفتر کل انبار، ارزش‌گذاری موجودی، مالیات ارزش افزوده و حساب‌های پرداختنی را در یک مرحله‌ی واحد</strong> به‌روز می‌کند زمانی که گزینه‌ی <strong>Update Stock</strong> روی فاکتور خرید تیک خورده باشد (در صورت مجاز بودن در تنظیمات خرید).</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">سرعت و ظرفیت پردازش دسته‌ای</th>
+<td class="wf-col-trad">ورود دستی کند و چندمرحله‌ای (معمولاً 5–8 دقیقه برای هر فاکتور چندردیفه؛ ~25–40 فاکتور در روز برای هر کارمند).</td>
+<td class="wf-col-erpyas"><strong>چند ثانیه برای هر فاکتور</strong>؛ دسته‌های تا <strong>50 فاکتور</strong> روان و با آهنگ یکنواخت در پس‌زمینه پردازش می‌شوند تا ERPNext شما برای کل تیم سریع بماند.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">بارکد/QR و فهرست کالا بدون آشفتگی</th>
+<td class="wf-col-trad">جستجوی دستی روی دسکتاپ یا دستگاه‌های دستی RF صنعتی گران‌قیمت؛ کارکنان در عجله ممکن است به‌اشتباه کالا یا تأمین‌کننده‌ی تکراری بسازند.</td>
+<td class="wf-col-erpyas"><strong>فهرست بدون آشفتگی:</strong> هرگز به‌طور خودکار کالا یا تأمین‌کننده‌ی بی‌نظم نمی‌سازد. کدهای SKU، بارکدها، شماره قطعات و سابقه‌ی تأییدشده را دقیقاً و خودکار تطبیق می‌دهد — همراه با <strong>اسکن فوری بارکد/QR با گوشی در 13 فرمت</strong> و <strong>تطبیق دسته‌ای تأمین‌کنندگان با 1 لمس</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">راستی‌آزمایی دقیق مالیات و محاسبات</th>
+<td class="wf-col-trad">انتخاب دستی الگوی مالیاتی و بررسی دستی خط‌به‌خط؛ احتمال بالای خطا در محاسبه‌ی نرخ‌های ترکیبی یا غیراستاندارد.</td>
+<td class="wf-col-erpyas"><strong>هوش تقویت‌شده با کنترل‌های سخت‌گیرانه‌ی حسابداری:</strong> همه‌ی ردیف‌ها را می‌خواند، <strong>مالیات ارزش افزوده</strong> چاپ‌شده را دقیقاً برای هر نرخ کپی می‌کند (شامل فاکتورهای چندنرخی، غیراستاندارد یا شامل مالیات) و جمع‌ها را تا آخرین رقم راستی‌آزمایی می‌کند.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">نظارت انسانی، موارد تکراری و بازگردانی</th>
+<td class="wf-col-trad">وابسته به بررسی چشمی دستی برای یافتن موارد تکراری یا خطاها؛ رفع اشتباه یعنی حذف یکی‌یکی پیش‌نویس‌ها و پیوست‌ها.</td>
+<td class="wf-col-erpyas"><strong>محافظت 3 لایه در برابر تکراری‌شدن</strong> به‌طور خودکار جلوی ثبت دوباره را می‌گیرد؛ فاکتورهای نامطمئن حساب‌های واقعی خود را حفظ کرده و با دلیل شفاف برچسب <strong>HELD FOR REVIEW</strong> می‌خورند؛ <strong>بازگردانی اضطراری 24 ساعته</strong> پیش‌نویس‌ها را با یک لمس برمی‌گرداند در حالی که ERPYAS <strong>هرگز خودکار ثبت نهایی یا پرداخت نمی‌کند</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">موبایل، آفلاین و تیم‌های چندگوشی</th>
+<td class="wf-col-trad">وابسته به رایانه‌های اداری، Wi-Fi پایدار یا سخت‌افزار اختصاصی گران‌قیمت.</td>
+<td class="wf-col-erpyas">روی گوشی‌های هوشمند استاندارد Android کار می‌کند با <strong>صندوق ارسال آفلاین‌محور</strong> (اسکن‌ها را بدون آنتن در صف بگذارید؛ همگام‌سازی خودکار پس از اتصال مجدد)، <strong>جابه‌جایی بین چند شرکت</strong>، <strong>20 زبان</strong> و دید زنده در چندین گوشی.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">سابقه‌ی حسابرسی و حالت مدیر اجرایی</th>
+<td class="wf-col-trad">اسکن و بارگذاری دستی فاکتورهای کاغذی پس از تایپ؛ مدیران مجبورند میان گزارش‌های ERP روی دسکتاپ جستجو کنند.</td>
+<td class="wf-col-erpyas">به‌طور خودکار <strong>عکس یا PDF اصلی را کنار هم داخل پیش‌نویس ERPNext</strong> پیوست می‌کند (بررسی بصری ~20 ثانیه‌ای ← 1 کلیک روی ثبت نهایی)، همراه با <strong>حالت مدیر داخلی</strong> برای مشاهده‌ی فوری و زنده‌ی سود و زیان، جریان نقدی، دریافتنی‌ها، پرداختنی‌ها و مالیات ارزش افزوده‌ی پرداختنی مستقیم از دفتر کل ERPNext شما.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">راه‌اندازی، حریم خصوصی و هزینه</th>
+<td class="wf-col-trad">هزینه‌ی بالای دفترداری دستی (معمولاً <strong>$10–$15+</strong> برای هر فاکتور) یا افزونه‌های گران‌قیمت OCR قدیمی که به راه‌اندازی تیم IT نیاز دارند.</td>
+<td class="wf-col-erpyas">در چند دقیقه به Frappe Cloud / ERPNext 16 متصل می‌شود <strong>بدون نیاز به افزونه</strong>، با <strong>صفر ذخیره‌سازی فاکتور روی سرورهای ERPYAS</strong>، <strong>دوره‌ی آزمایشی رایگان 7 روزه (5 اعتبار، بدون کارت بانکی)</strong> و طرح‌هایی با شروع از <strong>$9.90 در ماه (100 اعتبار)</strong>.</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">سرعت کل فرآیند: <strong class="text-white">&lt; 4.5 ثانیه معمول</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">ثبت با موبایل</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">پیش‌نویس ERPNext</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>رسیدهای خرید را وقتی واقعاً نیاز دارید نگه دارید:</strong> هنگامی که کالا روزها پیش از فاکتور می‌رسد، به بازرسی کیفیت در سکوی تحویل نیاز دارد یا مشمول تطبیق سه‌جانبه‌ی سخت‌گیرانه‌ی سفارش خرید (3-way PO) است، همچنان از روند رسید خرید ← فاکتور خرید در ERPNext استفاده کنید تا موجودی دو بار شمارش نشود و حساب <em>کالای دریافت‌شده ولی فاکتورنشده</em> به‌درستی تسویه شود. برای 80–95% فاکتورهای روزمره که همراه تحویل یا هم‌زمان با آن می‌رسند، از <strong>فاکتورهای خرید مستقیم ERPYAS</strong> استفاده کنید.
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>فایل اصلی فاکتور به پیوست</strong>، تا حسابرسان همیشه با یک کلیک به سند اصلی برسند.</li>
 <li><strong>جمع پیش‌نویس همیشه با جمع فاکتور برابر است.</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">رسید خرید ← فاکتور خرید سنتی در برابر فاکتور خرید مستقیم با ERPYAS: چگونه با هم مقایسه می‌شوند؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>بیشتر کسب‌وکارها فاکتور تأمین‌کنندگان را همراه تحویل دریافت می‌کنند — یا برای خدمات، قبوض، حمل‌ونقل، تعمیرات و هزینه‌های روزمره — جایی که ثبت هم‌زمان رسید خرید و فاکتور خرید کار دستی را بدون ایجاد ارزش افزوده دو برابر می‌کند. ERPYAS این فرایند را به یک <strong>پیش‌نویس فاکتور خرید</strong> واحد و راستی‌آزمایی‌شده مستقیم در ERPNext تبدیل می‌کند و همه‌ی قوانین حسابداری ERPNext را به‌طور کامل رعایت می‌نماید:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">معیار</th><th scope="col">روند سنتی: رسید خرید ← فاکتور خرید</th><th scope="col" class="faq-col-erpyas">روند مستقیم مدرن: فاکتور خرید با ERPYAS</th></tr></thead><tbody><tr><td><strong>مناسب‌ترین خریدها</strong></td><td>ارسال‌های چندمرحله‌ای یا با تأخیر، بازرسی‌های کیفیت در سکوی تحویل، دریافت کور در انبار و تطبیق سه‌جانبه‌ی سخت‌گیرانه‌ی سفارش خرید (3-way PO).</td><td class="faq-col-erpyas">موجودی انباری که فاکتورش همراه تحویل می‌رسد، به‌علاوه‌ی همه‌ی فاکتورهای غیرانباری (حمل‌ونقل، قبوض، تعمیرات خودرو، نرم‌افزار، بسته‌بندی، هزینه‌های اداری و عملیاتی).</td></tr><tr><td><strong>به‌روزرسانی موجودی انبار (بدون نیاز به رسید)</strong></td><td>مستلزم ساخت و ثبت نهایی رسید خرید در ابتدا و سپس تبدیل آن به فاکتور خرید در مرحله‌ی بعد است (برای تسویه‌ی حساب <em>کالای دریافت‌شده ولی فاکتورنشده</em>).</td><td class="faq-col-erpyas"><strong>دفتر کل انبار، ارزش‌گذاری موجودی، مالیات ارزش افزوده و حساب‌های پرداختنی را در یک مرحله‌ی واحد</strong> به‌روز می‌کند زمانی که گزینه‌ی <strong>Update Stock</strong> روی فاکتور خرید تیک خورده باشد (در صورت مجاز بودن در تنظیمات خرید).</td></tr><tr><td><strong>کانال‌های دریافت و حجم دسته‌ای</strong></td><td>تایپ دستی یک فاکتور در هر بار روی مرورگر دسکتاپ.</td><td class="faq-col-erpyas"><strong>با دوربین گوشی عکس بگیرید، PDF یا تصویر بارگذاری کنید یا مستقیم از WhatsApp، Gmail، Outlook یا گالری به اشتراک بگذارید</strong> — تا <strong>50 فاکتور در هر دسته</strong> (هرکدام 1–3 صفحه).</td></tr><tr><td><strong>کد کالا (SKU)، بارکد/QR و یادگیری خودکار</strong></td><td>جستجوی دستی روی دسکتاپ یا دستگاه‌های دستی RF صنعتی گران‌قیمت (مانند Zebra/Honeywell).</td><td class="faq-col-erpyas">کالاهای تکراری را خودکار بر اساس <strong>تطابق 100% کد SKU، بارکد، شماره‌قطعه‌ی سازنده/تأمین‌کننده، نام دقیق یا سابقه‌ی تأییدشده‌ی همسان</strong> متصل می‌کند — همراه با <strong>اسکن داخلی بارکد/QR در 13 فرمت</strong>.</td></tr><tr><td><strong>حفاظت از اطلاعات پایه‌ی کالاها و تأمین‌کنندگان</strong></td><td>کارکنان باید هر کالا و تأمین‌کننده را از پیش دستی بسازند، وگرنه خطر ایجاد موارد تکراری و بی‌نظم در فهرست وجود دارد.</td><td class="faq-col-erpyas"><strong>فهرست بدون آشفتگی:</strong> هرگز کالاها را خودکار نمی‌سازد یا تغییر نمی‌دهد؛ تأمین‌کنندگان نامطمئن به‌طور منظم زیر <code>Unknown_supplier</code> دسته‌بندی می‌شوند با <strong>اقدامات دسته‌ای با 1 لمس</strong> (تخصیص <code>Unknown_supplier</code> به همه، ایجاد همه به‌عنوان جدید، پذیرش پیشنهادها یا تطبیق یکی‌یکی).</td></tr><tr><td><strong>دقت مالیات ارزش افزوده، ارز و محاسبات</strong></td><td>انتخاب دستی الگوی مالیاتی و ورود دستی نرخ واحد؛ احتمال بالای خطا در محاسبه‌ی نرخ‌های ترکیبی یا غیرمعمول.</td><td class="faq-col-erpyas">هوش مصنوعی فاکتور را می‌خواند؛ قوانین حسابداری داخلی ERPYAS جمع‌ها را بررسی می‌کنند، <strong>مالیات ارزش افزوده‌ی چاپ‌شده‌ی دقیق هر نرخ</strong> را ثبت می‌کنند (<code>Type = Actual</code>، با هدایت خودکار به حساب‌های مالیات ارزش افزوده‌ی ورودی مختص هر نرخ)، رسیدهای شامل مالیات را به مبلغ خالص تفکیک می‌کنند، شرکت‌های غیرمشمول مالیات ارزش افزوده را مدیریت می‌کنند و مغایرت‌های واحد اندازه‌گیری را ایمن علامت‌گذاری می‌کنند.</td></tr><tr><td><strong>کنترل دومرحله‌ای و بازگردانی 24 ساعته</strong></td><td>ورود دستی و پاک‌سازی دستی در صورت بروز خطا در یک دسته.</td><td class="faq-col-erpyas"><strong>نظارت انسانی در ذات طراحی:</strong> ERPYAS فقط پیش‌نویس می‌سازد (هرگز ثبت نهایی یا پرداخت نمی‌کند)، عکس یا PDF اصلی را کنار سند پیوست می‌کند تا بررسی بصری در ~20 ثانیه انجام شود و شامل <strong>بازگردانی اضطراری 24 ساعته</strong> برای تک‌فاکتورها یا کل یک دسته است (فاکتورهای ثبت‌شده یا پرداخت‌شده برای همیشه قفل می‌مانند).</td></tr><tr><td><strong>چه زمانی رسید خرید را حفظ کنید</strong></td><td>ضروری هنگامی که کالا روزها پیش از فاکتور می‌رسد، بازرسی کیفیت رسمی یا انبارهای کالای مرجوعی لازم است، یا پیگیری سه‌جانبه‌ی سخت‌گیرانه‌ی سفارش خرید (3-way PO) اعمال می‌شود.</td><td class="faq-col-erpyas">در تحویل‌هایی که قبلاً رسید خرید برای آن‌ها ساخته شده است، فاکتور را در ERPNext از همان رسید ایجاد کنید به‌جای ساختن یک فاکتور خرید مستقیم غیرمرتبط (تا موجودی دو بار شمارش نشود و حساب <em>کالای دریافت‌شده ولی فاکتورنشده</em> به‌درستی تسویه شود).</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>آیا برایم تأمین‌کننده و کالا می‌سازد؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>نه، هرگز.</strong> فهرست تأمین‌کنندگان و فهرست کالاهای شما دقیقاً همان‌طور که نگه می‌دارید می‌ماند. ERPYAS فقط وقتی یک رکورد موجود را <em>انتخاب</em> می‌کند که 100٪ مطمئن باشد:</p>
 <ul>
 <li><strong>کالاها:</strong> فقط در صورت تطابق ۱۰۰٪ دقیق پیوند داده می‌شوند (کد کالا، بارکد، شماره قطعه سازنده، شماره قطعه تأمین‌کننده، نام دقیق، یا فاکتورهای ثبت‌شده‌ی پیشین و یکدست همان تأمین‌کننده). در غیر این صورت ردیف با نام چاپی و بدون کالا ثبت می‌شود. <strong>نکته برای تطبیق خودکار در دفعات بعد:</strong> ردیف را در <strong>صندوق خروجی ERPYAS («پیوند کالا»)</strong> وصل کنید و سپس در ERPNext دکمه <strong>Submit</strong> را بزنید تا ERPYAS نام چاپی را حفظ کرده و فاکتورهای بعدی این تأمین‌کننده را خودکار متصل کند (تازه‌سازی حافظه ~15 دقیقه) — یا کد قطعه را در کارت کالا در ERPNext ذخیره کنید. (انتخاب مستقیم کالا در جدول وب ERPNext مقدار چاپی <code>Item Name</code> را بازنویسی می‌کند و یادگیری تاریخچه بدون ذخیره کد فعال نمی‌شود.)</li>

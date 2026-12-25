@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ html.hash-nav footer {
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>यह कैसे काम करता है</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>सरल और भरोसेमंद: <br/> <span class="text-gradient">स्मार्ट रीडिंग। सटीक अकाउंटिंग।</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 SAP, Oracle और ERPNext जैसे ERP साफ़ और सटीक रिकॉर्ड मांगते हैं, जबकि रोज़मर्रा के इनवॉइस हर तरह के फ़ॉर्मेट में आते हैं। <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> इस दूरी को सरलता से पाटता है: Google Gemini दस्तावेज़ पढ़ता है और ERPNext अकाउंटिंग पर पूरा नियंत्रण रखता है।
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ AI मॉडल गलती कर सकते हैं। <span class="text-
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">मुख्य रूपरेखा</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>कॉपी</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">वर्कफ़्लो तुलना</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">पारंपरिक 2-चरणीय प्रविष्टि बनाम ERPYAS के साथ डायरेक्ट परचेज़ इनवॉइस</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">रोज़मर्रा के 80–95% बिलों पर दोहरी एंट्री से बचें — ERPNext की पूरी अकाउंटिंग शुद्धता, स्टॉक नियंत्रण और मेकर-चेकर मानवीय निगरानी बनाए रखते हुए।</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">मानदंड</th>
+<th scope="col" class="wf-col-trad">पारंपरिक वर्कफ़्लो: परचेज़ रिसीट → परचेज़ इनवॉइस</th>
+<th scope="col" class="wf-col-erpyas">आधुनिक डायरेक्ट वर्कफ़्लो: ERPYAS के साथ परचेज़ इनवॉइस</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">किसके लिए उपयुक्त</th>
+<td class="wf-col-trad">औपचारिक रिसीविंग डॉक वाले बड़े गोदाम जहाँ ट्रक बिल आने से कई दिन या हफ़्ते पहले माल उतारते हैं।</td>
+<td class="wf-col-erpyas">छोटे, मध्यम और अधिक वॉल्यूम वाले ERPNext व्यवसाय — थोक विक्रेता, वितरक, रिटेल दुकानें, वर्कशॉप, हॉस्पिटैलिटी, सेवा कंपनियाँ और अकाउंटिंग टीमें।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">इनवॉइस ERPNext में कैसे प्रवेश करते हैं</th>
+<td class="wf-col-trad">2 अलग-अलग दस्तावेज़ों (परचेज़ रिसीट और फिर परचेज़ इनवॉइस) में डेस्कटॉप पर 100% मैन्युअल टाइपिंग।</td>
+<td class="wf-col-erpyas">सीधे WhatsApp, Gmail, Outlook या गैलरी से <strong>फ़ोटो लें, अपलोड करें या शेयर करें</strong> — प्रति बैच 1 से 50 बिल अपने-आप साफ़-सुथरे ERPNext ड्राफ्ट में बदल जाते हैं।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">स्टॉक अपडेट करना (रिसीट की ज़रूरत नहीं)</th>
+<td class="wf-col-trad">पहले परचेज़ रिसीट बनाकर सबमिट करना पड़ता है, फिर बाद में उससे परचेज़ इनवॉइस बनाना होता है।</td>
+<td class="wf-col-erpyas">जब परचेज़ इनवॉइस पर <strong>Update Stock</strong> पर टिक लगा हो (जहाँ Buying Settings इसकी अनुमति दें), तो <strong>स्टॉक लेजर, इन्वेंटरी मूल्यांकन, VAT और अकाउंट्स पेएबल एक ही चरण में</strong> अपडेट हो जाते हैं।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">गति और बैच प्रोसेसिंग क्षमता</th>
+<td class="wf-col-trad">धीमी, बहु-चरणीय मैन्युअल एंट्री (आमतौर पर प्रति मल्टी-लाइन बिल 5–8 मिनट; प्रति क्लर्क ~25–40 बिल/दिन)।</td>
+<td class="wf-col-erpyas"><strong>प्रति बिल कुछ ही सेकंड</strong>; <strong>50 इनवॉइस</strong> तक के बंडल स्थिर गति से बैकग्राउंड में सुचारू रूप से प्रोसेस होते हैं ताकि आपका ERPNext पूरी टीम के लिए तेज़ बना रहे।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">बारकोड/QR और ज़ीरो-पॉल्यूशन कैटलॉग</th>
+<td class="wf-col-trad">मैन्युअल डेस्कटॉप खोज या महँगे रग्ड RF हैंडहेल्ड स्कैनर; जल्दबाज़ी में स्टाफ़ गलती से डुप्लिकेट आइटम या सप्लायर बना सकता है।</td>
+<td class="wf-col-erpyas"><strong>ज़ीरो-पॉल्यूशन कैटलॉग:</strong> कभी भी अपने-आप आइटम या अव्यवस्थित सप्लायर नहीं बनाता। सटीक SKU, बारकोड, पार्ट नंबर और स्वीकृत इतिहास का स्वचालित मिलान करता है — साथ ही तुरंत <strong>13-फ़ॉर्मेट फ़ोन बारकोड/QR स्कैनिंग</strong> और <strong>1-टैप बैच सप्लायर मिलान</strong>।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">सटीक VAT और गणितीय सत्यापन</th>
+<td class="wf-col-trad">मैन्युअल टैक्स टेम्पलेट चयन और हर लाइन की मैन्युअल जाँच; मिश्रित या गैर-मानक दरों में गणना की गलती होना आसान।</td>
+<td class="wf-col-erpyas"><strong>सख़्त अकाउंटिंग जाँच के साथ ऑगमेंटेड इंटेलिजेंस:</strong> हर लाइन पढ़ता है, हर दर के अनुसार बिल पर छपा सटीक <strong>VAT</strong> कॉपी करता है (मिश्रित, गैर-मानक या VAT-सहित बिल भी), और कुल राशि का एक-एक पैसे तक सत्यापन करता है।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">मानवीय निगरानी, डुप्लिकेट और अनडू</th>
+<td class="wf-col-trad">डुप्लिकेट या त्रुटियाँ पकड़ने के लिए आँखों से मैन्युअल जाँच पर निर्भर; गलतियाँ सुधारने के लिए ड्राफ्ट और अटैचमेंट एक-एक करके हटाने पड़ते हैं।</td>
+<td class="wf-col-erpyas"><strong>3-स्तरीय डुप्लिकेट सुरक्षा</strong> दोहरी बिलिंग को अपने-आप रोकती है; अनिश्चित बिल अपने असली खाते बनाए रखते हैं और स्पष्ट कारणों के साथ <strong>HELD FOR REVIEW</strong> के रूप में चिह्नित होते हैं; <strong>24 घंटे का आपात अनडू</strong> एक टैप में ड्राफ्ट वापस ले लेता है, जबकि ERPYAS <strong>कभी भी अपने-आप सबमिट या भुगतान नहीं करता</strong>।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">मोबाइल, ऑफ़लाइन और मल्टी-फ़ोन टीमें</th>
+<td class="wf-col-trad">ऑफ़िस के PC, स्थिर Wi-Fi या महँगे समर्पित हार्डवेयर पर निर्भर।</td>
+<td class="wf-col-erpyas">सामान्य Android स्मार्टफ़ोन पर <strong>ऑफ़लाइन-फ़र्स्ट आउटबॉक्स</strong> (बिना सिग्नल के स्कैन कतारबद्ध करें; नेटवर्क जुड़ते ही ऑटो-सिंक), <strong>मल्टी-कंपनी स्विचिंग</strong>, <strong>20 भाषाओं</strong> और लाइव मल्टी-फ़ोन दृश्यता के साथ काम करता है।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">ऑडिट ट्रेल और एग्ज़ीक्यूटिव CEO मोड</th>
+<td class="wf-col-trad">टाइपिंग के बाद कागज़ी बिलों की मैन्युअल स्कैनिंग और अपलोड; अधिकारियों को डेस्कटॉप ERP रिपोर्ट खंगालनी पड़ती हैं।</td>
+<td class="wf-col-erpyas"><strong>ERPNext ड्राफ्ट के भीतर मूल फ़ोटो या PDF को साथ-साथ अपने-आप संलग्न करता है</strong> (~20 सेकंड की दृश्य जाँच → सबमिट पर 1 क्लिक), साथ ही सीधे आपके ERPNext लेजर से तुरंत लाइव लाभ-हानि (P&amp;L), कैश फ़्लो, प्राप्य, देनदारियाँ और देय VAT देखने के लिए <strong>अंतर्निहित CEO मोड</strong>।</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">सेटअप, गोपनीयता और लागत</th>
+<td class="wf-col-trad">उच्च मैन्युअल बहीखाता लागत (आमतौर पर प्रति इनवॉइस <strong>$10–$15+</strong>) या महँगे पुराने OCR ऐड-ऑन जिनके लिए IT सेटअप चाहिए।</td>
+<td class="wf-col-erpyas"><strong>बिना किसी प्लगइन</strong> के मिनटों में Frappe Cloud / ERPNext 16 से जुड़ता है, <strong>ERPYAS सर्वर पर शून्य इनवॉइस स्टोरेज</strong>, <strong>7-दिन का मुफ़्त ट्रायल (5 क्रेडिट, बिना कार्ड)</strong>, और प्लान केवल <strong>$9.90/माह (100 क्रेडिट)</strong> से शुरू।</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">कुल गति: <strong class="text-white">&lt; 4.5 सेकंड सामान्य</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">मोबाइल कैप्चर</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">ERPNext ड्राफ्ट</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>परचेज़ रिसीट तभी रखें जब वास्तव में ज़रूरत हो:</strong> जब माल इनवॉइस से कई दिन पहले पहुँचे, डॉक पर गुणवत्ता निरीक्षण आवश्यक हो या सख़्त 3-वे PO मिलान लागू हो, तब ERPNext का परचेज़ रिसीट → परचेज़ इनवॉइस फ़्लो जारी रखें ताकि स्टॉक की दोहरी गिनती न हो और <em>प्राप्त पर बिना बिल वाला स्टॉक (Stock Received But Not Billed)</em> साफ़-सुथरे ढंग से समायोजित हो। रोज़मर्रा के 80–95% बिलों के लिए, जहाँ इनवॉइस डिलीवरी के साथ या उसके आसपास आता है, <strong>ERPYAS डायरेक्ट परचेज़ इनवॉइस</strong> का उपयोग करें।
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>मूल इनवॉइस फ़ाइल संलग्न</strong>, ताकि ऑडिटर हमेशा स्रोत से एक क्लिक दूर रहें।</li>
 <li><strong>ड्राफ्ट का कुल हमेशा इनवॉइस के कुल से मेल खाता है।</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">पारंपरिक परचेज़ रिसीट → परचेज़ इनवॉइस बनाम ERPYAS के साथ डायरेक्ट परचेज़ इनवॉइस: इनकी तुलना कैसे होती है?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>अधिकांश व्यवसायों को सप्लायर के इनवॉइस डिलीवरी के साथ ही मिल जाते हैं — या सेवाओं, यूटिलिटीज़, मालभाड़े, मरम्मत और रोज़मर्रा के खर्चों के लिए — जहाँ परचेज़ रिसीट और परचेज़ इनवॉइस दोनों दर्ज करने से बिना किसी अतिरिक्त लाभ के मैन्युअल काम दोगुना हो जाता है। ERPYAS इसे ERPNext के सभी अकाउंटिंग नियमों का पूरा पालन करते हुए सीधे ERPNext में एक ही सत्यापित <strong>ड्राफ्ट परचेज़ इनवॉइस</strong> में समेट देता है:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">मानदंड</th><th scope="col">पारंपरिक वर्कफ़्लो: परचेज़ रिसीट → परचेज़ इनवॉइस</th><th scope="col" class="faq-col-erpyas">आधुनिक डायरेक्ट वर्कफ़्लो: ERPYAS के साथ परचेज़ इनवॉइस</th></tr></thead><tbody><tr><td><strong>सबसे उपयुक्त ख़रीदारी</strong></td><td>विभाजित/विलंबित शिपमेंट, डॉक पर गुणवत्ता निरीक्षण, ब्लाइंड वेयरहाउस रिसीविंग और सख़्त 3-वे PO मिलान।</td><td class="faq-col-erpyas">डिलीवरी के साथ इनवॉइस वाला वेयरहाउस स्टॉक और सभी गैर-स्टॉक बिल (मालभाड़ा, बिजली-पानी, वाहन मरम्मत, सॉफ़्टवेयर, पैकेजिंग, दफ़्तर और परिचालन खर्च)।</td></tr><tr><td><strong>स्टॉक अपडेट करना (रिसीट की ज़रूरत नहीं)</strong></td><td>पहले परचेज़ रिसीट बनाकर सबमिट करना पड़ता है, फिर बाद में उससे परचेज़ इनवॉइस बनाना होता है (<em>प्राप्त पर बिना बिल वाला स्टॉक (Stock Received But Not Billed)</em> को समायोजित करते हुए)।</td><td class="faq-col-erpyas">जब परचेज़ इनवॉइस पर <strong>Update Stock</strong> पर टिक लगा हो (जहाँ Buying Settings इसकी अनुमति दें), तो <strong>स्टॉक लेजर, इन्वेंटरी मूल्यांकन, VAT और अकाउंट्स पेएबल एक ही चरण में</strong> अपडेट हो जाते हैं।</td></tr><tr><td><strong>कैप्चर चैनल और बैच क्षमता</strong></td><td>डेस्कटॉप ब्राउज़र पर एक समय में एक ही बिल की मैन्युअल टाइपिंग।</td><td class="faq-col-erpyas"><strong>फ़ोन कैमरे से फ़ोटो लें, PDF/इमेज अपलोड करें, या सीधे WhatsApp, Gmail, Outlook या गैलरी से शेयर करें</strong> — <strong>प्रति बैच 50 इनवॉइस तक</strong> (प्रत्येक 1–3 पृष्ठ)।</td></tr><tr><td><strong>SKU, बारकोड/QR और ऑटो-लर्निंग</strong></td><td>मैन्युअल डेस्कटॉप खोज या महँगे रग्ड RF हैंडहेल्ड स्कैनर (जैसे Zebra/Honeywell)।</td><td class="faq-col-erpyas"><strong>100% सटीक SKU, बारकोड, निर्माता/सप्लायर पार्ट नंबर, हूबहू नाम या सुसंगत स्वीकृत इतिहास</strong> के आधार पर बार-बार आने वाले उत्पादों को अपने-आप जोड़ता है — साथ ही अंतर्निहित <strong>13-फ़ॉर्मेट बारकोड/QR स्कैनिंग</strong>।</td></tr><tr><td><strong>आइटम और सप्लायर मास्टर सुरक्षा</strong></td><td>स्टाफ़ को हर आइटम/सप्लायर पहले से मैन्युअल रूप से बनाना पड़ता है, वरना कैटलॉग में अव्यवस्थित डुप्लिकेट बनने का जोखिम रहता है।</td><td class="faq-col-erpyas"><strong>ज़ीरो-पॉल्यूशन कैटलॉग:</strong> कभी भी अपने-आप आइटम नहीं बनाता या बदलता; अनिश्चित सप्लायर <strong>1-टैप बैच विकल्पों</strong> के साथ व्यवस्थित रूप से <code>Unknown_supplier</code> के अंतर्गत समूहित होते हैं (सभी को <code>Unknown_supplier</code> सौंपें, सभी नए बनाएँ, सुझाव स्वीकार करें या एक-एक करके मिलान करें)।</td></tr><tr><td><strong>VAT, मुद्रा और गणितीय सटीकता</strong></td><td>मैन्युअल टैक्स टेम्पलेट चयन और यूनिट-रेट प्रविष्टि; मिश्रित या असामान्य दरों में गणना की गलती होना आसान।</td><td class="faq-col-erpyas">AI बिल पढ़ता है; ERPYAS के अंतर्निहित अकाउंटिंग नियम कुल राशि सत्यापित करते हैं, <strong>हर दर का सटीक मुद्रित VAT</strong> पोस्ट करते हैं (<code>Type = Actual</code>, दर-विशिष्ट इनपुट VAT खातों को अपने-आप रूट करते हुए), VAT-सहित रसीदों को नेट आधार पर पुनर्गणित करते हैं, गैर-VAT-पंजीकृत कंपनियों को संभालते हैं और माप की इकाई के बेमेल होने पर सुरक्षित चेतावनी देते हैं।</td></tr><tr><td><strong>मेकर-चेकर नियंत्रण और 24 घंटे का अनडू</strong></td><td>मैन्युअल एंट्री और किसी बैच में गड़बड़ी होने पर मैन्युअल सफ़ाई।</td><td class="faq-col-erpyas"><strong>डिज़ाइन से ही मानवीय निगरानी:</strong> ERPYAS केवल ड्राफ्ट बनाता है (कभी सबमिट या भुगतान नहीं करता), ~20 सेकंड की त्वरित दृश्य जाँच के लिए मूल फ़ोटो/PDF साथ-साथ संलग्न करता है, और एकल ड्राफ्ट या पूरे बैच के लिए <strong>24 घंटे का आपात अनडू</strong> देता है (सबमिट/भुगतान किए गए बिल स्थायी रूप से लॉक रहते हैं)।</td></tr><tr><td><strong>परचेज़ रिसीट कब बनाए रखें</strong></td><td>तब आवश्यक है जब माल इनवॉइस से कई दिन पहले पहुँचे, औपचारिक गुणवत्ता निरीक्षण / रिजेक्टेड वेयरहाउस ज़रूरी हों, या सख़्त 3-वे PO ट्रैकिंग लागू हो।</td><td class="faq-col-erpyas">जिन डिलीवरी के लिए पहले से परचेज़ रिसीट बन चुकी है, उनमें बिना लिंक वाला डायरेक्ट परचेज़ इनवॉइस बनाने के बजाय ERPNext में उसी रिसीट से इनवॉइस तैयार करें (ताकि स्टॉक दो बार न गिना जाए और <em>प्राप्त पर बिना बिल वाला स्टॉक (Stock Received But Not Billed)</em> साफ़-सुथरे ढंग से समायोजित हो)।</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>क्या यह मेरे लिए सप्लायर और आइटम बनाएगा?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>नहीं, कभी नहीं।</strong> आपकी सप्लायर सूची और आइटम कैटलॉग बिल्कुल वैसे ही रहते हैं जैसे आप रखते हैं। ERPYAS किसी मौजूदा रिकॉर्ड को सिर्फ़ तभी <em>चुनता</em> है जब वह 100% पक्का हो:</p>
 <ul>
 <li><strong>आइटम:</strong> केवल 100% सटीक मिलान पर लिंक होते हैं (आइटम कोड, बारकोड, निर्माता पार्ट नंबर, आपूर्तिकर्ता पार्ट नंबर, सटीक नाम या उस आपूर्तिकर्ता के पिछले स्वीकृत इनवॉइस पर सुसंगत लिंक)। अन्यथा पंक्ति बिना आइटम के मुद्रित नाम रखती है। <strong>अगली बार ऑटो-मिलान के लिए टिप:</strong> पंक्ति को <strong>ERPYAS आउटबॉक्स ("आइटम लिंक करें")</strong> में लिंक करें और फिर ERPNext में <strong>Submit</strong> दबाएँ ताकि ERPYAS मुद्रित नाम सुरक्षित रखे और भविष्य के बिल अपने आप लिंक करे (~15 मिनट कैश रिफ़्रेश) — या ERPNext के Item मास्टर में विक्रेता का पार्ट कोड सहेजें। (सीधे ERPNext वेब तालिका में Item चुनने पर मुद्रित <code>Item Name</code> बदल जाता है, इसलिए कोड सेव न होने पर हिस्ट्री रिकॉल काम नहीं करेगा।)</li>

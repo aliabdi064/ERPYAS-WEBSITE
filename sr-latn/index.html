@@ -1230,6 +1230,33 @@ html.hash-nav footer {
     overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .faq-answer th, .faq-intro th { text-align: left; color: #fff; background: rgba(0, 240, 255, .08); }
 .faq-answer th, .faq-answer td, .faq-intro th, .faq-intro td { padding: .45rem .6rem; border: 1px solid rgba(148, 163, 184, .18); vertical-align: top; }
+.faq-answer th.faq-col-erpyas { background: linear-gradient(135deg, rgba(6, 95, 70, .75), rgba(8, 145, 178, .55)); color: #ecfdf5; border-color: rgba(52, 211, 153, .38); }
+.faq-answer td.faq-col-erpyas { background: rgba(6, 78, 59, .18); border-color: rgba(52, 211, 153, .22); color: #e2e8f0; }
+
+/* ── Workflow Comparison Card (#architecture) ───────────────────────────── */
+.wf-compare-card { position: relative; border-radius: 24px; background: linear-gradient(165deg, rgba(15, 23, 42, .92), rgba(2, 6, 23, .97));
+    border: 1px solid rgba(148, 163, 184, .2); box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(16, 185, 129, .08); overflow: hidden; }
+.wf-compare-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+    background: linear-gradient(90deg, #00f0ff, #10b981, #38bdf8, #a855f7); }
+.wf-compare-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wf-compare-scroll:focus-visible { outline: 2px solid #00f0ff; outline-offset: -2px; }
+.wf-compare-table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: start; font-size: .88rem; line-height: 1.55; }
+.wf-compare-table th, .wf-compare-table td { padding: .9rem 1.05rem; border-bottom: 1px solid rgba(148, 163, 184, .14); vertical-align: top; }
+.wf-compare-table thead th { font-size: .85rem; font-weight: 800; letter-spacing: .01em; padding: 1.05rem 1.05rem; }
+.wf-compare-table thead th.wf-col-dim { width: 20%; background: rgba(15, 23, 42, .95); color: #cbd5e1; }
+.wf-compare-table thead th.wf-col-trad { width: 34%; background: rgba(15, 23, 42, .85); color: #cbd5e1; border-inline-start: 1px solid rgba(148, 163, 184, .14); }
+.wf-compare-table thead th.wf-col-erpyas { width: 46%; background: linear-gradient(135deg, #065f46, #0f766e); color: #ffffff;
+    border-inline-start: 1px solid rgba(52, 211, 153, .45); }
+.wf-compare-table tbody tr:hover td { background: rgba(148, 163, 184, .04); }
+.wf-compare-table tbody tr:hover td.wf-col-erpyas { background: rgba(16, 185, 129, .13); }
+.wf-compare-table tbody th.wf-col-dim { font-weight: 700; color: #f8fafc; background: rgba(15, 23, 42, .45); }
+.wf-compare-table tbody td.wf-col-trad { color: #94a3b8; border-inline-start: 1px solid rgba(148, 163, 184, .12); }
+.wf-compare-table tbody td.wf-col-erpyas { color: #ecfdf5; background: rgba(6, 78, 59, .22); border-inline-start: 1px solid rgba(52, 211, 153, .28); }
+.wf-compare-table tbody td.wf-col-erpyas strong { color: #6ee7b7; }
+.wf-compare-table tbody tr:last-child th, .wf-compare-table tbody tr:last-child td { border-bottom: none; }
+.wf-trust-note { padding: 1rem 1.25rem; background: rgba(6, 78, 59, .24); border-top: 1px solid rgba(52, 211, 153, .28);
+    color: #cbd5e1; font-size: .86rem; line-height: 1.55; }
+.wf-trust-note strong { color: #6ee7b7; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
 /* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
@@ -1885,18 +1912,18 @@ Napravljeno da ukloni administrativno trenje, uz čvrsto poštovanje računovods
 <div class="geo-shape-cube top-32 right-16 opacity-50" aria-hidden="true"></div>
 <div class="geo-shape-diamond bottom-20 left-24 opacity-60" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-<div class="lg:col-span-5">
+<div class="text-center max-w-3xl mx-auto mb-10">
 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border border-white/10 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-4 shadow-md">
 <span>Kako funkcioniše</span>
 </div>
-<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-6 leading-tight">
+<h2 class="text-3xl sm:text-4xl font-display font-bold text-white mb-5 leading-tight">
 <div class="section-flare" aria-hidden="true"></div>Jednostavno i pouzdano: <br/> <span class="text-gradient">Pametno čitanje. Strogo knjigovodstvo.</span>
 </h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<p class="text-gray-300 text-base leading-relaxed">
 ERP sistemi poput SAP-a, Oracle-a i ERPNext-a traže čiste i tačne zapise, dok svakodnevne fakture stižu u svim formatima. <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> jednostavno spaja ta dva sveta: Google Gemini čita dokument, a ERPNext zadržava potpunu kontrolu nad knjigovodstvom.
 </p>
-<div class="space-y-5">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
 <div class="flex items-start gap-4 p-5 rounded-2xl glass-card border border-white/10">
 <div class="w-11 h-11 rounded-xl bg-blue-500/15 border border-blue-500/40 flex items-center justify-center flex-shrink-0 shadow-lg shadow-blue-500/20">
 <i data-lucide="clock" class="w-5 h-5 text-blue-400"></i>
@@ -1931,48 +1958,79 @@ Vaš telefon automatski čisti i priprema svaki dokument pre sigurnog čitanja u
 </div>
 </div>
 </div>
-</div>
-<div class="lg:col-span-7">
-<div class="mock-terminal rounded-3xl bg-[#0A0A0A] border border-white/10 shadow-2xl overflow-hidden">
-<div class="px-6 py-4 bg-white/[0.02] border-b border-white/10 flex items-center justify-between">
-<div class="flex items-center space-x-2">
-<div class="w-3 h-3 rounded-full bg-red-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-<div class="w-3 h-3 rounded-full bg-green-500/80"></div>
-<span class="text-xs text-gray-400 font-mono ml-3 flex items-center gap-1.5">
-<i data-lucide="file-code-2" class="w-3.5 h-3.5 text-blue-400"></i>
-erpyas / workflow.overview
-</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 text-[11px] font-mono rounded bg-blue-950 text-cyan-400 border border-blue-800/50">PREGLED</span>
-<button type="button" onclick="copySnippet()" id="copy-btn" class="text-xs text-gray-300 hover:text-white flex items-center gap-1 p-1 px-2.5 rounded-lg bg-white/5 border border-white/10 transition-colors">
-<i data-lucide="copy" class="w-3.5 h-3.5"></i> <span>Kopiraj</span>
-</button>
+<div class="wf-compare-card">
+<div class="px-6 py-5 border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+<div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/35 text-emerald-300 font-mono text-[11px] font-semibold tracking-wider uppercase mb-2">POREĐENJE TOKOVA RADA</span>
+<h3 id="wf-compare-heading" class="text-xl sm:text-2xl font-display font-bold text-white">Tradicionalni unos u 2 koraka naspram Direktnih ulaznih faktura sa ERPYAS-om</h3>
+<p class="text-xs sm:text-sm text-gray-400 mt-1">Preskočite dvostruki unos na 80–95% svakodnevnih računa — zadržite punu knjigovodstvenu ispravnost ERPNext-a, kontrolu zaliha i ljudski Maker-Checker nadzor.</p>
 </div>
 </div>
-<div class="p-6 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed bg-[#0A0A0A] text-gray-200">
-<pre><code id="code-snippet"><span class="text-gray-500"># ERPYAS Workflow — High-Level Overview</span>
-
-<span class="text-cyan-300">STEP 1</span>  <span class="text-purple-400">CAPTURE</span>    → snap a photo or upload a PDF on your phone
-<span class="text-cyan-300">STEP 2</span>  <span class="text-purple-400">TRANSMIT</span>   → encrypted transfer to Google Cloud
-<span class="text-cyan-300">STEP 3</span>  <span class="text-purple-400">READ</span>       → invoice reading via Google Gemini
-<span class="text-cyan-300">STEP 4</span>  <span class="text-purple-400">CHECK</span>      → totals and accounting checks applied
-<span class="text-cyan-300">STEP 5</span>  <span class="text-purple-400">DRAFT</span>      → saved to ERPNext as a Draft for human review
-<span class="text-cyan-300">STEP 6</span>  <span class="text-purple-400">DISCARD</span>    → source bytes cleared from memory instantly
-
-<span class="text-gray-500"># Result: a ready-to-check draft in ERPNext,</span>
-<span class="text-gray-500"># with the original document attached — in seconds</span></code></pre>
+<div tabindex="0" role="region" aria-labelledby="wf-compare-heading" class="wf-compare-scroll">
+<table class="wf-compare-table">
+<thead>
+<tr>
+<th scope="col" class="wf-col-dim">Kriterijum</th>
+<th scope="col" class="wf-col-trad">Tradicionalni tok: Prijemnica → Ulazna faktura</th>
+<th scope="col" class="wf-col-erpyas">Savremeni direktni tok: Ulazna faktura sa ERPYAS-om</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" class="wf-col-dim">Kome odgovara</th>
+<td class="wf-col-trad">Veliki magacini sa formalnim prijemnim rampama gde kamioni istovaraju robu danima ili nedeljama pre dolaska faktura.</td>
+<td class="wf-col-erpyas">Mala, srednja i ERPNext preduzeća sa velikim obimom — veleprodaje, distributeri, maloprodajne radnje, servisi, ugostiteljstvo, uslužne firme i računovodstveni timovi.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Kako fakture ulaze u ERPNext</th>
+<td class="wf-col-trad">100% ručni unos na računaru u 2 odvojena dokumenta (Prijemnica, pa Ulazna faktura).</td>
+<td class="wf-col-erpyas"><strong>Slikajte, otpremite ili podelite</strong> direktno iz WhatsApp-a, Gmail-a, Outlook-a ili Galerije — od 1 do 50 računa po grupi automatski postaju uredni ERPNext nacrti.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Ažuriranje zaliha (bez prijemnice)</th>
+<td class="wf-col-trad">Zahteva da se prvo kreira i podnese Prijemnica, a kasnije preuzme u Ulaznu fakturu.</td>
+<td class="wf-col-erpyas">Ažurira <strong>karticu zaliha, vrednovanje zaliha, PDV i obaveze prema dobavljačima u jednom koraku</strong> kada je na Ulaznoj fakturi označena opcija <strong>Update Stock</strong> (gde to dozvoljavaju podešavanja nabavke).</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Brzina i propusnost po grupi</th>
+<td class="wf-col-trad">Spor ručni unos u više koraka (obično 5–8 minuta po računu sa više stavki; ~25–40 računa dnevno po službeniku).</td>
+<td class="wf-col-erpyas"><strong>Sekunde po računu</strong>; grupe do <strong>50 faktura</strong> obrađuju se glatko u pozadini stabilnim tempom, tako da vaš ERPNext ostaje brz za ceo tim.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Bar-kod/QR i katalog bez zagađivanja</th>
+<td class="wf-col-trad">Ručna pretraga na računaru ili skupi robusni RF ručni skeneri; osoblje u žurbi može slučajno da napravi duplirane artikle ili dobavljače.</td>
+<td class="wf-col-erpyas"><strong>Katalog bez zagađivanja:</strong> nikada automatski ne kreira artikle niti neuredne dobavljače. Automatski uparuje tačne SKU šifre, bar-kodove, kataloške brojeve i odobrenu istoriju — uz trenutno <strong>skeniranje bar-kodova/QR kodova u 13 formata telefonom</strong> i <strong>grupno uparivanje dobavljača u 1 dodiru</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Tačna provera PDV-a i računice</th>
+<td class="wf-col-trad">Ručni izbor poreskog šablona i ručna provera stavke po stavke; lako je pogrešiti kod mešovitih ili nestandardnih stopa.</td>
+<td class="wf-col-erpyas"><strong>Unapređena inteligencija sa strogim knjigovodstvenim proverama:</strong> čita svaku stavku, prepisuje tačan odštampani <strong>PDV</strong> po stopi (uključujući mešovite, nestandardne ili račune sa uračunatim PDV-om) i proverava iznose u paru.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Ljudski nadzor, duplikati i poništavanje</th>
+<td class="wf-col-trad">Oslanja se na ručnu proveru okom radi uočavanja duplikata ili grešaka; ispravljanje grešaka znači brisanje nacrta i priloga jednog po jednog.</td>
+<td class="wf-col-erpyas"><strong>Troslojna zaštita od duplikata</strong> automatski sprečava dvostruko fakturisanje; nesigurni računi zadržavaju stvarna konta i označavaju se sa <strong>HELD FOR REVIEW</strong> uz jasne razloge; <strong>Hitno poništavanje u roku od 24 sata</strong> vraća nacrte jednim dodirom, dok ERPYAS <strong>nikada automatski ne podnosi i ne plaća</strong>.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Mobilni timovi, rad van mreže i više telefona</th>
+<td class="wf-col-trad">Vezano za kancelarijske računare, stabilan Wi-Fi ili skup namenski hardver.</td>
+<td class="wf-col-erpyas">Radi na običnim Android pametnim telefonima uz <strong>Pošiljke sa radom van mreže (Offline-First)</strong> (stavlja skeniranja u red bez signala; automatski sinhronizuje po ponovnom povezivanju), <strong>prebacivanje između više firmi</strong>, <strong>20 jezika</strong> i pregled uživo na više telefona.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Revizorski trag i izvršni CEO režim</th>
+<td class="wf-col-trad">Ručno skeniranje i otpremanje papirnih računa nakon kucanja; direktori moraju sami da pretražuju ERP izveštaje na računaru.</td>
+<td class="wf-col-erpyas">Automatski prilaže <strong>originalnu fotografiju ili PDF uporedo unutar ERPNext nacrta</strong> (vizuelna provera od ~20 sekundi → 1 klik na Podnesi), uz <strong>ugrađeni CEO režim</strong> za trenutni Bilans uspeha, Novčani tok, Potraživanja, Obaveze i PDV za plaćanje uživo, direktno iz vaše ERPNext glavne knjige.</td>
+</tr>
+<tr>
+<th scope="row" class="wf-col-dim">Podešavanje, privatnost i trošak</th>
+<td class="wf-col-trad">Visok trošak ručnog knjiženja (obično <strong>$10–$15+</strong> po fakturi) ili skupi zastareli OCR dodaci koji zahtevaju IT podešavanje.</td>
+<td class="wf-col-erpyas">Povezuje se sa Frappe Cloud / ERPNext 16 za nekoliko minuta <strong>bez potrebe za dodacima</strong>, <strong>bez čuvanja faktura na ERPYAS serverima</strong>, uz <strong>besplatni probni period od 7 dana (5 kredita, bez kartice)</strong> i pakete već od <strong>$9.90/mesečno (100 kredita)</strong>.</td>
+</tr>
+</tbody>
+</table>
 </div>
-<div class="px-6 py-4 bg-white/[0.02] border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">
-<div class="flex items-center gap-2">
-<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> <span class="text-gray-400 font-mono">Ukupna brzina: <strong class="text-white">&lt; 4,5 s uobičajeno</strong></span>
-</div>
-<div class="flex items-center gap-4 text-gray-400 font-mono">
-<span><strong class="text-cyan-400">Mobilno snimanje</strong></span> <span><strong class="text-cyan-400">Google Gemini</strong></span> <span><strong class="text-cyan-400">ERPNext nacrt</strong></span>
-</div>
-</div>
-</div>
+<div class="wf-trust-note">
+<strong>Zadržite prijemnice kada su vam zaista potrebne:</strong> kada roba stiže danima pre fakture, zahteva kontrolu kvaliteta na prijemu ili prati strogo trostruko usklađivanje sa narudžbenicom, nastavite da koristite ERPNext tok Prijemnica → Ulazna faktura kako zalihe ne bi bile dvostruko uračunate i kako bi se konto <em>Stock Received But Not Billed</em> čisto zatvorio. Koristite <strong>ERPYAS direktne ulazne fakture</strong> za 80–95% svakodnevnih računa gde faktura stiže uz samu isporuku ili neposredno oko nje.
 </div>
 </div>
 </div>
@@ -3004,6 +3062,7 @@ info@erpyas.com
 <li><strong>Originalni fajl fakture priložen</strong>, pa su revizori uvek jedan klik od izvora.</li>
 <li><strong>Ukupan iznos nacrta uvek odgovara ukupnom iznosu fakture.</strong></li>
 </ul></div></details>
+<details class="faq-item"><summary><span id="faq-workflow-heading">Tradicionalni tok Prijemnica → Ulazna faktura nasuprot Direktnoj ulaznoj fakturi sa ERPYAS-om: kako se porede?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Većina firmi dobija fakture dobavljača zajedno sa isporukom — ili za usluge, komunalije, prevoz, popravke i svakodnevne troškove — gde unos i Prijemnice i Ulazne fakture udvostručuje ručni rad bez dodatne vrednosti. ERPYAS ovo pojednostavljuje u jedan proveren <strong>Nacrt ulazne fakture</strong> direktno u ERPNext-u, uz potpuno poštovanje svih knjigovodstvenih pravila ERPNext-a:</p><div tabindex="0" role="region" aria-labelledby="faq-workflow-heading"><table><thead><tr><th scope="col">Kriterijum</th><th scope="col">Tradicionalni tok: Prijemnica → Ulazna faktura</th><th scope="col" class="faq-col-erpyas">Savremeni direktni tok: Ulazna faktura sa ERPYAS-om</th></tr></thead><tbody><tr><td><strong>Najpogodnije nabavke</strong></td><td>Podeljene/odložene isporuke, kontrole kvaliteta na prijemu, slepi prijem u magacin i strogo trostruko usklađivanje sa narudžbenicom (3-way PO).</td><td class="faq-col-erpyas">Magacinske zalihe gde faktura stiže uz isporuku, plus svi nemagacinski računi (prevoz, komunalije, popravke vozila, softver, ambalaža, kancelarijski i operativni troškovi).</td></tr><tr><td><strong>Ažuriranje zaliha (bez prijemnice)</strong></td><td>Zahteva da se prvo kreira i podnese Prijemnica, a kasnije preuzme u Ulaznu fakturu (čime se zatvara konto <em>Stock Received But Not Billed</em>).</td><td class="faq-col-erpyas">Ažurira <strong>karticu zaliha, vrednovanje zaliha, PDV i obaveze prema dobavljačima u jednom koraku</strong> kada je na Ulaznoj fakturi označena opcija <strong>Update Stock</strong> (gde to dozvoljavaju podešavanja nabavke).</td></tr><tr><td><strong>Kanali unosa i obim grupe</strong></td><td>Jedan po jedan račun, ručno ukucan u pregledaču na računaru.</td><td class="faq-col-erpyas"><strong>Slikajte kamerom telefona, otpremite PDF/slike ili podelite direktno iz WhatsApp-a, Gmail-a, Outlook-a ili Galerije</strong> — do <strong>50 faktura po grupi</strong> (1–3 strane po fakturi).</td></tr><tr><td><strong>SKU, bar-kod/QR i automatsko učenje</strong></td><td>Ručna pretraga na računaru ili skupi robusni RF ručni skeneri (npr. Zebra/Honeywell).</td><td class="faq-col-erpyas">Automatski povezuje ponovljene proizvode po <strong>100% tačnoj SKU šifri, bar-kodu, šifri proizvođača/dobavljača, tačnom nazivu ili dosledno odobrenoj istoriji</strong> — uz ugrađeno <strong>skeniranje bar-kodova/QR kodova u 13 formata</strong>.</td></tr><tr><td><strong>Zaštita šifarnika artikala i dobavljača</strong></td><td>Osoblje mora unapred ručno da kreira svaki artikal/dobavljača ili da rizikuje neuredne duplikate u katalogu.</td><td class="faq-col-erpyas"><strong>Katalog bez zagađivanja:</strong> nikada automatski ne kreira niti menja artikle; nesigurni dobavljači se uredno grupišu pod <code>Unknown_supplier</code> uz <strong>grupne radnje u 1 dodiru</strong> (dodeli <code>Unknown_supplier</code> za sve, kreiraj sve nove, prihvati predloge ili upari jednog po jednog).</td></tr><tr><td><strong>Tačnost PDV-a, valute i obračuna</strong></td><td>Ručni izbor poreskog šablona i unos jediničnih cena; lako je pogrešiti kod mešovitih ili neuobičajenih stopa.</td><td class="faq-col-erpyas">AI čita račun; ugrađena knjigovodstvena pravila ERPYAS-a proveravaju iznose, knjiže <strong>tačan odštampani PDV po stopi</strong> (<code>Type = Actual</code>, uz automatsko usmeravanje na konta ulaznog PDV-a po stopi), preračunavaju račune sa uračunatim PDV-om u neto iznos, podržavaju firme van sistema PDV-a i bezbedno označavaju neslaganja jedinica mere.</td></tr><tr><td><strong>Maker-Checker kontrola i poništavanje u roku od 24 sata</strong></td><td>Ručni unos i ručno ispravljanje ako nešto krene po zlu sa grupom faktura.</td><td class="faq-col-erpyas"><strong>Ljudski nadzor po dizajnu:</strong> ERPYAS kreira isključivo nacrte (nikada ne podnosi i ne plaća), prilaže originalnu fotografiju/PDF uporedo radi vizuelne provere od ~20 sekundi i uključuje <strong>Hitno poništavanje u roku od 24 sata</strong> za pojedinačne nacrte ili cele grupe (podneti/plaćeni računi ostaju trajno zaključani).</td></tr><tr><td><strong>Kada zadržati prijemnice</strong></td><td>Neophodno kada roba stiže danima pre fakture, kada su potrebni formalna kontrola kvaliteta / magacini za odbijenu robu ili se primenjuje strogo trostruko praćenje narudžbenica (3-way PO).</td><td class="faq-col-erpyas">Za isporuke za koje je Prijemnica već kreirana, preuzmite fakturu iz te prijemnice u ERPNext-u umesto da pravite nepovezanu Direktnu ulaznu fakturu (da zalihe ne bi bile dvostruko uračunate i da se konto <em>Stock Received But Not Billed</em> čisto zatvori).</td></tr></tbody></table></div></div></details>
 <details class="faq-item"><summary><span>Da li pravi dobavljače i artikle umesto mene?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Ne, nikada.</strong> Vaš spisak dobavljača i katalog artikala ostaju tačno onakvi kakve ih vodite. ERPYAS samo <em>bira</em> postojeći zapis kada je 100 % siguran:</p>
 <ul>
 <li><strong>Artikli:</strong> povezuju se samo pri 100% tačnom poklapanju (šifra artikla, bar-kod, proizvođačka šifra, šifra dobavljača, tačan naziv ili dosledno proknjižene ranije fakture tog dobavljača). U suprotnom stavka zadržava odštampani naziv bez artikla. <strong>Savet za automatsko povezivanje sledeći put:</strong> povežite stavku u <strong>ERPYAS Outbox-u („Poveži artikal“)</strong>, a zatim kliknite na <strong>Submit</strong> u ERPNext-u kako bi ERPYAS sačuvao odštampani naziv i automatski povezivao buduće račune tog dobavljača (~15 min osvežavanje keša) — ili sačuvajte šifru dobavljača na artiklu u ERPNext-u. (Direktan izbor artikla u veb tabeli ERPNext-a prepisuje odštampani <code>Item Name</code>, pa se istorija neće aktivirati osim ako šifra nije sačuvana na artiklu.)</li>
