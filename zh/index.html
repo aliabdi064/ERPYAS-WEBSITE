@@ -2828,7 +2828,7 @@ info@erpyas.com
 <p class="text-gray-400">ERPYAS 如何工作、可以上传什么、套餐与额度，以及会计和老板需要了解的一切。点击问题即可展开。</p>
 </div>
 <div class="faq-wrap">
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>快速开始（约 5 分钟）</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>首次设置：生成您的 API 密钥（30 秒）</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>在 ERPNext 16 中使用搜索栏（<strong>Ctrl+K</strong> 或 <strong>Cmd+K</strong>）打开 <strong>User</strong> 列表，并选择您的集成账号。</li><li>前往 <strong>Settings</strong> 标签页，展开 <strong>API Access</strong> 部分。</li><li>点击 <strong>Generate Keys</strong>。</li><li>在弹窗中<strong>立即复制 API Secret</strong>（之后不会再显示），并同时复制表单上显示的 <strong>API Key</strong>。</li><li>从浏览器复制您的 ERPNext <strong>网站地址（域名）</strong> — 例如 <code>https://yourcompany.frappe.cloud</code>（只需主域名，不要带末尾的 <code>/desk/setup/home</code>）— 然后将这三项粘贴到 ERPYAS 应用中。</li></ol></div></details>
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>快速开始（约 5 分钟）</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>首次设置：生成您的 API 密钥（30 秒）</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>在 ERPNext 16 中使用搜索栏（<strong>Ctrl+K</strong> 或 <strong>Cmd+K</strong>）打开 <strong>User</strong> 列表，选择一个有权创建 Purchase Invoices 并读取供应商、物料和科目的集成用户（将该用户的<strong>语言设为英语</strong>；ERPNext 中其他成员可使用任意语言）。</li><li>前往 <strong>Settings</strong> 标签页，展开 <strong>API Access</strong> 部分。</li><li>点击 <strong>Generate Keys</strong>。</li><li>在弹窗中<strong>立即复制 API Secret</strong>（之后不会再显示），并同时复制表单上显示的 <strong>API Key</strong>。</li><li>从浏览器复制您的 ERPNext <strong>网站地址（域名）</strong>——例如 <code>https://yourcompany.frappe.cloud</code>（仅主域名，不要带末尾的 <code>/desk/setup/home</code>）——并将三项粘贴到 ERPYAS 应用中。ERPYAS 仅一次性创建一个占位供应商：<code>Unknown_supplier</code>。</li></ol></div></details>
 <details class="faq-item"><summary><span>我是新用户，该从哪里开始？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
 <p><strong>第 1 步：您已经在用 ERPNext 了吗？</strong> 太好了，直接看第 3 步。</p>
 <p><strong>第 2 步：还没有 ERPNext？几分钟就能开通。</strong> <a href="https://frappe.io/erpnext" target="_blank" rel="noopener">ERPNext</a> 是免费开源的 ERP（会计、采购、销售、库存等），深受成千上万企业信赖。它的开发者 Frappe 为您托管：快速、可靠、自动备份和升级。您只需支付托管费用（<a href="https://frappe.io/erpnext/pricing" target="_blank" rel="noopener">查看 Frappe 价格</a>）：</p>
@@ -2867,13 +2867,6 @@ info@erpyas.com
 <li>一个用于登录的 Google 账号。</li>
 <li>一个 <strong>ERPNext</strong> 公司（第 16 版），使用 Frappe Cloud 的<strong>每月 $20 Servers 套餐或更高</strong>（强烈推荐），或使用 ERPNext Cloud。不支持每月 $5 的 Sites 套餐。</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>如何开始？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
-<li>安装 ERPYAS 应用，点击 <strong>Continue with Google</strong>。</li>
-<li>输入您的 ERPNext 地址（例如 <code>yourcompany.frappe.cloud</code>）以及 ERPNext 的 <strong>API Key</strong> 和 <strong>API Secret</strong>。</li>
-<li>点击 <strong>Connect</strong>。ERPYAS 检查连接后，就可以开始扫描了。</li>
-</ol>
-<p><strong>每个新账户都会自动开始 7 天免费试用</strong>，含 5 个额度和 CEO 洞察。无需银行卡。试用结束后如需继续使用，请在 <a href="https://www.erpyas.com">www.erpyas.com</a> 选择套餐。</p></div></details>
-<details class="faq-item"><summary><span>ERPNext 的 API Key 和 Secret 从哪里获取？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>在 ERPNext 中：打开您的 <strong>User</strong> 资料 → <strong>API Access</strong> → <strong>Generate Keys</strong>。- 使用一个有权创建采购发票、并能读取供应商、物料和科目的用户。ERPYAS 只会创建一个供应商，而且只创建一次：<code>Unknown_supplier</code>。- 把这个用户的<strong>语言设为英语</strong>（User → Language）。ERPNext 中的其他人可以用任何语言。ERPNext 用这个用户的语言写系统消息，ERPYAS 会读取这些消息来自动修正小的拒绝问题。- ERPNext 只显示一次 Secret，请直接复制到应用中。</p></div></details>
 <details class="faq-item"><summary><span>我们在 ERPNext 中必须用什么语言？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>任何语言都可以。</strong> 您的会计和员工可以用中文、印地语、阿拉伯语、德语、英语或其他任何语言使用 ERPNext，ERPYAS 应用也可以用另一种语言。只有<strong>其 API 密钥填在 ERPYAS 中的那个用户</strong>需要设为<strong>英语</strong>。供应商、物料和科目名称完全保持您输入的样子。ERPYAS 写在草稿上的内容保持英文（<code>Printed supplier</code>、<code>Unknown_supplier</code>、标签“ERPYAS Review”），因为 ERPYAS 会读回这些内容来学习您的供应商并识别重复。</p></div></details>
 <details class="faq-item"><summary><span>需要在 ERPNext 中安装什么吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不需要。</strong> 无插件、无自定义代码、无需改动服务器。ERPYAS 使用 ERPNext 标准、安全的 API。</p></div></details>
 <details class="faq-item"><summary><span>外币发票在 ERPNext 中如何处理？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 会读取每张发票上印刷的币种；如果您的 ERPNext 会计科目表中已有该币种的应付（Payable）科目，系统会自动匹配。 如果贵公司会收到其他币种的发票（例如 GBP 公司收到 EUR、USD 或 CNY 发票），请在 ERPNext（<strong>Accounting → Accounts Settings</strong>）中启用 <strong>Allow multi-currency invoices against single party account</strong>，或为每种外币单独创建一个应付科目。 如果 ERPNext 因货币不匹配拒绝该发票，应用会在发件箱中显示货币不匹配提示，并按正常标准扣除页面额度。</p></div></details></div>
@@ -2915,7 +2908,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>支持哪些语言和货币？</strong></td>
-<td>支持任何常见语言和货币的发票；金额以您 ERPNext 公司的货币过账。应用提供 <strong>英语</strong>（默认）以及<strong>中文（简体和繁体）、印地语、阿拉伯语、德语、波斯语、西班牙语、葡萄牙语（葡萄牙和巴西）、法语、土耳其语、挪威语、瑞典语、塞尔维亚语（西里尔字母和拉丁字母）、波斯尼亚语、克罗地亚语、泰语和缅甸语</strong>（设置 → 语言，或选择“跟随手机语言”）。整个应用都跟随您选择的语言，包括帮助页面、CEO 对话的回答，以及草稿被暂扣待审的原因（ERPNext 本身仍为您的会计保留英文）；只有登录页面仍是英文</td>
+<td>支持任意常见语言与币种的发票；金额按您的 ERPNext 公司本位币入账。应用支持<strong>英语</strong>（默认）、<strong>中文（简体与繁体）、印地语、阿拉伯语、德语、波斯语、西班牙语、葡萄牙语（葡萄牙与巴西）、法语、土耳其语、挪威语、瑞典语、塞尔维亚语（西里尔与拉丁）、波斯尼亚语、克罗地亚语、泰语和缅甸语</strong>（设置 → 语言，或跟随手机语言）。包括登录界面、帮助与 FAQ、CEO 问答与搁置原因在内的整个应用都会切换为您选择的语言（ERPNext 自身保留英文草稿备注供会计查阅）</td>
 </tr>
 </tbody>
 </table>
@@ -2989,8 +2982,7 @@ info@erpyas.com
 <p>价格<strong>不含增值税</strong>。<strong>有剩余额度时即可使用 CEO 洞察</strong>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。结账时支持美元、英镑或欧元（通过 Stripe 使用银行卡、Google Pay 或 Apple Pay）。每月需要超过 3,000 个额度？联系我们。</p></div>
 <details class="faq-item"><summary><span>免费试用如何运作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>每个新的 ERPYAS 账户都可获得 <strong>7 天免费试用（5 个额度）</strong>和 CEO 洞察。首次登录应用时自动开始；无需银行卡。<strong>试用结束时</strong>（7 天后，或 5 个额度提前用完时），我们会通过邮件发给您各个套餐和选择链接。每个邮箱地址和每个 ERPNext 只能免费试用一次。试用结束后，扫描和 CEO 洞察会暂停，直到您选择套餐；已在 ERPNext 中的发票不受影响。</p></div></details>
 <details class="faq-item"><summary><span>什么会消耗额度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>每页消耗 1 个额度</strong>，文件一到达 ERPYAS 即计入（一张照片或 1 页 PDF 为 1 额度，2 页 PDF 为 2，3 页 PDF 为 3），无论后续结果如何：- 生成 <strong>ERPNext 草稿</strong>的发票，- <strong>重复单据</strong>（例如重新拍摄已在 ERPNext 中的发票），- <strong>被拒收</strong>的文件（非发票、手写、字迹不清或单文件含多张发票），- <strong>失败</strong>的上传（例如 ERPNext、Google Gemini 或我们的服务器暂时不可用）。</p>
-<p>额度<strong>不予退还</strong>。超过 3 页的 PDF 会在您的手机上被拒绝，不消耗额度。<strong>免费：</strong>仅限应用在发送前就在您手机上拦截的内容，以及应用对未成功送达的上传自动重新发送。您自己再次发送同一文件会再次消耗额度。您和您的会计对所上传的内容负责。</p></div></details>
-<details class="faq-item"><summary><span>撤销发票后额度会退回吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong><strong>24 小时撤销</strong>（见第 6 节）会删除草稿，让您可以重新扫描，但已用额度不退还，因为发票已经被读取。每次上传一到达 ERPYAS 就消耗额度，即使上传失败，再次发送同一文件也一样。</p></div></details>
+<p>额度<strong>不予退还</strong>（包括使用 24 小时撤销时）。超过 3 页的 PDF 会在手机本地直接拒绝，不消耗额度。<strong>免费情况：</strong>仅限应用在发送前于本地拦截的文件，以及上传中断后应用的自动重传。手动再次发送同一文件会再次消耗额度。您和您的会计对上传内容负责。</p></div></details>
 <details class="faq-item"><summary><span>额度什么时候续期？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>月付套餐：</strong>每个账单日重置。未使用的额度在月末清零，不结转。</li>
 <li><strong>年付套餐：</strong>按年一次性优惠付款（<strong>最高省 2 个月</strong>），并<strong>每月</strong>发放额度：例如 Business 每月 300 个，付款当天立即发放第一个月。<strong>未使用的额度每月及年末清零，不结转至下月或下年。</strong></li>
@@ -3001,8 +2993,7 @@ info@erpyas.com
 <li>购买新套餐会立即自动取消旧订阅（绝不重复扣费），并从付款当日起开启新的额度与计费周期。</li>
 <li>您已扫描的发票会<strong>安全保存在手机上</strong>，恢复额度后自动继续上传。绝不会丢失。</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>如何升级、换卡、下载收据或取消？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>在本网站上：- <a href="#pricing"><strong>定价</strong></a>可开启新套餐（额度归 0 时也可立即重新购买新套餐，旧订阅会自动取消，绝不重复扣费）。- <a href="#manage-billing"><strong>管理账单</strong></a>会打开安全的 Stripe 账单页面，用于<strong>更新付款卡、下载发票/收据或取消订阅</strong>。如需更换套餐，请先取消当前套餐（立即生效，无按比例折算），再用同一邮箱在<a href="#pricing"><strong>定价</strong></a>页面选择新套餐。 - 或发送邮件至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。</p>
-<p><strong>如需取消</strong>，最简单的方法是在 ERPYAS 应用中：<strong>设置 → 账户和套餐 → 取消套餐</strong>。另见<a href="#refunds">取消与退款</a>。</p>
+<details class="faq-item"><summary><span>如何更换套餐、更新银行卡、下载收据或取消订阅？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>在本网站即可操作：- <strong>额度为 0 时：</strong>直接在<a href="#pricing"><strong>价格</strong></a>下购买任意套餐（或重新购买同一套餐）——新付款完成后旧订阅会自动取消，绝不重复扣费。- <strong>仍有剩余额度时更换套餐：</strong>请先取消当前套餐（在应用内<strong>设置 → 账号与套餐 → 取消套餐</strong>或在<a href="#manage-billing"><strong>管理账单</strong></a>中操作；立即生效且无按比例退款），再使用同一邮箱在<a href="#pricing"><strong>价格</strong></a>下选择新套餐。- <a href="#manage-billing"><strong>管理账单</strong></a>会打开您的安全 Stripe 页面，用于<strong>更新银行卡、下载发票/收据或取消订阅</strong>——或发送邮件至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。</p>
 <p>套餐在这里购买，而不是在应用内。使用<strong>与应用相同的邮箱</strong>购买，套餐会在几秒内自动生效：打开 ERPYAS 就能看到（<strong>设置 → 账户和套餐</strong>）。安装应用前就付款了？用该邮箱登录，套餐已在等您。</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>取消与退款</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>随时可取消：在 ERPYAS 应用（<strong>设置 → 账户与套餐 → 取消套餐</strong>）、本页<a href="#manage-billing">管理账单</a>或发邮件至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。<strong>取消立即生效：</strong>剩余额度立刻清零、访问立即停止，之后不再扣费。</p>
 <p><strong>退款：</strong>已完成的订阅付款<strong>不予退还</strong>（无部分或按比例退款），因为我们已先提供 7 天、5 个额度的免费试用供您体验 ERPYAS。对于经核实的计费错误（如重复扣款或确认取消后仍扣款），我们会及时退款：请先携带 9 位客户服务 ID 发邮件至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。发起无理拒付会立即暂停您的账户，并向 Stripe 和发卡银行提交经验证的登录、同意记录和使用日志。完整说明：<a href="/terms#refunds">条款与退款政策</a>。</p></div></details>
@@ -3015,9 +3006,9 @@ info@erpyas.com
 </ul></div></details>
 <details class="faq-item"><summary><span>它会帮我创建供应商和物料吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会，绝不会。</strong> 您的供应商列表和物料目录完全保持原样。ERPYAS 只有在 100% 确定时才会<em>选择</em>已有记录：</p>
 <ul>
-<li><strong>物料：</strong>仅在与您现有 ERPNext 物料完全匹配时才会关联。否则该行保留打印名称和说明，不关联物料；您稍后可在应用中手动关联。</li>
+<li><strong>物料：</strong>仅在 100% 精确匹配时才自动关联（物料编码、条形码、制造商料号、供应商料号、完全一致的名称，或该供应商此前已提交发票中一致关联的物料）。否则该行保留打印名称，不填物料。<strong>下次自动匹配技巧：</strong>在 <strong>ERPYAS 发件箱（“关联物料”）</strong> 中关联该行，然后在 ERPNext 中点击 <strong>Submit</strong>，这样 ERPYAS 会保留打印行名称并自动关联该供应商后续发票（约 15 分钟缓存刷新）——或在 ERPNext 物料主数据中保存供应商料号。（直接在 ERPNext 网页表格中手选物料会覆盖打印的 <code>Item Name</code>，除非料号已保存在物料中，否则历史自动匹配不会触发。）</li>
 <li><strong>供应商：</strong>仅在 ERPYAS 确认与您现有供应商匹配（或您在应用“供应商”按钮中手动选择）时才会填入。不确定或新供应商会使用占位供应商 <code>Unknown_supplier</code>，并附候选建议搁置待您复核。</li>
-<li>批量上传过程中不会询问任何问题。完成后，一个窗口按供应商把草稿分组，点一下就能修正该供应商的所有草稿（“接受全部建议”、“全部新建”）。</li>
+<li>批量上传期间不会打断询问。完成后一个窗口按供应商分组草稿：一次点击即可全部指定 <code>Unknown_supplier</code>（无需记住供应商时保持供应商列表干净不污染）、全部新建供应商、接受全部建议，或逐一匹配。</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>税费、运费和折扣如何处理？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li>明细行按印刷内容记录。</li>
@@ -3032,7 +3023,7 @@ info@erpyas.com
 <li><strong>借方（默认）</strong>（未选择）使用 ERPNext 自己的默认设置：关联到您某个物料的行使用该物料的默认科目；其他行使用您公司的 <strong>Default Expense Account</strong>。如果您的公司没有设置，ERPYAS 会使用一个费用科目并暂扣草稿，告诉您如何设置默认科目。</li>
 </ol>
 <p>没有暂记科目：每一行都记到真实的科目上。</p></div></details>
-<details class="faq-item"><summary><span>“暂扣待审”是什么意思？（没有暂记科目。）</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>当某些内容需要人来决定时，草稿保留真实科目，并打开 ERPNext 自带的 <strong>Hold Invoice</strong> 开关，原因写在草稿上。例如：- 明细合计与印刷总额不符，- 供应商不确定（<code>Unknown_supplier</code>），- 日期或总额无法识别。</p>
+<details class="faq-item"><summary><span>“暂扣待审”是什么意思？（没有暂记科目。）</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>当需要人工确认时，草稿保留真实科目，并在 Remarks 中标注 <strong>HELD FOR REVIEW</strong> 及标签 <strong>ERPYAS Review</strong>（ERPNext 自带的 Hold 开关仅在提交后生效）。例如：- 明细行之和与打印总额不符，- 供应商不确定（<code>Unknown_supplier</code>），- 日期或总额无法清晰读取。</p>
 <p>在应用中（点击发件箱里的发票）或在 ERPNext 中打开它，按备注修正，解除暂扣，然后照常审批。</p></div></details>
 <details class="faq-item"><summary><span>供应商发来更正版发票怎么办？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 能识别：- 如果原发票仍是草稿，则更新该草稿。- 如果原发票已提交，则创建新草稿并标记待审。</p></div></details>
 <details class="faq-item"><summary><span>如何防止重复？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 会阻止同一张发票出现两次，无论是：- 同一文件，- ERPNext 中已有相同供应商和发票号，- 还是再次扫描的相同发票内容。</p>
@@ -3041,10 +3032,9 @@ info@erpyas.com
 <li>发票一到就<strong>扫描</strong>（一张一张或每批最多 50 张）。</li>
 <li><strong>打开 ERPNext → Buying → Purchase Invoice</strong>，按 <strong>Draft</strong> 筛选。</li>
 <li><strong>核对</strong>每份草稿与所附原件。先查看已暂缓的草稿；暂缓备注会说明原因。</li>
-<li><strong>提交。</strong>ERPYAS 从不提交、付款或删除已提交的单据。这始终由您决定。</li>
+<li><strong>提交（Submit）。</strong>ERPYAS 消除手工录入但绝不取代您的会计——它从不提交、付款或删除已提交单据；一切审批与控制权始终归会计所有。</li>
 </ol></div>
 <details class="faq-item"><summary><span>扫错了发票，能撤销吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可以，在 <strong>24 小时</strong>内：1. 点击底部栏的<strong>发件箱</strong>，打开<strong>24 小时紧急撤销</strong>，点击发票旁的<strong>撤销</strong>，或<strong>回滚全部草稿</strong>。2. 草稿及其附件会从 ERPNext 中删除，您可以重新扫描。已用额度不退还，因为发票已被读取。3. 已经<strong>提交或付款</strong>的发票受到保护，永远不会被删除。</p></div></details>
-<details class="faq-item"><summary><span>可以在多部手机上使用 ERPYAS 吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可以。在每部手机上用<strong>同一个邮箱</strong>登录并连接同一个 ERPNext。所有手机共享该邮箱的套餐、额度和防重复保护，每张草稿都进入同一个 ERPNext。是否共享邮箱由您决定，责任也由您承担。在<strong>发件箱</strong>中点击<strong>所有手机</strong>，可查看过去 3 个月 ERPYAS 从每部手机放入 ERPNext 的内容，以及它们在 ERPNext 中的当前状态（草稿、暂扣待审、已提交、已取消）。列表实时从您的 ERPNext 读取，ERPYAS 不保留副本。仍在等待上传的发票和 24 小时撤销，只保留在扫描它们的那部手机上（<strong>本机</strong>）。</p></div></details>
 <details class="faq-item"><summary><span>仓库里没信号？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>继续扫描。发票在应用的<strong>发件箱</strong>中等待，恢复联网后自动上传，就像 WhatsApp 消息一样。</p></div></details>
 <details class="faq-item"><summary><span>应用中的提示是什么意思？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><table>
 <thead>
@@ -3097,10 +3087,10 @@ info@erpyas.com
 </tr>
 </tbody>
 </table></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="line-chart"></i>老板与 CEO：CEO 模式</h3><details class="faq-item"><summary><span>什么是 CEO 模式？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>老板真正关心的问题，直接从您实时的 ERPNext 账簿中即时得到答案，就在手机上：- 利润表 - 资产负债表 - 现金流 - 现金流预测 - 谁欠我们钱（应收） - 我们欠谁钱（应付） - 营运资金 - 销售漏斗 - 预算与实际 - 分部利润</p>
-<p>先选一个问题，再选期间：<strong>今天、1 个月、3 个月、6 个月或 1 年</strong>。</p><ul><li><strong>利润、现金流、销售、预算和部门利润：</strong>该期间的合计。</li><li><strong>资产负债表、应收应付、营运资金：</strong>今天的数字，加上自期间开始以来的变化。</li><li><strong>现金预测：</strong>根据发票到期日，向前预测整个期间。</li></ul><p>数字针对 ERPYAS 过账发票的那家公司（您 ERPNext 的默认公司）。</p></div></details>
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="line-chart"></i>老板与 CEO：CEO 模式</h3><details class="faq-item"><summary><span>什么是 CEO 模式？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>直接在手机上从您的实时 ERPNext 账簿获取老板最关心的经营答案：- 损益表 - 资产负债表 - 现金流与现金流预测 - 应收账款与应付账款 - 营运资金 - 最高支出（含异常激增提醒） - 销售管道 - 应付增值税</p>
+<p>先选问题，再选周期：<strong>即时（本财年至今实时数据）、上个月、最近 3、6 或 12 个月</strong>。</p><ul><li><strong>利润、现金流、销售、最高支出与增值税：</strong>该时间段内的合计。</li><li><strong>资产负债表、应收应付、营运资金：</strong>今天的数字，加上自期间开始以来的变化。</li><li><strong>现金预测：</strong>根据发票到期日，向前预测整个期间。</li></ul><p>数据对应您在应用中所选的公司。</p></div></details>
 <details class="faq-item"><summary><span>数字可信吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>可信。<strong>AI 从不计算您的财务数字。</strong>每个数字都直接来自您的 ERPNext 账簿，使用标准会计报表，所以您看到的正是账上的数字。</p></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>账户、隐私与安全</h3><details class="faq-item"><summary><span>几个人可以共用一个订阅吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>可以，通过共享一个邮箱。</strong>套餐属于<strong>一个邮箱</strong>（用于登录和付款的 Google 账户）。用该邮箱登录的每个人，无论在多少部手机上，都使用同一个套餐和同一份额度。- 与团队共享邮箱是<strong>您的选择，也是您的责任</strong>：任何拥有该邮箱的人都可以扫描、取消套餐或删除账户。- <strong>一个邮箱 = 一个套餐 = 一个 ERPNext。</strong>套餐绑定到其第一张付费发票所进入的 ERPNext。要使用另一个 ERPNext，请使用另一个拥有自己套餐的邮箱。- 同一 ERPNext 上的另一个邮箱是<strong>独立的客户</strong>，有自己的套餐（在该 ERPNext 上不再有第二次免费试用）。额度绝不会在邮箱之间转移。- 请使用与应用中<strong>相同的邮箱</strong>付款。- 邮箱丢失或更换：请用新邮箱开设新账户。套餐和额度<strong>不会转移</strong>；我们只能取消旧的订阅。</p></div></details>
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>账户、隐私与安全</h3><details class="faq-item"><summary><span>多人可以在多部手机上共用一个订阅吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>可以，通过共享同一邮箱。</strong>一个套餐归属<strong>一个邮箱</strong>（用于登录和付款的 Google 账号）。使用该邮箱在任意数量手机上登录的所有人共享同一套餐、额度和防重保护，且所有草稿都进入同一个 ERPNext。- 与团队共享邮箱是<strong>您的选择与责任</strong>：拥有该邮箱的任何人都可以扫描、取消套餐或删除账号。- 在<strong>发件箱 → 所有手机</strong>中，可查看过去 3 个月内从所有手机发送到 ERPNext 的每张发票及其实时状态（直接从 ERPNext 读取，ERPYAS 不保留副本）。待上传项和 24 小时撤销仅保留在<strong>本机</strong>。- <strong>一个邮箱 = 一个套餐 = 一个 ERPNext。</strong>套餐绑定到第一张付费发票进入的 ERPNext；如需使用另一个 ERPNext，请用另一邮箱购买独立套餐。- 同一 ERPNext 上的另一邮箱视为<strong>独立客户</strong>，需单独订购（不再享有第二次免费试用）。额度不可跨邮箱转移。- 请使用应用内的<strong>同一邮箱</strong>付款。邮箱丢失或更换时请用新邮箱开设新账号（套餐与额度<strong>不可转移</strong>，我们只能取消旧订阅）。</p></div></details>
 <details class="faq-item"><summary><span>我的 ERPNext 密钥存在哪里？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>只存在您的手机上</strong>，由手机的安全硬件密钥库加密。ERPYAS 服务器从不存储它们；每次请求时使用，用完即弃。</p></div></details>
 <details class="faq-item"><summary><span>ERPYAS 会保留我的发票吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不会。</strong> - 发票进入<strong>您自己的 ERPNext</strong>。- 我们只保留运行您账户所需的信息：邮箱、套餐、额度余额和查重指纹（不是单据本身）。- 最多 24 小时，以免重新发送的文件被读取或收费两次：每次上传的答复，以及 ERPNext 未能保存发票时 AI 对它的读取结果。- 为了发现和修复问题：错误和崩溃报告（Error ID、应用版本、手机型号、Android 版本）。绝不包括您的发票、金额或 ERPNext 密钥。服务器日志保留 30 天，崩溃报告保留 90 天。</p></div></details>
 <details class="faq-item"><summary><span>谁会处理这些数据？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
@@ -3111,14 +3101,6 @@ info@erpyas.com
 </ul>
 <p>数据在传输过程中全程加密（HTTPS）。</p></div></details>
 <details class="faq-item"><summary><span>如何登录？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>使用 <strong>Google</strong>（iPhone 上即将支持“通过 Apple 登录”）。会话会安全地保持登录。您随时可以在应用中退出。</p></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="zap"></i>快速问答</h3><div class="faq-intro"><ul>
-<li><strong>有免费试用吗？</strong>有，每个新账户都有：7 天、5 个额度和 CEO 洞察，无需银行卡。</li>
-<li><strong>需要签合同吗？</strong>不需要。按月或按年，随时可在 ERPYAS 应用或<a href="#manage-billing"><em>管理账单</em></a>中取消，或发邮件至 info@erpyas.com。</li>
-<li><strong>能配合我现有的 ERPNext 使用吗？</strong>可以，无需对您的 ERPNext 做任何改动。</li>
-<li><strong>需要 IT 人员吗？</strong>不需要。设置大约 5 分钟。</li>
-<li><strong>它会取代我的会计吗？</strong>不会。它免去录入工作；您的会计保留完全的控制权，并审批一切。</li>
-</ul>
-<p><em>咨询、上手指导或企业大批量：</em><em>info@erpyas.com</em><em> · <a href="https://www.erpyas.com">www.erpyas.com</a></em></p></div></div>
 <p class="text-center text-gray-400 text-sm mt-10">还有问题？发邮件至 <a class="text-cyan-400 underline" href="mailto:info@erpyas.com">info@erpyas.com</a> 或 <button type="button" class="text-cyan-400 underline" onclick='scrollToSection("pricing")'>查看套餐</button>.</p>
 </div>
 </div>

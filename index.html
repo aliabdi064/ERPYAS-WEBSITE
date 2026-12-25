@@ -3004,7 +3004,7 @@ info@erpyas.com
 <p class="text-gray-400">How ERPYAS works, what you can upload, plans and credits, and everything accountants and owners should know. Tap a question to open it.</p>
 </div>
 <div class="faq-wrap">
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>Getting Started (about 5 minutes)</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>First-Time Setup: Generate Your API Keys (30 Seconds)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>Use the search bar (<strong>Ctrl+K</strong> or <strong>Cmd+K</strong>) in ERPNext 16 to open the <strong>User</strong> list and select your integration account.</li><li>Go to the <strong>Settings</strong> tab and expand the <strong>API Access</strong> section.</li><li>Click <strong>Generate Keys</strong>.</li><li><strong>Copy the API Secret immediately</strong> from the popup (it will never be shown again), along with the <strong>API Key</strong> displayed on the form.</li><li>Copy your ERPNext <strong>website address (domain)</strong> from your browser — for example <code>https://yourcompany.frappe.cloud</code> (just the main domain, without <code>/desk/setup/home</code> at the end) — and paste all three into the ERPYAS app.</li></ol></div></details>
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>Getting Started (about 5 minutes)</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>First-Time Setup: Generate Your API Keys (30 Seconds)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>Use the search bar (<strong>Ctrl+K</strong> or <strong>Cmd+K</strong>) in ERPNext 16 to open the <strong>User</strong> list and select an integration user allowed to create Purchase Invoices and read Suppliers, Items and Accounts (set this user's <strong>Language to English</strong>; everyone else in ERPNext may use any language).</li><li>Go to the <strong>Settings</strong> tab and expand the <strong>API Access</strong> section.</li><li>Click <strong>Generate Keys</strong>.</li><li><strong>Copy the API Secret immediately</strong> from the popup (it will never be shown again), along with the <strong>API Key</strong> displayed on the form.</li><li>Copy your ERPNext <strong>website address (domain)</strong> from your browser — for example <code>https://yourcompany.frappe.cloud</code> (just the main domain, without <code>/desk/setup/home</code> at the end) — and paste all three into the ERPYAS app. ERPYAS creates only one placeholder supplier, once: <code>Unknown_supplier</code>.</li></ol></div></details>
 <details class="faq-item"><summary><span>I'm new. How do I start from the very beginning?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
 <p><strong>Step 1: Do you already use ERPNext?</strong> Great, you're ready: go to step 3.</p>
 <p><strong>Step 2: No ERPNext yet? Get it in minutes.</strong> <a href="https://frappe.io/erpnext" target="_blank" rel="noopener">ERPNext</a> is a free, open-source ERP (accounting, buying, selling, stock and more) trusted by thousands of businesses. Its makers, Frappe, host it for you: fast, reliable, backed up and upgraded for you. You only pay for hosting (<a href="https://frappe.io/erpnext/pricing" target="_blank" rel="noopener">see Frappe's pricing</a>):</p>
@@ -3043,16 +3043,6 @@ info@erpyas.com
 <li>A Google account to sign in.</li>
 <li>An <strong>ERPNext</strong> company (version 16) on Frappe Cloud's <strong>$20 / month Servers plan or higher</strong> (strongly recommended), or on ERPNext Cloud. The $5 / month Sites plan is not supported.</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>How do I start?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol>
-<li>Install the ERPYAS app and tap <strong>Continue with Google</strong>.</li>
-<li>Enter your ERPNext address (for example <code>yourcompany.frappe.cloud</code>) and your ERPNext <strong>API Key</strong> and <strong>API Secret</strong>.</li>
-<li>Tap <strong>Connect</strong>. ERPYAS checks the connection, and you're ready to scan.</li>
-</ol>
-<p><strong>Every new account starts with a 7-day free trial</strong> with 5 credits and CEO Insights, automatically. No card needed. To keep going after it, choose a plan at <a href="https://www.erpyas.com">www.erpyas.com</a>.</p></div></details>
-<details class="faq-item"><summary><span>Where do I get the ERPNext API Key and Secret?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>In ERPNext: open your <strong>User</strong> profile → <strong>API Access</strong> → <strong>Generate Keys</strong>.
-- Use a user who is allowed to create Purchase Invoices and read Suppliers, Items and Accounts. ERPYAS creates one supplier only, once: <code>Unknown_supplier</code>.
-- Set this user's <strong>Language to English</strong> (User → Language). Everyone else in ERPNext can use any language. ERPNext writes its messages in this user's language, and ERPYAS reads them to fix small refusals by itself.
-- ERPNext shows the Secret only once, so copy it straight into the app.</p></div></details>
 <details class="faq-item"><summary><span>What language must we use in ERPNext?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Any.</strong> Your bookkeeper and staff can use ERPNext in Chinese, Hindi, Arabic, German, English or any other language, and the ERPYAS app can be in a different language. Only the <strong>user whose API key is in ERPYAS</strong> should be set to <strong>English</strong>. Supplier, item and account names stay exactly as you typed them. What ERPYAS writes on the draft stays English (<code>Printed supplier</code>, <code>Unknown_supplier</code>, the tag "ERPYAS Review"), because ERPYAS reads it back to learn your suppliers and to catch duplicates.</p></div></details>
 <details class="faq-item"><summary><span>Do I need to install anything in ERPNext?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> No plugins, no custom code, no server changes. ERPYAS uses ERPNext's standard, secure API.</p></div></details>
 <details class="faq-item"><summary><span>How do foreign-currency invoices work in ERPNext?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS reads the currency printed on each invoice and automatically matches a Payable account in that currency if one exists in your ERPNext Chart of Accounts. If your company receives invoices in other currencies (for example EUR, USD or CNY in a GBP company), either enable <strong>Allow multi-currency invoices against single party account</strong> in ERPNext (<strong>Accounting → Accounts Settings</strong>) or create a dedicated Payable account per foreign currency. If ERPNext rejects an invoice due to a currency mismatch, the app shows a currency mismatch notice in your Outbox and the page credit is used as normal.</p></div></details></div>
@@ -3094,7 +3084,7 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Which languages and currencies?</strong></td>
-<td>Invoices in any common language and currency; amounts post in your ERPNext company currency. The app is in <strong>English</strong> (the default), <strong>Chinese (Simplified and Traditional), Hindi, Arabic, German, Persian, Spanish, Portuguese (Portugal and Brazil), French, Turkish, Norwegian, Swedish, Serbian (Cyrillic and Latin), Bosnian, Croatian, Thai and Burmese</strong> (Settings → Language, or "Phone language" to follow the phone). The whole app follows the language you choose, the help pages, CEO Chat answers and the reasons a draft is held for review too (ERPNext itself keeps them in English for your bookkeeper); only the sign-in screens are still in English</td>
+<td>Invoices in any common language and currency; amounts post in your ERPNext company currency. The app is in <strong>English</strong> (the default), <strong>Chinese (Simplified and Traditional), Hindi, Arabic, German, Persian, Spanish, Portuguese (Portugal and Brazil), French, Turkish, Norwegian, Swedish, Serbian (Cyrillic and Latin), Bosnian, Croatian, Thai and Burmese</strong> (Settings → Language, or "Phone language" to follow the phone). The whole app follows the language you choose — including sign-in, Help &amp; FAQ, CEO Chat answers and draft hold reasons (ERPNext itself keeps draft notes in English for your bookkeeper)</td>
 </tr>
 </tbody>
 </table>
@@ -3175,8 +3165,7 @@ info@erpyas.com
 - a <strong>duplicate</strong> (for example a new photo of an invoice already in ERPNext),
 - a document <strong>not accepted</strong> (not an invoice, handwritten, unreadable, several invoices in one file),
 - an upload that <strong>fails</strong> (for example when ERPNext, Google Gemini or our servers are unavailable).</p>
-<p>Credits are <strong>not given back</strong>. PDFs over 3 pages are refused on your phone, with no credit used. <strong>Free:</strong> only what the app blocks on your phone before sending, and the app's own automatic re-send of an upload that did not get through. Sending the same file again yourself uses its credits again. You and your accountant are responsible for what you upload.</p></div></details>
-<details class="faq-item"><summary><span>Do I get credits back if I undo an invoice?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong> The <strong>24-hour Undo</strong> (see section 6) removes the draft so you can scan the invoice again, but the credits already used are not returned, because the invoice was already read. Every upload uses its credits as soon as it reaches ERPYAS, even if it fails, the same file sent again too.</p></div></details>
+<p>Credits are <strong>not given back</strong> (including when you use the 24-hour Undo). PDFs over 3 pages are refused on your phone, with no credit used. <strong>Free:</strong> only what the app blocks on your phone before sending, and the app's own automatic re-send of an upload that did not get through. Sending the same file again yourself uses its credits again. You and your accountant are responsible for what you upload.</p></div></details>
 <details class="faq-item"><summary><span>When does my allowance renew?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li><strong>Monthly plans:</strong> on every billing date. Unused credits expire at the end of each month and do not carry over.</li>
 <li><strong>Yearly plans:</strong> you pay once a year at a yearly discount (<strong>up to 2 months free</strong>), and get your credits <strong>every month</strong>: for example 300 a month on Business, the first month as soon as you pay. <strong>Unused credits expire each month and at year end — they do not carry over to the next month or next year.</strong></li>
@@ -3187,12 +3176,10 @@ info@erpyas.com
 <li>Buying a new plan immediately cancels your previous subscription with no double charge and starts your new credits and billing cycle from the payment day.</li>
 <li>Invoices you've already scanned <strong>stay safe on your phone</strong> and continue uploading once you have credits again. Nothing is ever lost.</li>
 </ul></div></details>
-<details class="faq-item"><summary><span>How do I upgrade, change card, download receipts or cancel?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
-- <a href="#pricing"><strong>Pricing</strong></a> lets you start a new plan (or immediately buy a fresh plan when you hit 0 credits — your previous subscription cancels automatically with no double charge).
-- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>update your payment card, download invoices/receipts, or cancel</strong>. To change plans, cancel your current plan first (ends immediately, no prorations) and choose your new plan under <a href="#pricing"><strong>Pricing</strong></a> with the same email.
-
-- Or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
-<p><strong>To cancel</strong>, the easiest way is the ERPYAS app: <strong>Settings → Account &amp; plan → Cancel plan</strong>. See <a href="#refunds">Cancelling and refunds</a>.</p>
+<details class="faq-item"><summary><span>How do I change plan, update card, download receipts or cancel?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Here on our website:
+- <strong>At 0 credits:</strong> buy any plan (or the same plan again) directly under <a href="#pricing"><strong>Pricing</strong></a> — your previous subscription cancels automatically when the new payment completes, with no double charge.
+- <strong>Switching plan while you still have credits:</strong> cancel your current plan first (in the app under <strong>Settings → Account &amp; plan → Cancel plan</strong> or in <a href="#manage-billing"><strong>Manage billing</strong></a>; ends immediately with no prorations), then choose your new plan under <a href="#pricing"><strong>Pricing</strong></a> with the same email.
+- <a href="#manage-billing"><strong>Manage billing</strong></a> opens your secure Stripe billing page to <strong>update your payment card, download invoices/receipts, or cancel</strong> — or email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p>
 <p>Plans are bought here, not in the app. Buy with the <strong>same email you use in the app</strong> and your plan activates automatically within seconds: open ERPYAS and it is there (<strong>Settings → Account &amp; plan</strong>). Paid before installing the app? Sign in with that email and the plan is waiting for you.</p></div></details>
 <details id="refunds" class="faq-item"><summary><span>Cancelling and refunds</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Cancel any time: in the ERPYAS app (<strong>Settings → Account &amp; plan → Cancel plan</strong>), in <a href="#manage-billing">Manage billing</a> here, or by email to <a href="mailto:info@erpyas.com">info@erpyas.com</a>. <strong>Cancelling takes effect immediately:</strong> remaining credits are removed right away, access stops immediately, and you are not charged again.</p>
 <p><strong>Refunds:</strong> completed subscription payments are <strong>non-refundable</strong> (no partial or prorated refunds), because the 7-day free trial with 5 credits is provided to evaluate ERPYAS before paying. We promptly refund verified billing mistakes, such as a duplicate charge or a charge after confirmed cancellation: email <a href="mailto:info@erpyas.com">info@erpyas.com</a> first with your 9-digit Customer Service ID. Filing an unjustified chargeback pauses your account immediately and submits verified login, consent, and usage logs to Stripe and your bank. Full details: <a href="/terms#refunds">Terms &amp; Refund Policy</a>.</p></div></details>
@@ -3205,9 +3192,9 @@ info@erpyas.com
 </ul></div></details>
 <details class="faq-item"><summary><span>Will it create suppliers and items for me?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No, never.</strong> Your supplier list and item catalogue stay exactly as you keep them. ERPYAS only <em>selects</em> an existing record when it is 100% certain:</p>
 <ul>
-<li><strong>Items:</strong> linked only when there is an exact match to one of your existing ERPNext items. Otherwise the line keeps the printed name and description, with no item. You can link it later in the app.</li>
+<li><strong>Items:</strong> linked only on a 100% exact match (Item Code, Barcode, Manufacturer Part No, Supplier Part Number, exact name, or consistent earlier submitted invoices from that supplier). Otherwise the line keeps the printed name with no item. <strong>Tip for automatic matching next time:</strong> link the line inside <strong>ERPYAS Outbox ("Link Item")</strong> and then click <strong>Submit</strong> in ERPNext so ERPYAS preserves the printed line name and auto-links future bills from that supplier (~15-minute cache refresh) — or save the vendor's part code on your ERPNext Item master. (Picking an Item directly inside ERPNext's web table overwrites the printed <code>Item Name</code>, so history recall will not trigger unless the code is saved on the Item.)</li>
 <li><strong>Suppliers:</strong> used only when ERPYAS is certain it matches one of your existing suppliers (or the supplier you pick yourself on the app's Supplier button). Anything uncertain or new gets the placeholder supplier <code>Unknown_supplier</code> and is held for your review with suggested matches.</li>
-<li>Nothing is asked while a batch uploads. Afterwards one window groups the drafts by supplier, and one tap fixes every draft of that supplier ("Accept all suggestions", "Create all new").</li>
+<li>Nothing is asked while a batch uploads. Afterwards one window groups the drafts by supplier: in one tap you can assign <code>Unknown_supplier</code> for all (keeping your supplier list clean without polluting it when you do not need supplier recall), create all new suppliers, accept all suggestions, or match them one by one.</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>How are taxes, shipping and discounts handled?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li>Line items are recorded as printed.</li>
@@ -3222,7 +3209,7 @@ info@erpyas.com
 <li><strong>Debit (Default)</strong> (nothing picked) uses ERPNext's own default: a line linked to one of your items gets that item's default account; any other line gets your company's <strong>Default Expense Account</strong>. If your company has none, ERPYAS uses an expense account and holds the draft, telling you how to set the default.</li>
 </ol>
 <p>There is no suspense account: every line is booked on a real account.</p></div></details>
-<details class="faq-item"><summary><span>What does &quot;held for review&quot; mean? (There is no Suspense account.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>When something needs a human decision, the draft keeps its real accounts and ERPNext's own <strong>Hold Invoice</strong> switch is set, with the reasons written on the draft. For example:
+<details class="faq-item"><summary><span>What does &quot;held for review&quot; mean? (There is no Suspense account.)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>When something needs a human decision, the draft keeps its real accounts and is marked <strong>HELD FOR REVIEW</strong> in its Remarks with the tag <strong>ERPYAS Review</strong> (ERPNext's own Hold switch only works after an invoice is submitted). For example:
 - the lines don't add up to the printed total,
 - the supplier is not certain (<code>Unknown_supplier</code>),
 - a date or the total could not be read.</p>
@@ -3239,13 +3226,12 @@ info@erpyas.com
 <li><strong>Scan</strong> invoices as they arrive (one at a time or in batches of up to 50).</li>
 <li><strong>Open ERPNext → Buying → Purchase Invoice</strong> and filter by <strong>Draft</strong>.</li>
 <li><strong>Review</strong> each draft against the attached original. Check held drafts first; the hold comment says why.</li>
-<li><strong>Submit.</strong> ERPYAS never submits, pays or deletes submitted documents. That stays your decision.</li>
+<li><strong>Submit.</strong> ERPYAS removes manual typing without replacing your accountant — it never submits, pays or deletes submitted documents; your accountant keeps full control and approves everything.</li>
 </ol></div>
 <details class="faq-item"><summary><span>I scanned the wrong invoice. Can I undo it?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes, within <strong>24 hours</strong>:
 1. Tap <strong>Outbox</strong> (bottom bar), open <strong>Emergency 24-hour undo</strong> and tap <strong>Undo</strong> next to an invoice, or <strong>Roll back all</strong>.
 2. The draft and its attachment are removed from ERPNext and you can scan the invoice again. The credit already used is not returned, because the invoice was already read.
 3. Invoices that were already <strong>submitted or paid</strong> are protected and are never deleted.</p></div></details>
-<details class="faq-item"><summary><span>Can we use ERPYAS on several phones?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes. Sign in on each phone with the <strong>same email</strong> and connect the same ERPNext. All phones share that email's plan, credits and duplicate protection, and every draft goes to the same ERPNext. Sharing the email is your choice and your responsibility. In <strong>Outbox</strong>, tap <strong>All phones</strong> to see what ERPYAS put in ERPNext from every phone in the last 3 months, with its status in ERPNext now (Draft, Held for review, Submitted, Cancelled). The list is read live from your ERPNext; ERPYAS keeps no copy. Invoices still waiting to upload, and the 24-hour Undo, stay on the phone that scanned them (<strong>This phone</strong>).</p></div></details>
 <details class="faq-item"><summary><span>No signal in the warehouse?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Keep scanning. Invoices wait in the app's <strong>Outbox</strong> and upload automatically when you're back online, just like WhatsApp messages.</p></div></details>
 <details class="faq-item"><summary><span>What do the app messages mean?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><table>
 <thead>
@@ -3298,25 +3284,23 @@ info@erpyas.com
 </tr>
 </tbody>
 </table></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="line-chart"></i>For CEOs &amp; Owners: CEO Mode</h3><details class="faq-item"><summary><span>What is CEO Mode?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Instant answers to the questions owners actually ask, straight from your live ERPNext books, on your phone:
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="line-chart"></i>For CEOs &amp; Owners: CEO Mode</h3><details class="faq-item"><summary><span>What is CEO Mode?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Instant answers to the executive questions owners actually ask, straight from your live ERPNext books, on your phone:
 - Profit &amp; Loss
 - Balance Sheet
-- Cash Flow
-- Cash-Flow Forecast
-- Who owes us (Receivables)
-- Who we owe (Payables)
+- Cash Flow &amp; Cash-Flow Forecast
+- Who owes us (Receivables) &amp; Who we owe (Payables)
 - Working Capital
+- Top Expenses (with spending-spike alerts)
 - Sales Pipeline
-- Budget vs Actual
-- Profit by Segment</p>
-<p>Pick a question, then a period: <strong>Today, 1 month, 3 months, 6 months or 1 year</strong>.</p><ul><li><strong>Profit, cash flow, sales, budget and profit by department:</strong> totals for that period.</li><li><strong>Balance sheet, money owed to and by you, working capital:</strong> the figure today, plus the change since the start of the period.</li><li><strong>Cash forecast:</strong> looks forward over the period, using invoice due dates.</li></ul><p>Figures are for the company ERPYAS posts invoices into (your ERPNext default company).</p></div></details>
+- VAT Payable</p>
+<p>Pick a question, then a period: <strong>Instant (live fiscal year so far), last month, last 3, 6 or 12 months</strong>.</p><ul><li><strong>Profit, cash flow, sales, top expenses and VAT:</strong> totals for that period.</li><li><strong>Balance sheet, money owed to and by you, working capital:</strong> the figure today, plus the change since the start of the period.</li><li><strong>Cash forecast:</strong> looks forward over the period, using invoice due dates.</li></ul><p>Figures are for the company you chose in the app.</p></div></details>
 <details class="faq-item"><summary><span>Can I trust the numbers?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Yes. <strong>AI never calculates your financial figures.</strong> Every number comes directly from your ERPNext ledger using standard accounting reports, so what you see is exactly what your books say.</p></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>Accounts, Privacy &amp; Security</h3><details class="faq-item"><summary><span>Can several people use one subscription?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Yes, by sharing one email.</strong> A plan belongs to <strong>one email</strong> (the Google account used to sign in and to pay). Everyone who signs in with that email, on any number of phones, uses the same plan and credits.
+<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="shield-check"></i>Accounts, Privacy &amp; Security</h3><details class="faq-item"><summary><span>Can several people use one subscription on several phones?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Yes, by sharing one email.</strong> A plan belongs to <strong>one email</strong> (the Google account used to sign in and to pay). Everyone who signs in with that email, on any number of phones, shares the same plan, credits and duplicate protection, and every draft goes to the same ERPNext.
 - Sharing the email with your team is <strong>your choice and your responsibility</strong>: anyone who has it can scan, cancel the plan or delete the account.
+- In <strong>Outbox → All phones</strong>, you see every invoice ERPYAS sent to ERPNext from all phones in the last 3 months with its live status (read directly from ERPNext; ERPYAS keeps no copy). Waiting uploads and the 24-hour Undo stay on <strong>This phone</strong>.
 - <strong>One email = one plan = one ERPNext.</strong> The plan is linked to the ERPNext where its first paid invoice goes. To use another ERPNext, use another email with its own plan.
 - Another email on the same ERPNext is a <strong>separate customer</strong> with its own plan (no second free trial there). Credits never move between emails.
-- Pay with the <strong>same email</strong> you use in the app.
-- Lost or changed email: open a new account with the new email. Plans and credits are <strong>not transferred</strong>; we can only cancel the old subscription.</p></div></details>
+- Pay with the <strong>same email</strong> you use in the app. Lost or changed email: open a new account with the new email (plans and credits are <strong>not transferred</strong>; we can only cancel the old subscription).</p></div></details>
 <details class="faq-item"><summary><span>Where are my ERPNext keys stored?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Only on your phone</strong>, encrypted by the phone's secure hardware keystore. ERPYAS servers never store them; they're used for each request and then discarded.</p></div></details>
 <details class="faq-item"><summary><span>Does ERPYAS keep my invoices?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>No.</strong>
 - Invoices go to <strong>your own ERPNext</strong>.
@@ -3331,14 +3315,6 @@ info@erpyas.com
 </ul>
 <p>Data is encrypted in transit (HTTPS) end to end.</p></div></details>
 <details class="faq-item"><summary><span>How do I sign in?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>With <strong>Google</strong> (on iPhone, Sign in with Apple is coming). Sessions stay signed in securely. You can sign out any time from the app.</p></div></details></div>
-<div class="faq-group"><h3 class="faq-group-title"><i data-lucide="zap"></i>Quick Answers</h3><div class="faq-intro"><ul>
-<li><strong>Free trial?</strong> Yes, for every new account: 7 days, 5 credits and CEO Insights, no card.</li>
-<li><strong>Contract?</strong> No. Monthly or yearly, cancel any time in the ERPYAS app, in <a href="#manage-billing"><em>Manage billing</em></a> or by email to info@erpyas.com.</li>
-<li><strong>Works with my existing ERPNext?</strong> Yes, with no changes to your ERPNext.</li>
-<li><strong>Do I need an IT person?</strong> No. Setup takes about 5 minutes.</li>
-<li><strong>Does it replace my accountant?</strong> No. It removes the typing; your accountant keeps full control and approves everything.</li>
-</ul>
-<p><em>Questions, onboarding or enterprise volumes: </em><em>info@erpyas.com</em><em> · <a href="https://www.erpyas.com">www.erpyas.com</a></em></p></div></div>
 <p class="text-center text-gray-400 text-sm mt-10">Still have a question? Email <a class="text-cyan-400 underline" href="mailto:info@erpyas.com">info@erpyas.com</a> or <button type="button" class="text-cyan-400 underline" onclick='scrollToSection("pricing")'>see the plans</button>.</p>
 </div>
 </div>
