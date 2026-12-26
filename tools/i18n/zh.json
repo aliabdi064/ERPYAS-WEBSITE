@@ -682,7 +682,20 @@
     "Scroll down to the <0>Fetch From</0> section (where it shows <1>supplier.supplier_name</1>).": "向下滚动到 <0>Fetch From</0> 部分（显示 <1>supplier.supplier_name</1> 的位置）。",
     "Check <0>Fetch on Save if Empty</0> (<1>fetch_if_empty</1>).": "勾选 <0>Fetch on Save if Empty</0>（<1>fetch_if_empty</1>）。",
     "Click <0>Update</0> and reload the page.": "点击 <0>Update</0> 并刷新页面。",
-    "<0>Note:</0> When you reassign a supplier inside ERPYAS Outbox, the new catalogue name updates automatically. If you change <1>Supplier</1> manually inside ERPNext's web form later, clear <2>Supplier Name</2> so ERPNext refreshes it.": "<0>提示：</0>在 ERPYAS Outbox 中重新指定供应商时，新的目录名称会自动更新。如果之后您在 ERPNext 网页表单中手动更改 <1>Supplier</1>，请清空 <2>Supplier Name</2> 以便 ERPNext 重新刷新。"
+    "<0>Note:</0> When you reassign a supplier inside ERPYAS Outbox, the new catalogue name updates automatically. If you change <1>Supplier</1> manually inside ERPNext's web form later, clear <2>Supplier Name</2> so ERPNext refreshes it.": "<0>提示：</0>在 ERPYAS Outbox 中重新指定供应商时，新的目录名称会自动更新。如果之后您在 ERPNext 网页表单中手动更改 <1>Supplier</1>，请清空 <2>Supplier Name</2> 以便 ERPNext 重新刷新。",
+    "Strict Accounting Guardrails": "严格的会计护栏",
+    "Every invoice lands as a verified ERPNext Draft — ERPYAS never auto-submits, never triggers payments, and enforces 3-layer duplicate protection before posting.": "每张发票均以经核验的 ERPNext 草稿形式进入系统——ERPYAS 从不自动提交，从不触发付款，并在过账前强制执行 3 层防重保护。",
+    "Production-Grade Engineering": "生产级工程架构",
+    "Stateless Google Cloud serverless architecture with strict schema validation, deterministic accounting checks, and zero third-party AI training on your invoices.": "采用无状态 Google Cloud 无服务器架构，配备严格的 Schema 校验、确定性会计核验，且绝不使用您的发票进行任何第三方 AI 训练。",
+    "Zero ERPNext Modification": "零 ERPNext 改动",
+    "Connects in minutes with no custom plugins or form overrides — your standard ERPNext permissions, roles, and audit trails stay completely clean.": "几分钟内即可完成连接，无需自定义插件或表单覆写——您标准的 ERPNext 权限、角色和审计追踪始终保持完全整洁。",
+    "<0/> <1>Zero Engineering Overhead</1>": "<0/> <1>零工程负担</1>",
+    "Upgrade Your ERPNext Operations Without the Engineering Overhead": "全面升级您的 ERPNext 运营，无需承担工程开发负担",
+    "Building custom invoice automation and mobile tools in-house drains months of developer time, inflates upfront costs, and leaves your team stuck maintaining fragile code. ERPYAS gives your business an immediate, low-risk operational upgrade—delivering a complete end-to-end workflow transformation from £8.50 ($9.90) a month with zero coding or server setup.": "自建定制化的发票自动化和移动端工具不仅耗费数月开发人力、推高前期投入，还会让团队长期深陷脆弱代码的维护泥潭。ERPYAS 为您的企业带来立即可用、低风险的运营升级——每月仅需 £8.50 ($9.90) 起，无需编写代码或配置服务器，即可实现完整的端到端工作流转型。",
+    "<0></0><1><2>Cut Engineering Risk to Zero:</2> Bypass custom Frappe development, API maintenance, and AI prompt tuning with a plug-and-play layer that connects in minutes.</1>": "<0></0><1><2>将工程风险降至零：</2>借助几分钟即可接入的即插即用层，彻底省去自定义 Frappe 开发、API 维护与 AI 提示词调优。</1>",
+    "<0></0><1><2>Shift from Data Entry to Strategic Review:</2> Replace repetitive, multi-step desktop keying with instant mobile and batch capture—turning raw supplier bills into audit-ready drafts while your finance team focuses purely on verification and sign-off.</1>": "<0></0><1><2>从手工录入转向战略复核：</2>用即时的移动端与批量采集取代繁琐的多步骤桌面键入——将原始供应商账单直接转化为可供审计的草稿，让您的财务团队专注于核验与签批。</1>",
+    "<0></0><1><2>Built for Real-World Operations:</2> Keep floor staff moving even in offline dead zones, protect your master data from messy duplicates, and give leadership instant, verified ledger visibility on the go.</1>": "<0></0><1><2>为真实业务运营打造：</2>即便身处无信号的离线盲区，一线员工也能顺畅作业；保护您的主数据免受杂乱重复记录的污染，并让管理层随时随地实时掌握经核验的账簿动态。</1>",
+    "<0>Make the smart operational move:</0> Start your 7-day free trial (no card required) and modernize your ERPNext workflow today.": "<0>迈出明智的运营升级步伐：</0>立即开始 7 天免费试用（无需绑卡），即刻让您的 ERPNext 工作流迈向现代化。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

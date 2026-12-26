@@ -2143,6 +2143,136 @@ header .grid.grid-cols-2 > .glass-card > div:first-child {
   color: #3730a3 !important;
 }
 
+/* ── Global Compliance & Engineering Overhead (#compliance) ─────────────── */
+#compliance .compliance-guardrail-item {
+  background: #ffffff !important;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 14px !important;
+  padding: 0.9rem 1.05rem !important;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04) !important;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+#compliance .compliance-guardrail-icon {
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 10px;
+  background: #eef2ff !important;
+  border: 1px solid #c7d2fe !important;
+  color: #3730a3 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+#compliance .compliance-guardrail-icon svg,
+#compliance .compliance-guardrail-icon i {
+  color: #3730a3 !important;
+}
+#compliance .compliance-guardrail-title {
+  color: #0f172a !important;
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  margin-bottom: 0.2rem;
+}
+#compliance .compliance-guardrail-desc {
+  color: #475569 !important;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+#compliance .compliance-obsidian-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px !important;
+  padding: 2rem !important;
+  background: linear-gradient(155deg, #0b1120 0%, #0f172a 58%, #162038 100%) !important;
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 24px 56px -20px rgba(15, 23, 42, 0.36), 0 4px 12px rgba(15, 23, 42, 0.12) !important;
+}
+#compliance .compliance-obsidian-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, #06b6d4 0%, #4f46e5 55%, #7c3aed 100%);
+}
+#compliance .compliance-obsidian-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  background: rgba(99, 102, 241, 0.18) !important;
+  border: 1px solid rgba(165, 180, 252, 0.35) !important;
+  color: #c7d2fe !important;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+#compliance .compliance-obsidian-title {
+  color: #ffffff !important;
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.28;
+  margin-bottom: 0.85rem;
+}
+#compliance .compliance-obsidian-lead {
+  color: #cbd5e1 !important;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-bottom: 1.35rem;
+}
+#compliance .compliance-obsidian-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.4rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+#compliance .compliance-obsidian-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  color: #cbd5e1 !important;
+  font-size: 0.87rem;
+  line-height: 1.58;
+}
+#compliance .compliance-obsidian-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: #38bdf8 !important;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.18);
+  flex-shrink: 0;
+  margin-top: 0.48rem;
+}
+#compliance .compliance-obsidian-list strong {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+#compliance .compliance-obsidian-cta {
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(165, 180, 252, 0.25) !important;
+  border-inline-start: 3px solid #38bdf8 !important;
+  color: #e2e8f0 !important;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+#compliance .compliance-obsidian-cta strong {
+  color: #7dd3fc !important;
+  font-weight: 700;
+}
+
 /* ── Executive CEO Co-Pilot (#copilot) — Clean Light CFO Dashboard ──────── */
 #copilot .bg-\[\#0A0A0A\],
 #copilot .bg-\[\#0A0A0A\]\/70,
@@ -4175,7 +4305,7 @@ document.addEventListener("DOMContentLoaded", function() {
 <div class="geo-shape-hex top-24 right-16 opacity-45" aria-hidden="true"></div>
 <div class="geo-shape-cube bottom-20 left-20 opacity-50" aria-hidden="true"></div>
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-14 items-start">
 <div>
 <div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-950/80 rounded-full text-xs font-mono font-bold tracking-widest text-emerald-400 mb-4 border border-emerald-500/40 shadow-lg shadow-emerald-500/20">
 <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> ARKITEKTUR KLAR FOR SOC2 OG GDPR
@@ -4186,6 +4316,44 @@ document.addEventListener("DOMContentLoaded", function() {
 <p class="text-gray-300 text-base mb-8 leading-relaxed">
 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> bruker din ERPNext som eneste regnskapsmessige sannhetskilde. Vi håndhever en streng <strong>Null-lagring Personvern</strong>-modell – sensitive leverandørfakturaer leveres direkte som utkast i ERPNext og lagres aldri på våre servere.
 </p>
+<div class="space-y-3.5">
+<div class="compliance-guardrail-item">
+<div class="compliance-guardrail-icon"><i data-lucide="shield-alert" class="w-4 h-4"></i></div>
+<div>
+<h3 class="compliance-guardrail-title">Strenge sikkerhetsmekanismer for regnskap</h3>
+<p class="compliance-guardrail-desc">Hver faktura lander som et bekreftet ERPNext-utkast – ERPYAS sender aldri inn automatisk, utløser aldri betalinger og håndhever duplikatbeskyttelse i 3 lag før bokføring.</p>
+</div>
+</div>
+<div class="compliance-guardrail-item">
+<div class="compliance-guardrail-icon"><i data-lucide="cpu" class="w-4 h-4"></i></div>
+<div>
+<h3 class="compliance-guardrail-title">Produksjonsklar ingeniørkunst</h3>
+<p class="compliance-guardrail-desc">Tilstandsløs, serverløs arkitektur i Google Cloud med streng skjemavalidering, deterministiske regnskapskontroller og null trening av tredjeparts-AI på fakturaene dine.</p>
+</div>
+</div>
+<div class="compliance-guardrail-item">
+<div class="compliance-guardrail-icon"><i data-lucide="lock" class="w-4 h-4"></i></div>
+<div>
+<h3 class="compliance-guardrail-title">Null endringer i ERPNext</h3>
+<p class="compliance-guardrail-desc">Kobles til på få minutter uten tilpassede utvidelser eller skjemaoverstyringer – dine standard tillatelser, roller og revisjonsspor i ERPNext forblir helt rene.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="compliance-obsidian-card">
+<div class="compliance-obsidian-eyebrow">
+<i data-lucide="layers" class="w-3.5 h-3.5"></i> <span>Null utviklingsbyrde</span>
+</div>
+<h3 class="compliance-obsidian-title">Oppgrader ERPNext-driften uten utviklingsbyrden</h3>
+<p class="compliance-obsidian-lead">Å bygge egen fakturaautomatisering og egne mobilverktøy internt sluker måneder med utviklertid, blåser opp oppstartskostnadene og binder teamet ditt til vedlikehold av sårbar kode. ERPYAS gir bedriften en umiddelbar, operasjonell oppgradering med lav risiko – en komplett ende-til-ende-fornyelse av arbeidsflyten fra £8.50 ($9.90) i måneden, helt uten koding eller serveroppsett.</p>
+<ul class="compliance-obsidian-list">
+<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>Kutt utviklingsrisikoen til null:</strong> Unngå skreddersydd Frappe-utvikling, API-vedlikehold og finjustering av AI-prompter med et plug-and-play-lag som kobles til på få minutter.</span></li>
+<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>Gå fra dataregistrering til strategisk kontroll:</strong> Erstatt gjentakende inntasting i flere trinn på PC med umiddelbar mobil- og bunkeskanning – gjør rå leverandørfakturaer om til revisjonsklare utkast mens økonomiteamet fokuserer utelukkende på kontroll og godkjenning.</span></li>
+<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>Bygd for reell drift:</strong> Hold medarbeiderne på gulvet i gang selv i dødsoner uten dekning, beskytt grunndataene dine mot rotete duplikater og gi ledelsen umiddelbar, bekreftet innsikt i hovedboken på farten.</span></li>
+</ul>
+<div class="compliance-obsidian-cta">
+<strong>Ta det smarte operasjonelle grepet:</strong> Start din 7-dagers gratis prøveperiode (uten krav om kort) og moderniser ERPNext-arbeidsflyten din i dag.
+</div>
 </div>
 </div>
 </div>
