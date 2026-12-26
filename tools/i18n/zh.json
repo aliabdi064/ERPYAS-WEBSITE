@@ -674,7 +674,15 @@
     "Updates <0>Stock Ledger, inventory valuation, VAT, and Accounts Payable in one single step</0> when <1>Update Stock</1> is ticked on the Purchase Invoice (where Buying Settings permit).": "在采购发票上勾选 <1>Update Stock</1> 时（在采购设置允许的情况下），<0>一步同步更新库存总账、存货估价、增值税和应付账款</0>。",
     "Updating Stock (No Receipt Needed)": "更新库存（无需收货单）",
     "Who It Fits": "适用对象",
-    "Works on standard Android smartphones with an <0>Offline-First Outbox</0> (queue scans with zero signal; auto-syncs on reconnect), <1>multi-company switching</1>, <2>20 languages</2>, and live multi-phone visibility.": "支持普通 Android 智能手机，内置<0>离线优先发件箱</0>（无信号时照常排队扫描，恢复联网自动同步）、<1>多公司切换</1>、<2>20 种语言</2>以及多手机实时协同可见。"
+    "Works on standard Android smartphones with an <0>Offline-First Outbox</0> (queue scans with zero signal; auto-syncs on reconnect), <1>multi-company switching</1>, <2>20 languages</2>, and live multi-phone visibility.": "支持普通 Android 智能手机，内置<0>离线优先发件箱</0>（无信号时照常排队扫描，恢复联网自动同步）、<1>多公司切换</1>、<2>20 种语言</2>以及多手机实时协同可见。",
+    "<0>Essential One-Time ERPNext Setting (Strongly Recommended — 15 Seconds): Show Printed Seller Names on <1>Unknown_supplier</1> Drafts</0>": "<0>重要的一次性 ERPNext 设置（强烈推荐 — 15 秒）：在 <1>Unknown_supplier</1> 草稿中显示发票上的真实供应商名称</0>",
+    "Because ERPYAS never modifies your ERPNext forms or pollutes your Supplier list, drafts for new or unmatched vendors are grouped under <0>Unknown_supplier</0>. Without this one-time setting, ERPNext shows every unmatched draft as <1>Unknown_supplier</1> in your Purchase Invoice list, forcing you to open invoices one by one to see who sent them. Turn this checkbox on once so ERPNext shows each invoice's <2>real printed seller name</2> directly in your Purchase Invoice list while keeping your Supplier catalogue completely clean:": "由于 ERPYAS 从不修改您的 ERPNext 表单，也不会污染您的供应商主数据，新供应商或未完全匹配的草稿会统一归类在 <0>Unknown_supplier</0> 下。如果不开启此一次性设置，ERPNext 会在采购发票列表中将所有未匹配草稿都显示为 <1>Unknown_supplier</1>，您不得不逐一打开才能知道是谁开的票。只需勾选一次此选项，ERPNext 就会在采购发票列表中直接显示每张发票的<2>真实印刷供应商名称</2>，同时保持供应商目录绝对整洁：",
+    "Open <0>Customize Form</0> (using <1>Ctrl+K</1> or <2>Cmd+K</2>) and select <3>Purchase Invoice</3>.": "打开 <0>Customize Form</0>（使用 <1>Ctrl+K</1> 或 <2>Cmd+K</2>），选择 <3>Purchase Invoice</3>。",
+    "In the <0>Fields</0> table, expand the <1>Supplier Name</1> (<2>supplier_name</2>) field.": "在 <0>Fields</0> 表格中，展开 <1>Supplier Name</1>（<2>supplier_name</2>）字段。",
+    "Scroll down to the <0>Fetch From</0> section (where it shows <1>supplier.supplier_name</1>).": "向下滚动到 <0>Fetch From</0> 部分（显示 <1>supplier.supplier_name</1> 的位置）。",
+    "Check <0>Fetch on Save if Empty</0> (<1>fetch_if_empty</1>).": "勾选 <0>Fetch on Save if Empty</0>（<1>fetch_if_empty</1>）。",
+    "Click <0>Update</0> and reload the page.": "点击 <0>Update</0> 并刷新页面。",
+    "<0>Note:</0> When you reassign a supplier inside ERPYAS Outbox, the new catalogue name updates automatically. If you change <1>Supplier</1> manually inside ERPNext's web form later, clear <2>Supplier Name</2> so ERPNext refreshes it.": "<0>提示：</0>在 ERPYAS Outbox 中重新指定供应商时，新的目录名称会自动更新。如果之后您在 ERPNext 网页表单中手动更改 <1>Supplier</1>，请清空 <2>Supplier Name</2> 以便 ERPNext 重新刷新。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",
