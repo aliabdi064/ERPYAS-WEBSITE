@@ -1417,7 +1417,6 @@ section[id] {
 #architecture,
 #showcase,
 #roi-calculator,
-#compliance,
 #faq {
   background-color: #f8fafc !important;
 }
@@ -2144,6 +2143,9 @@ header .grid.grid-cols-2 > .glass-card > div:first-child {
 }
 
 /* ── Global Compliance & Engineering Overhead (#compliance) ─────────────── */
+#compliance {
+  scroll-margin-top: 6rem;
+}
 #compliance .compliance-guardrail-item {
   background: #ffffff !important;
   border: 1px solid #cbd5e1 !important;
@@ -2271,79 +2273,6 @@ header .grid.grid-cols-2 > .glass-card > div:first-child {
 #compliance .compliance-obsidian-cta strong {
   color: #7dd3fc !important;
   font-weight: 700;
-}
-
-/* ── Executive CEO Co-Pilot (#copilot) — Clean Light CFO Dashboard ──────── */
-#copilot .bg-\[\#0A0A0A\],
-#copilot .bg-\[\#0A0A0A\]\/70,
-#copilot .bg-\[\#0A0A0A\]\/40 {
-  background: #ffffff !important;
-}
-#copilot .lg\:col-span-5 {
-  background: #f8fafc !important;
-  border-color: var(--border) !important;
-}
-#copilot .lg\:col-span-7 {
-  background: #ffffff !important;
-}
-#copilot .query-btn.active {
-  background: var(--ink) !important;
-  color: #ffffff !important;
-  border: 1px solid var(--ink) !important;
-}
-#copilot .query-btn:not(.active) {
-  background: #ffffff !important;
-  color: var(--ink-body) !important;
-  border: 1px solid var(--border-strong) !important;
-}
-#copilot .query-btn:not(.active):hover {
-  background: #f1f5f9 !important;
-  color: var(--ink) !important;
-}
-#copilot #user-bubble > div:first-child {
-  background: var(--ink) !important;
-  color: #ffffff !important;
-}
-#copilot #chat-messages .bg-white\/5 {
-  background: #ffffff !important;
-  border: 1px solid var(--border) !important;
-  color: var(--ink-body) !important;
-}
-#copilot #chat-input {
-  background: #ffffff !important;
-  border: 1px solid var(--border-strong) !important;
-  color: var(--ink) !important;
-}
-#copilot #chat-input::placeholder {
-  color: var(--ink-subtle) !important;
-}
-#copilot #chat-input:focus {
-  border-color: var(--accent) !important;
-  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
-}
-#copilot #widget-kpi-grid > div {
-  background: #f8fafc !important;
-  border: 1px solid var(--border-card) !important;
-}
-#copilot #widget-kpi-grid .font-mono.font-black,
-#copilot #widget-kpi-grid .text-2xl {
-  font-variant-numeric: tabular-nums;
-  color: var(--ink) !important;
-}
-#copilot #widget-table-container .font-mono.font-bold {
-  color: var(--ink) !important;
-  font-variant-numeric: tabular-nums;
-}
-#copilot #widget-table-container {
-  background: #ffffff !important;
-  border: 1px solid var(--border-card) !important;
-}
-#copilot #widget-table-container .grid.text-gray-400 {
-  background: #f8fafc !important;
-  color: var(--ink-muted) !important;
-}
-#copilot #widget-table-container .hover\:bg-white\/5:hover {
-  background: #f8fafc !important;
 }
 
 /* ── Mobile Edge Showcase (#showcase) ───────────────────────────────────── */
@@ -2937,7 +2866,7 @@ footer nav[aria-label="Legal"] ul {
 </div>
 <div class="ledger-track"></div>
 <div class="ledger-item" data-section="copilot">
-<div class="ledger-dot-wrap"><div class="ledger-dot"></div><span class="ledger-label">AI को-पायलट</span></div>
+<div class="ledger-dot-wrap"><div class="ledger-dot"></div><span class="ledger-label">हम क्यों</span></div>
 </div>
 <div class="ledger-track"></div>
 <div class="ledger-item" data-section="showcase">
@@ -2950,10 +2879,6 @@ footer nav[aria-label="Legal"] ul {
 <div class="ledger-track"></div>
 <div class="ledger-item" data-section="pricing">
 <div class="ledger-dot-wrap"><div class="ledger-dot"></div><span class="ledger-label">कीमतें</span></div>
-</div>
-<div class="ledger-track"></div>
-<div class="ledger-item" data-section="compliance">
-<div class="ledger-dot-wrap"><div class="ledger-dot"></div><span class="ledger-label">भरोसा</span></div>
 </div>
 <div class="ledger-track"></div>
 <div class="ledger-item" data-section="roadmap">
@@ -2981,7 +2906,7 @@ footer nav[aria-label="Legal"] ul {
 <div class="hidden lg:flex items-center space-x-1 font-medium text-sm text-gray-300">
 <button type="button" onclick='scrollToSection("capabilities")' class="px-3.5 py-2 rounded-lg hover:text-white hover:bg-white/10 transition-all">क्षमताएँ</button>
 <button type="button" onclick='scrollToSection("copilot")' class="px-3.5 py-2 rounded-lg hover:text-white hover:bg-white/10 transition-all flex items-center gap-1.5">
-<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span> AI को-पायलट
+<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span> हम क्यों
 </button>
 <button type="button" onclick='scrollToSection("showcase")' class="px-3.5 py-2 rounded-lg hover:text-white hover:bg-white/10 transition-all">मोबाइल ऐप</button>
 <button type="button" onclick='scrollToSection("pricing")' class="px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all font-semibold flex items-center gap-1.5">
@@ -3011,7 +2936,7 @@ footer nav[aria-label="Legal"] ul {
 </div>
 <div id="mobile-menu" class="hidden lg:hidden border-b border-white/10 bg-[#030712]/95 backdrop-blur-2xl px-4 pt-3 pb-6 space-y-2">
 <button type="button" onclick='scrollToSection("capabilities")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400">क्षमताएँ</button>
-<button type="button" onclick='scrollToSection("copilot")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400">AI को-पायलट</button>
+<button type="button" onclick='scrollToSection("copilot")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400">हम क्यों</button>
 <button type="button" onclick='scrollToSection("showcase")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400">मोबाइल ऐप</button>
 <button type="button" onclick='scrollToSection("pricing")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-semibold text-cyan-400 hover:bg-cyan-500/10 bg-cyan-950/20 border border-cyan-500/30 flex items-center justify-between">
 <span>कीमतें</span> <span class="text-xs px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 font-mono">1-क्लिक प्लान</span>
@@ -3694,134 +3619,54 @@ AI मॉडल गलती कर सकते हैं। <span class="text-
 लीडर्स 100 पेजों के उलझे ERP मेन्यू नहीं खंगालते। एक सवाल और अवधि चुनें, और ERPYAS सीधे आपकी लाइव ERPNext बहियों से सत्यापित वित्तीय उत्तर लाता है — AI के किसी गणितीय अनुमान के बिना।
 </p>
 </div>
-<div class="glass-card rounded-3xl border border-white/10 shadow-2xl overflow-hidden max-w-6xl mx-auto">
-<div class="px-6 py-4 bg-[#0A0A0A] border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
-<div class="flex items-center gap-3">
-<div class="w-9 h-9 rounded-xl bg-violet-600/20 border border-violet-500/40 flex items-center justify-center">
-<i data-lucide="bot" class="w-5 h-5 text-violet-400"></i>
-</div>
+<div id="compliance" class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-14 items-start">
 <div>
-<div class="text-sm font-bold text-white flex items-center gap-2">
-<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> CEO इनसाइट्स <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-emerald-950 text-emerald-300 border border-emerald-800/50">ऑनलाइन • ERPNext जुड़ा है</span>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-950/80 rounded-full text-xs font-mono font-bold tracking-widest text-emerald-400 mb-4 border border-emerald-500/40 shadow-lg shadow-emerald-500/20">
+<i data-lucide="shield-check" class="w-3.5 h-3.5"></i> SOC2 और GDPR के लिए तैयार आर्किटेक्चर
 </div>
-<div class="text-xs text-gray-400 font-mono">ERPNext कोर • मल्टी-टेनेंट विभाजन</div>
-</div>
-</div>
-<div class="flex items-center gap-2">
-<span class="text-xs text-gray-400 font-medium hidden sm:inline">प्रबंधन का सवाल आज़माएँ:</span>
-<div class="flex gap-1.5 overflow-x-auto">
-<button type="button" onclick='runQuery("cashflow")' class="query-btn active px-3.5 py-1.5 text-xs rounded-xl font-medium bg-brand-600 text-white transition-colors">
-कैश फ़्लो और देनदारियाँ
-</button>
-<button type="button" onclick='runQuery("invoices")' class="query-btn px-3.5 py-1.5 text-xs rounded-xl font-medium bg-white/5 text-gray-300 hover:text-white hover:bg-white/10 border border-white/10 transition-colors">
-लंबित इनवॉइस
-</button>
-<button type="button" onclick='runQuery("tax")' class="query-btn px-3.5 py-1.5 text-xs rounded-xl font-medium bg-white/5 text-gray-300 hover:text-white hover:bg-white/10 border border-white/10 transition-colors">
-VAT और टैक्स पूर्वानुमान
-</button>
-</div>
-</div>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-12 min-h-[500px]">
-<div class="lg:col-span-5 p-6 bg-[#0A0A0A]/70 border-r border-white/10 flex flex-col justify-between">
-<div class="space-y-4 overflow-y-auto max-h-[420px] pr-2" id="chat-messages">
-<div class="flex items-start gap-3">
-<div class="w-7 h-7 rounded-lg bg-violet-600/30 flex items-center justify-center flex-shrink-0 text-violet-300">
-<i data-lucide="sparkles" class="w-4 h-4"></i>
-</div>
-<div class="p-3.5 rounded-2xl rounded-tl-none bg-white/5 border border-white/10 text-xs text-gray-200 leading-relaxed">
-नमस्ते Alireza। मैं सीधे आपके Frappe लेजर से जुड़ा हूँ। आप कौन-सा वित्तीय या परिचालन सवाल हल करना चाहेंगे?
-</div>
-</div>
-<div class="flex items-start gap-3 justify-end" id="user-bubble">
-<div class="p-3.5 rounded-2xl rounded-tr-none bg-brand-600 text-white text-xs leading-relaxed max-w-[85%] font-medium">
-"हमारे मौजूदा कैश फ़्लो, देय खातों और सबसे बड़ी 3 सप्लायर देनदारियों का तुरंत सारांश दो।"
-</div>
-<div class="w-7 h-7 rounded-lg bg-blue-500/20 flex items-center justify-center flex-shrink-0 text-blue-300">
-<i data-lucide="user" class="w-4 h-4"></i>
-</div>
-</div>
-<div class="flex items-start gap-3" id="ai-response-bubble">
-<div class="w-7 h-7 rounded-lg bg-violet-600/30 flex items-center justify-center flex-shrink-0 text-violet-300">
-<i data-lucide="bot" class="w-4 h-4"></i>
-</div>
-<div class="space-y-2 max-w-[85%]">
-<div class="p-3.5 rounded-2xl rounded-tl-none bg-white/5 border border-white/10 text-xs text-gray-200 leading-relaxed" id="ai-response-text">
-लाइव बैलेंस सीधे आपके ERPNext लेजर से पढ़े गए। बिना किसी AI गणितीय अनुमान के सत्यापित सारांश दाईं ओर दिखाया गया है।
-</div>
-<div class="flex items-center gap-2 text-[10px] font-mono text-gray-400">
-<span class="text-emerald-400 flex items-center gap-1"> <i data-lucide="check-check" class="w-3 h-3"></i> ERPNext से सत्यापित </span> <span>•</span> <span>लाइव लेजर</span>
-</div>
-</div>
-</div>
-</div>
-<div class="pt-4 border-t border-slate-800 mt-4">
-<form onsubmit="event.preventDefault(),sendCustomQuery()" class="relative">
-<input type="text" id="chat-input" placeholder="अपना सवाल लिखें (जैसे 'बिना आवंटन वाले PO दिखाओ')..." class="w-full pl-4 pr-12 py-3 rounded-xl bg-white/5 border border-white/15 text-xs text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400">
-<button type="submit" class="absolute right-2.5 top-2.5 p-1.5 rounded-lg bg-brand-600 text-white hover:bg-brand-500 transition-colors" aria-label="सवाल भेजें">
-<i data-lucide="arrow-right" class="w-4 h-4"></i>
-</button>
-</form>
-</div>
-</div>
-<div class="lg:col-span-7 p-6 bg-[#0A0A0A]/40 flex flex-col justify-between" id="widget-display">
+<h2 class="text-3xl sm:text-5xl font-display font-bold text-white mb-6">
+<div class="section-flare" aria-hidden="true"></div>वैश्विक अनुपालन और <br/> <span class="text-gradient">ज़ीरो-स्टोरेज डेटा गोपनीयता।</span>
+</h2>
+<p class="text-gray-300 text-base mb-8 leading-relaxed">
+<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> वित्तीय सत्य के एकमात्र स्रोत के रूप में आपके ERPNext पर निर्भर करता है। हम सख्त <strong>ज़ीरो-स्टोरेज गोपनीयता</strong> मॉडल लागू करते हैं — संवेदनशील सप्लायर चालान सीधे आपके ERPNext ड्राफ्ट में भेजे जाते हैं और हमारे सर्वर पर कभी संग्रहीत नहीं होते।
+</p>
+<div class="space-y-3.5">
+<div class="compliance-guardrail-item">
+<div class="compliance-guardrail-icon"><i data-lucide="shield-alert" class="w-4 h-4"></i></div>
 <div>
-<div class="flex items-center justify-between pb-4 border-b border-slate-800 mb-6">
-<div class="flex items-center gap-2">
-<span class="px-2 py-0.5 rounded text-[11px] font-mono bg-cyan-950 text-cyan-400 border border-cyan-800/60" id="widget-type-badge"> लाइव रिपोर्ट: वित्तीय सारांश </span> <span class="text-xs text-gray-400" id="widget-timestamp">अपडेट: आज, 14:32</span>
-</div>
-<span class="text-xs text-emerald-400 font-mono flex items-center gap-1"> <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> लाइव लेजर </span>
-</div>
-<h4 class="text-lg font-display font-bold text-white mb-6" id="widget-title">
-नकदी और देय खातों की झलक
-</h4>
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6" id="widget-kpi-grid">
-<div class="p-4 rounded-2xl bg-white/5 border border-white/10">
-<span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">कुल नकदी</span>
-<div class="text-2xl font-black text-white font-mono" id="kpi-1-val">$428,950</div>
-<div class="text-[10px] text-emerald-400 mt-1 flex items-center gap-1">
-<i data-lucide="trending-up" class="w-3 h-3"></i> पिछले महीने से +12.4%
+<h3 class="compliance-guardrail-title">सख़्त अकाउंटिंग सुरक्षा नियंत्रण</h3>
+<p class="compliance-guardrail-desc">हर इनवॉइस एक सत्यापित ERPNext ड्राफ्ट के रूप में आता है — ERPYAS कभी भी अपने-आप सबमिट नहीं करता, कभी भुगतान शुरू नहीं करता, और पोस्टिंग से पहले 3-स्तरीय डुप्लिकेट सुरक्षा लागू करता है।</p>
 </div>
 </div>
-<div class="p-4 rounded-2xl bg-white/5 border border-white/10">
-<span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">देय खाते</span>
-<div class="text-2xl font-black text-cyan-400 font-mono" id="kpi-2-val">$84,210</div>
-<div class="text-[10px] text-gray-400 mt-1">14 इनवॉइस 7 दिन में देय</div>
-</div>
-<div class="p-4 rounded-2xl bg-white/5 border border-white/10">
-<span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">शुद्ध कार्यशील पूँजी</span>
-<div class="text-2xl font-black text-emerald-400 font-mono" id="kpi-3-val">$344,740</div>
-<div class="text-[10px] text-cyan-400 mt-1">स्वस्थ अनुपात (5.1x)</div>
+<div class="compliance-guardrail-item">
+<div class="compliance-guardrail-icon"><i data-lucide="cpu" class="w-4 h-4"></i></div>
+<div>
+<h3 class="compliance-guardrail-title">प्रोडक्शन-ग्रेड इंजीनियरिंग</h3>
+<p class="compliance-guardrail-desc">स्टेटलेस Google Cloud सर्वरलेस आर्किटेक्चर, जिसमें सख़्त स्कीमा सत्यापन, निश्चित अकाउंटिंग जाँच, और आपके इनवॉइस पर शून्य थर्ड-पार्टी AI प्रशिक्षण शामिल है।</p>
 </div>
 </div>
-<div class="rounded-2xl bg-white/5 border border-white/10 overflow-hidden" id="widget-table-container">
-<div class="divide-y divide-slate-800 text-xs">
-<div class="px-4 py-2.5 grid grid-cols-12 text-gray-400 font-mono text-[11px]">
-<div class="col-span-4">सप्लायर</div>
-<div class="col-span-4">इनवॉइस नंबर</div>
-<div class="col-span-4 text-right">कुल राशि</div>
-</div>
-<div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">
-<div class="col-span-4 font-semibold text-white">Apex Logistics Global</div>
-<div class="col-span-4 font-mono text-gray-400">PINV-2026-0842</div>
-<div class="col-span-4 text-right font-mono font-bold text-cyan-400">$18,450.00</div>
-</div>
-<div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">
-<div class="col-span-4 font-semibold text-white">Caledonian Freight Ltd</div>
-<div class="col-span-4 font-mono text-gray-400">PINV-2026-0839</div>
-<div class="col-span-4 text-right font-mono font-bold text-cyan-400">$12,120.50</div>
-</div>
-<div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">
-<div class="col-span-4 font-semibold text-white">Nordic Timber Supplies</div>
-<div class="col-span-4 font-mono text-gray-400">PINV-2026-0831</div>
-<div class="col-span-4 text-right font-mono font-bold text-cyan-400">$9,840.00</div>
+<div class="compliance-guardrail-item">
+<div class="compliance-guardrail-icon"><i data-lucide="lock" class="w-4 h-4"></i></div>
+<div>
+<h3 class="compliance-guardrail-title">ERPNext में शून्य बदलाव</h3>
+<p class="compliance-guardrail-desc">बिना किसी कस्टम प्लगइन या फ़ॉर्म ओवरराइड के मिनटों में जुड़ता है — आपकी मानक ERPNext अनुमतियाँ, भूमिकाएँ और ऑडिट ट्रेल पूरी तरह साफ़ और सुरक्षित रहते हैं।</p>
 </div>
 </div>
 </div>
 </div>
-<div class="pt-6 border-t border-slate-800/80 mt-6 flex items-center justify-between text-xs font-mono text-gray-400">
-<span class="flex items-center gap-1.5"> <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> आपके ERPNext से लाइव </span> <span class="text-cyan-400 hover:underline cursor-pointer" onclick='scrollToSection("showcase")'>मोबाइल ऐप में देखें →</span>
+<div class="compliance-obsidian-card">
+<div class="compliance-obsidian-eyebrow">
+<i data-lucide="layers" class="w-3.5 h-3.5"></i> <span>शून्य इंजीनियरिंग ओवरहेड</span>
 </div>
+<h3 class="compliance-obsidian-title">बिना इंजीनियरिंग ओवरहेड के अपने ERPNext संचालन को अपग्रेड करें</h3>
+<p class="compliance-obsidian-lead">इन-हाउस कस्टम इनवॉइस ऑटोमेशन और मोबाइल टूल बनाने में डेवलपर्स के महीनों लग जाते हैं, शुरुआती लागत बढ़ जाती है और आपकी टीम नाज़ुक कोड के रखरखाव में उलझी रह जाती है। ERPYAS आपके कारोबार को तुरंत, कम जोखिम वाला परिचालन अपग्रेड देता है—बिना किसी कोडिंग या सर्वर सेटअप के $9.90 प्रति माह से संपूर्ण एंड-टू-एंड वर्कफ़्लो रूपांतरण के साथ।</p>
+<ul class="compliance-obsidian-list">
+<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>इंजीनियरिंग जोखिम को शून्य करें:</strong> मिनटों में जुड़ने वाली प्लग-एंड-प्ले लेयर के साथ कस्टम Frappe डेवलपमेंट, API रखरखाव और AI प्रॉम्प्ट ट्यूनिंग की ज़रूरत को पूरी तरह हटाएँ।</span></li>
+<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>डेटा एंट्री से रणनीतिक समीक्षा की ओर बढ़ें:</strong> डेस्कटॉप पर बार-बार होने वाली बहु-चरणीय टाइपिंग की जगह तुरंत मोबाइल और बैच कैप्चर अपनाएँ—कच्चे सप्लायर बिलों को ऑडिट के लिए तैयार ड्राफ्ट में बदलें, ताकि आपकी वित्त टीम केवल सत्यापन और स्वीकृति पर ध्यान केंद्रित कर सके।</span></li>
+<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>वास्तविक परिचालन के लिए निर्मित:</strong> बिना नेटवर्क वाले ऑफ़लाइन क्षेत्रों में भी फ़्लोर स्टाफ़ का काम बिना रुके जारी रखें, अपने मास्टर डेटा को अव्यवस्थित डुप्लिकेट से बचाएँ, और नेतृत्व को चलते-फिरते तुरंत सत्यापित लेजर दृश्यता दें।</span></li>
+</ul>
+<div class="compliance-obsidian-cta">
+<strong>स्मार्ट परिचालन कदम उठाएँ:</strong> अपना 7-दिन का मुफ़्त ट्रायल शुरू करें (कार्ड की आवश्यकता नहीं) और आज ही अपने ERPNext वर्कफ़्लो को आधुनिक बनाएँ।
 </div>
 </div>
 </div>
@@ -4353,71 +4198,6 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 </section>
 
-<section id="compliance" class="py-28 relative border-t border-white/5 overflow-hidden">
-<svg class="math-geo-svg geo-spin-counter opacity-25 -right-28 top-16 w-[700px] h-[700px]" aria-hidden="true" viewBox="0 0 500 500" fill="none" stroke="rgba(30, 64, 175, 0.6)" stroke-width="1.3">
-<path d="M250,40 L440,110 L440,280 C440,390 250,470 250,470 C250,470 60,390 60,280 L60,110 Z" stroke="rgba(0, 240, 255, 0.6)" stroke-width="2"/>
-<path d="M250,90 L390,140 L390,260 C390,340 250,410 250,410 C250,410 110,340 110,260 L110,140 Z" stroke-dasharray="6 6"/>
-<circle cx="250" cy="240" r="60" stroke="rgba(20, 184, 166, 0.6)"/>
-<line x1="250" y1="90" x2="250" y2="410" stroke-dasharray="3 3"/>
-<line x1="110" y1="240" x2="390" y2="240" stroke-dasharray="3 3"/>
-</svg>
-<div class="holo-ring holo-ring-2 opacity-35" style="top:50%;left:20%" aria-hidden="true"></div>
-<div class="geo-shape-hex top-24 right-16 opacity-45" aria-hidden="true"></div>
-<div class="geo-shape-cube bottom-20 left-20 opacity-50" aria-hidden="true"></div>
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-14 items-start">
-<div>
-<div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-950/80 rounded-full text-xs font-mono font-bold tracking-widest text-emerald-400 mb-4 border border-emerald-500/40 shadow-lg shadow-emerald-500/20">
-<i data-lucide="shield-check" class="w-3.5 h-3.5"></i> SOC2 और GDPR के लिए तैयार आर्किटेक्चर
-</div>
-<h2 class="text-3xl sm:text-5xl font-display font-bold text-white mb-6">
-<div class="section-flare" aria-hidden="true"></div>वैश्विक अनुपालन और <br/> <span class="text-gradient">ज़ीरो-स्टोरेज डेटा गोपनीयता।</span>
-</h2>
-<p class="text-gray-300 text-base mb-8 leading-relaxed">
-<span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> वित्तीय सत्य के एकमात्र स्रोत के रूप में आपके ERPNext पर निर्भर करता है। हम सख्त <strong>ज़ीरो-स्टोरेज गोपनीयता</strong> मॉडल लागू करते हैं — संवेदनशील सप्लायर चालान सीधे आपके ERPNext ड्राफ्ट में भेजे जाते हैं और हमारे सर्वर पर कभी संग्रहीत नहीं होते।
-</p>
-<div class="space-y-3.5">
-<div class="compliance-guardrail-item">
-<div class="compliance-guardrail-icon"><i data-lucide="shield-alert" class="w-4 h-4"></i></div>
-<div>
-<h3 class="compliance-guardrail-title">सख़्त अकाउंटिंग सुरक्षा नियंत्रण</h3>
-<p class="compliance-guardrail-desc">हर इनवॉइस एक सत्यापित ERPNext ड्राफ्ट के रूप में आता है — ERPYAS कभी भी अपने-आप सबमिट नहीं करता, कभी भुगतान शुरू नहीं करता, और पोस्टिंग से पहले 3-स्तरीय डुप्लिकेट सुरक्षा लागू करता है।</p>
-</div>
-</div>
-<div class="compliance-guardrail-item">
-<div class="compliance-guardrail-icon"><i data-lucide="cpu" class="w-4 h-4"></i></div>
-<div>
-<h3 class="compliance-guardrail-title">प्रोडक्शन-ग्रेड इंजीनियरिंग</h3>
-<p class="compliance-guardrail-desc">स्टेटलेस Google Cloud सर्वरलेस आर्किटेक्चर, जिसमें सख़्त स्कीमा सत्यापन, निश्चित अकाउंटिंग जाँच, और आपके इनवॉइस पर शून्य थर्ड-पार्टी AI प्रशिक्षण शामिल है।</p>
-</div>
-</div>
-<div class="compliance-guardrail-item">
-<div class="compliance-guardrail-icon"><i data-lucide="lock" class="w-4 h-4"></i></div>
-<div>
-<h3 class="compliance-guardrail-title">ERPNext में शून्य बदलाव</h3>
-<p class="compliance-guardrail-desc">बिना किसी कस्टम प्लगइन या फ़ॉर्म ओवरराइड के मिनटों में जुड़ता है — आपकी मानक ERPNext अनुमतियाँ, भूमिकाएँ और ऑडिट ट्रेल पूरी तरह साफ़ और सुरक्षित रहते हैं।</p>
-</div>
-</div>
-</div>
-</div>
-<div class="compliance-obsidian-card">
-<div class="compliance-obsidian-eyebrow">
-<i data-lucide="layers" class="w-3.5 h-3.5"></i> <span>शून्य इंजीनियरिंग ओवरहेड</span>
-</div>
-<h3 class="compliance-obsidian-title">बिना इंजीनियरिंग ओवरहेड के अपने ERPNext संचालन को अपग्रेड करें</h3>
-<p class="compliance-obsidian-lead">इन-हाउस कस्टम इनवॉइस ऑटोमेशन और मोबाइल टूल बनाने में डेवलपर्स के महीनों लग जाते हैं, शुरुआती लागत बढ़ जाती है और आपकी टीम नाज़ुक कोड के रखरखाव में उलझी रह जाती है। ERPYAS आपके कारोबार को तुरंत, कम जोखिम वाला परिचालन अपग्रेड देता है—बिना किसी कोडिंग या सर्वर सेटअप के $9.90 प्रति माह से संपूर्ण एंड-टू-एंड वर्कफ़्लो रूपांतरण के साथ।</p>
-<ul class="compliance-obsidian-list">
-<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>इंजीनियरिंग जोखिम को शून्य करें:</strong> मिनटों में जुड़ने वाली प्लग-एंड-प्ले लेयर के साथ कस्टम Frappe डेवलपमेंट, API रखरखाव और AI प्रॉम्प्ट ट्यूनिंग की ज़रूरत को पूरी तरह हटाएँ।</span></li>
-<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>डेटा एंट्री से रणनीतिक समीक्षा की ओर बढ़ें:</strong> डेस्कटॉप पर बार-बार होने वाली बहु-चरणीय टाइपिंग की जगह तुरंत मोबाइल और बैच कैप्चर अपनाएँ—कच्चे सप्लायर बिलों को ऑडिट के लिए तैयार ड्राफ्ट में बदलें, ताकि आपकी वित्त टीम केवल सत्यापन और स्वीकृति पर ध्यान केंद्रित कर सके।</span></li>
-<li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>वास्तविक परिचालन के लिए निर्मित:</strong> बिना नेटवर्क वाले ऑफ़लाइन क्षेत्रों में भी फ़्लोर स्टाफ़ का काम बिना रुके जारी रखें, अपने मास्टर डेटा को अव्यवस्थित डुप्लिकेट से बचाएँ, और नेतृत्व को चलते-फिरते तुरंत सत्यापित लेजर दृश्यता दें।</span></li>
-</ul>
-<div class="compliance-obsidian-cta">
-<strong>स्मार्ट परिचालन कदम उठाएँ:</strong> अपना 7-दिन का मुफ़्त ट्रायल शुरू करें (कार्ड की आवश्यकता नहीं) और आज ही अपने ERPNext वर्कफ़्लो को आधुनिक बनाएँ।
-</div>
-</div>
-</div>
-</div>
-</section>
 <section id="roadmap" class="py-28 border-t border-white/5 relative overflow-hidden">
 <svg class="math-geo-svg geo-spin-clockwise opacity-25 -left-24 top-24 w-[680px] h-[680px]" aria-hidden="true" viewBox="0 0 500 500" fill="none" stroke="rgba(147, 51, 234, 0.5)" stroke-width="1.3">
 <rect x="70" y="70" width="360" height="360" stroke-dasharray="6 6"/>
@@ -5052,7 +4832,7 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
         });
     });
 }
-}),document.getElementById("early-access-modal")?.addEventListener("click",e=>{e.target===e.currentTarget&&closeEarlyAccessModal()}),window.addEventListener("keydown",e=>{"Escape"===e.key&&closeEarlyAccessModal()});const EARLY_ACCESS_INBOX="info@erpyas.com";function handleFormSubmit(e){e.preventDefault();const btn=document.getElementById("submit-btn"),originalText=btn.innerText;btn.innerText="भेजा जा रहा है...",btn.disabled=!0;const email=document.getElementById("lead-email").value,company=document.getElementById("lead-company").value,erp=document.getElementById("lead-erp").value,volume=document.getElementById("lead-volume").value;const postBody={"Work Email":email,"Company Name":company,"Current ERP System":erp,"Monthly Document Volume":volume,"Selected Plan":currentSelectedPlan||"General Enterprise Beta",_replyto:email,"Website Language":"hi",_subject:(currentSelectedPlan?"New 1-Click Plan Purchase ("+currentSelectedPlan+") — ":"New ERPYAS Early Access Request — ")+company};fetch("https://formsubmit.co/ajax/ab6630ed114995402f3a0d172413d653",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(postBody)}).then(response=>response.json()).then(data=>{const form=document.querySelector("#early-access-modal form"),success=document.getElementById("modal-success");form&&form.classList.add("hidden"),success&&success.classList.remove("hidden")}).catch(error=>{console.error(error),alert("अनुरोध भेजने में त्रुटि, कृपया फिर कोशिश करें।"),btn.innerText=originalText,btn.disabled=!1})}function copySnippet(){const snippet=document.getElementById("code-snippet"),btn=document.getElementById("copy-btn");if(!snippet||!btn)return;const textToCopy=snippet.innerText||snippet.textContent||"",showSuccess=()=>{const originalHtml=btn.innerHTML;btn.innerHTML='<i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i><span class="text-emerald-400">कॉपी हो गया!</span>',refreshIcons(),setTimeout(()=>{btn.innerHTML=originalHtml,refreshIcons()},2200)};navigator.clipboard&&"function"==typeof navigator.clipboard.writeText?navigator.clipboard.writeText(textToCopy).then(showSuccess).catch(()=>{fallbackCopy(textToCopy,showSuccess)}):fallbackCopy(textToCopy,showSuccess)}function fallbackCopy(text,cb){try{const ta=document.createElement("textarea");ta.value=text,ta.contentEditable="true",ta.readOnly=!1,ta.style.position="fixed",ta.style.top="0",ta.style.left="0",ta.style.opacity="0",document.body.appendChild(ta),ta.focus(),ta.select(),ta.setSelectionRange(0,text.length),document.execCommand("copy"),document.body.removeChild(ta),"function"==typeof cb&&cb()}catch(e){console.warn("Fallback copy notice:",e)}}const PRESET_QUERIES={cashflow:{prompt:'"हमारे मौजूदा कैश फ़्लो, देय खातों और सबसे बड़ी 3 सप्लायर देनदारियों का तुरंत सारांश दो।"',badge:"LIVE REPORT: FINANCIAL SUMMARY",title:"नकदी और देय खातों की झलक",kpis:[{label:"कुल नकदी",val:"$428,950",sub:"पिछले महीने से +12.4%",subColor:"text-emerald-400",icon:"trending-up"},{label:"देय खाते",val:"$84,210",sub:"14 इनवॉइस 7 दिन में देय",subColor:"text-gray-400"},{label:"शुद्ध कार्यशील पूँजी",val:"$344,740",sub:"स्वस्थ अनुपात (5.1x)",subColor:"text-cyan-400"}],rows:[{name:"Apex Logistics Global",ref:"PINV-2026-0842",amt:"$18,450.00"},{name:"Caledonian Freight Ltd",ref:"PINV-2026-0839",amt:"$12,120.50"},{name:"Nordic Timber Supplies",ref:"PINV-2026-0831",amt:"$9,840.00"}],explanation:"लाइव बैलेंस सीधे आपके ERPNext लेजर से पढ़े गए। बिना किसी AI गणितीय अनुमान के सत्यापित सारांश दाईं ओर दिखाया गया है।"},invoices:{prompt:'"ERPNext में गोदाम के कौन-से परचेज़ इनवॉइस अभी असाइन नहीं हैं या समीक्षा की प्रतीक्षा में हैं?"',badge:"LIVE REPORT: PENDING INVOICES",title:"बिना आवंटन और लंबित गोदाम इनवॉइस",kpis:[{label:"लंबित ड्राफ्ट",val:"28 Docs",sub:"समीक्षा की प्रतीक्षा में",subColor:"text-amber-400"},{label:"ड्राफ्ट देनदारी",val:"$36,420",sub:"Draft mode enforced",subColor:"text-cyan-400"},{label:"होस्टिंग मोड",val:"Frappe Cloud",sub:"केवल क्लाउड-होस्टेड",subColor:"text-emerald-400"}],rows:[{name:"Metro Pallets UK",ref:"DRAFT-REC-901",amt:"$4,250.00"},{name:"Zenith Packaging Corp",ref:"DRAFT-REC-902",amt:"$8,910.20"},{name:"Highland Fuel Depot",ref:"DRAFT-REC-903",amt:"$14,110.00"}],explanation:"आपके ERPNext में समीक्षा की प्रतीक्षा कर रहे वर्तमान ड्राफ्ट परचेज़ इनवॉइस दिखाए जा रहे हैं।"},tax:{prompt:'"सत्यापित परचेज़ इनवॉइस के आधार पर हमारी तिमाही UK VAT देनदारी का अनुमान लगाएँ।"',badge:"LIVE REPORT: TAX SUMMARY",title:"HMRC तिमाही VAT और इनपुट टैक्स स्थिति",kpis:[{label:"कुल शुद्ध ख़रीद",val:"$248,100",sub:"20% मानक दर लागू",subColor:"text-gray-400"},{label:"इनपुट VAT वापसी",val:"$49,620",sub:"100% टैक्स मिलान",subColor:"text-emerald-400"},{label:"ऑडिट जोखिम कारक",val:"0.00%",sub:"लेजर से सत्यापित",subColor:"text-cyan-400"}],rows:[{name:"UK Inland Haulage",ref:"VAT-STND-20%",amt:"$9,800.00"},{name:"Clyde Maritime Imports",ref:"VAT-STND-20%",amt:"$22,400.00"},{name:"Lothian Warehousing Ltd",ref:"VAT-ZERO-0%",amt:"$0.00"}],explanation:"Calculated directly from your submitted ERPNext tax accounts and VAT records."}};function runHeroDemo(){const badge=document.getElementById("hero-demo-badge"),scanner=document.getElementById("hero-scanner-beam"),supplier=document.getElementById("demo-supplier"),total=document.getElementById("demo-total");if(!badge||!scanner)return;badge.innerText="प्रोसेस हो रहा है...",badge.classList.remove("text-emerald-400"),badge.classList.add("text-amber-400"),scanner.style.animation="none",scanner.offsetHeight,scanner.style.animation="hero-scan-loop 1s ease-in-out infinite alternate";const samples=[{s:"Apex Logistics UK",t:"$18,450.00",time:"3.9s"},{s:"Highland Freight Ltd",t:"$12,120.50",time:"4.1s"},{s:"Nordic Timber Supplies",t:"$9,840.00",time:"3.6s"},{s:"Caledonian Maritime Goods",t:"$24,300.00",time:"4.3s"}],pick=samples[Math.floor(Math.random()*samples.length)];setTimeout(()=>{supplier&&(supplier.innerText=pick.s),total&&(total.innerText=pick.t),badge.innerText="FRAPPE CLOUD · सत्यापित",badge.classList.remove("text-amber-400"),badge.classList.add("text-emerald-400"),scanner.style.animation="hero-scan-loop 3.5s ease-in-out infinite alternate",refreshIcons()},1200)}function runQuery(key){const data=PRESET_QUERIES[key];if(!data)return;document.querySelectorAll(".query-btn").forEach(btn=>{btn.classList.remove("bg-brand-600","bg-blue-600","text-white","text-black","active"),btn.classList.add("bg-white/5","text-gray-300","border","border-white/10")});const activeBtn=event?.currentTarget;activeBtn&&(activeBtn.classList.remove("bg-slate-100","text-gray-300"),activeBtn.classList.add("bg-brand-600","text-white","active"));const userBubble=document.getElementById("user-bubble");userBubble&&(userBubble.querySelector("div").innerText=data.prompt);const aiResp=document.getElementById("ai-response-text");aiResp&&(aiResp.innerText=data.explanation),document.getElementById("widget-type-badge").innerText=data.badge,document.getElementById("widget-title").innerText=data.title;const kpiGrid=document.getElementById("widget-kpi-grid");kpiGrid&&(kpiGrid.innerHTML=data.kpis.map(k=>`\n                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">\n                        <span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">${k.label}</span>\n                        <div class="text-2xl font-black text-white font-mono">${k.val}</div>\n                        <div class="text-[10px] ${k.subColor} mt-1">${k.sub}</div>\n                    </div>\n                `).join(""));const tableContainer=document.querySelector("#widget-table-container .divide-y");if(tableContainer){let html='\\n                    <div class="px-4 py-2.5 grid grid-cols-12 text-gray-400 font-mono text-[11px]">\\n                        <div class="col-span-4">सप्लायर</div>\\n                        <div class="col-span-4">इनवॉइस नंबर</div>\\n                        <div class="col-span-4 text-right">कुल राशि</div>\\n                    </div>\\n                ';data.rows.forEach(r=>{html+=`\n                        <div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">\n                            <div class="col-span-4 font-semibold text-white">${r.name}</div>\n                            <div class="col-span-4 font-mono text-gray-400">${r.ref}</div>\n                            <div class="col-span-4 text-right font-mono font-bold text-cyan-400">${r.amt}</div>\n                        </div>\n                    `}),tableContainer.innerHTML=html}refreshIcons()}function sendCustomQuery(){const input=document.getElementById("chat-input"),val=input.value.trim();if(!val)return;const userBubble=document.getElementById("user-bubble");userBubble&&(userBubble.querySelector("div").innerText=`"${val}"`);const aiResp=document.getElementById("ai-response-text");aiResp&&(aiResp.innerText=`"${val}" के लिए लाइव आँकड़े सीधे आपके ERPNext लेजर से जाँचे गए। परिणाम अपडेट किए गए।`),input.value=""}function updateCalculator(){const volumeInput=document.getElementById("calc-volume"),rateInput=document.getElementById("calc-rate");if(!volumeInput||!rateInput)return;const volume=parseInt(volumeInput.value,10),rate=parseInt(rateInput.value,10);document.getElementById("calc-volume-val").innerText=volume.toLocaleString()+" दस्तावेज़",document.getElementById("calc-rate-val").innerText="$"+rate+" / घंटा";const manualHours=.075*volume,manualCost=manualHours*rate,erpyasMonthly=volume<=100?9.9:volume<=300?25:volume<=1000?59:volume<=3000?179:Math.round(volume*.06),netSavings=Math.max(0,Math.round(manualCost-erpyasMonthly)),annualSavings=12*netSavings;document.getElementById("calc-savings").innerText="$"+netSavings.toLocaleString(),document.getElementById("calc-annual-savings").innerText="$"+annualSavings.toLocaleString()+" सालाना अतिरिक्त मुनाफ़ा",document.getElementById("calc-hours-saved").innerText=manualHours.toFixed(1)+" घंटे / माह"}!function(){const tickerEl=document.getElementById("pain-point-ticker");if(!tickerEl)return;const painPoints=["हाथ से इनवॉइस टाइप करना","एक बार में 50 इनवॉइस तक","48 घंटे की लेजर देरी","VAT मिलान में देरी","ऑडिट में गड़बड़ी का जोखिम","गोदाम डॉक पर डेटा की रुकावट","बिना जाँची कागज़ी रसीदें"];const BULK_AT=1,bulkLabel="बल्क अपलोड:",labelEl=document.getElementById("pain-point-label"),eliminating=labelEl?labelEl.textContent:"";let idx=0,tickerInterval=null;function tick(){const next=(idx+1)%painPoints.length,swap=labelEl&&(next===BULK_AT||idx===BULK_AT);tickerEl.style.opacity="0",tickerEl.style.transform="translateY(-6px)",swap&&(labelEl.style.opacity="0"),setTimeout(()=>{idx=next;const bulk=idx===BULK_AT;tickerEl.innerText=painPoints[idx],tickerEl.classList.toggle("ticker-bulk",bulk),labelEl&&(labelEl.textContent=bulk?bulkLabel:eliminating,labelEl.classList.toggle("ticker-bulk",bulk),labelEl.style.opacity="1"),tickerEl.style.opacity="1",tickerEl.style.transform="translateY(0)"},300)}function startTicker(){tickerInterval||(tickerInterval=setInterval(tick,2800))}startTicker(),document.addEventListener("visibilitychange",()=>{document.hidden?tickerInterval&&(clearInterval(tickerInterval),tickerInterval=null):startTicker()})}(),function(){if(!("IntersectionObserver"in window))return;const elements=document.querySelectorAll(".scroll-illuminate"),observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting?entry.target.classList.add("illuminated"):(entry.boundingClientRect.top>window.innerHeight||entry.boundingClientRect.bottom<0)&&entry.target.classList.remove("illuminated")})},{threshold:[.15,.5],rootMargin:"0px 0px -60px 0px"});elements.forEach(el=>observer.observe(el))}(),document.addEventListener("DOMContentLoaded",()=>{refreshIcons();const menuBtn=document.getElementById("mobile-menu-btn"),mobileMenu=document.getElementById("mobile-menu");menuBtn&&mobileMenu&&menuBtn.addEventListener("click",()=>{const isHidden=mobileMenu.classList.contains("hidden");mobileMenu.classList.toggle("hidden"),menuBtn.setAttribute("aria-expanded",isHidden?"true":"false")});const navbar=document.getElementById("navbar"),progressBar=document.getElementById("scroll-progress"),railItems=Array.from(document.querySelectorAll(".ledger-item")),pipeline=document.getElementById("signal-pipeline"),sectionElements=Array.from(document.querySelectorAll("section[id]"));railItems.forEach(item=>{item.querySelector(".ledger-dot-wrap")?.addEventListener("click",()=>{const target=document.getElementById(item.getAttribute("data-section"));target&&target.scrollIntoView({behavior:"smooth",block:"start"})})});const pipelineDots=pipeline&&sectionElements.length>0?sectionElements.map(sec=>{const dot=document.createElement("div");return dot.className="pulse-dot",pipeline.appendChild(dot),{dot:dot,sec:sec}}):[],sectionMap=sectionElements.map((el,index)=>{const id=el.getAttribute("id"),railItem=railItems.find(item=>item.getAttribute("data-section")===id)||null,dotEntry=pipelineDots.find(d=>d.sec===el)||null;return{el:el,railItem:railItem,dot:dotEntry?dotEntry.dot:null}});let scrollTicking=!1;function updateScrollVisuals(){const rawY=window.pageYOffset||window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0;if(window.innerWidth<1280){navbar&&(rawY>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl"));progressBar&&(progressBar.style.width="0%");scrollTicking=!1;return;}const innerH=window.innerHeight||800,docH=document.documentElement.scrollHeight||document.body.scrollHeight||1,scrollableH=Math.max(1,docH-innerH),y=Math.max(0,Math.min(scrollableH,rawY)),progress=scrollableH>0?y/scrollableH*100:0,probeY=.4*innerH,innerHalf=.5*innerH,innerTwenty=.2*innerH,fullHeight=docH||1;let activeRailIndex=-1;const measured=sectionMap.map((entry,i)=>{const rect=entry.el.getBoundingClientRect();rect.top<=probeY&&(activeRailIndex=i);const topDoc=rect.top+y,ratio=topDoc/fullHeight,isLit=rect.top<=innerHalf&&rect.bottom>=innerTwenty;return{entry:entry,topDoc:topDoc,topPercent:(100*ratio).toFixed(2)+"vh",isLit:isLit}});navbar&&(y>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl")),progressBar&&(progressBar.style.width=progress+"%"),measured.forEach((m,i)=>{const item=m.entry.railItem;item&&(i<activeRailIndex?(item.classList.contains("is-passed")||item.classList.add("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")):i===activeRailIndex?(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")||item.classList.add("is-active")):(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")))}),measured.forEach(m=>{m.entry.dot&&(m.entry.dot.style.top!==m.topPercent&&(m.entry.dot.style.top=m.topPercent),m.isLit&&!m.entry.dot.classList.contains("lit")?m.entry.dot.classList.add("lit"):!m.isLit&&m.entry.dot.classList.contains("lit")&&m.entry.dot.classList.remove("lit"))}),scrollTicking=!1}window.addEventListener("scroll",()=>{scrollTicking||(scrollTicking=!0,window.requestAnimationFrame(updateScrollVisuals))},{passive:!0}),updateScrollVisuals();const counterEls=document.querySelectorAll(".count-target");if("IntersectionObserver"in window&&counterEls.length>0){const countObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const el=entry.target,target=parseFloat(el.getAttribute("data-count-to")||"0"),suffix=el.getAttribute("data-suffix")||"",decimals=parseInt(el.getAttribute("data-decimals")||"0",10),duration=1400,startTime=performance.now();function stepCount(now){const progress=Math.min((now-startTime)/duration,1),ease=1-Math.pow(1-progress,3),currentVal=(target*ease).toFixed(decimals);el.innerText=currentVal+suffix,progress<1?requestAnimationFrame(stepCount):el.innerText=target.toFixed(decimals)+suffix}requestAnimationFrame(stepCount),countObserver.unobserve(el)}})},{threshold:.2});counterEls.forEach(el=>countObserver.observe(el))}const revealEls=document.querySelectorAll(".reveal");if("IntersectionObserver"in window&&revealEls.length>0){const io=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting&&(entry.target.classList.add("is-visible"),io.unobserve(entry.target))})},{threshold:.05,rootMargin:"0px 0px 80px 0px"});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add("is-visible"));if(document.querySelectorAll(".spotlight-card").forEach(card=>{let rect=null,rafId=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{rect||(rect=card.getBoundingClientRect()),rafId||(rafId=requestAnimationFrame(()=>{const mx=((e.clientX-rect.left)/rect.width*100).toFixed(1)+"%",my=((e.clientY-rect.top)/rect.height*100).toFixed(1)+"%";card.style.setProperty("--mx",mx),card.style.setProperty("--my",my),rafId=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{rect=null,rafId&&(cancelAnimationFrame(rafId),rafId=null)},{passive:!0})}),window.innerWidth>=768&&!window.matchMedia("(pointer: coarse)").matches){document.querySelectorAll(".glass-card").forEach(card=>{let tiltRaf=null,rect=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{tiltRaf||(tiltRaf=requestAnimationFrame(()=>{rect||(rect=card.getBoundingClientRect());const x=e.clientX-rect.left,y=e.clientY-rect.top,centerX=rect.width/2,centerY=rect.height/2,rotateX=(y-centerY)/centerY*-5,rotateY=(x-centerX)/centerX*5;card.style.transform=`perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.012, 1.012, 1.012)`,card.style.transition="transform 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="10",tiltRaf=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{tiltRaf&&(cancelAnimationFrame(tiltRaf),tiltRaf=null),rect=null,card.style.transform="perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)",card.style.transition="transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="1"},{passive:!0})})}!function(){const canvas=document.getElementById("hero-geometry-canvas");if(!canvas)return;const isIOS=/iP(ad|hone|od)/.test(navigator.userAgent)||("MacIntel"===navigator.platform&&navigator.maxTouchPoints>1),isMobile=window.innerWidth<1024||window.matchMedia("(pointer: coarse)").matches||window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(isIOS||isMobile){canvas.width=0,canvas.height=0,canvas.style.display="none";return}const ctx=canvas.getContext("2d");if(!ctx)return;let width=0,height=0,canvasRect=null,mouseX=-9999,mouseY=-9999,isTabVisible=!0,isCanvasInView=!0,animFrameId=null;const dpr=Math.min(window.devicePixelRatio||1,2);function resize(){canvasRect=canvas.getBoundingClientRect();const rawW=canvasRect.width||canvas.clientWidth||0,maxH=isMobile?Math.min(window.innerHeight,800):(canvasRect.height||0),rawH=Math.min(canvasRect.height||canvas.clientHeight||0,maxH);if(rawW<=0||rawH<=0)return;const targetW=Math.floor(rawW*dpr),targetH=Math.floor(rawH*dpr);const wDiff=Math.abs(canvas.width-targetW),hDiff=Math.abs(canvas.height-targetH);if(width===0||height===0||wDiff>20||(!isMobile&&hDiff>40)){width=rawW,height=rawH,canvas.width=targetW,canvas.height=targetH,ctx.scale(dpr,dpr)}}resize(),window.addEventListener("load",()=>{resize()},{once:!0});const nodeCount=isMobile?12:(window.innerWidth<1024?35:60),nodes=[];for(let i=0;i<nodeCount;i++)nodes.push({x:Math.random()*(width||window.innerWidth),y:Math.random()*(height||window.innerHeight),vx:.75*(Math.random()-.5),vy:.75*(Math.random()-.5),radius:2*Math.random()+1.2,pulse:Math.random()*Math.PI*2,isGold:Math.random()>.88});const ripples=[];canvas.parentElement?.addEventListener("click",e=>{if(isMobile)return;canvasRect||(canvasRect=canvas.getBoundingClientRect()),ripples.push({x:e.clientX-canvasRect.left,y:e.clientY-canvasRect.top,radius:0,maxRadius:180,alpha:.8})});const heroSection=canvas.closest(".relative")||canvas.parentElement||window;if(!isMobile){heroSection.addEventListener("mousemove",e=>{isCanvasInView&&(canvasRect||(canvasRect=canvas.getBoundingClientRect()),e.clientY>=canvasRect.top&&e.clientY<=canvasRect.bottom?(mouseX=e.clientX-canvasRect.left,mouseY=e.clientY-canvasRect.top):(mouseX=-9999,mouseY=-9999))},{passive:!0}),heroSection.addEventListener("mouseleave",()=>{mouseX=-9999,mouseY=-9999},{passive:!0})}window.addEventListener("resize",()=>{resize()},{passive:!0}),document.addEventListener("visibilitychange",()=>{isTabVisible=!document.hidden,isTabVisible&&isCanvasInView&&!animFrameId&&draw()});const maxDist=isMobile?90:160,maxDistSq=maxDist*maxDist,mouseDist=220,mouseDistSq=mouseDist*mouseDist;function draw(){if(!isTabVisible||!isCanvasInView)return void(animFrameId=null);ctx.clearRect(0,0,width,height);for(let r=ripples.length-1;r>=0;r--){const rip=ripples[r];rip.radius+=3.5,rip.alpha*=.96,ctx.strokeStyle=`rgba(0, 240, 255, ${rip.alpha.toFixed(2)})`,ctx.lineWidth=1.5,ctx.beginPath(),ctx.arc(rip.x,rip.y,rip.radius,0,2*Math.PI),ctx.stroke(),(rip.radius>rip.maxRadius||rip.alpha<.02)&&ripples.splice(r,1)}const nLen=nodes.length;for(let i=0;i<nLen;i++){const ni=nodes[i];for(let j=i+1;j<nLen;j++){const nj=nodes[j],dx=ni.x-nj.x;if(dx>maxDist||dx<-maxDist)continue;const dy=ni.y-nj.y;if(dy>maxDist||dy<-maxDist)continue;const dSq=dx*dx+dy*dy;if(dSq<maxDistSq){const alpha=.38*(1-Math.sqrt(dSq)/maxDist);ctx.strokeStyle=ni.isGold||nj.isGold?`rgba(255, 183, 0, ${(.85*alpha).toFixed(2)})`:`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(nj.x,nj.y),ctx.stroke()}}if(!isMobile&&mouseX>0&&mouseY>0){const mdx=ni.x-mouseX;if(mdx<=mouseDist&&mdx>=-mouseDist){const mdy=ni.y-mouseY;if(mdy<=mouseDist&&mdy>=-mouseDist){const mdSq=mdx*mdx+mdy*mdy;if(mdSq<mouseDistSq){const alpha=.8*(1-Math.sqrt(mdSq)/mouseDist);ctx.strokeStyle=`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1.6,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(mouseX,mouseY),ctx.stroke()}}}}ni.x+=ni.vx,ni.y+=ni.vy,(ni.x<0||ni.x>width)&&(ni.vx*=-1),(ni.y<0||ni.y>height)&&(ni.vy*=-1),ni.pulse+=.04;const pulseRadius=ni.radius+.8*Math.sin(ni.pulse);ctx.fillStyle=ni.isGold?"rgba(255, 183, 0, 0.95)":"rgba(0, 240, 255, 0.85)",ctx.beginPath(),ctx.arc(ni.x,ni.y,pulseRadius,0,2*Math.PI),ctx.fill()}animFrameId=requestAnimationFrame(draw)}if(draw(),"IntersectionObserver"in window){new IntersectionObserver(entries=>{entries.forEach(entry=>{isCanvasInView=entry.isIntersecting,isCanvasInView?animFrameId||draw():animFrameId&&(cancelAnimationFrame(animFrameId),animFrameId=null)})},{threshold:.05}).observe(canvas)}}()
+}),document.getElementById("early-access-modal")?.addEventListener("click",e=>{e.target===e.currentTarget&&closeEarlyAccessModal()}),window.addEventListener("keydown",e=>{"Escape"===e.key&&closeEarlyAccessModal()});const EARLY_ACCESS_INBOX="info@erpyas.com";function handleFormSubmit(e){e.preventDefault();const btn=document.getElementById("submit-btn"),originalText=btn.innerText;btn.innerText="भेजा जा रहा है...",btn.disabled=!0;const email=document.getElementById("lead-email").value,company=document.getElementById("lead-company").value,erp=document.getElementById("lead-erp").value,volume=document.getElementById("lead-volume").value;const postBody={"Work Email":email,"Company Name":company,"Current ERP System":erp,"Monthly Document Volume":volume,"Selected Plan":currentSelectedPlan||"General Enterprise Beta",_replyto:email,"Website Language":"hi",_subject:(currentSelectedPlan?"New 1-Click Plan Purchase ("+currentSelectedPlan+") — ":"New ERPYAS Early Access Request — ")+company};fetch("https://formsubmit.co/ajax/ab6630ed114995402f3a0d172413d653",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(postBody)}).then(response=>response.json()).then(data=>{const form=document.querySelector("#early-access-modal form"),success=document.getElementById("modal-success");form&&form.classList.add("hidden"),success&&success.classList.remove("hidden")}).catch(error=>{console.error(error),alert("अनुरोध भेजने में त्रुटि, कृपया फिर कोशिश करें।"),btn.innerText=originalText,btn.disabled=!1})}function copySnippet(){const snippet=document.getElementById("code-snippet"),btn=document.getElementById("copy-btn");if(!snippet||!btn)return;const textToCopy=snippet.innerText||snippet.textContent||"",showSuccess=()=>{const originalHtml=btn.innerHTML;btn.innerHTML='<i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i><span class="text-emerald-400">कॉपी हो गया!</span>',refreshIcons(),setTimeout(()=>{btn.innerHTML=originalHtml,refreshIcons()},2200)};navigator.clipboard&&"function"==typeof navigator.clipboard.writeText?navigator.clipboard.writeText(textToCopy).then(showSuccess).catch(()=>{fallbackCopy(textToCopy,showSuccess)}):fallbackCopy(textToCopy,showSuccess)}function fallbackCopy(text,cb){try{const ta=document.createElement("textarea");ta.value=text,ta.contentEditable="true",ta.readOnly=!1,ta.style.position="fixed",ta.style.top="0",ta.style.left="0",ta.style.opacity="0",document.body.appendChild(ta),ta.focus(),ta.select(),ta.setSelectionRange(0,text.length),document.execCommand("copy"),document.body.removeChild(ta),"function"==typeof cb&&cb()}catch(e){console.warn("Fallback copy notice:",e)}}function runHeroDemo(){const badge=document.getElementById("hero-demo-badge"),scanner=document.getElementById("hero-scanner-beam"),supplier=document.getElementById("demo-supplier"),total=document.getElementById("demo-total");if(!badge||!scanner)return;badge.innerText="प्रोसेस हो रहा है...",badge.classList.remove("text-emerald-400"),badge.classList.add("text-amber-400"),scanner.style.animation="none",scanner.offsetHeight,scanner.style.animation="hero-scan-loop 1s ease-in-out infinite alternate";const samples=[{s:"Apex Logistics UK",t:"$18,450.00",time:"3.9s"},{s:"Highland Freight Ltd",t:"$12,120.50",time:"4.1s"},{s:"Nordic Timber Supplies",t:"$9,840.00",time:"3.6s"},{s:"Caledonian Maritime Goods",t:"$24,300.00",time:"4.3s"}],pick=samples[Math.floor(Math.random()*samples.length)];setTimeout(()=>{supplier&&(supplier.innerText=pick.s),total&&(total.innerText=pick.t),badge.innerText="FRAPPE CLOUD · सत्यापित",badge.classList.remove("text-amber-400"),badge.classList.add("text-emerald-400"),scanner.style.animation="hero-scan-loop 3.5s ease-in-out infinite alternate",refreshIcons()},1200)}function updateCalculator(){const volumeInput=document.getElementById("calc-volume"),rateInput=document.getElementById("calc-rate");if(!volumeInput||!rateInput)return;const volume=parseInt(volumeInput.value,10),rate=parseInt(rateInput.value,10);document.getElementById("calc-volume-val").innerText=volume.toLocaleString()+" दस्तावेज़",document.getElementById("calc-rate-val").innerText="$"+rate+" / घंटा";const manualHours=.075*volume,manualCost=manualHours*rate,erpyasMonthly=volume<=100?9.9:volume<=300?25:volume<=1000?59:volume<=3000?179:Math.round(volume*.06),netSavings=Math.max(0,Math.round(manualCost-erpyasMonthly)),annualSavings=12*netSavings;document.getElementById("calc-savings").innerText="$"+netSavings.toLocaleString(),document.getElementById("calc-annual-savings").innerText="$"+annualSavings.toLocaleString()+" सालाना अतिरिक्त मुनाफ़ा",document.getElementById("calc-hours-saved").innerText=manualHours.toFixed(1)+" घंटे / माह"}!function(){const tickerEl=document.getElementById("pain-point-ticker");if(!tickerEl)return;const painPoints=["हाथ से इनवॉइस टाइप करना","एक बार में 50 इनवॉइस तक","48 घंटे की लेजर देरी","VAT मिलान में देरी","ऑडिट में गड़बड़ी का जोखिम","गोदाम डॉक पर डेटा की रुकावट","बिना जाँची कागज़ी रसीदें"];const BULK_AT=1,bulkLabel="बल्क अपलोड:",labelEl=document.getElementById("pain-point-label"),eliminating=labelEl?labelEl.textContent:"";let idx=0,tickerInterval=null;function tick(){const next=(idx+1)%painPoints.length,swap=labelEl&&(next===BULK_AT||idx===BULK_AT);tickerEl.style.opacity="0",tickerEl.style.transform="translateY(-6px)",swap&&(labelEl.style.opacity="0"),setTimeout(()=>{idx=next;const bulk=idx===BULK_AT;tickerEl.innerText=painPoints[idx],tickerEl.classList.toggle("ticker-bulk",bulk),labelEl&&(labelEl.textContent=bulk?bulkLabel:eliminating,labelEl.classList.toggle("ticker-bulk",bulk),labelEl.style.opacity="1"),tickerEl.style.opacity="1",tickerEl.style.transform="translateY(0)"},300)}function startTicker(){tickerInterval||(tickerInterval=setInterval(tick,2800))}startTicker(),document.addEventListener("visibilitychange",()=>{document.hidden?tickerInterval&&(clearInterval(tickerInterval),tickerInterval=null):startTicker()})}(),function(){if(!("IntersectionObserver"in window))return;const elements=document.querySelectorAll(".scroll-illuminate"),observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting?entry.target.classList.add("illuminated"):(entry.boundingClientRect.top>window.innerHeight||entry.boundingClientRect.bottom<0)&&entry.target.classList.remove("illuminated")})},{threshold:[.15,.5],rootMargin:"0px 0px -60px 0px"});elements.forEach(el=>observer.observe(el))}(),document.addEventListener("DOMContentLoaded",()=>{refreshIcons();const menuBtn=document.getElementById("mobile-menu-btn"),mobileMenu=document.getElementById("mobile-menu");menuBtn&&mobileMenu&&menuBtn.addEventListener("click",()=>{const isHidden=mobileMenu.classList.contains("hidden");mobileMenu.classList.toggle("hidden"),menuBtn.setAttribute("aria-expanded",isHidden?"true":"false")});const navbar=document.getElementById("navbar"),progressBar=document.getElementById("scroll-progress"),railItems=Array.from(document.querySelectorAll(".ledger-item")),pipeline=document.getElementById("signal-pipeline"),sectionElements=Array.from(document.querySelectorAll("section[id]"));railItems.forEach(item=>{item.querySelector(".ledger-dot-wrap")?.addEventListener("click",()=>{const target=document.getElementById(item.getAttribute("data-section"));target&&target.scrollIntoView({behavior:"smooth",block:"start"})})});const pipelineDots=pipeline&&sectionElements.length>0?sectionElements.map(sec=>{const dot=document.createElement("div");return dot.className="pulse-dot",pipeline.appendChild(dot),{dot:dot,sec:sec}}):[],sectionMap=sectionElements.map((el,index)=>{const id=el.getAttribute("id"),railItem=railItems.find(item=>item.getAttribute("data-section")===id)||null,dotEntry=pipelineDots.find(d=>d.sec===el)||null;return{el:el,railItem:railItem,dot:dotEntry?dotEntry.dot:null}});let scrollTicking=!1;function updateScrollVisuals(){const rawY=window.pageYOffset||window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0;if(window.innerWidth<1280){navbar&&(rawY>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl"));progressBar&&(progressBar.style.width="0%");scrollTicking=!1;return;}const innerH=window.innerHeight||800,docH=document.documentElement.scrollHeight||document.body.scrollHeight||1,scrollableH=Math.max(1,docH-innerH),y=Math.max(0,Math.min(scrollableH,rawY)),progress=scrollableH>0?y/scrollableH*100:0,probeY=.4*innerH,innerHalf=.5*innerH,innerTwenty=.2*innerH,fullHeight=docH||1;let activeRailIndex=-1;const measured=sectionMap.map((entry,i)=>{const rect=entry.el.getBoundingClientRect();rect.top<=probeY&&(activeRailIndex=i);const topDoc=rect.top+y,ratio=topDoc/fullHeight,isLit=rect.top<=innerHalf&&rect.bottom>=innerTwenty;return{entry:entry,topDoc:topDoc,topPercent:(100*ratio).toFixed(2)+"vh",isLit:isLit}});navbar&&(y>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl")),progressBar&&(progressBar.style.width=progress+"%"),measured.forEach((m,i)=>{const item=m.entry.railItem;item&&(i<activeRailIndex?(item.classList.contains("is-passed")||item.classList.add("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")):i===activeRailIndex?(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")||item.classList.add("is-active")):(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")))}),measured.forEach(m=>{m.entry.dot&&(m.entry.dot.style.top!==m.topPercent&&(m.entry.dot.style.top=m.topPercent),m.isLit&&!m.entry.dot.classList.contains("lit")?m.entry.dot.classList.add("lit"):!m.isLit&&m.entry.dot.classList.contains("lit")&&m.entry.dot.classList.remove("lit"))}),scrollTicking=!1}window.addEventListener("scroll",()=>{scrollTicking||(scrollTicking=!0,window.requestAnimationFrame(updateScrollVisuals))},{passive:!0}),updateScrollVisuals();const counterEls=document.querySelectorAll(".count-target");if("IntersectionObserver"in window&&counterEls.length>0){const countObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const el=entry.target,target=parseFloat(el.getAttribute("data-count-to")||"0"),suffix=el.getAttribute("data-suffix")||"",decimals=parseInt(el.getAttribute("data-decimals")||"0",10),duration=1400,startTime=performance.now();function stepCount(now){const progress=Math.min((now-startTime)/duration,1),ease=1-Math.pow(1-progress,3),currentVal=(target*ease).toFixed(decimals);el.innerText=currentVal+suffix,progress<1?requestAnimationFrame(stepCount):el.innerText=target.toFixed(decimals)+suffix}requestAnimationFrame(stepCount),countObserver.unobserve(el)}})},{threshold:.2});counterEls.forEach(el=>countObserver.observe(el))}const revealEls=document.querySelectorAll(".reveal");if("IntersectionObserver"in window&&revealEls.length>0){const io=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting&&(entry.target.classList.add("is-visible"),io.unobserve(entry.target))})},{threshold:.05,rootMargin:"0px 0px 80px 0px"});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add("is-visible"));if(document.querySelectorAll(".spotlight-card").forEach(card=>{let rect=null,rafId=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{rect||(rect=card.getBoundingClientRect()),rafId||(rafId=requestAnimationFrame(()=>{const mx=((e.clientX-rect.left)/rect.width*100).toFixed(1)+"%",my=((e.clientY-rect.top)/rect.height*100).toFixed(1)+"%";card.style.setProperty("--mx",mx),card.style.setProperty("--my",my),rafId=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{rect=null,rafId&&(cancelAnimationFrame(rafId),rafId=null)},{passive:!0})}),window.innerWidth>=768&&!window.matchMedia("(pointer: coarse)").matches){document.querySelectorAll(".glass-card").forEach(card=>{let tiltRaf=null,rect=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{tiltRaf||(tiltRaf=requestAnimationFrame(()=>{rect||(rect=card.getBoundingClientRect());const x=e.clientX-rect.left,y=e.clientY-rect.top,centerX=rect.width/2,centerY=rect.height/2,rotateX=(y-centerY)/centerY*-5,rotateY=(x-centerX)/centerX*5;card.style.transform=`perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.012, 1.012, 1.012)`,card.style.transition="transform 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="10",tiltRaf=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{tiltRaf&&(cancelAnimationFrame(tiltRaf),tiltRaf=null),rect=null,card.style.transform="perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)",card.style.transition="transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="1"},{passive:!0})})}!function(){const canvas=document.getElementById("hero-geometry-canvas");if(!canvas)return;const isIOS=/iP(ad|hone|od)/.test(navigator.userAgent)||("MacIntel"===navigator.platform&&navigator.maxTouchPoints>1),isMobile=window.innerWidth<1024||window.matchMedia("(pointer: coarse)").matches||window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(isIOS||isMobile){canvas.width=0,canvas.height=0,canvas.style.display="none";return}const ctx=canvas.getContext("2d");if(!ctx)return;let width=0,height=0,canvasRect=null,mouseX=-9999,mouseY=-9999,isTabVisible=!0,isCanvasInView=!0,animFrameId=null;const dpr=Math.min(window.devicePixelRatio||1,2);function resize(){canvasRect=canvas.getBoundingClientRect();const rawW=canvasRect.width||canvas.clientWidth||0,maxH=isMobile?Math.min(window.innerHeight,800):(canvasRect.height||0),rawH=Math.min(canvasRect.height||canvas.clientHeight||0,maxH);if(rawW<=0||rawH<=0)return;const targetW=Math.floor(rawW*dpr),targetH=Math.floor(rawH*dpr);const wDiff=Math.abs(canvas.width-targetW),hDiff=Math.abs(canvas.height-targetH);if(width===0||height===0||wDiff>20||(!isMobile&&hDiff>40)){width=rawW,height=rawH,canvas.width=targetW,canvas.height=targetH,ctx.scale(dpr,dpr)}}resize(),window.addEventListener("load",()=>{resize()},{once:!0});const nodeCount=isMobile?12:(window.innerWidth<1024?35:60),nodes=[];for(let i=0;i<nodeCount;i++)nodes.push({x:Math.random()*(width||window.innerWidth),y:Math.random()*(height||window.innerHeight),vx:.75*(Math.random()-.5),vy:.75*(Math.random()-.5),radius:2*Math.random()+1.2,pulse:Math.random()*Math.PI*2,isGold:Math.random()>.88});const ripples=[];canvas.parentElement?.addEventListener("click",e=>{if(isMobile)return;canvasRect||(canvasRect=canvas.getBoundingClientRect()),ripples.push({x:e.clientX-canvasRect.left,y:e.clientY-canvasRect.top,radius:0,maxRadius:180,alpha:.8})});const heroSection=canvas.closest(".relative")||canvas.parentElement||window;if(!isMobile){heroSection.addEventListener("mousemove",e=>{isCanvasInView&&(canvasRect||(canvasRect=canvas.getBoundingClientRect()),e.clientY>=canvasRect.top&&e.clientY<=canvasRect.bottom?(mouseX=e.clientX-canvasRect.left,mouseY=e.clientY-canvasRect.top):(mouseX=-9999,mouseY=-9999))},{passive:!0}),heroSection.addEventListener("mouseleave",()=>{mouseX=-9999,mouseY=-9999},{passive:!0})}window.addEventListener("resize",()=>{resize()},{passive:!0}),document.addEventListener("visibilitychange",()=>{isTabVisible=!document.hidden,isTabVisible&&isCanvasInView&&!animFrameId&&draw()});const maxDist=isMobile?90:160,maxDistSq=maxDist*maxDist,mouseDist=220,mouseDistSq=mouseDist*mouseDist;function draw(){if(!isTabVisible||!isCanvasInView)return void(animFrameId=null);ctx.clearRect(0,0,width,height);for(let r=ripples.length-1;r>=0;r--){const rip=ripples[r];rip.radius+=3.5,rip.alpha*=.96,ctx.strokeStyle=`rgba(0, 240, 255, ${rip.alpha.toFixed(2)})`,ctx.lineWidth=1.5,ctx.beginPath(),ctx.arc(rip.x,rip.y,rip.radius,0,2*Math.PI),ctx.stroke(),(rip.radius>rip.maxRadius||rip.alpha<.02)&&ripples.splice(r,1)}const nLen=nodes.length;for(let i=0;i<nLen;i++){const ni=nodes[i];for(let j=i+1;j<nLen;j++){const nj=nodes[j],dx=ni.x-nj.x;if(dx>maxDist||dx<-maxDist)continue;const dy=ni.y-nj.y;if(dy>maxDist||dy<-maxDist)continue;const dSq=dx*dx+dy*dy;if(dSq<maxDistSq){const alpha=.38*(1-Math.sqrt(dSq)/maxDist);ctx.strokeStyle=ni.isGold||nj.isGold?`rgba(255, 183, 0, ${(.85*alpha).toFixed(2)})`:`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(nj.x,nj.y),ctx.stroke()}}if(!isMobile&&mouseX>0&&mouseY>0){const mdx=ni.x-mouseX;if(mdx<=mouseDist&&mdx>=-mouseDist){const mdy=ni.y-mouseY;if(mdy<=mouseDist&&mdy>=-mouseDist){const mdSq=mdx*mdx+mdy*mdy;if(mdSq<mouseDistSq){const alpha=.8*(1-Math.sqrt(mdSq)/mouseDist);ctx.strokeStyle=`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1.6,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(mouseX,mouseY),ctx.stroke()}}}}ni.x+=ni.vx,ni.y+=ni.vy,(ni.x<0||ni.x>width)&&(ni.vx*=-1),(ni.y<0||ni.y>height)&&(ni.vy*=-1),ni.pulse+=.04;const pulseRadius=ni.radius+.8*Math.sin(ni.pulse);ctx.fillStyle=ni.isGold?"rgba(255, 183, 0, 0.95)":"rgba(0, 240, 255, 0.85)",ctx.beginPath(),ctx.arc(ni.x,ni.y,pulseRadius,0,2*Math.PI),ctx.fill()}animFrameId=requestAnimationFrame(draw)}if(draw(),"IntersectionObserver"in window){new IntersectionObserver(entries=>{entries.forEach(entry=>{isCanvasInView=entry.isIntersecting,isCanvasInView?animFrameId||draw():animFrameId&&(cancelAnimationFrame(animFrameId),animFrameId=null)})},{threshold:.05}).observe(canvas)}}()
 });</script>
 <script>
 function switchJournalTab(mode) {
