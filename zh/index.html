@@ -14,9 +14,9 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <title>ERPYAS.AI — 企业级自主财务与运营智能</title>
-<meta name="description" content="基于 Google Cloud 无服务器架构与 Google Gemini 的 AI 驱动 ERP 自动化平台，在 4.5 秒内将纸质和 PDF 发票准确对接至 ERPNext 账簿。">
+<meta name="description" content="专为 Frappe Cloud ERPNext 打造的 AI 驱动 ERP 自动化平台，基于 Google Cloud 无服务器基础设施与 Google Gemini，将纸质和 PDF 发票准确对接至经核验的账簿。">
 <meta property="og:title" content="ERPYAS.AI — 企业级自主财务与运营智能">
-<meta property="og:description" content="AI 驱动的 ERP 自动化，4.5 秒内将供应商发票转为经核验的 ERPNext 草稿，全程具备人工监督与双人复核（Maker-Checker）控制。">
+<meta property="og:description" content="专为 Frappe Cloud ERPNext 打造的 AI 驱动 ERP 自动化，将供应商发票转为经核验的草稿，全程具备人工监督与双人复核（Maker-Checker）控制。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.erpyas.com/zh/">
 <meta property="og:image" content="https://www.erpyas.com/img/erpyas-og.png">
@@ -2573,6 +2573,57 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
+/* Direct Credit Top-Up Callout (#credit-topup) */
+#credit-topup {
+  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
+  border: 1.5px solid #c7d2fe !important;
+  border-inline-start: 4px solid var(--accent) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
+  color: var(--ink-body) !important;
+}
+#credit-topup .topup-badge {
+  background: #e0e7ff !important;
+  border: 1px solid #a5b4fc !important;
+  color: var(--accent-dark) !important;
+}
+#credit-topup h3 {
+  color: var(--ink) !important;
+}
+#credit-topup p {
+  color: var(--ink-body) !important;
+}
+#credit-topup strong {
+  color: var(--ink) !important;
+}
+#credit-topup .topup-mail-link {
+  color: var(--accent-dark) !important;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#credit-topup .topup-mail-link:focus-visible,
+#credit-topup .topup-cta-btn:focus-visible {
+  outline: 3px solid var(--accent) !important;
+  outline-offset: 3px !important;
+}
+#credit-topup a.topup-cta-btn,
+#credit-topup a.topup-cta-btn span,
+#credit-topup a.topup-cta-btn svg {
+  color: #ffffff !important;
+}
+#credit-topup a.topup-cta-btn {
+  background: var(--accent) !important;
+  border: 1px solid var(--accent-dark) !important;
+  min-block-size: 46px;
+  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
+  text-decoration: none !important;
+}
+#credit-topup a.topup-cta-btn:hover {
+  background: var(--accent-dark) !important;
+  color: #ffffff !important;
+}
+
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2594,7 +2645,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -2989,7 +3040,7 @@ footer nav[aria-label="Legal"] ul {
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div class="flex justify-center mb-6">
 <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card mb-2 animate-float">
-<span class="eye-catcher-dot"></span> <span class="text-xs font-mono font-semibold tracking-wider uppercase text-gray-200">增强型财务智能</span> <span class="text-gray-500">|</span> <span class="text-cyan-400 font-mono font-bold">&lt; 4.5秒账簿核验</span>
+<span class="eye-catcher-dot"></span> <span class="text-xs font-mono font-semibold tracking-wider uppercase text-gray-200">增强型财务智能</span> <span class="text-gray-500">|</span> <span class="text-cyan-400 font-mono font-bold">仅限 Frappe Cloud ERPNext</span>
 </div>
 </div>
 <div class="hero-animated-statement-wrap is-visible">
@@ -3014,7 +3065,7 @@ footer nav[aria-label="Legal"] ul {
 <i data-lucide="scan-line" class="w-3.5 h-3.5 text-emerald-400"></i> <span>100% 自动录入</span>
 </div>
 <div class="px-3.5 py-1.5 rounded-xl bg-white/5 border border-violet-500/30 text-violet-300 font-semibold flex items-center gap-2 shadow-sm">
-<i data-lucide="trending-up" class="w-3.5 h-3.5 text-violet-400"></i> <span>4.5 秒内同步账簿</span>
+<i data-lucide="cloud" class="w-3.5 h-3.5 text-violet-400"></i> <span>仅限 Frappe Cloud</span>
 </div>
 </div>
 </div>
@@ -3049,7 +3100,7 @@ footer nav[aria-label="Legal"] ul {
 连接实体世界与 <br class="hidden sm:inline"/> <span class="text-gradient-flow">严谨的关系型真相。</span>
 </h1>
 <p class="text-base sm:text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10 font-light leading-relaxed reveal">
-<strong><span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span></strong> 把杂乱的仓库单据、商业发票和管理层的对话式提问，在 <strong>4.5 秒内</strong> 变成经过数学校验的 ERPNext 账簿记录。它基于 Google Gemini 和 Google Cloud 无服务器架构，让会计团队轻松实现自动录入，同时保留严格的人工把关。
+<strong><span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span></strong> 把杂乱的仓库单据、商业发票和管理层的对话式提问，在<strong>数秒内</strong>变成经过数学校验的 <strong>Frappe Cloud ERPNext</strong> 账簿记录。它基于 Google Gemini 和 Google Cloud 无服务器架构，让会计团队轻松实现自动录入，同时保留严格的人工把关。
 </p>
 <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-8">
 <button type="button" onclick="openEarlyAccessModal()" class="w-full sm:w-auto bg-white text-black px-8 py-4 rounded-full font-bold text-base hover:bg-gray-100 transition-all hover:scale-105 active:scale-95 flex items-center justify-center gap-2.5 shadow-[0_0_40px_rgba(255,255,255,0.3)]">
@@ -3077,15 +3128,13 @@ footer nav[aria-label="Legal"] ul {
     <div class="w-2.5 h-2.5 rounded-full bg-red-500/80"></div>
     <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></div>
     <div class="w-2.5 h-2.5 rounded-full bg-green-500/80"></div>
-    <span class="text-gray-400 font-mono text-[11px] ml-2">dashboard.erpyas.local</span>
+    <span class="text-gray-400 font-mono text-[11px] ml-2">yourcompany.frappe.cloud</span>
 </div>
 <div class="flex items-center gap-2 text-cyan-400 font-bold">
     <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> <span>实时采集驾驶舱</span> <span class="text-gray-600">•</span> <span class="text-gray-400 font-normal">现实 → 关系型真相</span>
 </div>
 <div class="flex items-center gap-3">
-    <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-emerald-400 font-semibold" id="hero-demo-badge">
-    ROUNDTRIP: &lt;4.5s
-    </span>
+    <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-emerald-400 font-semibold" id="hero-demo-badge"> 仅限 FRAPPE CLOUD </span>
     <button type="button" onclick="runHeroDemo()" class="px-3 py-1 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-medium flex items-center gap-1.5 transition-colors" aria-label="重新运行演示">
     <i data-lucide="play" class="w-3 h-3 text-cyan-300"></i> <span>重新演示</span>
     </button>
@@ -3102,10 +3151,10 @@ footer nav[aria-label="Legal"] ul {
 <span class="text-gray-400">供应商：</span> <span class="text-white font-semibold" id="demo-supplier">Apex Logistics UK</span>
 </div>
 <div class="p-2 rounded bg-white/5 border border-white/5 flex justify-between">
-<span class="text-gray-400">税额明细：</span> <span class="text-cyan-300">20% 英国增值税 (£3,075.00)</span>
+<span class="text-gray-400">税额明细：</span> <span class="text-cyan-300">20% 增值税 ($3,075.00)</span>
 </div>
 <div class="p-2 rounded bg-white/5 border border-white/5 flex justify-between">
-<span class="text-gray-400">应付总额：</span> <span class="text-emerald-400 font-bold" id="demo-total">£18,450.00</span>
+<span class="text-gray-400">应付总额：</span> <span class="text-emerald-400 font-bold" id="demo-total">$18,450.00</span>
 </div>
 </div>
 </div>
@@ -3141,8 +3190,8 @@ footer nav[aria-label="Legal"] ul {
 </div>
 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 max-w-5xl mx-auto pt-6 border-t border-white/10 reveal reveal-stagger">
 <div class="glass-card glass-card-hover spotlight-card p-5 rounded-2xl text-center">
-<div class="text-2xl lg:text-3xl font-extrabold text-cyan-400 font-mono">&lt; <span class="count-target" data-count-to="4.5" data-suffix="s" data-decimals="1">0</span></div>
-<div class="text-xs text-gray-400 font-medium mt-1">单据到 ERP 账簿</div>
+<div class="text-2xl lg:text-3xl font-extrabold text-cyan-400 font-mono">云端</div>
+<div class="text-xs text-gray-400 font-medium mt-1">仅限 Frappe Cloud</div>
 </div>
 <div class="glass-card glass-card-hover spotlight-card p-5 rounded-2xl text-center">
 <div class="text-2xl lg:text-3xl font-extrabold text-emerald-400 font-mono"><span class="count-target" data-count-to="0" data-suffix=" KB">0</span></div>
@@ -3307,8 +3356,8 @@ footer nav[aria-label="Legal"] ul {
         <div class="text-xs">
           <div class="grid grid-cols-12 pb-1.5 border-b border-white/30 text-gray-400 font-medium">
             <div class="col-span-6">科目</div>
-            <div class="col-span-3 text-right">借 £</div>
-            <div class="col-span-3 text-right">贷 £</div>
+            <div class="col-span-3 text-right">借 $</div>
+            <div class="col-span-3 text-right">贷 $</div>
           </div>
 
           <div class="grid grid-cols-12 py-1.5 border-b border-white/10 text-gray-200">
@@ -3501,7 +3550,7 @@ SAP、Oracle 和 ERPNext 等 ERP 系统要求整洁准确的记录，而日常�
 <div>
 <h4 class="text-base font-bold text-white font-sans">成本瓶颈</h4>
 <p class="text-xs text-gray-400 mt-1 leading-relaxed">
-中小企业把大量时间花在手工录入上。我们把单据录入的延迟从 48 小时缩短到 <strong>4.5 秒</strong>，并且有数学上的确定性。
+中小企业把大量时间花在手工录入上。专为 <strong>Frappe Cloud</strong> 打造的 ERPYAS，以数学上的确定性在数秒内将供应商账单转化为经核验的草稿。
 </p>
 </div>
 </div>
@@ -3729,19 +3778,19 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6" id="widget-kpi-grid">
 <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
 <span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">流动资金总额</span>
-<div class="text-2xl font-black text-white font-mono" id="kpi-1-val">£428,950</div>
+<div class="text-2xl font-black text-white font-mono" id="kpi-1-val">$428,950</div>
 <div class="text-[10px] text-emerald-400 mt-1 flex items-center gap-1">
 <i data-lucide="trending-up" class="w-3 h-3"></i> 较上月 +12.4%
 </div>
 </div>
 <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
 <span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">应付账款</span>
-<div class="text-2xl font-black text-cyan-400 font-mono" id="kpi-2-val">£84,210</div>
+<div class="text-2xl font-black text-cyan-400 font-mono" id="kpi-2-val">$84,210</div>
 <div class="text-[10px] text-gray-400 mt-1">14 张发票 7 天内到期</div>
 </div>
 <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
 <span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">净营运资金</span>
-<div class="text-2xl font-black text-emerald-400 font-mono" id="kpi-3-val">£344,740</div>
+<div class="text-2xl font-black text-emerald-400 font-mono" id="kpi-3-val">$344,740</div>
 <div class="text-[10px] text-cyan-400 mt-1">比率健康 (5.1x)</div>
 </div>
 </div>
@@ -3755,17 +3804,17 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 <div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">
 <div class="col-span-4 font-semibold text-white">Apex Logistics Global</div>
 <div class="col-span-4 font-mono text-gray-400">PINV-2026-0842</div>
-<div class="col-span-4 text-right font-mono font-bold text-cyan-400">£18,450.00</div>
+<div class="col-span-4 text-right font-mono font-bold text-cyan-400">$18,450.00</div>
 </div>
 <div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">
 <div class="col-span-4 font-semibold text-white">Caledonian Freight Ltd</div>
 <div class="col-span-4 font-mono text-gray-400">PINV-2026-0839</div>
-<div class="col-span-4 text-right font-mono font-bold text-cyan-400">£12,120.50</div>
+<div class="col-span-4 text-right font-mono font-bold text-cyan-400">$12,120.50</div>
 </div>
 <div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">
 <div class="col-span-4 font-semibold text-white">Nordic Timber Supplies</div>
 <div class="col-span-4 font-mono text-gray-400">PINV-2026-0831</div>
-<div class="col-span-4 text-right font-mono font-bold text-cyan-400">£9,840.00</div>
+<div class="col-span-4 text-right font-mono font-bold text-cyan-400">$9,840.00</div>
 </div>
 </div>
 </div>
@@ -3961,25 +4010,25 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 </div>
 <div>
 <div class="flex justify-between items-center mb-2">
-<label class="text-sm font-semibold text-white" for="calc-rate">人工录入每小时成本（£ / 小时）</label>
-<span class="text-base font-bold text-cyan-400 font-mono" id="calc-rate-val">£22 / 小时</span>
+<label class="text-sm font-semibold text-white" for="calc-rate">人工录入每小时成本（$ / 小时）</label>
+<span class="text-base font-bold text-cyan-400 font-mono" id="calc-rate-val">$22 / 小时</span>
 </div>
 <input type="range" id="calc-rate" min="15" max="60" step="1" value="22" oninput="updateCalculator()" class="w-full h-2 bg-slate-100 rounded-lg appearance-none cursor-pointer accent-cyan-400" aria-label="每小时成本">
 <div class="flex justify-between text-[11px] font-mono text-gray-400 mt-1">
-<button type="button" onclick='document.getElementById("calc-rate").value=15,updateCalculator()' class="hover:text-cyan-400">£15/hr</button>
-<button type="button" onclick='document.getElementById("calc-rate").value=35,updateCalculator()' class="hover:text-cyan-400">£35/hr</button>
-<button type="button" onclick='document.getElementById("calc-rate").value=60,updateCalculator()' class="hover:text-cyan-400">£60/hr</button>
+<button type="button" onclick='document.getElementById("calc-rate").value=15,updateCalculator()' class="hover:text-cyan-400">$15/hr</button>
+<button type="button" onclick='document.getElementById("calc-rate").value=35,updateCalculator()' class="hover:text-cyan-400">$35/hr</button>
+<button type="button" onclick='document.getElementById("calc-rate").value=60,updateCalculator()' class="hover:text-cyan-400">$60/hr</button>
 </div>
 </div>
 <div class="p-4 rounded-2xl bg-white/5 border border-white/10 text-xs text-gray-300 leading-relaxed">
-<strong class="text-white">测算假设：</strong>人工录入并复核一张供应商发票平均约需 4.5 分钟，而 <strong class="text-cyan-400">使用 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 只需 4.5 秒</strong>。
+<strong class="text-white">测算假设：</strong>人工录入并复核一张供应商发票平均约需 4.5 分钟，而<strong class="text-cyan-400">在 Frappe Cloud 上使用 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 仅需数秒</strong>。
 </div>
 </div>
 <div class="md:col-span-5 p-6 rounded-2xl bg-gradient-to-br from-brand-900/40 via-brand-950/60 to-black border border-brand-500/30 text-center space-y-4 shadow-xl">
 <div>
 <span class="text-xs font-mono font-bold text-cyan-300 uppercase tracking-wider block mb-1">预计每月节省</span>
-<div class="text-4xl sm:text-5xl font-black text-white font-mono" id="calc-savings">£4,125</div>
-<div class="text-xs text-emerald-400 font-semibold mt-1 font-mono" id="calc-annual-savings">每年增加利润 £49,500</div>
+<div class="text-4xl sm:text-5xl font-black text-white font-mono" id="calc-savings">$3,946</div>
+<div class="text-xs text-emerald-400 font-semibold mt-1 font-mono" id="calc-annual-savings">每年增加利润 $47,352</div>
 </div>
 <div class="pt-4 border-t border-white/10 space-y-2 text-xs text-gray-300">
 <div class="flex justify-between">
@@ -4021,7 +4070,7 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 <div class="section-flare" aria-hidden="true"></div>自助购买套餐 <br class="hidden sm:inline"/><span class="text-gradient">（在网站上一键购买）</span>
 </h2>
 <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed font-light mb-8">
-价格可预期、透明的订阅。立即开通自动发票处理：无需等待配置、没有隐藏费用，保证 4.5 秒内完成账簿校验。
+专为 Frappe Cloud ERPNext 打造的透明、可预期订阅方案。立即开通自动发票处理：无需等待配置、没有隐藏费用，并具备云原生 ERP 账簿校验。
 </p>
 
 <!-- PRICING TOGGLE -->
@@ -4271,7 +4320,17 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<p class="mt-12 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">价格以美元计，<strong class="text-gray-200">不含增值税</strong>。结账时可用英镑或欧元支付：Starter £8.50、Business £20、Growth £47、Scale £143/月（年付 £88、£220、£517、£1,600）。<strong class="text-gray-200">有剩余额度时即可使用 CEO 洞察</strong>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。年付套餐比月付更优惠（最高省 2 个月），每 30 天发放一个月的额度；<strong class="text-gray-200">未使用的额度每月清零且不结转</strong>。1 个额度 = 1 页：照片或 1 页 PDF 消耗 1 个额度，3 页 PDF 消耗 3 个。每个新账户均享免费试用：7 天、5 个额度。每月需要超过 3,000 个额度？<a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">联系我们</a>。</p>
+<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
+  <div class="space-y-1.5 text-start">
+    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
+      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>直接充值额度</span>
+    </div>
+    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">不想更改套餐，只需额外额度？</h3>
+    <p class="text-sm leading-relaxed">如需充值额度，请发送邮件至 <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a>，主题注明 <strong>"Top Up Credit"</strong> — 请附上您的 ERPYAS Google 邮箱以及所需额度数量。</p>
+  </div>
+  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>发送邮件充值</span> </a>
+</div>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">所有价格均以美元 ($) 计价，<strong class="text-gray-200">不含增值税</strong>：Starter $9.90、Business $25、Growth $59、Scale $179/月（年付 $99、$275、$649、$2,000）— 结账时 Stripe 会自动以您的本地货币显示。<strong class="text-gray-200">有剩余额度时即可使用 CEO 洞察</strong>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。年付套餐比月付更优惠（最高省 2 个月），每 30 天发放一个月的额度；<strong class="text-gray-200">未使用的额度每月清零且不结转</strong>。1 个额度 = 1 页：照片或 1 页 PDF 消耗 1 个额度，3 页 PDF 消耗 3 个。每个新账户均享免费试用：7 天、5 个额度。每月需要超过 3,000 个额度？<a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">联系我们</a>。</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Stripe 账单管理门户</span>
@@ -4345,7 +4404,7 @@ document.addEventListener("DOMContentLoaded", function() {
 <i data-lucide="layers" class="w-3.5 h-3.5"></i> <span>零工程负担</span>
 </div>
 <h3 class="compliance-obsidian-title">全面升级您的 ERPNext 运营，无需承担工程开发负担</h3>
-<p class="compliance-obsidian-lead">自建定制化的发票自动化和移动端工具不仅耗费数月开发人力、推高前期投入，还会让团队长期深陷脆弱代码的维护泥潭。ERPYAS 为您的企业带来立即可用、低风险的运营升级——每月仅需 £8.50 ($9.90) 起，无需编写代码或配置服务器，即可实现完整的端到端工作流转型。</p>
+<p class="compliance-obsidian-lead">自建定制化的发票自动化和移动端工具不仅耗费数月开发人力、推高前期投入，还会让团队长期深陷脆弱代码的维护泥潭。ERPYAS 为您的企业带来立即可用、低风险的运营升级——每月仅需 $9.90 起，无需编写代码或配置服务器，即可实现完整的端到端工作流转型。</p>
 <ul class="compliance-obsidian-list">
 <li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>将工程风险降至零：</strong>借助几分钟即可接入的即插即用层，彻底省去自定义 Frappe 开发、API 维护与 AI 提示词调优。</span></li>
 <li><span class="compliance-obsidian-dot" aria-hidden="true"></span><span><strong>从手工录入转向战略复核：</strong>用即时的移动端与批量采集取代繁琐的多步骤桌面键入——将原始供应商账单直接转化为可供审计的草稿，让您的财务团队专注于核验与签批。</span></li>
@@ -4520,6 +4579,8 @@ info@erpyas.com
 <li><strong>已经在用 $5 套餐？</strong> 请先在 Frappe Cloud 控制台升级，再连接 ERPYAS。由 $5 套餐限制引起的问题不在 ERPYAS 支持范围内。</li>
 </ul>
 <p>（价格由 Frappe 制定，可能变动：<a href="https://frappe.io/erpnext/pricing" target="_blank" rel="noopener">查看 Frappe 价格</a>。）</p>
+</div></details><details class="faq-item"><summary><span>ERPYAS 支持自托管的 ERPNext 吗，还是仅限 Frappe Cloud？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
+<p><strong>仅限 Frappe Cloud。</strong>ERPYAS 仅适用于托管在 <strong>Frappe Cloud</strong> 上的云端 ERPNext 实例（强烈推荐<strong>每月 $20 的 Servers 套餐或更高</strong>）。<strong>自托管 ERPNext 部署</strong>（本地服务器、私有 VPS、Docker 或本地化部署）以及每月 $5 的共享 Sites 套餐均<strong>不支持</strong>。</p>
 </div></details><details class="faq-item"><summary><span>我的 ERPNext 有多家公司，ERPYAS 用哪一家？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
 <p><strong>您选的那家。</strong> 在首页或 CEO 模式中点击公司标签，或进入 <strong>设置 → 公司</strong>，从您 ERPNext 中的公司里选择。</p>
 <ul>
@@ -4531,7 +4592,7 @@ info@erpyas.com
 <details class="faq-item"><summary><span>我需要准备什么？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul>
 <li>一部 <strong>Android 14 或更新版本</strong> 的 Android 手机或平板，且<strong>未 root</strong>（为保护您的数据，ERPYAS 不在已 root 的手机上运行）。iPhone 版即将推出。</li>
 <li>一个用于登录的 Google 账号。</li>
-<li>一个 <strong>ERPNext</strong> 公司（第 16 版），使用 Frappe Cloud 的<strong>每月 $20 Servers 套餐或更高</strong>（强烈推荐），或使用 ERPNext Cloud。不支持每月 $5 的 Sites 套餐。</li>
+<li>一个 <strong>ERPNext</strong> 公司（第 16 版），<strong>仅限托管于 Frappe Cloud</strong>（强烈推荐<strong>每月 $20 的 Servers 套餐或更高</strong>）。不支持自托管 ERPNext 部署和每月 $5 的 Sites 套餐。</li>
 </ul></div></details>
 <details class="faq-item"><summary><span>我们在 ERPNext 中必须用什么语言？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>任何语言都可以。</strong> 您的会计和员工可以用中文、印地语、阿拉伯语、德语、英语或其他任何语言使用 ERPNext，ERPYAS 应用也可以用另一种语言。只有<strong>其 API 密钥填在 ERPYAS 中的那个用户</strong>需要设为<strong>英语</strong>。供应商、物料和科目名称完全保持您输入的样子。ERPYAS 写在草稿上的内容保持英文（<code>Printed supplier</code>、<code>Unknown_supplier</code>、标签“ERPYAS Review”），因为 ERPYAS 会读回这些内容来学习您的供应商并识别重复。</p></div></details>
 <details class="faq-item"><summary><span>需要在 ERPNext 中安装什么吗？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>不需要。</strong> 无插件、无自定义代码、无需改动服务器。ERPYAS 使用 ERPNext 标准、安全的 API。</p></div></details>
@@ -4617,35 +4678,35 @@ info@erpyas.com
 </tr>
 <tr>
 <td><strong>Starter</strong></td>
-<td>$9.90 (£8.50 · €9.50)</td>
-<td>$99 (£88 · €99)</td>
+<td>$9.90</td>
+<td>$99</td>
 <td>100</td>
 <td>小微企业</td>
 </tr>
 <tr>
 <td><strong>Business</strong></td>
-<td>$25 (£20 · €23)</td>
-<td>$275 (£220 · €253)</td>
+<td>$25</td>
+<td>$275</td>
 <td>300</td>
 <td>小企业</td>
 </tr>
 <tr>
 <td><strong>Growth</strong></td>
-<td>$59 (£47 · €54)</td>
-<td>$649 (£517 · €594)</td>
+<td>$59</td>
+<td>$649</td>
 <td>1,000</td>
 <td>中型企业和集团</td>
 </tr>
 <tr>
 <td><strong>Scale</strong></td>
-<td>$179 (£143 · €165)</td>
-<td>$2,000 (£1,600 · €1,840)</td>
+<td>$179</td>
+<td>$2,000</td>
 <td>3,000</td>
 <td>较大企业和会计师事务所</td>
 </tr>
 </tbody>
 </table>
-<p>价格<strong>不含增值税</strong>。<strong>有剩余额度时即可使用 CEO 洞察</strong>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。结账时支持美元、英镑或欧元（通过 Stripe 使用银行卡、Google Pay 或 Apple Pay）。每月需要超过 3,000 个额度？联系我们。</p></div>
+<p>所有价格均以美元 ($) 计价，<strong>不含增值税</strong>。<strong>有剩余额度时即可使用 CEO 洞察</strong>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。结账时 Stripe 会自动以您的本地货币显示（支持银行卡、Google Pay 或 Apple Pay）。如需充值额度或每月需要超过 3,000 个额度，请发送邮件至 <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a>，主题注明 <strong>"Top Up Credit"</strong>。</p></div>
 <details class="faq-item"><summary><span>免费试用如何运作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>每个新的 ERPYAS 账户都可获得 <strong>7 天免费试用（5 个额度）</strong>和 CEO 洞察。首次登录应用时自动开始；无需银行卡。<strong>试用结束时</strong>（7 天后，或 5 个额度提前用完时），我们会通过邮件发给您各个套餐和选择链接。每个邮箱地址和每个 ERPNext 只能免费试用一次。试用结束后，扫描和 CEO 洞察会暂停，直到您选择套餐；已在 ERPNext 中的发票不受影响。</p></div></details>
 <details class="faq-item"><summary><span>什么会消耗额度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>每页消耗 1 个额度</strong>，文件一到达 ERPYAS 即计入（一张照片或 1 页 PDF 为 1 额度，2 页 PDF 为 2，3 页 PDF 为 3），无论后续结果如何：- 生成 <strong>ERPNext 草稿</strong>的发票，- <strong>重复单据</strong>（例如重新拍摄已在 ERPNext 中的发票），- <strong>被拒收</strong>的文件（非发票、手写、字迹不清或单文件含多张发票），- <strong>失败</strong>的上传（例如 ERPNext、Google Gemini 或我们的服务器暂时不可用）。</p>
 <p>额度<strong>不予退还</strong>（包括使用 24 小时撤销时）。超过 3 页的 PDF 会在手机本地直接拒绝，不消耗额度。<strong>免费情况：</strong>仅限应用在发送前于本地拦截的文件，以及上传中断后应用的自动重传。手动再次发送同一文件会再次消耗额度。您和您的会计对上传内容负责。</p></div></details>
@@ -4781,7 +4842,7 @@ info@erpyas.com
 <img src="/img/erpyas-logo-192.webp" width="36" height="36" alt="ERPYAS 标志" loading="lazy" class="w-9 h-9 rounded-full shadow-lg shadow-blue-500/25"> <span class="text-xl font-display font-bold tracking-tight text-white"> <span class="text-cyan-400 font-black">ERP</span><span class="text-violet-400 font-black">YAS</span><span class="text-cyan-400 font-bold">.AI</span> </span>
 </button>
 <p class="text-gray-400 text-xs leading-relaxed">
-AI 驱动的 ERP 自动化平台，4.5 秒内将纸质和 PDF 发票对接至 ERPNext 账簿。
+专为 Frappe Cloud ERPNext 打造的 AI 驱动 ERP 自动化平台，数秒内将纸质和 PDF 发票对接至经核验的账簿。
 </p>
 <div class="pt-2 flex items-center space-x-3 text-gray-400">
 <a href="https://www.linkedin.com/company/erpyas/" target="_blank" rel="noopener noreferrer" class="hover:border-white/20 transition-all p-2 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center" aria-label="LinkedIn">
@@ -4865,7 +4926,7 @@ AI 驱动的 ERP 自动化平台，4.5 秒内将纸质和 PDF 发票对接至 ER
 <i data-lucide="zap" class="w-6 h-6 text-cyan-400"></i>
 </div>
 <h3 id="modal-headline" class="text-2xl font-display font-bold text-white">加入 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 企业版 Beta</h3>
-<p class="text-xs text-gray-300 mt-1">连接您的 ERPNext 或 SAP，4.5 秒内自动录入单据。</p>
+<p class="text-xs text-gray-300 mt-1">连接您的 Frappe Cloud ERPNext 实例，实现快速、自动化的发票录入。</p>
 </div>
 <form onsubmit="handleFormSubmit(event)" class="space-y-4 text-xs">
 <div>
@@ -4879,7 +4940,7 @@ AI 驱动的 ERP 自动化平台，4.5 秒内将纸质和 PDF 发票对接至 ER
 <div>
 <label class="block text-gray-300 font-semibold mb-1" for="lead-erp">当前使用的 ERP 系统</label>
 <select id="lead-erp" class="w-full px-4 py-3 bg-[#0A0A0A] border border-white/15 rounded-xl text-white focus:outline-none focus:border-cyan-400">
-<option>ERPNext (Frappe)</option>
+<option>ERPNext (Frappe Cloud)</option>
 <option>SAP Business One / S/4HANA</option>
 <option>Microsoft Dynamics 365</option>
 <option>Oracle NetSuite</option>
@@ -4990,7 +5051,7 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
         });
     });
 }
-}),document.getElementById("early-access-modal")?.addEventListener("click",e=>{e.target===e.currentTarget&&closeEarlyAccessModal()}),window.addEventListener("keydown",e=>{"Escape"===e.key&&closeEarlyAccessModal()});const EARLY_ACCESS_INBOX="info@erpyas.com";function handleFormSubmit(e){e.preventDefault();const btn=document.getElementById("submit-btn"),originalText=btn.innerText;btn.innerText="正在发送...",btn.disabled=!0;const email=document.getElementById("lead-email").value,company=document.getElementById("lead-company").value,erp=document.getElementById("lead-erp").value,volume=document.getElementById("lead-volume").value;const postBody={"Work Email":email,"Company Name":company,"Current ERP System":erp,"Monthly Document Volume":volume,"Selected Plan":currentSelectedPlan||"General Enterprise Beta",_replyto:email,"Website Language":"zh",_subject:(currentSelectedPlan?"New 1-Click Plan Purchase ("+currentSelectedPlan+") — ":"New ERPYAS Early Access Request — ")+company};fetch("https://formsubmit.co/ajax/ab6630ed114995402f3a0d172413d653",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(postBody)}).then(response=>response.json()).then(data=>{const form=document.querySelector("#early-access-modal form"),success=document.getElementById("modal-success");form&&form.classList.add("hidden"),success&&success.classList.remove("hidden")}).catch(error=>{console.error(error),alert("发送失败，请重试。"),btn.innerText=originalText,btn.disabled=!1})}function copySnippet(){const snippet=document.getElementById("code-snippet"),btn=document.getElementById("copy-btn");if(!snippet||!btn)return;const textToCopy=snippet.innerText||snippet.textContent||"",showSuccess=()=>{const originalHtml=btn.innerHTML;btn.innerHTML='<i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i><span class="text-emerald-400">已复制！</span>',refreshIcons(),setTimeout(()=>{btn.innerHTML=originalHtml,refreshIcons()},2200)};navigator.clipboard&&"function"==typeof navigator.clipboard.writeText?navigator.clipboard.writeText(textToCopy).then(showSuccess).catch(()=>{fallbackCopy(textToCopy,showSuccess)}):fallbackCopy(textToCopy,showSuccess)}function fallbackCopy(text,cb){try{const ta=document.createElement("textarea");ta.value=text,ta.contentEditable="true",ta.readOnly=!1,ta.style.position="fixed",ta.style.top="0",ta.style.left="0",ta.style.opacity="0",document.body.appendChild(ta),ta.focus(),ta.select(),ta.setSelectionRange(0,text.length),document.execCommand("copy"),document.body.removeChild(ta),"function"==typeof cb&&cb()}catch(e){console.warn("Fallback copy notice:",e)}}const PRESET_QUERIES={cashflow:{prompt:'"请立即汇总我们当前的现金流、应付账款，以及前 3 大供应商欠款。"',badge:"LIVE REPORT: FINANCIAL SUMMARY",title:"流动性与应付账款概览",kpis:[{label:"流动资金总额",val:"£428,950",sub:"较上月 +12.4%",subColor:"text-emerald-400",icon:"trending-up"},{label:"应付账款",val:"£84,210",sub:"14 张发票 7 天内到期",subColor:"text-gray-400"},{label:"净营运资金",val:"£344,740",sub:"比率健康 (5.1x)",subColor:"text-cyan-400"}],rows:[{name:"Apex Logistics Global",ref:"PINV-2026-0842",amt:"£18,450.00"},{name:"Caledonian Freight Ltd",ref:"PINV-2026-0839",amt:"£12,120.50"},{name:"Nordic Timber Supplies",ref:"PINV-2026-0831",amt:"£9,840.00"}],explanation:"实时余额直接读取自您的 ERPNext 总账。右侧展示经核验的高管摘要，绝无 AI 算术误差。"},invoices:{prompt:'“ERPNext 中目前有哪些仓库采购发票尚未分配或等待复核？”',badge:"LIVE REPORT: PENDING INVOICES",title:"未分配与待处理的仓库发票",kpis:[{label:"待处理草稿",val:"28 Docs",sub:"等待复核",subColor:"text-amber-400"},{label:"草稿负债",val:"£36,420",sub:"Draft mode enforced",subColor:"text-cyan-400"},{label:"典型速度",val:"< 4.5s",sub:"单据到草稿",subColor:"text-emerald-400"}],rows:[{name:"Metro Pallets UK",ref:"DRAFT-REC-901",amt:"£4,250.00"},{name:"Zenith Packaging Corp",ref:"DRAFT-REC-902",amt:"£8,910.20"},{name:"Highland Fuel Depot",ref:"DRAFT-REC-903",amt:"£14,110.00"}],explanation:"正在显示您 ERPNext 中当前等待复核的采购发票草稿。"},tax:{prompt:'“根据已核验的采购发票预测本季度英国增值税应缴额。”',badge:"LIVE REPORT: TAX SUMMARY",title:"HMRC 季度增值税与进项税状况",kpis:[{label:"采购净额合计",val:"£248,100",sub:"已按 20% 标准税率",subColor:"text-gray-400"},{label:"可抵扣进项税",val:"£49,620",sub:"税额 100% 吻合",subColor:"text-emerald-400"},{label:"审计风险系数",val:"0.00%",sub:"已从总账核验",subColor:"text-cyan-400"}],rows:[{name:"UK Inland Haulage",ref:"VAT-STND-20%",amt:"£9,800.00"},{name:"Clyde Maritime Imports",ref:"VAT-STND-20%",amt:"£22,400.00"},{name:"Lothian Warehousing Ltd",ref:"VAT-ZERO-0%",amt:"£0.00"}],explanation:"Calculated directly from your submitted ERPNext tax accounts and VAT records."}};function runHeroDemo(){const badge=document.getElementById("hero-demo-badge"),scanner=document.getElementById("hero-scanner-beam"),supplier=document.getElementById("demo-supplier"),total=document.getElementById("demo-total");if(!badge||!scanner)return;badge.innerText="处理中...",badge.classList.remove("text-emerald-400"),badge.classList.add("text-amber-400"),scanner.style.animation="none",scanner.offsetHeight,scanner.style.animation="hero-scan-loop 1s ease-in-out infinite alternate";const samples=[{s:"Apex Logistics UK",t:"£18,450.00",time:"3.9s"},{s:"Highland Freight Ltd",t:"£12,120.50",time:"4.1s"},{s:"Nordic Timber Supplies",t:"£9,840.00",time:"3.6s"},{s:"Caledonian Maritime Goods",t:"£24,300.00",time:"4.3s"}],pick=samples[Math.floor(Math.random()*samples.length)];setTimeout(()=>{supplier&&(supplier.innerText=pick.s),total&&(total.innerText=pick.t),badge.innerText="ROUNDTRIP: "+pick.time,badge.classList.remove("text-amber-400"),badge.classList.add("text-emerald-400"),scanner.style.animation="hero-scan-loop 3.5s ease-in-out infinite alternate",refreshIcons()},1200)}function runQuery(key){const data=PRESET_QUERIES[key];if(!data)return;document.querySelectorAll(".query-btn").forEach(btn=>{btn.classList.remove("bg-brand-600","bg-blue-600","text-white","text-black","active"),btn.classList.add("bg-white/5","text-gray-300","border","border-white/10")});const activeBtn=event?.currentTarget;activeBtn&&(activeBtn.classList.remove("bg-slate-100","text-gray-300"),activeBtn.classList.add("bg-brand-600","text-white","active"));const userBubble=document.getElementById("user-bubble");userBubble&&(userBubble.querySelector("div").innerText=data.prompt);const aiResp=document.getElementById("ai-response-text");aiResp&&(aiResp.innerText=data.explanation),document.getElementById("widget-type-badge").innerText=data.badge,document.getElementById("widget-title").innerText=data.title;const kpiGrid=document.getElementById("widget-kpi-grid");kpiGrid&&(kpiGrid.innerHTML=data.kpis.map(k=>`\n                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">\n                        <span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">${k.label}</span>\n                        <div class="text-2xl font-black text-white font-mono">${k.val}</div>\n                        <div class="text-[10px] ${k.subColor} mt-1">${k.sub}</div>\n                    </div>\n                `).join(""));const tableContainer=document.querySelector("#widget-table-container .divide-y");if(tableContainer){let html='\\n                    <div class="px-4 py-2.5 grid grid-cols-12 text-gray-400 font-mono text-[11px]">\\n                        <div class="col-span-4">供应商</div>\\n                        <div class="col-span-4">发票编号</div>\\n                        <div class="col-span-4 text-right">总金额</div>\\n                    </div>\\n                ';data.rows.forEach(r=>{html+=`\n                        <div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">\n                            <div class="col-span-4 font-semibold text-white">${r.name}</div>\n                            <div class="col-span-4 font-mono text-gray-400">${r.ref}</div>\n                            <div class="col-span-4 text-right font-mono font-bold text-cyan-400">${r.amt}</div>\n                        </div>\n                    `}),tableContainer.innerHTML=html}refreshIcons()}function sendCustomQuery(){const input=document.getElementById("chat-input"),val=input.value.trim();if(!val)return;const userBubble=document.getElementById("user-bubble");userBubble&&(userBubble.querySelector("div").innerText=`"${val}"`);const aiResp=document.getElementById("ai-response-text");aiResp&&(aiResp.innerText=`已直接针对您的 ERPNext 总账核验“${val}”的实时数据。结果已更新。`),input.value=""}function updateCalculator(){const volumeInput=document.getElementById("calc-volume"),rateInput=document.getElementById("calc-rate");if(!volumeInput||!rateInput)return;const volume=parseInt(volumeInput.value,10),rate=parseInt(rateInput.value,10);document.getElementById("calc-volume-val").innerText=volume.toLocaleString()+" 张",document.getElementById("calc-rate-val").innerText="£"+rate+" / 小时";const manualHours=.075*volume,manualCost=manualHours*rate,erpyasMonthly=volume<=100?8.5:volume<=300?20:volume<=1000?47:volume<=3000?143:Math.round(volume*.048),netSavings=Math.max(0,Math.round(manualCost-erpyasMonthly)),annualSavings=12*netSavings;document.getElementById("calc-savings").innerText="£"+netSavings.toLocaleString(),document.getElementById("calc-annual-savings").innerText="£"+annualSavings.toLocaleString()+" 每年增加利润",document.getElementById("calc-hours-saved").innerText=manualHours.toFixed(1)+" 小时 / 月"}!function(){const tickerEl=document.getElementById("pain-point-ticker");if(!tickerEl)return;const painPoints=["手工录入发票","一次最多 50 张发票","账簿滞后 48 小时","增值税对账拖延","审计差错风险","仓库收货数据堵塞","未经核实的纸质收据"];const BULK_AT=1,bulkLabel="批量上传：",labelEl=document.getElementById("pain-point-label"),eliminating=labelEl?labelEl.textContent:"";let idx=0,tickerInterval=null;function tick(){const next=(idx+1)%painPoints.length,swap=labelEl&&(next===BULK_AT||idx===BULK_AT);tickerEl.style.opacity="0",tickerEl.style.transform="translateY(-6px)",swap&&(labelEl.style.opacity="0"),setTimeout(()=>{idx=next;const bulk=idx===BULK_AT;tickerEl.innerText=painPoints[idx],tickerEl.classList.toggle("ticker-bulk",bulk),labelEl&&(labelEl.textContent=bulk?bulkLabel:eliminating,labelEl.classList.toggle("ticker-bulk",bulk),labelEl.style.opacity="1"),tickerEl.style.opacity="1",tickerEl.style.transform="translateY(0)"},300)}function startTicker(){tickerInterval||(tickerInterval=setInterval(tick,2800))}startTicker(),document.addEventListener("visibilitychange",()=>{document.hidden?tickerInterval&&(clearInterval(tickerInterval),tickerInterval=null):startTicker()})}(),function(){if(!("IntersectionObserver"in window))return;const elements=document.querySelectorAll(".scroll-illuminate"),observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting?entry.target.classList.add("illuminated"):(entry.boundingClientRect.top>window.innerHeight||entry.boundingClientRect.bottom<0)&&entry.target.classList.remove("illuminated")})},{threshold:[.15,.5],rootMargin:"0px 0px -60px 0px"});elements.forEach(el=>observer.observe(el))}(),document.addEventListener("DOMContentLoaded",()=>{refreshIcons();const menuBtn=document.getElementById("mobile-menu-btn"),mobileMenu=document.getElementById("mobile-menu");menuBtn&&mobileMenu&&menuBtn.addEventListener("click",()=>{const isHidden=mobileMenu.classList.contains("hidden");mobileMenu.classList.toggle("hidden"),menuBtn.setAttribute("aria-expanded",isHidden?"true":"false")});const navbar=document.getElementById("navbar"),progressBar=document.getElementById("scroll-progress"),railItems=Array.from(document.querySelectorAll(".ledger-item")),pipeline=document.getElementById("signal-pipeline"),sectionElements=Array.from(document.querySelectorAll("section[id]"));railItems.forEach(item=>{item.querySelector(".ledger-dot-wrap")?.addEventListener("click",()=>{const target=document.getElementById(item.getAttribute("data-section"));target&&target.scrollIntoView({behavior:"smooth",block:"start"})})});const pipelineDots=pipeline&&sectionElements.length>0?sectionElements.map(sec=>{const dot=document.createElement("div");return dot.className="pulse-dot",pipeline.appendChild(dot),{dot:dot,sec:sec}}):[],sectionMap=sectionElements.map((el,index)=>{const id=el.getAttribute("id"),railItem=railItems.find(item=>item.getAttribute("data-section")===id)||null,dotEntry=pipelineDots.find(d=>d.sec===el)||null;return{el:el,railItem:railItem,dot:dotEntry?dotEntry.dot:null}});let scrollTicking=!1;function updateScrollVisuals(){const rawY=window.pageYOffset||window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0;if(window.innerWidth<1280){navbar&&(rawY>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl"));progressBar&&(progressBar.style.width="0%");scrollTicking=!1;return;}const innerH=window.innerHeight||800,docH=document.documentElement.scrollHeight||document.body.scrollHeight||1,scrollableH=Math.max(1,docH-innerH),y=Math.max(0,Math.min(scrollableH,rawY)),progress=scrollableH>0?y/scrollableH*100:0,probeY=.4*innerH,innerHalf=.5*innerH,innerTwenty=.2*innerH,fullHeight=docH||1;let activeRailIndex=-1;const measured=sectionMap.map((entry,i)=>{const rect=entry.el.getBoundingClientRect();rect.top<=probeY&&(activeRailIndex=i);const topDoc=rect.top+y,ratio=topDoc/fullHeight,isLit=rect.top<=innerHalf&&rect.bottom>=innerTwenty;return{entry:entry,topDoc:topDoc,topPercent:(100*ratio).toFixed(2)+"vh",isLit:isLit}});navbar&&(y>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl")),progressBar&&(progressBar.style.width=progress+"%"),measured.forEach((m,i)=>{const item=m.entry.railItem;item&&(i<activeRailIndex?(item.classList.contains("is-passed")||item.classList.add("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")):i===activeRailIndex?(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")||item.classList.add("is-active")):(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")))}),measured.forEach(m=>{m.entry.dot&&(m.entry.dot.style.top!==m.topPercent&&(m.entry.dot.style.top=m.topPercent),m.isLit&&!m.entry.dot.classList.contains("lit")?m.entry.dot.classList.add("lit"):!m.isLit&&m.entry.dot.classList.contains("lit")&&m.entry.dot.classList.remove("lit"))}),scrollTicking=!1}window.addEventListener("scroll",()=>{scrollTicking||(scrollTicking=!0,window.requestAnimationFrame(updateScrollVisuals))},{passive:!0}),updateScrollVisuals();const counterEls=document.querySelectorAll(".count-target");if("IntersectionObserver"in window&&counterEls.length>0){const countObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const el=entry.target,target=parseFloat(el.getAttribute("data-count-to")||"0"),suffix=el.getAttribute("data-suffix")||"",decimals=parseInt(el.getAttribute("data-decimals")||"0",10),duration=1400,startTime=performance.now();function stepCount(now){const progress=Math.min((now-startTime)/duration,1),ease=1-Math.pow(1-progress,3),currentVal=(target*ease).toFixed(decimals);el.innerText=currentVal+suffix,progress<1?requestAnimationFrame(stepCount):el.innerText=target.toFixed(decimals)+suffix}requestAnimationFrame(stepCount),countObserver.unobserve(el)}})},{threshold:.2});counterEls.forEach(el=>countObserver.observe(el))}const revealEls=document.querySelectorAll(".reveal");if("IntersectionObserver"in window&&revealEls.length>0){const io=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting&&(entry.target.classList.add("is-visible"),io.unobserve(entry.target))})},{threshold:.05,rootMargin:"0px 0px 80px 0px"});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add("is-visible"));if(document.querySelectorAll(".spotlight-card").forEach(card=>{let rect=null,rafId=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{rect||(rect=card.getBoundingClientRect()),rafId||(rafId=requestAnimationFrame(()=>{const mx=((e.clientX-rect.left)/rect.width*100).toFixed(1)+"%",my=((e.clientY-rect.top)/rect.height*100).toFixed(1)+"%";card.style.setProperty("--mx",mx),card.style.setProperty("--my",my),rafId=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{rect=null,rafId&&(cancelAnimationFrame(rafId),rafId=null)},{passive:!0})}),window.innerWidth>=768&&!window.matchMedia("(pointer: coarse)").matches){document.querySelectorAll(".glass-card").forEach(card=>{let tiltRaf=null,rect=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{tiltRaf||(tiltRaf=requestAnimationFrame(()=>{rect||(rect=card.getBoundingClientRect());const x=e.clientX-rect.left,y=e.clientY-rect.top,centerX=rect.width/2,centerY=rect.height/2,rotateX=(y-centerY)/centerY*-5,rotateY=(x-centerX)/centerX*5;card.style.transform=`perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.012, 1.012, 1.012)`,card.style.transition="transform 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="10",tiltRaf=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{tiltRaf&&(cancelAnimationFrame(tiltRaf),tiltRaf=null),rect=null,card.style.transform="perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)",card.style.transition="transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="1"},{passive:!0})})}!function(){const canvas=document.getElementById("hero-geometry-canvas");if(!canvas)return;const isIOS=/iP(ad|hone|od)/.test(navigator.userAgent)||("MacIntel"===navigator.platform&&navigator.maxTouchPoints>1),isMobile=window.innerWidth<1024||window.matchMedia("(pointer: coarse)").matches||window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(isIOS||isMobile){canvas.width=0,canvas.height=0,canvas.style.display="none";return}const ctx=canvas.getContext("2d");if(!ctx)return;let width=0,height=0,canvasRect=null,mouseX=-9999,mouseY=-9999,isTabVisible=!0,isCanvasInView=!0,animFrameId=null;const dpr=Math.min(window.devicePixelRatio||1,2);function resize(){canvasRect=canvas.getBoundingClientRect();const rawW=canvasRect.width||canvas.clientWidth||0,maxH=isMobile?Math.min(window.innerHeight,800):(canvasRect.height||0),rawH=Math.min(canvasRect.height||canvas.clientHeight||0,maxH);if(rawW<=0||rawH<=0)return;const targetW=Math.floor(rawW*dpr),targetH=Math.floor(rawH*dpr);const wDiff=Math.abs(canvas.width-targetW),hDiff=Math.abs(canvas.height-targetH);if(width===0||height===0||wDiff>20||(!isMobile&&hDiff>40)){width=rawW,height=rawH,canvas.width=targetW,canvas.height=targetH,ctx.scale(dpr,dpr)}}resize(),window.addEventListener("load",()=>{resize()},{once:!0});const nodeCount=isMobile?12:(window.innerWidth<1024?35:60),nodes=[];for(let i=0;i<nodeCount;i++)nodes.push({x:Math.random()*(width||window.innerWidth),y:Math.random()*(height||window.innerHeight),vx:.75*(Math.random()-.5),vy:.75*(Math.random()-.5),radius:2*Math.random()+1.2,pulse:Math.random()*Math.PI*2,isGold:Math.random()>.88});const ripples=[];canvas.parentElement?.addEventListener("click",e=>{if(isMobile)return;canvasRect||(canvasRect=canvas.getBoundingClientRect()),ripples.push({x:e.clientX-canvasRect.left,y:e.clientY-canvasRect.top,radius:0,maxRadius:180,alpha:.8})});const heroSection=canvas.closest(".relative")||canvas.parentElement||window;if(!isMobile){heroSection.addEventListener("mousemove",e=>{isCanvasInView&&(canvasRect||(canvasRect=canvas.getBoundingClientRect()),e.clientY>=canvasRect.top&&e.clientY<=canvasRect.bottom?(mouseX=e.clientX-canvasRect.left,mouseY=e.clientY-canvasRect.top):(mouseX=-9999,mouseY=-9999))},{passive:!0}),heroSection.addEventListener("mouseleave",()=>{mouseX=-9999,mouseY=-9999},{passive:!0})}window.addEventListener("resize",()=>{resize()},{passive:!0}),document.addEventListener("visibilitychange",()=>{isTabVisible=!document.hidden,isTabVisible&&isCanvasInView&&!animFrameId&&draw()});const maxDist=isMobile?90:160,maxDistSq=maxDist*maxDist,mouseDist=220,mouseDistSq=mouseDist*mouseDist;function draw(){if(!isTabVisible||!isCanvasInView)return void(animFrameId=null);ctx.clearRect(0,0,width,height);for(let r=ripples.length-1;r>=0;r--){const rip=ripples[r];rip.radius+=3.5,rip.alpha*=.96,ctx.strokeStyle=`rgba(0, 240, 255, ${rip.alpha.toFixed(2)})`,ctx.lineWidth=1.5,ctx.beginPath(),ctx.arc(rip.x,rip.y,rip.radius,0,2*Math.PI),ctx.stroke(),(rip.radius>rip.maxRadius||rip.alpha<.02)&&ripples.splice(r,1)}const nLen=nodes.length;for(let i=0;i<nLen;i++){const ni=nodes[i];for(let j=i+1;j<nLen;j++){const nj=nodes[j],dx=ni.x-nj.x;if(dx>maxDist||dx<-maxDist)continue;const dy=ni.y-nj.y;if(dy>maxDist||dy<-maxDist)continue;const dSq=dx*dx+dy*dy;if(dSq<maxDistSq){const alpha=.38*(1-Math.sqrt(dSq)/maxDist);ctx.strokeStyle=ni.isGold||nj.isGold?`rgba(255, 183, 0, ${(.85*alpha).toFixed(2)})`:`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(nj.x,nj.y),ctx.stroke()}}if(!isMobile&&mouseX>0&&mouseY>0){const mdx=ni.x-mouseX;if(mdx<=mouseDist&&mdx>=-mouseDist){const mdy=ni.y-mouseY;if(mdy<=mouseDist&&mdy>=-mouseDist){const mdSq=mdx*mdx+mdy*mdy;if(mdSq<mouseDistSq){const alpha=.8*(1-Math.sqrt(mdSq)/mouseDist);ctx.strokeStyle=`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1.6,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(mouseX,mouseY),ctx.stroke()}}}}ni.x+=ni.vx,ni.y+=ni.vy,(ni.x<0||ni.x>width)&&(ni.vx*=-1),(ni.y<0||ni.y>height)&&(ni.vy*=-1),ni.pulse+=.04;const pulseRadius=ni.radius+.8*Math.sin(ni.pulse);ctx.fillStyle=ni.isGold?"rgba(255, 183, 0, 0.95)":"rgba(0, 240, 255, 0.85)",ctx.beginPath(),ctx.arc(ni.x,ni.y,pulseRadius,0,2*Math.PI),ctx.fill()}animFrameId=requestAnimationFrame(draw)}if(draw(),"IntersectionObserver"in window){new IntersectionObserver(entries=>{entries.forEach(entry=>{isCanvasInView=entry.isIntersecting,isCanvasInView?animFrameId||draw():animFrameId&&(cancelAnimationFrame(animFrameId),animFrameId=null)})},{threshold:.05}).observe(canvas)}}()
+}),document.getElementById("early-access-modal")?.addEventListener("click",e=>{e.target===e.currentTarget&&closeEarlyAccessModal()}),window.addEventListener("keydown",e=>{"Escape"===e.key&&closeEarlyAccessModal()});const EARLY_ACCESS_INBOX="info@erpyas.com";function handleFormSubmit(e){e.preventDefault();const btn=document.getElementById("submit-btn"),originalText=btn.innerText;btn.innerText="正在发送...",btn.disabled=!0;const email=document.getElementById("lead-email").value,company=document.getElementById("lead-company").value,erp=document.getElementById("lead-erp").value,volume=document.getElementById("lead-volume").value;const postBody={"Work Email":email,"Company Name":company,"Current ERP System":erp,"Monthly Document Volume":volume,"Selected Plan":currentSelectedPlan||"General Enterprise Beta",_replyto:email,"Website Language":"zh",_subject:(currentSelectedPlan?"New 1-Click Plan Purchase ("+currentSelectedPlan+") — ":"New ERPYAS Early Access Request — ")+company};fetch("https://formsubmit.co/ajax/ab6630ed114995402f3a0d172413d653",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(postBody)}).then(response=>response.json()).then(data=>{const form=document.querySelector("#early-access-modal form"),success=document.getElementById("modal-success");form&&form.classList.add("hidden"),success&&success.classList.remove("hidden")}).catch(error=>{console.error(error),alert("发送失败，请重试。"),btn.innerText=originalText,btn.disabled=!1})}function copySnippet(){const snippet=document.getElementById("code-snippet"),btn=document.getElementById("copy-btn");if(!snippet||!btn)return;const textToCopy=snippet.innerText||snippet.textContent||"",showSuccess=()=>{const originalHtml=btn.innerHTML;btn.innerHTML='<i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i><span class="text-emerald-400">已复制！</span>',refreshIcons(),setTimeout(()=>{btn.innerHTML=originalHtml,refreshIcons()},2200)};navigator.clipboard&&"function"==typeof navigator.clipboard.writeText?navigator.clipboard.writeText(textToCopy).then(showSuccess).catch(()=>{fallbackCopy(textToCopy,showSuccess)}):fallbackCopy(textToCopy,showSuccess)}function fallbackCopy(text,cb){try{const ta=document.createElement("textarea");ta.value=text,ta.contentEditable="true",ta.readOnly=!1,ta.style.position="fixed",ta.style.top="0",ta.style.left="0",ta.style.opacity="0",document.body.appendChild(ta),ta.focus(),ta.select(),ta.setSelectionRange(0,text.length),document.execCommand("copy"),document.body.removeChild(ta),"function"==typeof cb&&cb()}catch(e){console.warn("Fallback copy notice:",e)}}const PRESET_QUERIES={cashflow:{prompt:'"请立即汇总我们当前的现金流、应付账款，以及前 3 大供应商欠款。"',badge:"LIVE REPORT: FINANCIAL SUMMARY",title:"流动性与应付账款概览",kpis:[{label:"流动资金总额",val:"$428,950",sub:"较上月 +12.4%",subColor:"text-emerald-400",icon:"trending-up"},{label:"应付账款",val:"$84,210",sub:"14 张发票 7 天内到期",subColor:"text-gray-400"},{label:"净营运资金",val:"$344,740",sub:"比率健康 (5.1x)",subColor:"text-cyan-400"}],rows:[{name:"Apex Logistics Global",ref:"PINV-2026-0842",amt:"$18,450.00"},{name:"Caledonian Freight Ltd",ref:"PINV-2026-0839",amt:"$12,120.50"},{name:"Nordic Timber Supplies",ref:"PINV-2026-0831",amt:"$9,840.00"}],explanation:"实时余额直接读取自您的 ERPNext 总账。右侧展示经核验的高管摘要，绝无 AI 算术误差。"},invoices:{prompt:'“ERPNext 中目前有哪些仓库采购发票尚未分配或等待复核？”',badge:"LIVE REPORT: PENDING INVOICES",title:"未分配与待处理的仓库发票",kpis:[{label:"待处理草稿",val:"28 Docs",sub:"等待复核",subColor:"text-amber-400"},{label:"草稿负债",val:"$36,420",sub:"Draft mode enforced",subColor:"text-cyan-400"},{label:"托管模式",val:"Frappe Cloud",sub:"仅限云端托管",subColor:"text-emerald-400"}],rows:[{name:"Metro Pallets UK",ref:"DRAFT-REC-901",amt:"$4,250.00"},{name:"Zenith Packaging Corp",ref:"DRAFT-REC-902",amt:"$8,910.20"},{name:"Highland Fuel Depot",ref:"DRAFT-REC-903",amt:"$14,110.00"}],explanation:"正在显示您 ERPNext 中当前等待复核的采购发票草稿。"},tax:{prompt:'“根据已核验的采购发票预测本季度英国增值税应缴额。”',badge:"LIVE REPORT: TAX SUMMARY",title:"HMRC 季度增值税与进项税状况",kpis:[{label:"采购净额合计",val:"$248,100",sub:"已按 20% 标准税率",subColor:"text-gray-400"},{label:"可抵扣进项税",val:"$49,620",sub:"税额 100% 吻合",subColor:"text-emerald-400"},{label:"审计风险系数",val:"0.00%",sub:"已从总账核验",subColor:"text-cyan-400"}],rows:[{name:"UK Inland Haulage",ref:"VAT-STND-20%",amt:"$9,800.00"},{name:"Clyde Maritime Imports",ref:"VAT-STND-20%",amt:"$22,400.00"},{name:"Lothian Warehousing Ltd",ref:"VAT-ZERO-0%",amt:"$0.00"}],explanation:"Calculated directly from your submitted ERPNext tax accounts and VAT records."}};function runHeroDemo(){const badge=document.getElementById("hero-demo-badge"),scanner=document.getElementById("hero-scanner-beam"),supplier=document.getElementById("demo-supplier"),total=document.getElementById("demo-total");if(!badge||!scanner)return;badge.innerText="处理中...",badge.classList.remove("text-emerald-400"),badge.classList.add("text-amber-400"),scanner.style.animation="none",scanner.offsetHeight,scanner.style.animation="hero-scan-loop 1s ease-in-out infinite alternate";const samples=[{s:"Apex Logistics UK",t:"$18,450.00",time:"3.9s"},{s:"Highland Freight Ltd",t:"$12,120.50",time:"4.1s"},{s:"Nordic Timber Supplies",t:"$9,840.00",time:"3.6s"},{s:"Caledonian Maritime Goods",t:"$24,300.00",time:"4.3s"}],pick=samples[Math.floor(Math.random()*samples.length)];setTimeout(()=>{supplier&&(supplier.innerText=pick.s),total&&(total.innerText=pick.t),badge.innerText="FRAPPE CLOUD · 已核验",badge.classList.remove("text-amber-400"),badge.classList.add("text-emerald-400"),scanner.style.animation="hero-scan-loop 3.5s ease-in-out infinite alternate",refreshIcons()},1200)}function runQuery(key){const data=PRESET_QUERIES[key];if(!data)return;document.querySelectorAll(".query-btn").forEach(btn=>{btn.classList.remove("bg-brand-600","bg-blue-600","text-white","text-black","active"),btn.classList.add("bg-white/5","text-gray-300","border","border-white/10")});const activeBtn=event?.currentTarget;activeBtn&&(activeBtn.classList.remove("bg-slate-100","text-gray-300"),activeBtn.classList.add("bg-brand-600","text-white","active"));const userBubble=document.getElementById("user-bubble");userBubble&&(userBubble.querySelector("div").innerText=data.prompt);const aiResp=document.getElementById("ai-response-text");aiResp&&(aiResp.innerText=data.explanation),document.getElementById("widget-type-badge").innerText=data.badge,document.getElementById("widget-title").innerText=data.title;const kpiGrid=document.getElementById("widget-kpi-grid");kpiGrid&&(kpiGrid.innerHTML=data.kpis.map(k=>`\n                    <div class="p-4 rounded-2xl bg-white/5 border border-white/10">\n                        <span class="text-[11px] font-mono text-gray-400 uppercase tracking-wider block mb-1">${k.label}</span>\n                        <div class="text-2xl font-black text-white font-mono">${k.val}</div>\n                        <div class="text-[10px] ${k.subColor} mt-1">${k.sub}</div>\n                    </div>\n                `).join(""));const tableContainer=document.querySelector("#widget-table-container .divide-y");if(tableContainer){let html='\\n                    <div class="px-4 py-2.5 grid grid-cols-12 text-gray-400 font-mono text-[11px]">\\n                        <div class="col-span-4">供应商</div>\\n                        <div class="col-span-4">发票编号</div>\\n                        <div class="col-span-4 text-right">总金额</div>\\n                    </div>\\n                ';data.rows.forEach(r=>{html+=`\n                        <div class="px-4 py-3 grid grid-cols-12 items-center text-gray-300 hover:bg-white/5 transition-colors">\n                            <div class="col-span-4 font-semibold text-white">${r.name}</div>\n                            <div class="col-span-4 font-mono text-gray-400">${r.ref}</div>\n                            <div class="col-span-4 text-right font-mono font-bold text-cyan-400">${r.amt}</div>\n                        </div>\n                    `}),tableContainer.innerHTML=html}refreshIcons()}function sendCustomQuery(){const input=document.getElementById("chat-input"),val=input.value.trim();if(!val)return;const userBubble=document.getElementById("user-bubble");userBubble&&(userBubble.querySelector("div").innerText=`"${val}"`);const aiResp=document.getElementById("ai-response-text");aiResp&&(aiResp.innerText=`已直接针对您的 ERPNext 总账核验“${val}”的实时数据。结果已更新。`),input.value=""}function updateCalculator(){const volumeInput=document.getElementById("calc-volume"),rateInput=document.getElementById("calc-rate");if(!volumeInput||!rateInput)return;const volume=parseInt(volumeInput.value,10),rate=parseInt(rateInput.value,10);document.getElementById("calc-volume-val").innerText=volume.toLocaleString()+" 张",document.getElementById("calc-rate-val").innerText="$"+rate+" / 小时";const manualHours=.075*volume,manualCost=manualHours*rate,erpyasMonthly=volume<=100?9.9:volume<=300?25:volume<=1000?59:volume<=3000?179:Math.round(volume*.06),netSavings=Math.max(0,Math.round(manualCost-erpyasMonthly)),annualSavings=12*netSavings;document.getElementById("calc-savings").innerText="$"+netSavings.toLocaleString(),document.getElementById("calc-annual-savings").innerText="$"+annualSavings.toLocaleString()+" 每年增加利润",document.getElementById("calc-hours-saved").innerText=manualHours.toFixed(1)+" 小时 / 月"}!function(){const tickerEl=document.getElementById("pain-point-ticker");if(!tickerEl)return;const painPoints=["手工录入发票","一次最多 50 张发票","账簿滞后 48 小时","增值税对账拖延","审计差错风险","仓库收货数据堵塞","未经核实的纸质收据"];const BULK_AT=1,bulkLabel="批量上传：",labelEl=document.getElementById("pain-point-label"),eliminating=labelEl?labelEl.textContent:"";let idx=0,tickerInterval=null;function tick(){const next=(idx+1)%painPoints.length,swap=labelEl&&(next===BULK_AT||idx===BULK_AT);tickerEl.style.opacity="0",tickerEl.style.transform="translateY(-6px)",swap&&(labelEl.style.opacity="0"),setTimeout(()=>{idx=next;const bulk=idx===BULK_AT;tickerEl.innerText=painPoints[idx],tickerEl.classList.toggle("ticker-bulk",bulk),labelEl&&(labelEl.textContent=bulk?bulkLabel:eliminating,labelEl.classList.toggle("ticker-bulk",bulk),labelEl.style.opacity="1"),tickerEl.style.opacity="1",tickerEl.style.transform="translateY(0)"},300)}function startTicker(){tickerInterval||(tickerInterval=setInterval(tick,2800))}startTicker(),document.addEventListener("visibilitychange",()=>{document.hidden?tickerInterval&&(clearInterval(tickerInterval),tickerInterval=null):startTicker()})}(),function(){if(!("IntersectionObserver"in window))return;const elements=document.querySelectorAll(".scroll-illuminate"),observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting?entry.target.classList.add("illuminated"):(entry.boundingClientRect.top>window.innerHeight||entry.boundingClientRect.bottom<0)&&entry.target.classList.remove("illuminated")})},{threshold:[.15,.5],rootMargin:"0px 0px -60px 0px"});elements.forEach(el=>observer.observe(el))}(),document.addEventListener("DOMContentLoaded",()=>{refreshIcons();const menuBtn=document.getElementById("mobile-menu-btn"),mobileMenu=document.getElementById("mobile-menu");menuBtn&&mobileMenu&&menuBtn.addEventListener("click",()=>{const isHidden=mobileMenu.classList.contains("hidden");mobileMenu.classList.toggle("hidden"),menuBtn.setAttribute("aria-expanded",isHidden?"true":"false")});const navbar=document.getElementById("navbar"),progressBar=document.getElementById("scroll-progress"),railItems=Array.from(document.querySelectorAll(".ledger-item")),pipeline=document.getElementById("signal-pipeline"),sectionElements=Array.from(document.querySelectorAll("section[id]"));railItems.forEach(item=>{item.querySelector(".ledger-dot-wrap")?.addEventListener("click",()=>{const target=document.getElementById(item.getAttribute("data-section"));target&&target.scrollIntoView({behavior:"smooth",block:"start"})})});const pipelineDots=pipeline&&sectionElements.length>0?sectionElements.map(sec=>{const dot=document.createElement("div");return dot.className="pulse-dot",pipeline.appendChild(dot),{dot:dot,sec:sec}}):[],sectionMap=sectionElements.map((el,index)=>{const id=el.getAttribute("id"),railItem=railItems.find(item=>item.getAttribute("data-section")===id)||null,dotEntry=pipelineDots.find(d=>d.sec===el)||null;return{el:el,railItem:railItem,dot:dotEntry?dotEntry.dot:null}});let scrollTicking=!1;function updateScrollVisuals(){const rawY=window.pageYOffset||window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0;if(window.innerWidth<1280){navbar&&(rawY>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl"));progressBar&&(progressBar.style.width="0%");scrollTicking=!1;return;}const innerH=window.innerHeight||800,docH=document.documentElement.scrollHeight||document.body.scrollHeight||1,scrollableH=Math.max(1,docH-innerH),y=Math.max(0,Math.min(scrollableH,rawY)),progress=scrollableH>0?y/scrollableH*100:0,probeY=.4*innerH,innerHalf=.5*innerH,innerTwenty=.2*innerH,fullHeight=docH||1;let activeRailIndex=-1;const measured=sectionMap.map((entry,i)=>{const rect=entry.el.getBoundingClientRect();rect.top<=probeY&&(activeRailIndex=i);const topDoc=rect.top+y,ratio=topDoc/fullHeight,isLit=rect.top<=innerHalf&&rect.bottom>=innerTwenty;return{entry:entry,topDoc:topDoc,topPercent:(100*ratio).toFixed(2)+"vh",isLit:isLit}});navbar&&(y>20?navbar.classList.contains("shadow-xl")||navbar.classList.add("shadow-xl","bg-black/80","border-white/10"):navbar.classList.contains("shadow-xl")&&navbar.classList.remove("shadow-xl")),progressBar&&(progressBar.style.width=progress+"%"),measured.forEach((m,i)=>{const item=m.entry.railItem;item&&(i<activeRailIndex?(item.classList.contains("is-passed")||item.classList.add("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")):i===activeRailIndex?(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")||item.classList.add("is-active")):(item.classList.contains("is-passed")&&item.classList.remove("is-passed"),item.classList.contains("is-active")&&item.classList.remove("is-active")))}),measured.forEach(m=>{m.entry.dot&&(m.entry.dot.style.top!==m.topPercent&&(m.entry.dot.style.top=m.topPercent),m.isLit&&!m.entry.dot.classList.contains("lit")?m.entry.dot.classList.add("lit"):!m.isLit&&m.entry.dot.classList.contains("lit")&&m.entry.dot.classList.remove("lit"))}),scrollTicking=!1}window.addEventListener("scroll",()=>{scrollTicking||(scrollTicking=!0,window.requestAnimationFrame(updateScrollVisuals))},{passive:!0}),updateScrollVisuals();const counterEls=document.querySelectorAll(".count-target");if("IntersectionObserver"in window&&counterEls.length>0){const countObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){const el=entry.target,target=parseFloat(el.getAttribute("data-count-to")||"0"),suffix=el.getAttribute("data-suffix")||"",decimals=parseInt(el.getAttribute("data-decimals")||"0",10),duration=1400,startTime=performance.now();function stepCount(now){const progress=Math.min((now-startTime)/duration,1),ease=1-Math.pow(1-progress,3),currentVal=(target*ease).toFixed(decimals);el.innerText=currentVal+suffix,progress<1?requestAnimationFrame(stepCount):el.innerText=target.toFixed(decimals)+suffix}requestAnimationFrame(stepCount),countObserver.unobserve(el)}})},{threshold:.2});counterEls.forEach(el=>countObserver.observe(el))}const revealEls=document.querySelectorAll(".reveal");if("IntersectionObserver"in window&&revealEls.length>0){const io=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting&&(entry.target.classList.add("is-visible"),io.unobserve(entry.target))})},{threshold:.05,rootMargin:"0px 0px 80px 0px"});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add("is-visible"));if(document.querySelectorAll(".spotlight-card").forEach(card=>{let rect=null,rafId=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{rect||(rect=card.getBoundingClientRect()),rafId||(rafId=requestAnimationFrame(()=>{const mx=((e.clientX-rect.left)/rect.width*100).toFixed(1)+"%",my=((e.clientY-rect.top)/rect.height*100).toFixed(1)+"%";card.style.setProperty("--mx",mx),card.style.setProperty("--my",my),rafId=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{rect=null,rafId&&(cancelAnimationFrame(rafId),rafId=null)},{passive:!0})}),window.innerWidth>=768&&!window.matchMedia("(pointer: coarse)").matches){document.querySelectorAll(".glass-card").forEach(card=>{let tiltRaf=null,rect=null;card.addEventListener("mouseenter",()=>{rect=card.getBoundingClientRect()},{passive:!0}),card.addEventListener("mousemove",e=>{tiltRaf||(tiltRaf=requestAnimationFrame(()=>{rect||(rect=card.getBoundingClientRect());const x=e.clientX-rect.left,y=e.clientY-rect.top,centerX=rect.width/2,centerY=rect.height/2,rotateX=(y-centerY)/centerY*-5,rotateY=(x-centerX)/centerX*5;card.style.transform=`perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.012, 1.012, 1.012)`,card.style.transition="transform 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="10",tiltRaf=null}))},{passive:!0}),card.addEventListener("mouseleave",()=>{tiltRaf&&(cancelAnimationFrame(tiltRaf),tiltRaf=null),rect=null,card.style.transform="perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)",card.style.transition="transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94)",card.style.zIndex="1"},{passive:!0})})}!function(){const canvas=document.getElementById("hero-geometry-canvas");if(!canvas)return;const isIOS=/iP(ad|hone|od)/.test(navigator.userAgent)||("MacIntel"===navigator.platform&&navigator.maxTouchPoints>1),isMobile=window.innerWidth<1024||window.matchMedia("(pointer: coarse)").matches||window.matchMedia("(prefers-reduced-motion: reduce)").matches;if(isIOS||isMobile){canvas.width=0,canvas.height=0,canvas.style.display="none";return}const ctx=canvas.getContext("2d");if(!ctx)return;let width=0,height=0,canvasRect=null,mouseX=-9999,mouseY=-9999,isTabVisible=!0,isCanvasInView=!0,animFrameId=null;const dpr=Math.min(window.devicePixelRatio||1,2);function resize(){canvasRect=canvas.getBoundingClientRect();const rawW=canvasRect.width||canvas.clientWidth||0,maxH=isMobile?Math.min(window.innerHeight,800):(canvasRect.height||0),rawH=Math.min(canvasRect.height||canvas.clientHeight||0,maxH);if(rawW<=0||rawH<=0)return;const targetW=Math.floor(rawW*dpr),targetH=Math.floor(rawH*dpr);const wDiff=Math.abs(canvas.width-targetW),hDiff=Math.abs(canvas.height-targetH);if(width===0||height===0||wDiff>20||(!isMobile&&hDiff>40)){width=rawW,height=rawH,canvas.width=targetW,canvas.height=targetH,ctx.scale(dpr,dpr)}}resize(),window.addEventListener("load",()=>{resize()},{once:!0});const nodeCount=isMobile?12:(window.innerWidth<1024?35:60),nodes=[];for(let i=0;i<nodeCount;i++)nodes.push({x:Math.random()*(width||window.innerWidth),y:Math.random()*(height||window.innerHeight),vx:.75*(Math.random()-.5),vy:.75*(Math.random()-.5),radius:2*Math.random()+1.2,pulse:Math.random()*Math.PI*2,isGold:Math.random()>.88});const ripples=[];canvas.parentElement?.addEventListener("click",e=>{if(isMobile)return;canvasRect||(canvasRect=canvas.getBoundingClientRect()),ripples.push({x:e.clientX-canvasRect.left,y:e.clientY-canvasRect.top,radius:0,maxRadius:180,alpha:.8})});const heroSection=canvas.closest(".relative")||canvas.parentElement||window;if(!isMobile){heroSection.addEventListener("mousemove",e=>{isCanvasInView&&(canvasRect||(canvasRect=canvas.getBoundingClientRect()),e.clientY>=canvasRect.top&&e.clientY<=canvasRect.bottom?(mouseX=e.clientX-canvasRect.left,mouseY=e.clientY-canvasRect.top):(mouseX=-9999,mouseY=-9999))},{passive:!0}),heroSection.addEventListener("mouseleave",()=>{mouseX=-9999,mouseY=-9999},{passive:!0})}window.addEventListener("resize",()=>{resize()},{passive:!0}),document.addEventListener("visibilitychange",()=>{isTabVisible=!document.hidden,isTabVisible&&isCanvasInView&&!animFrameId&&draw()});const maxDist=isMobile?90:160,maxDistSq=maxDist*maxDist,mouseDist=220,mouseDistSq=mouseDist*mouseDist;function draw(){if(!isTabVisible||!isCanvasInView)return void(animFrameId=null);ctx.clearRect(0,0,width,height);for(let r=ripples.length-1;r>=0;r--){const rip=ripples[r];rip.radius+=3.5,rip.alpha*=.96,ctx.strokeStyle=`rgba(0, 240, 255, ${rip.alpha.toFixed(2)})`,ctx.lineWidth=1.5,ctx.beginPath(),ctx.arc(rip.x,rip.y,rip.radius,0,2*Math.PI),ctx.stroke(),(rip.radius>rip.maxRadius||rip.alpha<.02)&&ripples.splice(r,1)}const nLen=nodes.length;for(let i=0;i<nLen;i++){const ni=nodes[i];for(let j=i+1;j<nLen;j++){const nj=nodes[j],dx=ni.x-nj.x;if(dx>maxDist||dx<-maxDist)continue;const dy=ni.y-nj.y;if(dy>maxDist||dy<-maxDist)continue;const dSq=dx*dx+dy*dy;if(dSq<maxDistSq){const alpha=.38*(1-Math.sqrt(dSq)/maxDist);ctx.strokeStyle=ni.isGold||nj.isGold?`rgba(255, 183, 0, ${(.85*alpha).toFixed(2)})`:`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(nj.x,nj.y),ctx.stroke()}}if(!isMobile&&mouseX>0&&mouseY>0){const mdx=ni.x-mouseX;if(mdx<=mouseDist&&mdx>=-mouseDist){const mdy=ni.y-mouseY;if(mdy<=mouseDist&&mdy>=-mouseDist){const mdSq=mdx*mdx+mdy*mdy;if(mdSq<mouseDistSq){const alpha=.8*(1-Math.sqrt(mdSq)/mouseDist);ctx.strokeStyle=`rgba(0, 240, 255, ${alpha.toFixed(2)})`,ctx.lineWidth=1.6,ctx.beginPath(),ctx.moveTo(ni.x,ni.y),ctx.lineTo(mouseX,mouseY),ctx.stroke()}}}}ni.x+=ni.vx,ni.y+=ni.vy,(ni.x<0||ni.x>width)&&(ni.vx*=-1),(ni.y<0||ni.y>height)&&(ni.vy*=-1),ni.pulse+=.04;const pulseRadius=ni.radius+.8*Math.sin(ni.pulse);ctx.fillStyle=ni.isGold?"rgba(255, 183, 0, 0.95)":"rgba(0, 240, 255, 0.85)",ctx.beginPath(),ctx.arc(ni.x,ni.y,pulseRadius,0,2*Math.PI),ctx.fill()}animFrameId=requestAnimationFrame(draw)}if(draw(),"IntersectionObserver"in window){new IntersectionObserver(entries=>{entries.forEach(entry=>{isCanvasInView=entry.isIntersecting,isCanvasInView?animFrameId||draw():animFrameId&&(cancelAnimationFrame(animFrameId),animFrameId=null)})},{threshold:.05}).observe(canvas)}}()
 });</script>
 <script>
 function switchJournalTab(mode) {

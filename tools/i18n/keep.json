@@ -1,14 +1,14 @@
 {
  "_": "English texts that stay as they are in every language: names, plan names, codes and sample data.",
  "keep": [
-  "<0>dashboard.erpyas.local</0>", "<0> ROUNDTRIP: &lt;4.5s </0>", "Google Gemini", "Google Cloud", "ERPNext", "Google Play", "<0>NODE_STATUS: ONLINE</0>",
+  "<0>yourcompany.frappe.cloud</0>", "Google Gemini", "Google Cloud", "ERPNext", "Google Play", "<0>NODE_STATUS: ONLINE</0>",
   "<0>LIVE INSIGHTS: ACTIVE</0>", "<0>AUTOSCALE: ON</0>", "<0> <1/> erpyas / workflow.overview </0>",
   "Apex Logistics Global", "PINV-2026-0842", "Caledonian Freight Ltd", "PINV-2026-0839", "Nordic Timber Supplies",
-  "PINV-2026-0831", "£15/hr", "£35/hr", "£60/hr",
+  "PINV-2026-0831", "$15/hr", "$35/hr", "$60/hr",
   "<0>STARTER</0>", "Starter", "<0>BUSINESS</0>", "Business", "<0>GROWTH</0>", "Growth", "<0>SCALE</0>", "Scale",
   "<0>Starter</0>", "<0>Business</0>", "<0>Growth</0>", "<0>Scale</0>",
   "Alireza Abdi", "Alireza Abdi LinkedIn", "<0> <1/> info@erpyas.com </0>", "LinkedIn", "YouTube", "HD · 1080p60", "ERPNext / Frappe",
-  "you@company.com", "ERPNext (Frappe)", "SAP Business One / S/4HANA", "Microsoft Dynamics 365", "Oracle NetSuite",
+  "you@company.com", "ERPNext (Frappe Cloud)", "SAP Business One / S/4HANA", "Microsoft Dynamics 365", "Oracle NetSuite",
   "<0/><1>ERPYAS</1>", "ERP<0>YAS</0><1>Cloud</1>",
   "<0>EAN-13</0>", "<0>EAN-8</0>", "<0>UPC-A</0>", "<0>UPC-E</0>", "<0>Code 128</0>", "<0>Code 39</0>",
   "<0>Code 93</0>", "<0>ITF</0>", "<0>Codabar</0>", "<0>QR Code</0>", "<0>Data Matrix</0>", "<0>PDF417</0>", "<0>Aztec</0>"
