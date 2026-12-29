@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>شارژ مستقیم اعتبار</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">بدون تغییر طرح به اعتبار بیشتری نیاز دارید؟</h3>
-    <p class="text-sm leading-relaxed">برای شارژ اعتبار (<strong>حداقل $50 — 500 اعتبار</strong>)، به <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> با موضوع <strong>"Top Up Credit"</strong> ایمیل بزنید — ایمیل Google خود در ERPYAS و تعداد اعتبار مورد نیازتان را ذکر کنید.</p>
-    <p class="text-xs sm:text-sm leading-relaxed">اعتبارهای شارژشده تا زمانی که طرح ERPYAS شما فعال باشد ماه به ماه منتقل می‌شوند. اگر طرح شما لغو شود یا بدون پرداخت به پایان برسد، اعتبارهای استفاده‌نشده همراه با طرح منقضی می‌شوند.</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>ایمیل برای شارژ اعتبار</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">همه‌ی قیمت‌ها به دلار آمریکا ($) و <strong class="text-gray-200">بدون مالیات بر ارزش افزوده</strong> است: Starter $9.90، Business $25، Growth $59، Scale $179 ماهانه (سالانه $99، $275، $649، $2,000) — Stripe هنگام پرداخت به‌طور خودکار ارز محلی شما را نمایش می‌دهد. <strong class="text-gray-200">بینش مدیرعامل تا زمانی که اعتبار دارید فعال است</strong> (در 0 اعتبار، اسکن و بینش مدیرعامل تا تمدید یا خرید طرح جدید متوقف می‌شود). طرح‌های سالانه نسبت به ماهانه صرفه‌جویی دارند (تا 2 ماه رایگان) و هر 30 روز سهمیه‌ی یک ماه را آزاد می‌کنند؛ <strong class="text-gray-200">اعتبارهای استفاده‌نشده هر ماه منقضی می‌شوند و منتقل نمی‌شوند</strong>. 1 اعتبار = 1 صفحه: عکس یا PDF یک‌صفحه‌ای 1 اعتبار و PDF 3 صفحه‌ای 3 اعتبار. آزمایش رایگان برای هر حساب جدید: 7 روز، 5 اعتبار. بیش از 3,000 اعتبار در ماه نیاز دارید؟ <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">با ما تماس بگیرید</a>.</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">همه‌ی قیمت‌ها به دلار آمریکا ($) و <strong class="text-gray-200">بدون مالیات بر ارزش افزوده</strong> است: Starter $9.90، Business $25، Growth $59، Scale $179 ماهانه (سالانه $99، $275، $649، $2,000) — Stripe هنگام پرداخت به‌طور خودکار ارز محلی شما را نمایش می‌دهد. <strong class="text-gray-200">بینش مدیرعامل تا زمانی که اعتبار دارید فعال است</strong> (در 0 اعتبار، اسکن و بینش مدیرعامل تا تمدید یا خرید طرح جدید متوقف می‌شود). طرح‌های سالانه نسبت به ماهانه صرفه‌جویی دارند (تا 2 ماه رایگان) و هر 30 روز سهمیه‌ی یک ماه را آزاد می‌کنند؛ <strong class="text-gray-200">اعتبارهای استفاده‌نشده هر ماه منقضی می‌شوند و منتقل نمی‌شوند</strong>. 1 اعتبار = 1 صفحه: عکس یا PDF یک‌صفحه‌ای 1 اعتبار و PDF 3 صفحه‌ای 3 اعتبار. آزمایش رایگان برای هر حساب جدید: 7 روز، 5 اعتبار. بیش از 3,000 اعتبار در ماه نیاز دارید؟ <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">با ما تماس بگیرید</a>.</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>پورتال صورتحساب Stripe</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>همه‌ی قیمت‌ها به دلار آمریکا ($) و <strong>بدون مالیات بر ارزش افزوده</strong> است. <strong>بینش مدیرعامل تا زمانی که اعتبار دارید فعال است</strong> (در 0 اعتبار، اسکن و بینش مدیرعامل تا تمدید یا خرید طرح جدید متوقف می‌شود). Stripe هنگام پرداخت به‌طور خودکار ارز محلی شما را نمایش می‌دهد (کارت، Google Pay یا Apple Pay). برای شارژ اعتبار (حداقل $50 — 500 اعتبار) یا بیش از 3,000 اعتبار در ماه، به <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> با موضوع <strong>"Top Up Credit"</strong> ایمیل بزنید. اعتبارهای شارژشده تا زمانی که طرح ERPYAS شما فعال باشد ماه به ماه منتقل می‌شوند؛ اگر طرح شما لغو شود یا بدون پرداخت به پایان برسد، اعتبارهای استفاده‌نشده همراه با طرح منقضی می‌شوند.</p></div>
+<p>همه‌ی قیمت‌ها به دلار آمریکا ($) و <strong>بدون مالیات بر ارزش افزوده</strong> است. <strong>بینش مدیرعامل تا زمانی که اعتبار دارید فعال است</strong> (در 0 اعتبار، اسکن و بینش مدیرعامل تا تمدید یا خرید طرح جدید متوقف می‌شود). Stripe هنگام پرداخت به‌طور خودکار ارز محلی شما را نمایش می‌دهد (کارت، Google Pay یا Apple Pay). بیش از 3,000 اعتبار در ماه نیاز دارید؟ به <a href="mailto:info@erpyas.com">info@erpyas.com</a> ایمیل بزنید.</p></div>
 <details class="faq-item"><summary><span>آزمایش رایگان چگونه کار می‌کند؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>هر حساب جدید ERPYAS یک <strong>آزمایش رایگان 7 روزه با 5 اعتبار</strong> و بینش مدیر می‌گیرد. با نخستین ورود به اپ خودکار شروع می‌شود؛ نیازی به کارت نیست. <strong>وقتی تمام شود</strong> (پس از 7 روز، یا زودتر اگر 5 اعتبار مصرف شود) طرح‌ها و یک پیوند برای انتخاب را به ایمیلتان می‌فرستیم. برای هر نشانی ایمیل و هر ERPNext یک آزمایش رایگان. پس از پایان آزمایش، اسکن و بینش مدیر تا انتخاب طرح متوقف می‌شوند؛ فاکتورهایی که از قبل در ERPNext هستند تغییری نمی‌کنند.</p></div></details>
 <details class="faq-item"><summary><span>چه چیزی اعتبار مصرف می‌کند؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>هر صفحه یک اعتبار مصرف می‌کند</strong> به محض رسیدن به ERPYAS (یک عکس یا PDF یک‌صفحه‌ای = 1 اعتبار، PDF دوصفحه‌ای = 2، سه‌صفحه‌ای = 3)، هرچه بعد رخ دهد: - فاکتوری که به <strong>پیش‌نویس در ERPNext</strong> تبدیل شود، - یک <strong>تکراری</strong> (مثلاً عکس جدید از فاکتوری که از قبل در ERPNext هست)، - سندی که <strong>پذیرفته نشود</strong> (غیردفترچه‌ای/غیرفاکتور، دست‌نویس، ناخوانا یا چند فاکتور در یک فایل)، - بارگذاری که <strong>ناموفق شود</strong> (مثلاً وقتی ERPNext، Google Gemini یا سرورهای ما در دسترس نباشند).</p>
 <p>اعتبارها <strong>بازگردانده نمی‌شوند</strong> (از جمله هنگام استفاده از بازگشت ۲۴ ساعته). فایل‌های PDF بیش از ۳ صفحه روی گوشی رد می‌شوند و اعتباری مصرف نمی‌کنند. <strong>رایگان:</strong> فقط مواردی که برنامه پیش از ارسال روی گوشی مسدود می‌کند و تلاش مجدد خودکار برنامه برای ارسال ناتمام. ارسال دوباره همان فایل توسط خودتان مجدداً اعتبار مصرف می‌کند. مسئولیت فایل‌های ارسالی با شما و حسابدارتان است.</p></div></details>

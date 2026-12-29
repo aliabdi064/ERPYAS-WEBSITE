@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>Direkt påfyllning av krediter</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">Behöver du extra krediter utan att byta abonnemang?</h3>
-    <p class="text-sm leading-relaxed">För påfyllning av krediter (<strong>minst $50 — 500 krediter</strong>), mejla <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> med ämnesraden <strong>"Top Up Credit"</strong> — ange din Google-e-postadress för ERPYAS och hur många krediter du behöver.</p>
-    <p class="text-xs sm:text-sm leading-relaxed">Påfyllda krediter förs över från månad till månad så länge ditt ERPYAS-abonnemang är aktivt. Om ditt abonnemang sägs upp eller avslutas obetalt förfaller oanvända krediter tillsammans med abonnemanget.</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>Mejla för påfyllning</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Alla priser är i US-dollar ($), <strong class="text-gray-200">exkl. moms</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 per månad (årsvis $99, $275, $649, $2,000) — Stripe visar automatiskt din lokala valuta i kassan. <strong class="text-gray-200">CEO-insikter ingår så länge du har krediter</strong> (vid 0 krediter pausas skanning och CEO-insikter tills förnyelse eller nytt abonnemang). Årsabonnemang sparar jämfört med månadsvis (upp till 2 månader gratis) och ger en månads krediter var 30:e dag; <strong class="text-gray-200">oanvända krediter förfaller varje månad och förs inte över</strong>. 1 kredit = 1 sida: foto eller 1-sidig PDF = 1 kredit, 3-sidig PDF = 3. Gratis provperiod för varje nytt konto: 7 dagar, 5 krediter. Behöver du mer än 3,000 krediter per månad? <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">Kontakta oss</a>.</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Alla priser är i US-dollar ($), <strong class="text-gray-200">exkl. moms</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 per månad (årsvis $99, $275, $649, $2,000) — Stripe visar automatiskt din lokala valuta i kassan. <strong class="text-gray-200">CEO-insikter ingår så länge du har krediter</strong> (vid 0 krediter pausas skanning och CEO-insikter tills förnyelse eller nytt abonnemang). Årsabonnemang sparar jämfört med månadsvis (upp till 2 månader gratis) och ger en månads krediter var 30:e dag; <strong class="text-gray-200">oanvända krediter förfaller varje månad och förs inte över</strong>. 1 kredit = 1 sida: foto eller 1-sidig PDF = 1 kredit, 3-sidig PDF = 3. Gratis provperiod för varje nytt konto: 7 dagar, 5 krediter. Behöver du mer än 3,000 krediter per månad? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Kontakta oss</a>.</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Stripe faktureringsportal</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>Alla priser är i US-dollar ($), <strong>exkl. moms</strong>. <strong>CEO-insikter ingår så länge du har krediter</strong> (vid 0 krediter pausas skanning och CEO-insikter tills förnyelse eller nytt abonnemang). Stripe visar automatiskt din lokala valuta i kassan (kort, Google Pay eller Apple Pay). För påfyllning av krediter (minst $50 — 500 krediter) eller mer än 3,000 krediter per månad, mejla <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> med ämnesraden <strong>"Top Up Credit"</strong>. Påfyllda krediter förs över från månad till månad så länge ditt ERPYAS-abonnemang är aktivt; om ditt abonnemang sägs upp eller avslutas obetalt förfaller oanvända krediter tillsammans med abonnemanget.</p></div>
+<p>Alla priser är i US-dollar ($), <strong>exkl. moms</strong>. <strong>CEO-insikter ingår så länge du har krediter</strong> (vid 0 krediter pausas skanning och CEO-insikter tills förnyelse eller nytt abonnemang). Stripe visar automatiskt din lokala valuta i kassan (kort, Google Pay eller Apple Pay). Behöver du mer än 3,000 krediter per månad? Mejla <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p></div>
 <details class="faq-item"><summary><span>Hur fungerar den gratis provperioden?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Varje nytt ERPYAS-konto får en <strong>gratis provperiod på 7 dagar med 5 krediter</strong> och VD-insikter. Den startar automatiskt första gången du loggar in i appen; inget kort behövs. <strong>När den slutar</strong> (efter 7 dagar, eller tidigare när de 5 krediterna är förbrukade) mejlar vi dig abonnemangen med en länk för att välja ett. En gratis provperiod per e-postadress och per ERPNext. När provperioden slutar pausas skanning och VD-insikter tills du väljer ett abonnemang; fakturor som redan finns i ERPNext påverkas inte.</p></div></details>
 <details class="faq-item"><summary><span>Vad använder en kredit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Varje sida använder en kredit</strong> så snart den når ERPYAS (ett foto eller en 1-sidig PDF = 1 kredit, en 2-sidig PDF = 2, en 3-sidig PDF = 3), oavsett vad som händer sedan: - en faktura som blir ett <strong>utkast i ERPNext</strong>, - en <strong>dubblett</strong> (t.ex. ett nytt foto av en faktura som redan finns i ERPNext), - ett dokument som <strong>inte godkänns</strong> (inte en faktura, handskrivet, oläsligt eller flera fakturor i en fil), - en uppladdning som <strong>misslyckas</strong> (t.ex. när ERPNext, Google Gemini eller våra servrar inte kan nås).</p>
 <p>Krediter <strong>återbetalas inte</strong> (inte heller när du använder 24-timmars ångra). PDF-filer över 3 sidor nekas på telefonen utan att krediter dras. <strong>Gratis:</strong> endast det appen blockerar på telefonen före sändning samt appens egna automatiska omförsök vid avbruten uppladdning. Att själv skicka samma fil igen drar nya krediter. Du och din ekonom ansvarar för det ni laddar upp.</p></div></details>

@@ -2766,57 +2766,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2838,7 +2787,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4642,22 +4591,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i>
-      <span>Direct Credit Top-Up</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">Need Extra Credits Without Changing Your Plan?</h3>
-    <p class="text-sm leading-relaxed">For a credit top-up (<strong>minimum $50 — 500 credits</strong>), email <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> with the subject <strong>"Top Up Credit"</strong> — include your ERPYAS Google email and the number of credits you need.</p>
-    <p class="text-xs sm:text-sm leading-relaxed">Top-up credits roll over month-to-month for as long as your ERPYAS plan stays active. If your plan is cancelled or ends unpaid, unused credits expire with the plan.</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all">
-    <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i>
-    <span>Email for Top-Up</span>
-  </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">All prices are in US dollars ($), <strong class="text-gray-200">excluding VAT</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 a month (yearly $99, $275, $649, $2,000) — Stripe automatically displays your local currency at checkout. <strong class="text-gray-200">CEO Insights included while you have credits</strong> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Yearly plans save over monthly billing (up to 2 months free) and release one month's credits every 30 days; <strong class="text-gray-200">unused credits expire each month and do not carry over</strong>. 1 credit = 1 page: a photo or a 1-page PDF uses 1 credit, a 3-page PDF 3. Free trial for every new account: 7 days, 5 credits. Need more than 3,000 credits a month? <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">Contact us</a>.</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">All prices are in US dollars ($), <strong class="text-gray-200">excluding VAT</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 a month (yearly $99, $275, $649, $2,000) — Stripe automatically displays your local currency at checkout. <strong class="text-gray-200">CEO Insights included while you have credits</strong> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Yearly plans save over monthly billing (up to 2 months free) and release one month's credits every 30 days; <strong class="text-gray-200">unused credits expire each month and do not carry over</strong>. 1 credit = 1 page: a photo or a 1-page PDF uses 1 credit, a 3-page PDF 3. Free trial for every new account: 7 days, 5 credits. Need more than 3,000 credits a month? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Contact us</a>.</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i>
@@ -4982,7 +4916,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>All prices are in US dollars ($), <strong>excluding VAT</strong>. <strong>CEO Insights is included while you have credits</strong> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Stripe displays your local currency automatically at checkout (card, Google Pay or Apple Pay). For a credit top-up (minimum $50 — 500 credits) or more than 3,000 credits a month, email <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> with the subject <strong>"Top Up Credit"</strong>. Top-up credits roll over month-to-month for as long as your ERPYAS plan stays active; if your plan is cancelled or ends unpaid, unused credits expire with the plan.</p></div>
+<p>All prices are in US dollars ($), <strong>excluding VAT</strong>. <strong>CEO Insights is included while you have credits</strong> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Stripe displays your local currency automatically at checkout (card, Google Pay or Apple Pay). Need more than 3,000 credits a month? Email <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p></div>
 <details class="faq-item"><summary><span>How does the free trial work?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Every new ERPYAS account gets a <strong>7-day free trial with 5 credits</strong> and CEO Insights. It starts automatically when you first sign in to the app; no card needed. <strong>When it ends</strong> (after 7 days, or earlier when the 5 credits are used up) we email you the plans and a link to choose one. One free trial per email address and per ERPNext. When the trial ends, scanning and CEO Insights pause until you choose a plan; invoices already in ERPNext are not affected.</p></div></details>
 <details class="faq-item"><summary><span>What uses a credit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Every page uses one credit</strong> as soon as it reaches ERPYAS (a photo or a 1-page PDF 1 credit, a 2-page PDF 2, a 3-page PDF 3), whatever happens next:
 - an invoice that becomes a <strong>draft in ERPNext</strong>,

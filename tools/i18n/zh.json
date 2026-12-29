@@ -641,9 +641,7 @@
     "<0></0><1><2>Shift from Data Entry to Strategic Review:</2> Replace repetitive, multi-step desktop keying with instant mobile and batch capture—turning raw supplier bills into audit-ready drafts while your finance team focuses purely on verification and sign-off.</1>": "<0></0><1><2>从手工录入转向战略复核：</2>用即时的移动端与批量采集取代繁琐的多步骤桌面键入——将原始供应商账单直接转化为可供审计的草稿，让您的财务团队专注于核验与签批。</1>",
     "<0></0><1><2>Built for Real-World Operations:</2> Keep floor staff moving even in offline dead zones, protect your master data from messy duplicates, and give leadership instant, verified ledger visibility on the go.</1>": "<0></0><1><2>为真实业务运营打造：</2>即便身处无信号的离线盲区，一线员工也能顺畅作业；保护您的主数据免受杂乱重复记录的污染，并让管理层随时随地实时掌握经核验的账簿动态。</1>",
     "<0>Make the smart operational move:</0> Start your 7-day free trial (no card required) and modernize your ERPNext workflow today.": "<0>迈出明智的运营升级步伐：</0>立即开始 7 天免费试用（无需绑卡），即刻让您的 ERPNext 工作流迈向现代化。",
-    "<0/> <1>Direct Credit Top-Up</1>": "<0/> <1>直接充值额度</1>",
     "<0/> <1>Frappe Cloud Only</1>": "<0/> <1>仅限 Frappe Cloud</1>",
-    "<0> <1/> <2>Email for Top-Up</2> </0>": "<0> <1/> <2>发送邮件充值</2> </0>",
     "<0> FRAPPE CLOUD ONLY </0>": "<0> 仅限 FRAPPE CLOUD </0>",
     "<0></0> <1>Augmented Finance Intelligence</1> <2>|</2> <3>Frappe Cloud ERPNext Only</3>": "<0></0> <1>增强型财务智能</1> <2>|</2> <3>仅限 Frappe Cloud ERPNext</3>",
     "<0><1>ERP</1><2>YAS</2></0> transforms chaotic warehouse receipts, commercial invoices, and conversational executive inquiries into mathematically validated <3>Frappe Cloud ERPNext</3> ledger entries in <4>seconds</4>. Built on Google Gemini and Google Cloud serverless architecture, it empowers accounting teams with effortless automated data entry while preserving strict human-in-the-loop financial governance.": "<0><1>ERP</1><2>YAS</2></0> 把杂乱的仓库单据、商业发票和管理层的对话式提问，在<4>数秒内</4>变成经过数学校验的 <3>Frappe Cloud ERPNext</3> 账簿记录。它基于 Google Gemini 和 Google Cloud 无服务器架构，让会计团队轻松实现自动录入，同时保留严格的人工把关。",
@@ -657,7 +655,6 @@
     "Cloud": "云端",
     "Connect your Frappe Cloud ERPNext instance for fast, automated invoice ingestion.": "连接您的 Frappe Cloud ERPNext 实例，实现快速、自动化的发票录入。",
     "Frappe Cloud Only": "仅限 Frappe Cloud",
-    "Need Extra Credits Without Changing Your Plan?": "不想更改套餐，只需额外额度？",
     "Predictable, transparent subscriptions built exclusively for Frappe Cloud ERPNext. Instantly activate autonomous invoice processing with zero setup delays, zero hidden fees, and cloud-native ERP ledger validation.": "专为 Frappe Cloud ERPNext 打造的透明、可预期订阅方案。立即开通自动发票处理：无需等待配置、没有隐藏费用，并具备云原生 ERP 账簿校验。",
     "SMEs waste hours on manual keying. Built exclusively for <0>Frappe Cloud</0>, ERPYAS turns supplier bills into verified drafts in seconds with mathematical certainty.": "中小企业把大量时间花在手工录入上。专为 <0>Frappe Cloud</0> 打造的 ERPYAS，以数学上的确定性在数秒内将供应商账单转化为经核验的草稿。",
     "$47,352 Annual Bottom-Line Boost": "每年增加利润 $47,352",
@@ -669,9 +666,6 @@
     "Cr $": "贷 $",
     "Dr $": "借 $",
     "Manual Clerk Hourly Cost ($ / hr)": "人工录入每小时成本（$ / 小时）",
-    "All prices are in US dollars ($), <0>excluding VAT</0>. <1>CEO Insights is included while you have credits</1> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Stripe displays your local currency automatically at checkout (card, Google Pay or Apple Pay). For a credit top-up (minimum $50 — 500 credits) or more than 3,000 credits a month, email <2>info@erpyas.com</2> with the subject <3>\"Top Up Credit\"</3>. Top-up credits roll over month-to-month for as long as your ERPYAS plan stays active; if your plan is cancelled or ends unpaid, unused credits expire with the plan.": "所有价格均以美元 ($) 计价，<0>不含增值税</0>。<1>有剩余额度时即可使用 CEO 洞察</1>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。结账时 Stripe 会自动以您的本地货币显示（支持银行卡、Google Pay 或 Apple Pay）。如需充值额度（最低 $50 — 500 个额度）或每月需要超过 3,000 个额度，请发送邮件至 <2>info@erpyas.com</2>，主题注明 <3>\"Top Up Credit\"</3>。只要您的 ERPYAS 套餐保持有效，充值额度就会按月结转；如果套餐取消或未付款到期，未使用的额度将随套餐一同失效。",
-    "For a credit top-up (<0>minimum $50 — 500 credits</0>), email <1>info@erpyas.com</1> with the subject <2>\"Top Up Credit\"</2> — include your ERPYAS Google email and the number of credits you need.": "如需充值额度（<0>最低 $50 — 500 个额度</0>），请发送邮件至 <1>info@erpyas.com</1>，主题注明 <2>\"Top Up Credit\"</2> — 请附上您的 ERPYAS Google 邮箱以及所需额度数量。",
-    "Top-up credits roll over month-to-month for as long as your ERPYAS plan stays active. If your plan is cancelled or ends unpaid, unused credits expire with the plan.": "只要您的 ERPYAS 套餐保持有效，充值额度就会按月结转。如果套餐取消或未付款到期，未使用的额度将随套餐一同失效。",
     "<0>WHY US</0>": "<0>为什么选择我们</0>",
     "<0></0> Why Us": "<0></0> 为什么选择我们",
     "Why Us": "为什么选择我们",
@@ -706,7 +700,8 @@
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules：</0>请确保已勾选 <1>Accounts</1>、<2>Buying</2>、<3>Stock</3> 和 <4>Setup</4>。",
     "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "不是 ERPNext 管理员？请联系您的 ERPNext 管理员为您的 API 用户账户启用这些角色。",
     "<0>All 10+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>不到 5 分钟即在 ERPNext 中生成全部 10+ 张发票草稿</0>——这批发票由会计手工录入并起草通常需要<1>至少一小时</1>。",
-    "For product updates and direct contact, join our <0>Telegram channel</0>.": "如需获取产品更新和直接联系我们，请加入我们的 <0>Telegram 频道</0>。"
+    "For product updates and direct contact, join our <0>Telegram channel</0>.": "如需获取产品更新和直接联系我们，请加入我们的 <0>Telegram 频道</0>。",
+    "All prices are in US dollars ($), <0>excluding VAT</0>. <1>CEO Insights is included while you have credits</1> (at 0 credits, scanning and CEO Insights pause until renewal or a new plan). Stripe displays your local currency automatically at checkout (card, Google Pay or Apple Pay). Need more than 3,000 credits a month? Email <2>info@erpyas.com</2>.": "所有价格均以美元 ($) 计价，<0>不含增值税</0>。<1>有剩余额度时即可使用 CEO 洞察</1>（额度归 0 时，扫描与 CEO 洞察将暂停，直至续订或购买新套餐）。结账时 Stripe 会自动以您的本地货币显示（支持银行卡、Google Pay 或 Apple Pay）。每月需要超过 3,000 个额度？请发送邮件至 <2>info@erpyas.com</2>。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

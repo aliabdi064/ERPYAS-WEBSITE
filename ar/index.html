@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>شحن مباشر للرصيد</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">هل تحتاج إلى أرصدة إضافية دون تغيير خطتك؟</h3>
-    <p class="text-sm leading-relaxed">لشحن الرصيد (<strong>الحد الأدنى $50 — 500 رصيد</strong>)، راسل <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> بعنوان الرسالة <strong>"Top Up Credit"</strong> — واذكر بريد Google المستخدم في ERPYAS وعدد الأرصدة التي تحتاجها.</p>
-    <p class="text-xs sm:text-sm leading-relaxed">يُرحَّل رصيد الشحن من شهر إلى آخر طالما بقيت خطتك في ERPYAS نشطة. وإذا أُلغيت خطتك أو انتهت دون سداد، تنتهي الأرصدة غير المستخدمة بانتهاء الخطة.</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>راسلنا لشحن الرصيد</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">جميع الأسعار بالدولار الأمريكي ($)، <strong class="text-gray-200">باستثناء ضريبة القيمة المضافة</strong>: Starter $9.90، Business $25، Growth $59، Scale $179 شهريًا (سنويًا $99، $275، $649، $2,000) — يعرض Stripe عملتك المحلية تلقائياً عند الدفع. <strong class="text-gray-200">رؤى المدير مشمولة طالما لديك أرصدة</strong> (عند 0 رصيد يتوقف المسح ورؤى المدير مؤقتًا حتى التجديد أو خطة جديدة). توفر الخطط السنوية مقارنة بالشهري (حتى شهرين مجانًا) وتمنح رصيد شهر واحد كل 30 يومًا؛ <strong class="text-gray-200">تنتهي الأرصدة غير المستخدمة كل شهر ولا تُرحَّل</strong>. 1 رصيد = 1 صفحة: الصورة أو PDF من صفحة واحدة يستهلك 1 رصيد، وPDF من 3 صفحات يستهلك 3. تجربة مجانية لكل حساب جديد: 7 أيام و5 أرصدة. تحتاج أكثر من 3,000 رصيد شهريًا؟ <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">تواصل معنا</a>.</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">جميع الأسعار بالدولار الأمريكي ($)، <strong class="text-gray-200">باستثناء ضريبة القيمة المضافة</strong>: Starter $9.90، Business $25، Growth $59، Scale $179 شهريًا (سنويًا $99، $275، $649، $2,000) — يعرض Stripe عملتك المحلية تلقائياً عند الدفع. <strong class="text-gray-200">رؤى المدير مشمولة طالما لديك أرصدة</strong> (عند 0 رصيد يتوقف المسح ورؤى المدير مؤقتًا حتى التجديد أو خطة جديدة). توفر الخطط السنوية مقارنة بالشهري (حتى شهرين مجانًا) وتمنح رصيد شهر واحد كل 30 يومًا؛ <strong class="text-gray-200">تنتهي الأرصدة غير المستخدمة كل شهر ولا تُرحَّل</strong>. 1 رصيد = 1 صفحة: الصورة أو PDF من صفحة واحدة يستهلك 1 رصيد، وPDF من 3 صفحات يستهلك 3. تجربة مجانية لكل حساب جديد: 7 أيام و5 أرصدة. تحتاج أكثر من 3,000 رصيد شهريًا؟ <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">تواصل معنا</a>.</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>بوابة فواتير Stripe</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>جميع الأسعار بالدولار الأمريكي ($)، <strong>باستثناء ضريبة القيمة المضافة</strong>. <strong>رؤى المدير مشمولة طالما لديك أرصدة</strong> (عند 0 رصيد يتوقف المسح ورؤى المدير حتى التجديد أو خطة جديدة). يعرض Stripe عملتك المحلية تلقائياً عند الدفع (بطاقة أو Google Pay أو Apple Pay). لشحن الرصيد (الحد الأدنى $50 — 500 رصيد) أو لطلب أكثر من 3,000 رصيد شهريًا، راسل <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> بعنوان الرسالة <strong>"Top Up Credit"</strong>. يُرحَّل رصيد الشحن من شهر إلى آخر طالما بقيت خطتك في ERPYAS نشطة؛ وإذا أُلغيت خطتك أو انتهت دون سداد، تنتهي الأرصدة غير المستخدمة بانتهاء الخطة.</p></div>
+<p>جميع الأسعار بالدولار الأمريكي ($)، <strong>باستثناء ضريبة القيمة المضافة</strong>. <strong>رؤى المدير مشمولة طالما لديك أرصدة</strong> (عند 0 رصيد يتوقف المسح ورؤى المدير حتى التجديد أو خطة جديدة). يعرض Stripe عملتك المحلية تلقائياً عند الدفع (بطاقة أو Google Pay أو Apple Pay). تحتاج أكثر من 3,000 رصيد شهريًا؟ راسل <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p></div>
 <details class="faq-item"><summary><span>كيف تعمل التجربة المجانية؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>يحصل كل حساب ERPYAS جديد على <strong>تجربة مجانية لمدة 7 أيام مع 5 أرصدة</strong> ورؤى المدير. تبدأ تلقائياً عند أول تسجيل دخول إلى التطبيق؛ لا حاجة إلى بطاقة. <strong>عندما تنتهي</strong> (بعد 7 أيام، أو أبكر عند استهلاك الأرصدة الخمسة) نرسل إليك الخطط ورابطاً لاختيار إحداها. تجربة مجانية واحدة لكل عنوان بريد إلكتروني ولكل ERPNext. عند انتهاء التجربة يتوقف المسح ورؤى المدير حتى تختار خطة؛ ولا تتأثر الفواتير الموجودة بالفعل في ERPNext.</p></div></details>
 <details class="faq-item"><summary><span>ما الذي يستهلك رصيداً؟</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>تستهلك كل صفحة رصيدًا واحدًا</strong> فور وصولها إلى ERPYAS (صورة أو PDF من صفحة واحدة = رصيد واحد، PDF من صفحتين = 2، PDF من 3 صفحات = 3)، مهما حدث بعدها: - فاتورة تصبح <strong>مسودة في ERPNext</strong>، - <strong>مكرر</strong> (مثل صورة جديدة لفاتورة موجودة أصلًا في ERPNext)، - مستند <strong>غير مقبول</strong> (ليس فاتورة، بخط اليد، غير مقروء، أو عدة فواتير في ملف واحد)، - رفع <strong>يفشل</strong> (مثل تعذّر الوصول إلى ERPNext أو Google Gemini أو خوادمنا).</p>
 <p>الأرصدة <strong>لا تُعاد</strong> (بما في ذلك عند استخدام التراجع خلال 24 ساعة). ملفات PDF التي تزيد على 3 صفحات تُرفض على هاتفك دون خصم رصيد. <strong>مجانًا:</strong> فقط ما يمنعه التطبيق على هاتفك قبل الإرسال، وإعادة الإرسال التلقائية من التطبيق لرفع لم يكتمل. إرسال الملف نفسه مجددًا بنفسك يستهلك أرصدته مرة أخرى. أنت ومحاسبك مسؤولان عمّا ترفعانه.</p></div></details>

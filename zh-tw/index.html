@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>直接加值額度</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">不想更改方案，只需額外額度？</h3>
-    <p class="text-sm leading-relaxed">如需加值額度（<strong>最低 $50 — 500 個額度</strong>），請寄信至 <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a>，主旨註明 <strong>"Top Up Credit"</strong> — 請附上您的 ERPYAS Google 電子郵件以及所需的額度數量。</p>
-    <p class="text-xs sm:text-sm leading-relaxed">只要您的 ERPYAS 方案維持有效，加值額度就會按月結轉。如果方案取消或未付款到期，未使用的額度將隨方案一同失效。</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>來信申請加值</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">所有價格均以美元 ($) 計價，<strong class="text-gray-200">不含增值稅</strong>：Starter $9.90、Business $25、Growth $59、Scale $179/月（年繳 $99、$275、$649、$2,000）— 結帳時 Stripe 會自動顯示您的本地貨幣。<strong class="text-gray-200">有剩餘額度時即可使用 CEO 洞察</strong>（額度歸 0 時，掃描與 CEO 洞察將暫停，直至續訂或購買新方案）。年繳方案較月繳更優惠（最高省 2 個月），每 30 天發放一個月的額度；<strong class="text-gray-200">未使用的額度每月歸零且不結轉</strong>。1 個額度 = 1 頁：照片或 1 頁 PDF 消耗 1 個額度，3 頁 PDF 消耗 3 個。每個新帳戶皆享免費試用：7 天、5 個額度。每月需要超過 3,000 個額度？<a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">聯絡我們</a>。</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">所有價格均以美元 ($) 計價，<strong class="text-gray-200">不含增值稅</strong>：Starter $9.90、Business $25、Growth $59、Scale $179/月（年繳 $99、$275、$649、$2,000）— 結帳時 Stripe 會自動顯示您的本地貨幣。<strong class="text-gray-200">有剩餘額度時即可使用 CEO 洞察</strong>（額度歸 0 時，掃描與 CEO 洞察將暫停，直至續訂或購買新方案）。年繳方案較月繳更優惠（最高省 2 個月），每 30 天發放一個月的額度；<strong class="text-gray-200">未使用的額度每月歸零且不結轉</strong>。1 個額度 = 1 頁：照片或 1 頁 PDF 消耗 1 個額度，3 頁 PDF 消耗 3 個。每個新帳戶皆享免費試用：7 天、5 個額度。每月需要超過 3,000 個額度？<a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">聯絡我們</a>。</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Stripe 帳單管理入口</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>所有價格均以美元 ($) 計價，<strong>不含增值稅</strong>。<strong>有剩餘額度時即可使用 CEO 洞察</strong>（額度歸 0 時，掃描與 CEO 洞察將暫停，直至續訂或購買新方案）。結帳時 Stripe 會自動顯示您的本地貨幣（支援信用卡、Google Pay 或 Apple Pay）。如需加值額度（最低 $50 — 500 個額度）或每月需要超過 3,000 個額度，請寄信至 <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a>，主旨註明 <strong>"Top Up Credit"</strong>。只要您的 ERPYAS 方案維持有效，加值額度就會按月結轉；如果方案取消或未付款到期，未使用的額度將隨方案一同失效。</p></div>
+<p>所有價格均以美元 ($) 計價，<strong>不含增值稅</strong>。<strong>有剩餘額度時即可使用 CEO 洞察</strong>（額度歸 0 時，掃描與 CEO 洞察將暫停，直至續訂或購買新方案）。結帳時 Stripe 會自動顯示您的本地貨幣（支援信用卡、Google Pay 或 Apple Pay）。每月需要超過 3,000 個額度？請寄信至 <a href="mailto:info@erpyas.com">info@erpyas.com</a>。</p></div>
 <details class="faq-item"><summary><span>免費試用如何運作？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>每個新的 ERPYAS 帳戶都可獲得 <strong>7 天免費試用（5 個額度）</strong>和 CEO 洞察。首次登入應用時自動開始；無需銀行卡。<strong>試用結束時</strong>（7 天后，或 5 個額度提前用完時），我們會透過郵件發給您各個方案和選擇連結。每個電子郵件地址和每個 ERPNext 只能免費試用一次。試用結束後，掃描和 CEO 洞察會暫停，直到您選擇方案；已在 ERPNext 中的發票不受影響。</p></div></details>
 <details class="faq-item"><summary><span>什麼會消耗額度？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>每頁消耗 1 個額度</strong>，檔案一送達 ERPYAS 即計入（一張照片或 1 頁 PDF 為 1 額度，2 頁 PDF 為 2，3 頁 PDF 為 3），無論後續結果如何：- 成為 <strong>ERPNext 草稿</strong>的發票，- <strong>重複單據</strong>（例如重新拍攝已在 ERPNext 中的發票），- <strong>遭拒收</strong>的檔案（非發票、手寫、字跡不清或單一檔案含多張發票），- <strong>失敗</strong>的上傳（例如 ERPNext、Google Gemini 或我們的伺服器暫時無法使用）。</p>
 <p>額度<strong>不予退還</strong>（包含使用 24 小時復原時）。超過 3 頁的 PDF 會在手機上直接拒絕，不扣額度。<strong>免費情況：</strong>僅限 App 在傳送前於手機攔截的檔案，以及上傳中斷後的自動重傳。手動再次傳送同一檔案會再次消耗額度。您與會計師須對上傳內容負責。</p></div></details>

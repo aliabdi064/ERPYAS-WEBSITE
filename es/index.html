@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>Recarga directa de créditos</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">¿Necesita créditos adicionales sin cambiar de plan?</h3>
-    <p class="text-sm leading-relaxed">Para recargar créditos (<strong>mínimo $50 — 500 créditos</strong>), envíe un correo a <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> con el asunto <strong>"Top Up Credit"</strong> — incluya su correo de Google usado en ERPYAS y el número de créditos que necesita.</p>
-    <p class="text-xs sm:text-sm leading-relaxed">Los créditos recargados se acumulan mes a mes mientras su plan de ERPYAS siga activo. Si su plan se cancela o finaliza sin pago, los créditos sin usar caducan con el plan.</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>Escribir para recargar</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Todos los precios están en dólares estadounidenses ($), <strong class="text-gray-200">sin IVA</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 al mes (anual $99, $275, $649, $2,000) — Stripe muestra automáticamente su moneda local al finalizar la compra. <strong class="text-gray-200">Informes del CEO incluidos mientras tenga créditos</strong> (con 0 créditos, el escaneo y los Informes del CEO se pausan hasta la renovación o un nuevo plan). Los planes anuales ahorran frente al pago mensual (hasta 2 meses gratis) y liberan los créditos de un mes cada 30 días; <strong class="text-gray-200">los créditos sin usar caducan cada mes y no se acumulan</strong>. 1 crédito = 1 página: una foto o PDF de 1 página usa 1 crédito, un PDF de 3 páginas usa 3. Prueba gratuita para cada cuenta nueva: 7 días, 5 créditos. ¿Necesita más de 3,000 créditos al mes? <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">Contáctenos</a>.</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Todos los precios están en dólares estadounidenses ($), <strong class="text-gray-200">sin IVA</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 al mes (anual $99, $275, $649, $2,000) — Stripe muestra automáticamente su moneda local al finalizar la compra. <strong class="text-gray-200">Informes del CEO incluidos mientras tenga créditos</strong> (con 0 créditos, el escaneo y los Informes del CEO se pausan hasta la renovación o un nuevo plan). Los planes anuales ahorran frente al pago mensual (hasta 2 meses gratis) y liberan los créditos de un mes cada 30 días; <strong class="text-gray-200">los créditos sin usar caducan cada mes y no se acumulan</strong>. 1 crédito = 1 página: una foto o PDF de 1 página usa 1 crédito, un PDF de 3 páginas usa 3. Prueba gratuita para cada cuenta nueva: 7 días, 5 créditos. ¿Necesita más de 3,000 créditos al mes? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Contáctenos</a>.</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Portal de facturación de Stripe</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>Todos los precios están en dólares estadounidenses ($), <strong>sin IVA</strong>. <strong>Informes del CEO está incluido mientras tenga créditos</strong> (con 0 créditos, el escaneo y los Informes del CEO se pausan hasta la renovación o un nuevo plan). Stripe muestra automáticamente su moneda local al finalizar la compra (tarjeta, Google Pay o Apple Pay). Para recargar créditos (mínimo $50 — 500 créditos) o solicitar más de 3,000 créditos al mes, envíe un correo a <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> con el asunto <strong>"Top Up Credit"</strong>. Los créditos recargados se acumulan mes a mes mientras su plan de ERPYAS siga activo; si su plan se cancela o finaliza sin pago, los créditos sin usar caducan con el plan.</p></div>
+<p>Todos los precios están en dólares estadounidenses ($), <strong>sin IVA</strong>. <strong>Informes del CEO está incluido mientras tenga créditos</strong> (con 0 créditos, el escaneo y los Informes del CEO se pausan hasta la renovación o un nuevo plan). Stripe muestra automáticamente su moneda local al finalizar la compra (tarjeta, Google Pay o Apple Pay). ¿Necesita más de 3,000 créditos al mes? Envíe un correo a <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p></div>
 <details class="faq-item"><summary><span>¿Cómo funciona la prueba gratuita?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Cada cuenta nueva de ERPYAS recibe una <strong>prueba gratuita de 7 días con 5 créditos</strong> e Informes del CEO. Empieza automáticamente la primera vez que inicia sesión en la app; sin tarjeta. <strong>Cuando termina</strong> (a los 7 días, o antes si se usan los 5 créditos) le enviamos los planes por correo con un enlace para elegir uno. Una prueba gratuita por dirección de correo y por ERPNext. Al terminar la prueba, el escaneo y los Informes del CEO se pausan hasta que elija un plan; las facturas que ya están en ERPNext no se ven afectadas.</p></div></details>
 <details class="faq-item"><summary><span>¿Qué usa un crédito?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Cada página usa un crédito</strong> en cuanto llega a ERPYAS (una foto o un PDF de 1 página usa 1 crédito, un PDF de 2 páginas usa 2, uno de 3 páginas usa 3), pase lo que pase después: - una factura que pasa a <strong>borrador en ERPNext</strong>, - un <strong>duplicado</strong> (por ejemplo una nueva foto de una factura ya existente en ERPNext), - un documento <strong>no aceptado</strong> (no es factura, manuscrito, ilegible o varias facturas en un archivo), - una subida que <strong>falla</strong> (por ejemplo cuando ERPNext, Google Gemini o nuestros servidores no están disponibles).</p>
 <p>Los créditos <strong>no se devuelven</strong> (tampoco al usar Deshacer en 24 horas). Los PDF de más de 3 páginas se rechazan en su teléfono sin gastar créditos. <strong>Gratis:</strong> solo lo que la app bloquea en el teléfono antes de enviar y los reintentos automáticos propios de una subida interrumpida. Volver a enviar el mismo archivo manualmente vuelve a consumir créditos. Usted y su contable son responsables de lo que suben.</p></div></details>

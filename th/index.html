@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>เติมเครดิตโดยตรง</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">ต้องการเครดิตเพิ่มโดยไม่ต้องเปลี่ยนแพ็กเกจใช่ไหม?</h3>
-    <p class="text-sm leading-relaxed">หากต้องการเติมเครดิต (<strong>ขั้นต่ำ $50 — 500 เครดิต</strong>) ส่งอีเมลถึง <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> โดยระบุหัวข้อ <strong>"Top Up Credit"</strong> — พร้อมระบุอีเมล Google ที่ใช้กับ ERPYAS และจำนวนเครดิตที่ต้องการ</p>
-    <p class="text-xs sm:text-sm leading-relaxed">เครดิตที่เติมเพิ่มจะทบยอดไปเดือนถัดไปได้ตราบเท่าที่แพ็กเกจ ERPYAS ของคุณยังใช้งานอยู่ หากยกเลิกแพ็กเกจหรือหมดอายุโดยไม่ได้ชำระเงิน เครดิตที่ไม่ได้ใช้จะหมดอายุพร้อมกับแพ็กเกจ</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>ส่งอีเมลเพื่อเติมเครดิต</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">ราคาทั้งหมดเป็นดอลลาร์สหรัฐ ($) <strong class="text-gray-200">ไม่รวม VAT</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 ต่อเดือน (รายปี $99, $275, $649, $2,000) — Stripe จะแสดงสกุลเงินท้องถิ่นของคุณโดยอัตโนมัติในหน้าชำระเงิน <strong class="text-gray-200">รวมข้อมูลเชิงลึก CEO ตราบใดที่คุณมีเครดิต</strong> (เมื่อเครดิตเป็น 0 การสแกนและข้อมูลเชิงลึก CEO จะหยุดชั่วคราวจนกว่าจะต่ออายุหรือซื้อแพ็กเกจใหม่) แพ็กเกจรายปีประหยัดกว่ารายเดือน (ฟรีสูงสุด 2 เดือน) และปล่อยเครดิตเดือนละครั้งทุก 30 วัน <strong class="text-gray-200">เครดิตที่ไม่ได้ใช้จะหมดอายุทุกเดือนและไม่ทบยอด</strong> 1 เครดิต = 1 หน้า: รูปภาพหรือ PDF 1 หน้าใช้ 1 เครดิต, PDF 3 หน้าใช้ 3 เครดิต ทดลองใช้ฟรีสำหรับทุกบัญชีใหม่: 7 วัน 5 เครดิต ต้องการมากกว่า 3,000 เครดิตต่อเดือน? <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">ติดต่อเรา</a></p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">ราคาทั้งหมดเป็นดอลลาร์สหรัฐ ($) <strong class="text-gray-200">ไม่รวม VAT</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 ต่อเดือน (รายปี $99, $275, $649, $2,000) — Stripe จะแสดงสกุลเงินท้องถิ่นของคุณโดยอัตโนมัติในหน้าชำระเงิน <strong class="text-gray-200">รวมข้อมูลเชิงลึก CEO ตราบใดที่คุณมีเครดิต</strong> (เมื่อเครดิตเป็น 0 การสแกนและข้อมูลเชิงลึก CEO จะหยุดชั่วคราวจนกว่าจะต่ออายุหรือซื้อแพ็กเกจใหม่) แพ็กเกจรายปีประหยัดกว่ารายเดือน (ฟรีสูงสุด 2 เดือน) และปล่อยเครดิตเดือนละครั้งทุก 30 วัน <strong class="text-gray-200">เครดิตที่ไม่ได้ใช้จะหมดอายุทุกเดือนและไม่ทบยอด</strong> 1 เครดิต = 1 หน้า: รูปภาพหรือ PDF 1 หน้าใช้ 1 เครดิต, PDF 3 หน้าใช้ 3 เครดิต ทดลองใช้ฟรีสำหรับทุกบัญชีใหม่: 7 วัน 5 เครดิต ต้องการมากกว่า 3,000 เครดิตต่อเดือน? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">ติดต่อเรา</a></p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>พอร์ทัลการเรียกเก็บเงิน Stripe</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>ราคาทั้งหมดเป็นดอลลาร์สหรัฐ ($) <strong>ไม่รวม VAT</strong> <strong>รวมข้อมูลเชิงลึก CEO ตราบใดที่คุณมีเครดิต</strong> (เมื่อเครดิตเป็น 0 การสแกนและข้อมูลเชิงลึก CEO จะหยุดชั่วคราวจนกว่าจะต่ออายุหรือซื้อแพ็กเกจใหม่) Stripe จะแสดงสกุลเงินท้องถิ่นของคุณโดยอัตโนมัติในหน้าชำระเงิน (บัตร, Google Pay หรือ Apple Pay) หากต้องการเติมเครดิต (ขั้นต่ำ $50 — 500 เครดิต) หรือใช้งานมากกว่า 3,000 เครดิตต่อเดือน ส่งอีเมลถึง <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> โดยระบุหัวข้อ <strong>"Top Up Credit"</strong> เครดิตที่เติมเพิ่มจะทบยอดไปเดือนถัดไปได้ตราบเท่าที่แพ็กเกจ ERPYAS ของคุณยังใช้งานอยู่ หากยกเลิกแพ็กเกจหรือหมดอายุโดยไม่ได้ชำระเงิน เครดิตที่ไม่ได้ใช้จะหมดอายุพร้อมกับแพ็กเกจ</p></div>
+<p>ราคาทั้งหมดเป็นดอลลาร์สหรัฐ ($) <strong>ไม่รวม VAT</strong> <strong>รวมข้อมูลเชิงลึก CEO ตราบใดที่คุณมีเครดิต</strong> (เมื่อเครดิตเป็น 0 การสแกนและข้อมูลเชิงลึก CEO จะหยุดชั่วคราวจนกว่าจะต่ออายุหรือซื้อแพ็กเกจใหม่) Stripe จะแสดงสกุลเงินท้องถิ่นของคุณโดยอัตโนมัติในหน้าชำระเงิน (บัตร, Google Pay หรือ Apple Pay) ต้องการมากกว่า 3,000 เครดิตต่อเดือน? ส่งอีเมลถึง <a href="mailto:info@erpyas.com">info@erpyas.com</a></p></div>
 <details class="faq-item"><summary><span>การทดลองใช้ฟรีทำงานอย่างไร?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ทุกบัญชีผู้ใช้ ERPYAS ใหม่ได้<strong>ทดลองใช้ฟรี 7 วันพร้อม 5 เครดิต</strong>และข้อมูลเชิงลึก CEO เริ่มอัตโนมัติเมื่อคุณเข้าสู่ระบบแอปครั้งแรก ไม่ต้องใช้บัตร <strong>เมื่อสิ้นสุด</strong> (หลัง 7 วัน หรือเร็วกว่านั้นเมื่อใช้ครบ 5 เครดิต) เราจะส่งแพ็กเกจและลิงก์ให้เลือกทางอีเมล ทดลองใช้ฟรีได้หนึ่งครั้งต่ออีเมลและต่อ ERPNext เมื่อช่วงทดลองใช้สิ้นสุด การสแกนและข้อมูลเชิงลึก CEO จะหยุดชั่วคราวจนกว่าคุณจะเลือกแพ็กเกจ ใบแจ้งหนี้ที่อยู่ใน ERPNext แล้วไม่ได้รับผลกระทบ</p></div></details>
 <details class="faq-item"><summary><span>อะไรบ้างที่ใช้เครดิต?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>ทุกหน้าใช้ 1 เครดิต</strong> ทันทีที่มาถึง ERPYAS (รูปถ่ายหรือ PDF 1 หน้า = 1 เครดิต, PDF 2 หน้า = 2, PDF 3 หน้า = 3) ไม่ว่าจะเกิดอะไรขึ้นต่อไป: - ใบแจ้งหนี้ที่กลายเป็น <strong>ฉบับร่างใน ERPNext</strong>, - <strong>เอกสารซ้ำ</strong> (เช่น รูปถ่ายใหม่ของใบแจ้งหนี้ที่มีอยู่แล้วใน ERPNext), - เอกสารที่ <strong>ไม่รับ</strong> (ไม่ใช่ใบแจ้งหนี้ เขียนด้วยลายมือ อ่านไม่ออก หรือหลายใบแจ้งหนี้ในไฟล์เดียว), - การอัปโหลดที่ <strong>ล้มเหลว</strong> (เช่น เมื่อ ERPNext, Google Gemini หรือเซิร์ฟเวอร์ของเราไม่พร้อมใช้งาน)</p>
 <p>เครดิตจะ <strong>ไม่ถูกคืน</strong> (รวมถึงเมื่อใช้ฟังก์ชันยกเลิกภายใน 24 ชม.) ไฟล์ PDF เกิน 3 หน้าจะถูกปฏิเสธบนโทรศัพท์โดยไม่หักเครดิต <strong>ฟรี:</strong> เฉพาะไฟล์ที่แอปบล็อกบนเครื่องก่อนส่ง และการส่งซ้ำอัตโนมัติของแอปเมื่อการอัปโหลดสะดุด การส่งไฟล์เดิมซ้ำด้วยตนเองจะหักเครดิตอีกครั้ง คุณและนักบัญชีรับผิดชอบต่อเอกสารที่อัปโหลด</p></div></details>

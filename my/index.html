@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>တိုက်ရိုက် ခရက်ဒစ် ထပ်ဖြည့်ခြင်း</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">သင့်အစီအစဉ်ကို မပြောင်းဘဲ အပိုခရက်ဒစ် လိုအပ်ပါသလား။</h3>
-    <p class="text-sm leading-relaxed">ခရက်ဒစ် ထပ်ဖြည့်ရန် (<strong>အနည်းဆုံး $50 — 500 ခရက်ဒစ်</strong>) <strong>"Top Up Credit"</strong> ခေါင်းစဉ်ဖြင့် <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> သို့ အီးမေးလ်ပို့ပါ — သင့် ERPYAS Google အီးမေးလ်နှင့် လိုအပ်သော ခရက်ဒစ် အရေအတွက်ကို ထည့်ရေးပေးပါ။</p>
-    <p class="text-xs sm:text-sm leading-relaxed">သင့် ERPYAS အစီအစဉ် ဆက်လက်အသုံးပြုနေသရွေ့ ထပ်ဖြည့်ထားသော ခရက်ဒစ်များသည် တစ်လမှတစ်လသို့ ကူးပြောင်းသွားမည်။ သင့်အစီအစဉ်ကို ပယ်ဖျက်လိုက်ပါက သို့မဟုတ် ငွေမပေးချေဘဲ ပြီးဆုံးသွားပါက မသုံးဖြစ်သော ခရက်ဒစ်များသည် အစီအစဉ်နှင့်အတူ သက်တမ်းကုန်ဆုံးမည်။</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>ထပ်ဖြည့်ရန် အီးမေးလ်ပို့ပါ</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">ဈေးနှုန်းအားလုံးသည် အမေရိကန်ဒေါ်လာ ($) ဖြင့်ဖြစ်ပြီး <strong class="text-gray-200">VAT မပါဝင်ပါ</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 တစ်လ (နှစ်စဉ် $99, $275, $649, $2,000) — ငွေရှင်းချိန်တွင် Stripe က သင့်ဒေသသုံး ငွေကြေးကို အလိုအလျောက် ပြသပေးသည်။ <strong class="text-gray-200">ခရက်ဒစ်ရှိနေသရွေ့ CEO အချက်အလက်များ ပါဝင်ပါသည်</strong> (ခရက်ဒစ် 0 ဖြစ်လျှင် သက်တမ်းတိုးသည် သို့မဟုတ် အစီအစဉ်အသစ်ဝယ်သည်အထိ စကင်ဖတ်ခြင်းနှင့် CEO အချက်အလက်များ ရပ်ထားမည်)။ နှစ်စဉ်အစီအစဉ်များသည် လစဉ်ထက် သက်သာပြီး (2 လအထိ အခမဲ့) ရက် 30 တိုင်း တစ်လစာခရက်ဒစ် ထုတ်ပေးသည်; <strong class="text-gray-200">မသုံးဖြစ်သော ခရက်ဒစ်များ လစဉ်သက်တမ်းကုန်ပြီး နောက်လသို့ မကူးပြောင်းပါ</strong>။ 1 ခရက်ဒစ် = 1 စာမျက်နှာ: ဓာတ်ပုံ သို့မဟုတ် 1 စာမျက်နှာ PDF = 1 ခရက်ဒစ်၊ 3 စာမျက်နှာ PDF = 3။ အကောင့်အသစ်တိုင်းအတွက် အခမဲ့စမ်းသပ်သုံးစွဲမှု: 7 ရက်၊ 5 ခရက်ဒစ်။ တစ်လ 3,000 ခရက်ဒစ်ထက် ပိုလိုပါသလား? <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ</a>။</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">ဈေးနှုန်းအားလုံးသည် အမေရိကန်ဒေါ်လာ ($) ဖြင့်ဖြစ်ပြီး <strong class="text-gray-200">VAT မပါဝင်ပါ</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 တစ်လ (နှစ်စဉ် $99, $275, $649, $2,000) — ငွေရှင်းချိန်တွင် Stripe က သင့်ဒေသသုံး ငွေကြေးကို အလိုအလျောက် ပြသပေးသည်။ <strong class="text-gray-200">ခရက်ဒစ်ရှိနေသရွေ့ CEO အချက်အလက်များ ပါဝင်ပါသည်</strong> (ခရက်ဒစ် 0 ဖြစ်လျှင် သက်တမ်းတိုးသည် သို့မဟုတ် အစီအစဉ်အသစ်ဝယ်သည်အထိ စကင်ဖတ်ခြင်းနှင့် CEO အချက်အလက်များ ရပ်ထားမည်)။ နှစ်စဉ်အစီအစဉ်များသည် လစဉ်ထက် သက်သာပြီး (2 လအထိ အခမဲ့) ရက် 30 တိုင်း တစ်လစာခရက်ဒစ် ထုတ်ပေးသည်; <strong class="text-gray-200">မသုံးဖြစ်သော ခရက်ဒစ်များ လစဉ်သက်တမ်းကုန်ပြီး နောက်လသို့ မကူးပြောင်းပါ</strong>။ 1 ခရက်ဒစ် = 1 စာမျက်နှာ: ဓာတ်ပုံ သို့မဟုတ် 1 စာမျက်နှာ PDF = 1 ခရက်ဒစ်၊ 3 စာမျက်နှာ PDF = 3။ အကောင့်အသစ်တိုင်းအတွက် အခမဲ့စမ်းသပ်သုံးစွဲမှု: 7 ရက်၊ 5 ခရက်ဒစ်။ တစ်လ 3,000 ခရက်ဒစ်ထက် ပိုလိုပါသလား? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ</a>။</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Stripe ငွေတောင်းခံမှု ပေါ်တယ်</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>ဈေးနှုန်းအားလုံးသည် အမေရိကန်ဒေါ်လာ ($) ဖြင့်ဖြစ်ပြီး <strong>VAT မပါဝင်ပါ</strong>။ <strong>ခရက်ဒစ်ရှိနေသရွေ့ CEO အချက်အလက်များ ပါဝင်ပါသည်</strong> (ခရက်ဒစ် 0 တွင် သက်တမ်းတိုးသည် သို့မဟုတ် အစီအစဉ်အသစ်ဝယ်သည်အထိ စကင်ဖတ်ခြင်းနှင့် CEO အချက်အလက်များ ရပ်တန့်မည်)။ ငွေရှင်းချိန်တွင် Stripe က သင့်ဒေသသုံး ငွေကြေးကို အလိုအလျောက် ပြသပေးသည် (ကတ်၊ Google Pay သို့မဟုတ် Apple Pay)။ ခရက်ဒစ် ထပ်ဖြည့်ရန် (အနည်းဆုံး $50 — 500 ခရက်ဒစ်) သို့မဟုတ် တစ်လ 3,000 ခရက်ဒစ်ထက် ပိုလိုပါက <strong>"Top Up Credit"</strong> ခေါင်းစဉ်ဖြင့် <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> သို့ အီးမေးလ်ပို့ပါ။ သင့် ERPYAS အစီအစဉ် ဆက်လက်အသုံးပြုနေသရွေ့ ထပ်ဖြည့်ထားသော ခရက်ဒစ်များသည် တစ်လမှတစ်လသို့ ကူးပြောင်းသွားမည်ဖြစ်ပြီး သင့်အစီအစဉ်ကို ပယ်ဖျက်လိုက်ပါက သို့မဟုတ် ငွေမပေးချေဘဲ ပြီးဆုံးသွားပါက မသုံးဖြစ်သော ခရက်ဒစ်များသည် အစီအစဉ်နှင့်အတူ သက်တမ်းကုန်ဆုံးမည်။</p></div>
+<p>ဈေးနှုန်းအားလုံးသည် အမေရိကန်ဒေါ်လာ ($) ဖြင့်ဖြစ်ပြီး <strong>VAT မပါဝင်ပါ</strong>။ <strong>ခရက်ဒစ်ရှိနေသရွေ့ CEO အချက်အလက်များ ပါဝင်ပါသည်</strong> (ခရက်ဒစ် 0 တွင် သက်တမ်းတိုးသည် သို့မဟုတ် အစီအစဉ်အသစ်ဝယ်သည်အထိ စကင်ဖတ်ခြင်းနှင့် CEO အချက်အလက်များ ရပ်တန့်မည်)။ ငွေရှင်းချိန်တွင် Stripe က သင့်ဒေသသုံး ငွေကြေးကို အလိုအလျောက် ပြသပေးသည် (ကတ်၊ Google Pay သို့မဟုတ် Apple Pay)။ တစ်လ 3,000 ခရက်ဒစ်ထက် ပိုလိုပါသလား? <a href="mailto:info@erpyas.com">info@erpyas.com</a> သို့ အီးမေးလ်ပို့ပါ။</p></div>
 <details class="faq-item"><summary><span>အခမဲ့ စမ်းသပ်ကာလ ဘယ်လို အလုပ်လုပ်သလဲ။</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS အကောင့်အသစ်တိုင်းသည် <strong>ခရက်ဒစ် 5 ခုပါ 7 ရက် အခမဲ့ စမ်းသပ်ကာလ</strong>နှင့် CEO ထိုးထွင်းသိမြင်ချက်များ ရသည်၊ အက်ပ်သို့ ပထမဆုံး ဝင်သည်နှင့် အလိုအလျောက် စတင်သည်၊ ကတ် မလို။ <strong>ကုန်ဆုံးသည့်အခါ</strong> (7 ရက်ပြီးနောက်၊ သို့မဟုတ် ခရက်ဒစ် 5 ခု သုံးပြီးလျှင် စောစော) အစီအစဉ်များနှင့် ရွေးရန် လင့်ခ်ကို အီးမေးလ်ဖြင့် ပို့ပါမည်။ အခမဲ့ စမ်းသပ်ကာလကို အီးမေးလ်တစ်ခုလျှင် နှင့် ERPNext တစ်ခုလျှင် တစ်ကြိမ်သာ ရသည်။ စမ်းသပ်ကာလ ကုန်ဆုံးသည့်အခါ သင် အစီအစဉ်တစ်ခု ရွေးသည်အထိ စကင်န်ဖတ်ခြင်းနှင့် CEO ထိုးထွင်းသိမြင်ချက်များကို ခေတ္တရပ်ထားသည်၊ ERPNext တွင် ရှိပြီးသား ငွေတောင်းခံလွှာများကို မထိခိုက်ပါ။</p></div></details>
 <details class="faq-item"><summary><span>ဘာတွေက ခရက်ဒစ် သုံးသလဲ။</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>စာမျက်နှာတိုင်းသည် ခရက်ဒစ် 1 ခု အသုံးပြုသည်</strong> ERPYAS သို့ ရောက်သည်နှင့် တစ်ပြိုင်နက် (ဓာတ်ပုံ သို့မဟုတ် 1 မျက်နှာ PDF = 1 ခရက်ဒစ်၊ 2 မျက်နှာ PDF = 2၊ 3 မျက်နှာ PDF = 3)၊ နောက်ဆက်တွဲ မည်သို့ဖြစ်စေ- - <strong>ERPNext တွင် မူကြမ်း</strong> ဖြစ်လာသော ငွေတောင်းခံလွှာ၊ - <strong>ထပ်တူ</strong> (ဥပမာ ERPNext တွင် ရှိပြီးသား ငွေတောင်းခံလွှာ၏ ဓာတ်ပုံအသစ်)၊ - <strong>လက်မခံသော</strong> စာရွက်စာတမ်း (ငွေတောင်းခံလွှာ မဟုတ်၊ လက်ရေး၊ ဖတ်မရ သို့မဟုတ် ဖိုင်တစ်ခုတည်းတွင် ငွေတောင်းခံလွှာများစွာ)၊ - <strong>မအောင်မြင်သော</strong> အပ်လုဒ် (ဥပမာ ERPNext၊ Google Gemini သို့မဟုတ် ကျွန်ုပ်တို့ ဆာဗာများ မရနိုင်ချိန်)။</p>
 <p>ခရက်ဒစ်များကို <strong>ပြန်မအမ်းပါ</strong> (24 နာရီ Undo အသုံးပြုချိန်အပါအဝင်)။ စာမျက်နှာ 3 မျက်နှာထက်ကျော်သော PDF များကို ခရက်ဒစ်မကုန်ဘဲ သင့်ဖုန်းပေါ်တွင် ငြင်းပယ်သည်။ <strong>အခမဲ့-</strong> မပို့မီ ဖုန်းပေါ်တွင် အက်ပ်ကပိတ်ဆို့သောဖိုင်များနှင့် ပြတ်တောက်သွားသော အပ်လုဒ်ကို အလိုအလျောက်ပြန်ပို့ခြင်းသာ ဖြစ်သည်။ တူညီသောဖိုင်ကို ကိုယ်တိုင်ထပ်ပို့ပါက ခရက်ဒစ်ထပ်ကုန်သည်။ သင်တင်သောဖိုင်များအတွက် သင်နှင့် သင့်စာရင်းကိုင်တွင် တာဝန်ရှိသည်။</p></div></details>

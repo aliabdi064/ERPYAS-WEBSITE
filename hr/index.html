@@ -2765,57 +2765,6 @@ input[type="range"]::-moz-range-thumb {
   background: var(--accent-dark) !important;
 }
 
-/* Direct Credit Top-Up Callout (#credit-topup) */
-#credit-topup {
-  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
-  border: 1.5px solid #c7d2fe !important;
-  border-inline-start: 4px solid var(--accent) !important;
-  border-radius: 20px !important;
-  box-shadow: 0 12px 30px -18px rgba(79, 70, 229, 0.24) !important;
-  color: var(--ink-body) !important;
-}
-#credit-topup .topup-badge {
-  background: #e0e7ff !important;
-  border: 1px solid #a5b4fc !important;
-  color: var(--accent-dark) !important;
-}
-#credit-topup h3 {
-  color: var(--ink) !important;
-}
-#credit-topup p {
-  color: var(--ink-body) !important;
-}
-#credit-topup strong {
-  color: var(--ink) !important;
-}
-#credit-topup .topup-mail-link {
-  color: var(--accent-dark) !important;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-#credit-topup .topup-mail-link:focus-visible,
-#credit-topup .topup-cta-btn:focus-visible {
-  outline: 3px solid var(--accent) !important;
-  outline-offset: 3px !important;
-}
-#credit-topup a.topup-cta-btn,
-#credit-topup a.topup-cta-btn span,
-#credit-topup a.topup-cta-btn svg {
-  color: #ffffff !important;
-}
-#credit-topup a.topup-cta-btn {
-  background: var(--accent) !important;
-  border: 1px solid var(--accent-dark) !important;
-  min-block-size: 46px;
-  box-shadow: 0 8px 20px -8px rgba(79, 70, 229, 0.45) !important;
-  text-decoration: none !important;
-}
-#credit-topup a.topup-cta-btn:hover {
-  background: var(--accent-dark) !important;
-  color: #ffffff !important;
-}
-
 /* Manage Billing & Policy boxes */
 #manage-billing {
   background: #f8fafc !important;
@@ -2837,7 +2786,7 @@ input[type="range"]::-moz-range-thumb {
 }
 #billing-policy strong { color: var(--ink) !important; }
 #billing-policy a,
-#pricing a[href^="mailto:"]:not(.topup-cta-btn) { color: var(--accent-dark) !important; }
+#pricing a[href^="mailto:"] { color: var(--accent-dark) !important; }
 
 /* ── Roadmap & Infrastructure Stack (#roadmap) ──────────────────────────── */
 #roadmap .border-t-4.border-cyan-400 { border-top-color: var(--ink) !important; }
@@ -4479,18 +4428,7 @@ document.addEventListener("DOMContentLoaded", function() {
 </div>
 
 </div>
-<div id="credit-topup" class="mt-10 max-w-4xl mx-auto p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
-  <div class="space-y-1.5 text-start">
-    <div class="topup-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-mono text-[11px] font-bold tracking-wider uppercase">
-      <i data-lucide="plus-circle" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>Izravna nadoplata kredita</span>
-    </div>
-    <h3 class="font-display text-lg sm:text-xl font-bold leading-snug">Trebate dodatne kredite bez promjene paketa?</h3>
-    <p class="text-sm leading-relaxed">Za nadoplatu kredita (<strong>minimum $50 — 500 kredita</strong>) pošaljite e-poruku na <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-mail-link">info@erpyas.com</a> s predmetom <strong>"Top Up Credit"</strong> — navedite svoju Google adresu e-pošte za ERPYAS i broj potrebnih kredita.</p>
-    <p class="text-xs sm:text-sm leading-relaxed">Krediti iz nadoplate prenose se iz mjeseca u mjesec sve dok je vaš ERPYAS paket aktivan. Ako se vaš paket otkaže ili završi neplaćen, neiskorišteni krediti istječu zajedno s paketom.</p>
-  </div>
-  <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="topup-cta-btn shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-all"> <i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i> <span>E-pošta za nadoplatu</span> </a>
-</div>
-<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Sve cijene izražene su u američkim dolarima ($), <strong class="text-gray-200">bez PDV-a</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 mjesečno (godišnje $99, $275, $649, $2,000) — Stripe na naplati automatski prikazuje vašu lokalnu valutu. <strong class="text-gray-200">CEO uvidi uključeni su dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi pauziraju se do obnove ili novog paketa). Godišnji paketi štede u odnosu na mjesečne (do 2 mjeseca besplatno) i oslobađaju mjesečne kredite svakih 30 dana; <strong class="text-gray-200">neiskorišteni krediti istječu svaki mjesec i ne prenose se</strong>. 1 kredit = 1 stranica: fotografija ili PDF od 1 stranice = 1 kredit, PDF od 3 stranice = 3. Besplatno probno razdoblje za svaki novi račun: 7 dana, 5 kredita. Trebate više od 3,000 kredita mjesečno? <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit" class="text-cyan-400 hover:underline">Kontaktirajte nas</a>.</p>
+<p class="mt-10 text-center text-sm text-gray-300 leading-relaxed max-w-3xl mx-auto px-4">Sve cijene izražene su u američkim dolarima ($), <strong class="text-gray-200">bez PDV-a</strong>: Starter $9.90, Business $25, Growth $59, Scale $179 mjesečno (godišnje $99, $275, $649, $2,000) — Stripe na naplati automatski prikazuje vašu lokalnu valutu. <strong class="text-gray-200">CEO uvidi uključeni su dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi pauziraju se do obnove ili novog paketa). Godišnji paketi štede u odnosu na mjesečne (do 2 mjeseca besplatno) i oslobađaju mjesečne kredite svakih 30 dana; <strong class="text-gray-200">neiskorišteni krediti istječu svaki mjesec i ne prenose se</strong>. 1 kredit = 1 stranica: fotografija ili PDF od 1 stranice = 1 kredit, PDF od 3 stranice = 3. Besplatno probno razdoblje za svaki novi račun: 7 dana, 5 kredita. Trebate više od 3,000 kredita mjesečno? <a href="mailto:info@erpyas.com" class="text-cyan-400 hover:underline">Kontaktirajte nas</a>.</p>
 <div id="manage-billing" class="mt-8 max-w-3xl mx-auto rounded-2xl border-2 border-cyan-400/50 p-6 sm:p-8 text-center">
   <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider uppercase mb-3">
     <i data-lucide="credit-card" class="w-4 h-4"></i> <span>Stripe portal za naplatu</span>
@@ -4802,7 +4740,7 @@ info@erpyas.com
 </tr>
 </tbody>
 </table>
-<p>Sve cijene izražene su u američkim dolarima ($), <strong>bez PDV-a</strong>. <strong>CEO uvidi uključeni su dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi pauziraju se do obnove ili novog paketa). Stripe na naplati automatski prikazuje vašu lokalnu valutu (kartica, Google Pay ili Apple Pay). Za nadoplatu kredita (minimum $50 — 500 kredita) ili više od 3,000 kredita mjesečno pošaljite e-poruku na <a href="mailto:info@erpyas.com?subject=Top%20Up%20Credit">info@erpyas.com</a> s predmetom <strong>"Top Up Credit"</strong>. Krediti iz nadoplate prenose se iz mjeseca u mjesec sve dok je vaš ERPYAS paket aktivan; ako se vaš paket otkaže ili završi neplaćen, neiskorišteni krediti istječu zajedno s paketom.</p></div>
+<p>Sve cijene izražene su u američkim dolarima ($), <strong>bez PDV-a</strong>. <strong>CEO uvidi uključeni su dok imate kredite</strong> (na 0 kredita skeniranje i CEO uvidi pauziraju se do obnove ili novog paketa). Stripe na naplati automatski prikazuje vašu lokalnu valutu (kartica, Google Pay ili Apple Pay). Trebate više od 3,000 kredita mjesečno? Pošaljite e-poruku na <a href="mailto:info@erpyas.com">info@erpyas.com</a>.</p></div>
 <details class="faq-item"><summary><span>Kako funkcionira besplatna proba?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Svaki novi ERPYAS korisnički račun dobiva <strong>7-dnevnu besplatnu probu s 5 kredita</strong> i CEO uvide. Počinje automatski kad se prvi put prijavite u aplikaciju; kartica nije potrebna. <strong>Kad istekne</strong> (nakon 7 dana ili ranije, kad se potroši 5 kredita), e-poštom vam šaljemo pakete i poveznicu za odabir. Jedna besplatna proba po adresi e-pošte i po ERPNext-u. Kad proba istekne, skeniranje i CEO uvidi pauziraju se dok ne odaberete paket; računi koji su već u ERPNext-u ne diraju se.</p></div></details>
 <details class="faq-item"><summary><span>Što troši kredit?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p><strong>Svaka stranica troši 1 kredit</strong> čim stigne do ERPYAS-a (fotografija ili PDF od 1 stranice = 1 kredit, PDF od 2 stranice = 2, od 3 stranice = 3), bez obzira na to što se dogodi poslije: - račun koji postane <strong>nacrt u ERPNext-u</strong>, - <strong>duplikat</strong> (npr. nova fotografija računa koji već postoji u ERPNext-u), - <strong>odbijeni</strong> dokument (nije račun, rukopis, nečitljiv ili više računa u jednoj datoteci), - prijenos koji <strong>ne uspije</strong> (npr. kad ERPNext, Google Gemini ili naši poslužitelji nisu dostupni).</p>
 <p>Krediti se <strong>ne vraćaju</strong> (uključujući pri korištenju 24-satnog poništavanja). PDF datoteke s više od 3 stranice odbijaju se na telefonu bez potrošenih kredita. <strong>Besplatno:</strong> samo ono što aplikacija blokira prije slanja i automatski ponovni pokušaji prekinutog prijenosa. Ponovno slanje iste datoteke ponovno troši kredite. Vi i vaš računovođa odgovorni ste za ono što šaljete.</p></div></details>
