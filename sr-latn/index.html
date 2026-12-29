@@ -957,7 +957,7 @@ section {
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
 }
-footer {
+footer:not(.tutorial-card-foot) {
     padding-bottom: max(2.5rem, calc(2rem + env(safe-area-inset-bottom, 0px)));
     padding-left: max(1rem, env(safe-area-inset-left, 0px));
     padding-right: max(1rem, env(safe-area-inset-right, 0px));
@@ -986,12 +986,12 @@ section[id] {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 900px;
 }
-footer {
+footer:not(.tutorial-card-foot) {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 420px;
 }
 html.hash-nav section[id],
-html.hash-nav footer {
+html.hash-nav footer:not(.tutorial-card-foot) {
     content-visibility: visible;
     contain-intrinsic-size: none;
 }
@@ -2341,6 +2341,235 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   box-shadow: 0 14px 30px -8px rgba(9, 9, 11, 0.35) !important;
   filter: none !important;
 }
+.tutorial-cards-grid {
+  margin-block-start: 2.25rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+@media (min-width: 768px) {
+  .tutorial-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+}
+.tutorial-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.15rem;
+  padding-block: 1.75rem;
+  padding-inline: 1.75rem;
+  border-radius: 1.25rem;
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  box-shadow: 0 10px 30px -14px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  text-align: start;
+}
+@media (min-width: 768px) {
+  .tutorial-card {
+    grid-row: span 3;
+    grid-template-rows: auto 1fr auto;
+    grid-template-rows: subgrid;
+  }
+}
+.tutorial-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.18), 0 2px 6px rgba(15, 23, 42, 0.06);
+  border-color: var(--border-strong);
+}
+.tutorial-card--benchmark {
+  background: linear-gradient(180deg, #f8faff 0%, #ffffff 42%);
+  border-color: #c7d2fe;
+}
+.tutorial-card--benchmark:hover {
+  border-color: var(--accent);
+}
+.tutorial-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.tutorial-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.tutorial-card-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background: var(--ink);
+  color: #ffffff;
+}
+.tutorial-card--benchmark .tutorial-card-num {
+  background: var(--accent);
+  color: #ffffff;
+}
+.tutorial-card-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-block: 0.32rem;
+  padding-inline: 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+.tutorial-card--benchmark .tutorial-card-pill {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-color: #c7d2fe;
+}
+.tutorial-card-title {
+  margin: 0;
+  font-size: 1.28rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--ink) !important;
+  letter-spacing: -0.015em;
+}
+.tutorial-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.tutorial-card-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-body) !important;
+}
+.tutorial-card-desc strong {
+  color: var(--ink) !important;
+  font-weight: 700;
+}
+.tutorial-chips {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tutorial-chip {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0.28rem;
+  padding-inline: 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-strong);
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+.tutorial-card--benchmark .tutorial-chip {
+  background: #eef2ff;
+  color: #312e81;
+  border-color: #c7d2fe;
+}
+.tutorial-card-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-block-start: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+.tutorial-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  inline-size: 100%;
+  min-block-size: 3.25rem;
+  padding-block: 0.85rem;
+  padding-inline: 1.25rem;
+  border-radius: 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 8px 20px -10px rgba(9, 9, 11, 0.35);
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+.tutorial-cta-primary:hover {
+  background: #1e293b !important;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -10px rgba(9, 9, 11, 0.42);
+}
+.tutorial-cta-primary--download {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 10px 24px -10px rgba(79, 70, 229, 0.48);
+}
+.tutorial-cta-primary--download:hover {
+  background: var(--accent-dark) !important;
+  border-color: var(--accent-dark) !important;
+  box-shadow: 0 14px 28px -10px rgba(67, 56, 202, 0.55);
+}
+.tutorial-cta-primary:focus-visible,
+.tutorial-cta-secondary:focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 3px !important;
+}
+.tutorial-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  padding-block: 0.55rem;
+  padding-inline: 1rem;
+  border-radius: 0.8rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink-strong) !important;
+  background: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.tutorial-cta-secondary:hover {
+  background: #f1f5f9 !important;
+  border-color: var(--ink-strong) !important;
+  color: var(--ink) !important;
+}
+.tutorial-cta-primary svg,
+.tutorial-cta-secondary svg {
+  flex-shrink: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutorial-card,
+  .tutorial-cta-primary,
+  .tutorial-cta-secondary {
+    transition: none !important;
+  }
+  .tutorial-card:hover,
+  .tutorial-cta-primary:hover {
+    transform: none !important;
+  }
+}
 
 /* ── ROI Calculator (#roi-calculator) ───────────────────────────────────── */
 input[type="range"]::-webkit-slider-runnable-track {
@@ -2669,14 +2898,14 @@ input[type="range"]::-moz-range-thumb {
 }
 
 /* ── Footer (Crisp light monochrome with thin top border) ───────────────── */
-footer {
+footer:not(.tutorial-card-foot) {
   background: #ffffff !important;
   border-top: 1px solid var(--border) !important;
   color: var(--ink-body) !important;
 }
-footer h5 { color: var(--ink) !important; }
-footer button:hover,
-footer a:hover { color: var(--ink) !important; }
+footer:not(.tutorial-card-foot) h5 { color: var(--ink) !important; }
+footer:not(.tutorial-card-foot) button:hover,
+footer:not(.tutorial-card-foot) a:hover { color: var(--ink) !important; }
 footer .bg-white\/5 {
   background: #f8fafc !important;
   border: 1px solid var(--border) !important;
@@ -2914,12 +3143,12 @@ footer nav[aria-label="Legal"] ul {
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="px-3.5 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/5 transition-all">ČPP</button>
 <button type="button" onclick='scrollToSection("tutorial")' class="px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all font-semibold flex items-center gap-1.5 whitespace-nowrap">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>Pogledajte vodič</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>Vodič i benčmark</span>
 </button>
 </div>
 <div class="hidden sm:flex items-center gap-2.5">
 <button type="button" onclick='scrollToSection("tutorial")' class="hidden md:flex lg:hidden px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all text-sm font-semibold items-center gap-1.5 whitespace-nowrap">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>Pogledajte vodič</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>Vodič i benčmark</span>
 </button>
 <div class="lang-switch" data-lang-switch></div>
 <button type="button" onclick="openEarlyAccessModal()" class="animated-border isolate px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-transform hover:scale-105 active:scale-95 flex items-center gap-2 whitespace-nowrap">
@@ -2943,7 +3172,7 @@ footer nav[aria-label="Legal"] ul {
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-300 hover:text-white hover:bg-white/5">ČPP</button>
 <button type="button" onclick='scrollToSection("tutorial")' class="mobile-link w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400 flex items-center gap-2">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>Pogledajte vodič</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>Vodič i benčmark</span>
 </button>
 <div class="pt-4">
 <button type="button" onclick="openEarlyAccessModal()" class="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold shadow-lg shadow-blue-600/30">
@@ -3753,18 +3982,18 @@ Napravljeno za radnike u magacinu, rukovodioce i direktore. Od brze prijave i of
 </div>
 </section>
 
-<section id="tutorial" class="py-24 relative border-t border-white/5 overflow-hidden">
+<section id="tutorial" class="py-28 relative border-t border-white/5 overflow-hidden">
 <div class="cyber-grid-floor opacity-50" aria-hidden="true"></div>
 <div class="glow-sphere w-[700px] h-[700px] bg-violet-600/15 top-10 left-1/2 -translate-x-1/2 pointer-events-none"></div>
 <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div class="text-center max-w-3xl mx-auto mb-12 reveal relative">
 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-950/60 border border-violet-500/40 text-violet-300 text-xs font-mono font-semibold uppercase tracking-wider mb-4 shadow-lg shadow-violet-500/20">
-<i data-lucide="circle-play" class="w-3.5 h-3.5 text-cyan-400"></i> <span>Video vodič</span>
+<i data-lucide="circle-play" class="w-3.5 h-3.5 text-cyan-400"></i> <span>Video vodič i benčmark</span>
 </div>
 <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight mb-6">
-<div class="section-flare" aria-hidden="true"></div>Pogledajte kako <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> radi
+<div class="section-flare" aria-hidden="true"></div>Pogledajte kako <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> radi i proverite stvarne benčmark rezultate
 </h2>
-<p class="text-gray-300 text-lg leading-relaxed">Kratak video aplikacije ERPYAS, korak po korak: od fotografije fakture do nacrta u ERPNext-u.</p>
+<p class="text-gray-300 text-lg leading-relaxed">Pogledajte naš detaljan vodič korak po korak, od fotografije fakture do nacrta u realnom vremenu u ERPNext-u — a zatim preuzmite preko 80 višejezičnih benčmark uzoraka faktura da lično proverite tačnost izvlačenja podataka.</p>
 </div>
 <!-- YouTube: put the video ID in data-youtube-id (for https://youtu.be/AbC123 it is AbC123). -->
 <div id="tutorial-video" class="video-frame reveal" data-youtube-id="5M5MyWm0488">
@@ -3774,11 +4003,59 @@ Napravljeno za radnike u magacinu, rukovodioce i direktore. Od brze prijave i of
 <button type="button" class="video-play" aria-label="Pusti video"><i data-lucide="play" class="w-9 h-9 ml-1"></i></button>
 <div class="video-soon">Video stiže uskoro</div>
 </div>
-<div class="tutorial-actions reveal">
-<a href="https://www.youtube.com/@ERPYAS" target="_blank" rel="noopener noreferrer" class="yt-channel-btn">
-<svg width="26" height="19" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
-<span>Pogledajte video za podešavanje za 5 min na YouTube-u — Kliknite ovde</span> <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+<div class="tutorial-cards-grid reveal">
+<article class="tutorial-card tutorial-card--video">
+<header class="tutorial-card-head">
+<div class="tutorial-card-top">
+<span class="tutorial-card-num" aria-hidden="true">01</span>
+<span class="tutorial-card-pill">
+<svg width="16" height="12" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#DC2626"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
+<span>Video podešavanja za 5 min</span>
+</span>
+</div>
+<h3 class="tutorial-card-title">Pogledajte video podešavanja za 5 min na YouTube-u</h3>
+</header>
+<div class="tutorial-card-body">
+<p class="tutorial-card-desc">Pratite kompletan vodič na našem zvaničnom YouTube kanalu: generišite Frappe Cloud ERPNext API ključeve, povežite mobilnu aplikaciju za nekoliko sekundi, skenirajte fakture u grupama i pregledajte proverene nacrte unutar ERPNext-a.</p>
+<ul class="tutorial-chips" role="list">
+<li class="tutorial-chip">5 min · HD 1080p60</li>
+<li class="tutorial-chip">Podešavanje API ključeva</li>
+<li class="tutorial-chip">Nacrti u ERPNext-u uživo</li>
+</ul>
+</div>
+<footer class="tutorial-card-foot">
+<a href="https://www.youtube.com/@ERPYAS" target="_blank" rel="noopener noreferrer" class="tutorial-cta-primary">
+<svg width="24" height="17" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
+<span>Pogledajte video za podešavanje za 5 min na YouTube-u — Kliknite ovde</span> <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
 </a>
+<a href="https://www.youtube.com/watch?v=5M5MyWm0488" target="_blank" rel="noopener noreferrer" class="tutorial-cta-secondary"> <i data-lucide="play" class="w-4 h-4" aria-hidden="true"></i> <span>Otvorite ovaj video vodič direktno na YouTube-u</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i> </a>
+</footer>
+</article>
+<article class="tutorial-card tutorial-card--benchmark">
+<header class="tutorial-card-head">
+<div class="tutorial-card-top">
+<span class="tutorial-card-num" aria-hidden="true">02</span> <span class="tutorial-card-pill"> <i data-lucide="file-check-2" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>80+ benčmark uzoraka · PDF</span> </span>
+</div>
+<h3 class="tutorial-card-title">Preuzmite 80+ uzoraka faktura (10+ jezika)</h3>
+</header>
+<div class="tutorial-card-body">
+<p class="tutorial-card-desc">Preuzmite naš realni benčmark paket sa <strong>preko 80 uzoraka faktura na više od 10 jezika</strong> — uključujući <strong>engleski, arapski, španski, nemački, francuski, persijski (farsi), hindi (Indija), kineski</strong> i druge — koji uporedo poredi originalne fakture dobavljača sa ERPYAS nacrtima u ERPNext-u.</p>
+<ul class="tutorial-chips" role="list">
+<li class="tutorial-chip">Engleski</li>
+<li class="tutorial-chip">Arapski</li>
+<li class="tutorial-chip">Španski</li>
+<li class="tutorial-chip">Nemački</li>
+<li class="tutorial-chip">Francuski</li>
+<li class="tutorial-chip">Persijski (farsi)</li>
+<li class="tutorial-chip">Hindi (Indija)</li>
+<li class="tutorial-chip">Kineski</li>
+<li class="tutorial-chip">10+ jezika</li>
+</ul>
+</div>
+<footer class="tutorial-card-foot">
+<a href="https://drive.google.com/uc?export=download&amp;id=1gmoyK--87KRcLKBGSU7PSWTJRCx1VFVr" download="ERPYAS-80-Plus-Multilingual-Benchmark-Samples.pdf" rel="noopener noreferrer" class="tutorial-cta-primary tutorial-cta-primary--download"> <i data-lucide="download" class="w-5 h-5" aria-hidden="true"></i> <span>Preuzmite 80+ uzoraka odmah (PDF jednim klikom · 55 MB)</span> </a> <a href="https://drive.google.com/file/d/1gmoyK--87KRcLKBGSU7PSWTJRCx1VFVr/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="tutorial-cta-secondary"> <i data-lucide="share-2" class="w-4 h-4" aria-hidden="true"></i> <span>Pregledajte ili podelite paket uzoraka na Google Drive-u</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i> </a>
+</footer>
+</article>
 </div>
 </div>
 <script>
@@ -4335,6 +4612,7 @@ info@erpyas.com
 </div>
 <div class="faq-wrap">
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>Prvi koraci (oko 5 minuta)</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>Prvo podešavanje: Generišite API ključeve (30 sekundi)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>Koristite traku za pretragu (<strong>Ctrl+K</strong> ili <strong>Cmd+K</strong>) u ERPNext-u 16 da otvorite listu <strong>User</strong> i izaberite korisnika za integraciju sa pravom da kreira Purchase Invoices i čita dobavljače, artikle i konta (postavite <strong>Jezik na engleski</strong> za ovog korisnika; svi ostali u ERPNext-u mogu koristiti bilo koji jezik).</li><li>Idite na karticu <strong>Settings</strong> i proširite odeljak <strong>API Access</strong>.</li><li>Kliknite na <strong>Generate Keys</strong>.</li><li><strong>Odmah kopirajte API Secret</strong> iz iskačućeg prozora (neće biti ponovo prikazan), zajedno sa <strong>API Key</strong> na formi.</li><li>Kopirajte <strong>veb adresu (domen)</strong> svog ERPNext-a iz pregledača — na primer <code>https://yourcompany.frappe.cloud</code> (samo glavni domen, bez <code>/desk/setup/home</code> na kraju) — i nalepite sva tri podatka u aplikaciju ERPYAS. ERPYAS kreira samo jednog rezervnog dobavljača, jednom: <code>Unknown_supplier</code>.</li></ol><p><strong>Važno jednokratno podešavanje u ERPNext-u (snažno preporučeno — 15 sekundi): Prikaži odštampani naziv dobavljača na nacrtima <code>Unknown_supplier</code></strong></p><p>Pošto ERPYAS nikada ne menja vaše ERPNext obrasce niti zagađuje listu dobavljača, nacrti za nove ili neuparene dobavljače grupišu se pod <code>Unknown_supplier</code>. Bez ovog jednokratnog podešavanja, ERPNext svaki neupareni nacrt na listi ulaznih faktura prikazuje kao <code>Unknown_supplier</code>, pa morate da ih otvarate jednu po jednu da biste videli ko ih je poslao. Uključite ovu opciju jednom kako bi ERPNext direktno na listi prikazivao <strong>stvarni odštampani naziv prodavca</strong>, dok vaš katalog dobavljača ostaje potpuno čist:</p><ol><li>Otvorite <strong>Customize Form</strong> (pomoću <strong>Ctrl+K</strong> ili <strong>Cmd+K</strong>) i izaberite <strong>Purchase Invoice</strong>.</li><li>U tabeli <strong>Fields</strong> proširite polje <strong>Supplier Name</strong> (<code>supplier_name</code>).</li><li>Pomerite se nadole do odeljka <strong>Fetch From</strong> (gde piše <code>supplier.supplier_name</code>).</li><li>Označite <strong>Fetch on Save if Empty</strong> (<code>fetch_if_empty</code>).</li><li>Kliknite na <strong>Update</strong> i ponovo učitajte stranicu.</li></ol><p><em>Napomena:</em> Kada promenite dobavljača unutar ERPYAS Outbox-a, novi naziv iz kataloga se automatski ažurira. Ako kasnije ručno promenite <code>Supplier</code> u ERPNext veb obrascu, obrišite <code>Supplier Name</code> da bi ga ERPNext osvežio.</p></div></details>
+<details class="faq-item" id="faq-permissions"><summary><span>Koje dozvole i uloge u ERPNext-u su potrebne za ERPYAS?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>Standardni administratorski nalozi u ERPNext-u već imaju potrebne dozvole i rade podrazumevano. Ako koristite ograničenog korisnika ili vidite grešku dozvole (<em>„Vaš ERPNext korisnik još uvek nema dozvolu za čuvanje faktura…“</em>), zamolite svog ERPNext administratora da otvori <strong>Users → User → [Vaš korisnik] → Roles &amp; Permissions</strong>, označi neophodne uloge ispod, klikne na <strong>Save</strong> i dodirne <strong>Pokušaj ponovo</strong> u ERPYAS Outbox-u (ne troši se dodatni kredit):</p><ul><li><strong>Accounts User</strong> ili <strong>Accounts Manager</strong> (obavezno): pravi nacrte ulaznih faktura (Draft Purchase Invoices), prilaže fajlove faktura, čita vaš kontni plan i preduzeće i pokreće CEO uvide.</li><li><strong>Purchase User</strong> ili <strong>Purchase Manager</strong> (preporučeno): čita dobavljače i zapise nabavke. Dodajte <strong>Purchase Master Manager</strong> ako želite da ERPYAS automatski napravi jedinstveni privremeni zapis <code>Unknown_supplier</code> ili dodaje nove dobavljače iz Outbox-a.</li><li><strong>Stock User</strong> ili <strong>Item Manager</strong> (preporučeno): čita vaš katalog artikala i bar-kodove radi automatskog uparivanja SKU-ova i bar-kodova.</li><li><strong>Allow Modules:</strong> proverite da li su označeni <strong>Accounts</strong>, <strong>Buying</strong>, <strong>Stock</strong> i <strong>Setup</strong>.</li></ul><p>Niste ERPNext administrator? Obratite se svom ERPNext administratoru da uključi ove uloge na vašem nalogu API korisnika.</p></div></details>
 <details class="faq-item"><summary><span>Nov sam. Kako da počnem od samog početka?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
 <p><strong>Korak 1: Već koristite ERPNext?</strong> Odlično, spremni ste: pređite na korak 3.</p>
 <p><strong>Korak 2: Još nemate ERPNext? Nabavite ga za nekoliko minuta.</strong> <a href="https://frappe.io/erpnext" target="_blank" rel="noopener">ERPNext</a> je besplatan ERP sistem otvorenog koda (knjigovodstvo, nabavka, prodaja, zalihe i još mnogo toga) kome veruju hiljade preduzeća. Njegovi autori, Frappe, hostuju ga za vas: brzo, pouzdano, sa rezervnim kopijama i ažuriranjima. Plaćate samo hosting (<a href="https://frappe.io/erpnext/pricing" target="_blank" rel="noopener">pogledajte Frappe cene</a>):</p>

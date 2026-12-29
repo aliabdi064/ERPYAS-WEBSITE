@@ -957,7 +957,7 @@ section {
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
 }
-footer {
+footer:not(.tutorial-card-foot) {
     padding-bottom: max(2.5rem, calc(2rem + env(safe-area-inset-bottom, 0px)));
     padding-left: max(1rem, env(safe-area-inset-left, 0px));
     padding-right: max(1rem, env(safe-area-inset-right, 0px));
@@ -986,12 +986,12 @@ section[id] {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 900px;
 }
-footer {
+footer:not(.tutorial-card-foot) {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 420px;
 }
 html.hash-nav section[id],
-html.hash-nav footer {
+html.hash-nav footer:not(.tutorial-card-foot) {
     content-visibility: visible;
     contain-intrinsic-size: none;
 }
@@ -2341,6 +2341,235 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   box-shadow: 0 14px 30px -8px rgba(9, 9, 11, 0.35) !important;
   filter: none !important;
 }
+.tutorial-cards-grid {
+  margin-block-start: 2.25rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+@media (min-width: 768px) {
+  .tutorial-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+}
+.tutorial-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.15rem;
+  padding-block: 1.75rem;
+  padding-inline: 1.75rem;
+  border-radius: 1.25rem;
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  box-shadow: 0 10px 30px -14px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  text-align: start;
+}
+@media (min-width: 768px) {
+  .tutorial-card {
+    grid-row: span 3;
+    grid-template-rows: auto 1fr auto;
+    grid-template-rows: subgrid;
+  }
+}
+.tutorial-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.18), 0 2px 6px rgba(15, 23, 42, 0.06);
+  border-color: var(--border-strong);
+}
+.tutorial-card--benchmark {
+  background: linear-gradient(180deg, #f8faff 0%, #ffffff 42%);
+  border-color: #c7d2fe;
+}
+.tutorial-card--benchmark:hover {
+  border-color: var(--accent);
+}
+.tutorial-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.tutorial-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.tutorial-card-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background: var(--ink);
+  color: #ffffff;
+}
+.tutorial-card--benchmark .tutorial-card-num {
+  background: var(--accent);
+  color: #ffffff;
+}
+.tutorial-card-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-block: 0.32rem;
+  padding-inline: 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+.tutorial-card--benchmark .tutorial-card-pill {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-color: #c7d2fe;
+}
+.tutorial-card-title {
+  margin: 0;
+  font-size: 1.28rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--ink) !important;
+  letter-spacing: -0.015em;
+}
+.tutorial-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.tutorial-card-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-body) !important;
+}
+.tutorial-card-desc strong {
+  color: var(--ink) !important;
+  font-weight: 700;
+}
+.tutorial-chips {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tutorial-chip {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0.28rem;
+  padding-inline: 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-strong);
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+.tutorial-card--benchmark .tutorial-chip {
+  background: #eef2ff;
+  color: #312e81;
+  border-color: #c7d2fe;
+}
+.tutorial-card-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-block-start: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+.tutorial-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  inline-size: 100%;
+  min-block-size: 3.25rem;
+  padding-block: 0.85rem;
+  padding-inline: 1.25rem;
+  border-radius: 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 8px 20px -10px rgba(9, 9, 11, 0.35);
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+.tutorial-cta-primary:hover {
+  background: #1e293b !important;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -10px rgba(9, 9, 11, 0.42);
+}
+.tutorial-cta-primary--download {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 10px 24px -10px rgba(79, 70, 229, 0.48);
+}
+.tutorial-cta-primary--download:hover {
+  background: var(--accent-dark) !important;
+  border-color: var(--accent-dark) !important;
+  box-shadow: 0 14px 28px -10px rgba(67, 56, 202, 0.55);
+}
+.tutorial-cta-primary:focus-visible,
+.tutorial-cta-secondary:focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 3px !important;
+}
+.tutorial-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  padding-block: 0.55rem;
+  padding-inline: 1rem;
+  border-radius: 0.8rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink-strong) !important;
+  background: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.tutorial-cta-secondary:hover {
+  background: #f1f5f9 !important;
+  border-color: var(--ink-strong) !important;
+  color: var(--ink) !important;
+}
+.tutorial-cta-primary svg,
+.tutorial-cta-secondary svg {
+  flex-shrink: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutorial-card,
+  .tutorial-cta-primary,
+  .tutorial-cta-secondary {
+    transition: none !important;
+  }
+  .tutorial-card:hover,
+  .tutorial-cta-primary:hover {
+    transform: none !important;
+  }
+}
 
 /* ── ROI Calculator (#roi-calculator) ───────────────────────────────────── */
 input[type="range"]::-webkit-slider-runnable-track {
@@ -2669,14 +2898,14 @@ input[type="range"]::-moz-range-thumb {
 }
 
 /* ── Footer (Crisp light monochrome with thin top border) ───────────────── */
-footer {
+footer:not(.tutorial-card-foot) {
   background: #ffffff !important;
   border-top: 1px solid var(--border) !important;
   color: var(--ink-body) !important;
 }
-footer h5 { color: var(--ink) !important; }
-footer button:hover,
-footer a:hover { color: var(--ink) !important; }
+footer:not(.tutorial-card-foot) h5 { color: var(--ink) !important; }
+footer:not(.tutorial-card-foot) button:hover,
+footer:not(.tutorial-card-foot) a:hover { color: var(--ink) !important; }
 footer .bg-white\/5 {
   background: #f8fafc !important;
   border: 1px solid var(--border) !important;
@@ -2914,12 +3143,12 @@ footer nav[aria-label="Legal"] ul {
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="px-3.5 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/5 transition-all">अक्सर पूछे जाने वाले सवाल</button>
 <button type="button" onclick='scrollToSection("tutorial")' class="px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all font-semibold flex items-center gap-1.5 whitespace-nowrap">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>ट्यूटोरियल देखें</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>ट्यूटोरियल और बेंचमार्क</span>
 </button>
 </div>
 <div class="hidden sm:flex items-center gap-2.5">
 <button type="button" onclick='scrollToSection("tutorial")' class="hidden md:flex lg:hidden px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all text-sm font-semibold items-center gap-1.5 whitespace-nowrap">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>ट्यूटोरियल देखें</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>ट्यूटोरियल और बेंचमार्क</span>
 </button>
 <div class="lang-switch" data-lang-switch></div>
 <button type="button" onclick="openEarlyAccessModal()" class="animated-border isolate px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-transform hover:scale-105 active:scale-95 flex items-center gap-2 whitespace-nowrap">
@@ -2943,7 +3172,7 @@ footer nav[aria-label="Legal"] ul {
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-300 hover:text-white hover:bg-white/5">अक्सर पूछे जाने वाले सवाल</button>
 <button type="button" onclick='scrollToSection("tutorial")' class="mobile-link w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400 flex items-center gap-2">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>ट्यूटोरियल देखें</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>ट्यूटोरियल और बेंचमार्क</span>
 </button>
 <div class="pt-4">
 <button type="button" onclick="openEarlyAccessModal()" class="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold shadow-lg shadow-blue-600/30">
@@ -3753,18 +3982,18 @@ AI मॉडल गलती कर सकते हैं। <span class="text-
 </div>
 </section>
 
-<section id="tutorial" class="py-24 relative border-t border-white/5 overflow-hidden">
+<section id="tutorial" class="py-28 relative border-t border-white/5 overflow-hidden">
 <div class="cyber-grid-floor opacity-50" aria-hidden="true"></div>
 <div class="glow-sphere w-[700px] h-[700px] bg-violet-600/15 top-10 left-1/2 -translate-x-1/2 pointer-events-none"></div>
 <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div class="text-center max-w-3xl mx-auto mb-12 reveal relative">
 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-950/60 border border-violet-500/40 text-violet-300 text-xs font-mono font-semibold uppercase tracking-wider mb-4 shadow-lg shadow-violet-500/20">
-<i data-lucide="circle-play" class="w-3.5 h-3.5 text-cyan-400"></i> <span>वीडियो ट्यूटोरियल</span>
+<i data-lucide="circle-play" class="w-3.5 h-3.5 text-cyan-400"></i> <span>वीडियो ट्यूटोरियल और बेंचमार्क</span>
 </div>
 <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight mb-6">
-<div class="section-flare" aria-hidden="true"></div>देखें <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> कैसे काम करता है
+<div class="section-flare" aria-hidden="true"></div>देखें <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> कैसे काम करता है और असली बेंचमार्क जाँचें
 </h2>
-<p class="text-gray-300 text-lg leading-relaxed">ERPYAS ऐप का छोटा, क़दम-दर-क़दम वीडियो: इनवॉइस की फ़ोटो से आपके ERPNext में ड्राफ़्ट तक।</p>
+<p class="text-gray-300 text-lg leading-relaxed">इनवॉइस की फ़ोटो से लाइव ERPNext ड्राफ़्ट तक का हमारा क़दम-दर-क़दम वॉकथ्रू देखें — फिर 80+ बहुभाषी बेंचमार्क इनवॉइस सैंपल डाउनलोड करके डेटा निकालने की सटीकता खुद परखें।</p>
 </div>
 <!-- YouTube: put the video ID in data-youtube-id (for https://youtu.be/AbC123 it is AbC123). -->
 <div id="tutorial-video" class="video-frame reveal" data-youtube-id="5M5MyWm0488">
@@ -3774,11 +4003,59 @@ AI मॉडल गलती कर सकते हैं। <span class="text-
 <button type="button" class="video-play" aria-label="वीडियो चलाएँ"><i data-lucide="play" class="w-9 h-9 ml-1"></i></button>
 <div class="video-soon">वीडियो जल्द आ रहा है</div>
 </div>
-<div class="tutorial-actions reveal">
-<a href="https://www.youtube.com/@ERPYAS" target="_blank" rel="noopener noreferrer" class="yt-channel-btn">
-<svg width="26" height="19" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
-<span>YouTube पर 5 मिनट का सेटअप वीडियो देखें — यहाँ क्लिक करें</span> <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+<div class="tutorial-cards-grid reveal">
+<article class="tutorial-card tutorial-card--video">
+<header class="tutorial-card-head">
+<div class="tutorial-card-top">
+<span class="tutorial-card-num" aria-hidden="true">01</span>
+<span class="tutorial-card-pill">
+<svg width="16" height="12" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#DC2626"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
+<span>5 मिनट का सेटअप वीडियो</span>
+</span>
+</div>
+<h3 class="tutorial-card-title">YouTube पर 5 मिनट का सेटअप वीडियो देखें</h3>
+</header>
+<div class="tutorial-card-body">
+<p class="tutorial-card-desc">हमारे आधिकारिक YouTube चैनल पर पूरा वॉकथ्रू देखें: अपनी Frappe Cloud ERPNext API कुंजियाँ बनाएँ, सेकंडों में मोबाइल ऐप जोड़ें, बैच में इनवॉइस स्कैन करें और ERPNext में सत्यापित ड्राफ़्ट की समीक्षा करें।</p>
+<ul class="tutorial-chips" role="list">
+<li class="tutorial-chip">5 मिनट · HD 1080p60</li>
+<li class="tutorial-chip">API कुंजी सेटअप</li>
+<li class="tutorial-chip">लाइव ERPNext ड्राफ़्ट</li>
+</ul>
+</div>
+<footer class="tutorial-card-foot">
+<a href="https://www.youtube.com/@ERPYAS" target="_blank" rel="noopener noreferrer" class="tutorial-cta-primary">
+<svg width="24" height="17" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
+<span>YouTube पर 5 मिनट का सेटअप वीडियो देखें — यहाँ क्लिक करें</span> <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
 </a>
+<a href="https://www.youtube.com/watch?v=5M5MyWm0488" target="_blank" rel="noopener noreferrer" class="tutorial-cta-secondary"> <i data-lucide="play" class="w-4 h-4" aria-hidden="true"></i> <span>यह वॉकथ्रू वीडियो सीधे YouTube पर खोलें</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i> </a>
+</footer>
+</article>
+<article class="tutorial-card tutorial-card--benchmark">
+<header class="tutorial-card-head">
+<div class="tutorial-card-top">
+<span class="tutorial-card-num" aria-hidden="true">02</span> <span class="tutorial-card-pill"> <i data-lucide="file-check-2" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>80+ बेंचमार्क सैंपल · PDF</span> </span>
+</div>
+<h3 class="tutorial-card-title">80+ इनवॉइस सैंपल डाउनलोड करें (10+ भाषाएँ)</h3>
+</header>
+<div class="tutorial-card-body">
+<p class="tutorial-card-desc">हमारा वास्तविक बेंचमार्क पैक डाउनलोड करें जिसमें <strong>10 से अधिक भाषाओं के 80+ इनवॉइस सैंपल</strong> शामिल हैं — जिनमें <strong>अंग्रेज़ी, अरबी, स्पेनिश, जर्मन, फ़्रेंच, फ़ारसी (पर्शियन), हिंदी (भारत), चीनी</strong> आदि हैं — और मूल सप्लायर बिलों की तुलना साथ-साथ ERPNext में बने ERPYAS ड्राफ़्ट से करें।</p>
+<ul class="tutorial-chips" role="list">
+<li class="tutorial-chip">अंग्रेज़ी</li>
+<li class="tutorial-chip">अरबी</li>
+<li class="tutorial-chip">स्पेनिश</li>
+<li class="tutorial-chip">जर्मन</li>
+<li class="tutorial-chip">फ़्रेंच</li>
+<li class="tutorial-chip">फ़ारसी (पर्शियन)</li>
+<li class="tutorial-chip">हिंदी (भारत)</li>
+<li class="tutorial-chip">चीनी</li>
+<li class="tutorial-chip">10+ भाषाएँ</li>
+</ul>
+</div>
+<footer class="tutorial-card-foot">
+<a href="https://drive.google.com/uc?export=download&amp;id=1gmoyK--87KRcLKBGSU7PSWTJRCx1VFVr" download="ERPYAS-80-Plus-Multilingual-Benchmark-Samples.pdf" rel="noopener noreferrer" class="tutorial-cta-primary tutorial-cta-primary--download"> <i data-lucide="download" class="w-5 h-5" aria-hidden="true"></i> <span>अभी 80+ सैंपल डाउनलोड करें (1-क्लिक PDF · 55 MB)</span> </a> <a href="https://drive.google.com/file/d/1gmoyK--87KRcLKBGSU7PSWTJRCx1VFVr/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="tutorial-cta-secondary"> <i data-lucide="share-2" class="w-4 h-4" aria-hidden="true"></i> <span>Google Drive पर सैंपल पैक देखें या शेयर करें</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i> </a>
+</footer>
+</article>
 </div>
 </div>
 <script>
@@ -4335,6 +4612,7 @@ info@erpyas.com
 </div>
 <div class="faq-wrap">
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>शुरुआत (लगभग 5 मिनट)</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>पहली बार सेटअप: अपनी API Keys बनाएं (30 सेकंड)</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>ERPNext 16 में खोज बार (<strong>Ctrl+K</strong> या <strong>Cmd+K</strong>) से <strong>User</strong> सूची खोलें और ऐसा इंटीग्रेशन यूज़र चुनें जिसे Purchase Invoices बनाने और Suppliers, Items व Accounts पढ़ने की अनुमति हो (इस यूज़र की <strong>भाषा अंग्रेज़ी</strong> रखें; ERPNext में बाकी सभी कोई भी भाषा उपयोग कर सकते हैं)।</li><li><strong>Settings</strong> टैब पर जाएँ और <strong>API Access</strong> अनुभाग खोलें।</li><li><strong>Generate Keys</strong> पर क्लिक करें।</li><li>पॉपअप से <strong>API Secret तुरंत कॉपी करें</strong> (यह फिर कभी नहीं दिखाया जाएगा), और फ़ॉर्म पर दिखने वाली <strong>API Key</strong> भी कॉपी करें।</li><li>अपने ब्राउज़र से ERPNext का <strong>वेबसाइट पता (डोमेन)</strong> कॉपी करें — उदाहरण के लिए <code>https://yourcompany.frappe.cloud</code> (केवल मुख्य डोमेन, अंत में <code>/desk/setup/home</code> के बिना) — और तीनों को ERPYAS ऐप में पेस्ट करें। ERPYAS केवल एक बार एक प्लेसहोल्डर आपूर्तिकर्ता बनाता है: <code>Unknown_supplier</code>।</li></ol><p><strong>जरूरी एक-बार की ERPNext सेटिंग (अत्यधिक अनुशंसित — 15 सेकंड): <code>Unknown_supplier</code> ड्राफ्ट पर प्रिंटेड विक्रेता का नाम दिखाएँ</strong></p><p>क्योंकि ERPYAS कभी भी आपके ERPNext फ़ॉर्म में बदलाव नहीं करता और न ही आपकी Supplier सूची को गंदा करता है, नए या बेमेल विक्रेताओं के ड्राफ्ट <code>Unknown_supplier</code> के अंतर्गत रखे जाते हैं। इस एक-बार की सेटिंग के बिना, ERPNext आपकी Purchase Invoice सूची में हर बेमेल ड्राफ्ट को <code>Unknown_supplier</code> दिखाता है, जिससे आपको एक-एक करके बिल खोलकर देखना पड़ता है कि वह किसका है। यह चेकबॉक्स एक बार चालू करें ताकि ERPNext सीधे सूची में बिल पर छपा <strong>असली विक्रेता नाम</strong> दिखाए और आपका Supplier कैटलॉग पूरी तरह साफ रहे:</p><ol><li><strong>Customize Form</strong> खोलें (<strong>Ctrl+K</strong> या <strong>Cmd+K</strong> का उपयोग करके) और <strong>Purchase Invoice</strong> चुनें।</li><li><strong>Fields</strong> तालिका में <strong>Supplier Name</strong> (<code>supplier_name</code>) फ़ील्ड को खोलें (expand करें)।</li><li>नीचे स्क्रॉल करके <strong>Fetch From</strong> अनुभाग पर जाएँ (जहाँ <code>supplier.supplier_name</code> लिखा है)।</li><li><strong>Fetch on Save if Empty</strong> (<code>fetch_if_empty</code>) पर टिक करें।</li><li><strong>Update</strong> पर क्लिक करें और पेज को रीलोड करें।</li></ol><p><em>नोट:</em> जब आप ERPYAS Outbox के भीतर सप्लायर बदलते हैं, तो नया कैटलॉग नाम अपने-आप अपडेट हो जाता है। यदि आप बाद में ERPNext वेब फ़ॉर्म में मैन्युअल रूप से <code>Supplier</code> बदलते हैं, तो <code>Supplier Name</code> खाली कर दें ताकि ERPNext उसे रिफ्रेश कर सके।</p></div></details>
+<details class="faq-item" id="faq-permissions"><summary><span>ERPYAS को किन ERPNext अनुमतियों और भूमिकाओं (Roles) की ज़रूरत होती है?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>मानक ERPNext एडमिनिस्ट्रेटर खातों के पास आवश्यक अनुमतियाँ पहले से होती हैं और वे डिफ़ॉल्ट रूप से काम करते हैं। यदि आप सीमित अधिकार वाले उपयोगकर्ता का उपयोग करते हैं या अनुमति त्रुटि (<em>"आपके ERPNext उपयोगकर्ता के पास अभी इनवॉइस सहेजने की अनुमति नहीं है…"</em>) देखते हैं, तो अपने ERPNext एडमिन से <strong>Users → User → [आपका उपयोगकर्ता] → Roles &amp; Permissions</strong> खोलने, नीचे दी गई आवश्यक भूमिकाओं पर टिक लगाने, <strong>Save</strong> पर क्लिक करने और फिर ERPYAS Outbox में <strong>पुनः प्रयास करें</strong> पर टैप करने को कहें (कोई अतिरिक्त क्रेडिट नहीं कटता):</p><ul><li><strong>Accounts User</strong> या <strong>Accounts Manager</strong> (आवश्यक): ड्राफ़्ट Purchase Invoice बनाता है, इनवॉइस फ़ाइलें संलग्न करता है, आपका चार्ट ऑफ़ अकाउंट्स (Chart of Accounts) व कंपनी पढ़ता है और CEO इनसाइट्स चलाता है।</li><li><strong>Purchase User</strong> या <strong>Purchase Manager</strong> (अनुशंसित): सप्लायर और ख़रीद (Buying) रिकॉर्ड पढ़ता है। यदि आप चाहते हैं कि ERPYAS एकमात्र <code>Unknown_supplier</code> प्लेसहोल्डर अपने-आप बनाए या Outbox से नए सप्लायर जोड़े, तो <strong>Purchase Master Manager</strong> भी जोड़ें।</li><li><strong>Stock User</strong> या <strong>Item Manager</strong> (अनुशंसित): स्वचालित SKU और बारकोड मिलान के लिए आपका आइटम कैटलॉग और बारकोड पढ़ता है।</li><li><strong>Allow Modules (अनुमत मॉड्यूल):</strong> सुनिश्चित करें कि <strong>Accounts</strong>, <strong>Buying</strong>, <strong>Stock</strong> और <strong>Setup</strong> पर टिक लगा हो।</li></ul><p>क्या आप ERPNext एडमिन नहीं हैं? अपने API उपयोगकर्ता खाते पर ये भूमिकाएँ चालू कराने के लिए अपने ERPNext एडमिनिस्ट्रेटर से संपर्क करें।</p></div></details>
 <details class="faq-item"><summary><span>मैं नया हूँ। बिल्कुल शुरू से कैसे शुरू करूँ?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
 <p><strong>चरण 1: क्या आप पहले से ERPNext इस्तेमाल करते हैं?</strong> बढ़िया, आप तैयार हैं: चरण 3 पर जाएँ।</p>
 <p><strong>चरण 2: अभी ERPNext नहीं है? कुछ ही मिनटों में पाएँ।</strong> <a href="https://frappe.io/erpnext" target="_blank" rel="noopener">ERPNext</a> एक मुफ़्त, ओपन-सोर्स ERP है (अकाउंटिंग, ख़रीद, बिक्री, स्टॉक और बहुत कुछ), जिस पर हज़ारों कारोबार भरोसा करते हैं। इसके निर्माता Frappe इसे आपके लिए होस्ट करते हैं: तेज़, भरोसेमंद, बैकअप और अपग्रेड के साथ। आप सिर्फ़ होस्टिंग का भुगतान करते हैं (<a href="https://frappe.io/erpnext/pricing" target="_blank" rel="noopener">Frappe की कीमतें देखें</a>):</p>

@@ -957,7 +957,7 @@ section {
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
 }
-footer {
+footer:not(.tutorial-card-foot) {
     padding-bottom: max(2.5rem, calc(2rem + env(safe-area-inset-bottom, 0px)));
     padding-left: max(1rem, env(safe-area-inset-left, 0px));
     padding-right: max(1rem, env(safe-area-inset-right, 0px));
@@ -986,12 +986,12 @@ section[id] {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 900px;
 }
-footer {
+footer:not(.tutorial-card-foot) {
     content-visibility: auto;
     contain-intrinsic-size: auto none auto 420px;
 }
 html.hash-nav section[id],
-html.hash-nav footer {
+html.hash-nav footer:not(.tutorial-card-foot) {
     content-visibility: visible;
     contain-intrinsic-size: none;
 }
@@ -2341,6 +2341,235 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   box-shadow: 0 14px 30px -8px rgba(9, 9, 11, 0.35) !important;
   filter: none !important;
 }
+.tutorial-cards-grid {
+  margin-block-start: 2.25rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+@media (min-width: 768px) {
+  .tutorial-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+  }
+}
+.tutorial-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.15rem;
+  padding-block: 1.75rem;
+  padding-inline: 1.75rem;
+  border-radius: 1.25rem;
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  box-shadow: 0 10px 30px -14px rgba(15, 23, 42, 0.12), 0 1px 3px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  text-align: start;
+}
+@media (min-width: 768px) {
+  .tutorial-card {
+    grid-row: span 3;
+    grid-template-rows: auto 1fr auto;
+    grid-template-rows: subgrid;
+  }
+}
+.tutorial-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.18), 0 2px 6px rgba(15, 23, 42, 0.06);
+  border-color: var(--border-strong);
+}
+.tutorial-card--benchmark {
+  background: linear-gradient(180deg, #f8faff 0%, #ffffff 42%);
+  border-color: #c7d2fe;
+}
+.tutorial-card--benchmark:hover {
+  border-color: var(--accent);
+}
+.tutorial-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.tutorial-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.tutorial-card-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background: var(--ink);
+  color: #ffffff;
+}
+.tutorial-card--benchmark .tutorial-card-num {
+  background: var(--accent);
+  color: #ffffff;
+}
+.tutorial-card-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding-block: 0.32rem;
+  padding-inline: 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+.tutorial-card--benchmark .tutorial-card-pill {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-color: #c7d2fe;
+}
+.tutorial-card-title {
+  margin: 0;
+  font-size: 1.28rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--ink) !important;
+  letter-spacing: -0.015em;
+}
+.tutorial-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.tutorial-card-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-body) !important;
+}
+.tutorial-card-desc strong {
+  color: var(--ink) !important;
+  font-weight: 700;
+}
+.tutorial-chips {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tutorial-chip {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 0.28rem;
+  padding-inline: 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--ink-strong);
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+.tutorial-card--benchmark .tutorial-chip {
+  background: #eef2ff;
+  color: #312e81;
+  border-color: #c7d2fe;
+}
+.tutorial-card-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-block-start: 0.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+.tutorial-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  inline-size: 100%;
+  min-block-size: 3.25rem;
+  padding-block: 0.85rem;
+  padding-inline: 1.25rem;
+  border-radius: 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  background: var(--ink) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ink) !important;
+  box-shadow: 0 8px 20px -10px rgba(9, 9, 11, 0.35);
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+.tutorial-cta-primary:hover {
+  background: #1e293b !important;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 26px -10px rgba(9, 9, 11, 0.42);
+}
+.tutorial-cta-primary--download {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 10px 24px -10px rgba(79, 70, 229, 0.48);
+}
+.tutorial-cta-primary--download:hover {
+  background: var(--accent-dark) !important;
+  border-color: var(--accent-dark) !important;
+  box-shadow: 0 14px 28px -10px rgba(67, 56, 202, 0.55);
+}
+.tutorial-cta-primary:focus-visible,
+.tutorial-cta-secondary:focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 3px !important;
+}
+.tutorial-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  padding-block: 0.55rem;
+  padding-inline: 1rem;
+  border-radius: 0.8rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink-strong) !important;
+  background: #f8fafc !important;
+  border: 1px solid #cbd5e1 !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.tutorial-cta-secondary:hover {
+  background: #f1f5f9 !important;
+  border-color: var(--ink-strong) !important;
+  color: var(--ink) !important;
+}
+.tutorial-cta-primary svg,
+.tutorial-cta-secondary svg {
+  flex-shrink: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutorial-card,
+  .tutorial-cta-primary,
+  .tutorial-cta-secondary {
+    transition: none !important;
+  }
+  .tutorial-card:hover,
+  .tutorial-cta-primary:hover {
+    transform: none !important;
+  }
+}
 
 /* ── ROI Calculator (#roi-calculator) ───────────────────────────────────── */
 input[type="range"]::-webkit-slider-runnable-track {
@@ -2669,14 +2898,14 @@ input[type="range"]::-moz-range-thumb {
 }
 
 /* ── Footer (Crisp light monochrome with thin top border) ───────────────── */
-footer {
+footer:not(.tutorial-card-foot) {
   background: #ffffff !important;
   border-top: 1px solid var(--border) !important;
   color: var(--ink-body) !important;
 }
-footer h5 { color: var(--ink) !important; }
-footer button:hover,
-footer a:hover { color: var(--ink) !important; }
+footer:not(.tutorial-card-foot) h5 { color: var(--ink) !important; }
+footer:not(.tutorial-card-foot) button:hover,
+footer:not(.tutorial-card-foot) a:hover { color: var(--ink) !important; }
 footer .bg-white\/5 {
   background: #f8fafc !important;
   border: 1px solid var(--border) !important;
@@ -2914,12 +3143,12 @@ footer nav[aria-label="Legal"] ul {
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="px-3.5 py-2 rounded-lg text-gray-300 hover:text-white hover:bg-white/5 transition-all">常见问题</button>
 <button type="button" onclick='scrollToSection("tutorial")' class="px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all font-semibold flex items-center gap-1.5 whitespace-nowrap">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>观看教程</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>教程与实测</span>
 </button>
 </div>
 <div class="hidden sm:flex items-center gap-2.5">
 <button type="button" onclick='scrollToSection("tutorial")' class="hidden md:flex lg:hidden px-3.5 py-2 rounded-lg text-cyan-300 hover:text-white hover:bg-cyan-500/10 border border-cyan-500/30 hover:border-cyan-400/60 shadow-sm shadow-cyan-500/15 transition-all text-sm font-semibold items-center gap-1.5 whitespace-nowrap">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>观看教程</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400 shrink-0"></i> <span>教程与实测</span>
 </button>
 <div class="lang-switch" data-lang-switch></div>
 <button type="button" onclick="openEarlyAccessModal()" class="animated-border isolate px-5 py-2.5 text-xs sm:text-sm font-semibold text-white transition-transform hover:scale-105 active:scale-95 flex items-center gap-2 whitespace-nowrap">
@@ -2943,7 +3172,7 @@ footer nav[aria-label="Legal"] ul {
 </button>
 <button type="button" onclick='scrollToSection("faq")' class="mobile-link block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-300 hover:text-white hover:bg-white/5">常见问题</button>
 <button type="button" onclick='scrollToSection("tutorial")' class="mobile-link w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-gray-200 hover:bg-white/10 hover:text-cyan-400 flex items-center gap-2">
-<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>观看教程</span>
+<i data-lucide="circle-play" class="w-4 h-4 text-cyan-400"></i> <span>教程与实测</span>
 </button>
 <div class="pt-4">
 <button type="button" onclick="openEarlyAccessModal()" class="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold shadow-lg shadow-blue-600/30">
@@ -3753,18 +3982,18 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 </div>
 </section>
 
-<section id="tutorial" class="py-24 relative border-t border-white/5 overflow-hidden">
+<section id="tutorial" class="py-28 relative border-t border-white/5 overflow-hidden">
 <div class="cyber-grid-floor opacity-50" aria-hidden="true"></div>
 <div class="glow-sphere w-[700px] h-[700px] bg-violet-600/15 top-10 left-1/2 -translate-x-1/2 pointer-events-none"></div>
 <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 <div class="text-center max-w-3xl mx-auto mb-12 reveal relative">
 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-950/60 border border-violet-500/40 text-violet-300 text-xs font-mono font-semibold uppercase tracking-wider mb-4 shadow-lg shadow-violet-500/20">
-<i data-lucide="circle-play" class="w-3.5 h-3.5 text-cyan-400"></i> <span>视频教程</span>
+<i data-lucide="circle-play" class="w-3.5 h-3.5 text-cyan-400"></i> <span>视频教程与基准实测</span>
 </div>
 <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight mb-6">
-<div class="section-flare" aria-hidden="true"></div>看看 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 如何工作
+<div class="section-flare" aria-hidden="true"></div>观看 <span class="text-cyan-400 font-extrabold">ERP</span><span class="text-violet-400 font-extrabold">YAS</span> 工作演示并查看真实基准测试
 </h2>
-<p class="text-gray-300 text-lg leading-relaxed">ERPYAS 应用的简短分步视频：从一张发票照片到您 ERPNext 中的草稿。</p>
+<p class="text-gray-300 text-lg leading-relaxed">观看从发票照片到实时 ERPNext 草稿的分步演示，然后下载 80+ 份多语言实测发票样例，亲自验证识别准确度。</p>
 </div>
 <!-- YouTube: put the video ID in data-youtube-id (for https://youtu.be/AbC123 it is AbC123). -->
 <div id="tutorial-video" class="video-frame reveal" data-youtube-id="5M5MyWm0488">
@@ -3774,11 +4003,59 @@ AI 模型可能出错。<span class="text-cyan-400 font-extrabold">ERP</span><sp
 <button type="button" class="video-play" aria-label="播放视频"><i data-lucide="play" class="w-9 h-9 ml-1"></i></button>
 <div class="video-soon">视频即将上线</div>
 </div>
-<div class="tutorial-actions reveal">
-<a href="https://www.youtube.com/@ERPYAS" target="_blank" rel="noopener noreferrer" class="yt-channel-btn">
-<svg width="26" height="19" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
-<span>在 YouTube 观看 5 分钟快速设置视频 — 点击这里</span> <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+<div class="tutorial-cards-grid reveal">
+<article class="tutorial-card tutorial-card--video">
+<header class="tutorial-card-head">
+<div class="tutorial-card-top">
+<span class="tutorial-card-num" aria-hidden="true">01</span>
+<span class="tutorial-card-pill">
+<svg width="16" height="12" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#DC2626"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
+<span>5 分钟快速设置视频</span>
+</span>
+</div>
+<h3 class="tutorial-card-title">在 YouTube 观看 5 分钟快速设置视频</h3>
+</header>
+<div class="tutorial-card-body">
+<p class="tutorial-card-desc">在我们的官方 YouTube 频道观看完整分步教程：生成您的 Frappe Cloud ERPNext API 密钥，几秒内连接移动应用，批量扫描发票，并在 ERPNext 中审核已核验的草稿。</p>
+<ul class="tutorial-chips" role="list">
+<li class="tutorial-chip">5 分钟 · HD 1080p60</li>
+<li class="tutorial-chip">API 密钥配置</li>
+<li class="tutorial-chip">实时 ERPNext 草稿</li>
+</ul>
+</div>
+<footer class="tutorial-card-foot">
+<a href="https://www.youtube.com/@ERPYAS" target="_blank" rel="noopener noreferrer" class="tutorial-cta-primary">
+<svg width="24" height="17" viewBox="0 0 28 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.4 14.3V5.7L18.8 10L11.4 14.3Z" fill="#FFFFFF"/></svg>
+<span>在 YouTube 观看 5 分钟快速设置视频 — 点击这里</span> <i data-lucide="arrow-up-right" class="w-4 h-4" aria-hidden="true"></i>
 </a>
+<a href="https://www.youtube.com/watch?v=5M5MyWm0488" target="_blank" rel="noopener noreferrer" class="tutorial-cta-secondary"> <i data-lucide="play" class="w-4 h-4" aria-hidden="true"></i> <span>直接在 YouTube 打开本教学视频</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i> </a>
+</footer>
+</article>
+<article class="tutorial-card tutorial-card--benchmark">
+<header class="tutorial-card-head">
+<div class="tutorial-card-top">
+<span class="tutorial-card-num" aria-hidden="true">02</span> <span class="tutorial-card-pill"> <i data-lucide="file-check-2" class="w-3.5 h-3.5" aria-hidden="true"></i> <span>80+ 实测样例 · PDF</span> </span>
+</div>
+<h3 class="tutorial-card-title">下载 80+ 份发票样例（10+ 种语言）</h3>
+</header>
+<div class="tutorial-card-body">
+<p class="tutorial-card-desc">下载我们的真实基准测试样例包，包含<strong>涵盖 10 多种语言的 80+ 份发票样例</strong>——包括<strong>英语、阿拉伯语、西班牙语、德语、法语、波斯语、印地语（印度）、中文</strong>等——将原始供应商单据与 ERPNext 中的 ERPYAS 草稿逐一并排对比。</p>
+<ul class="tutorial-chips" role="list">
+<li class="tutorial-chip">英语</li>
+<li class="tutorial-chip">阿拉伯语</li>
+<li class="tutorial-chip">西班牙语</li>
+<li class="tutorial-chip">德语</li>
+<li class="tutorial-chip">法语</li>
+<li class="tutorial-chip">波斯语</li>
+<li class="tutorial-chip">印地语（印度）</li>
+<li class="tutorial-chip">中文</li>
+<li class="tutorial-chip">10+ 种语言</li>
+</ul>
+</div>
+<footer class="tutorial-card-foot">
+<a href="https://drive.google.com/uc?export=download&amp;id=1gmoyK--87KRcLKBGSU7PSWTJRCx1VFVr" download="ERPYAS-80-Plus-Multilingual-Benchmark-Samples.pdf" rel="noopener noreferrer" class="tutorial-cta-primary tutorial-cta-primary--download"> <i data-lucide="download" class="w-5 h-5" aria-hidden="true"></i> <span>立即下载 80+ 份样例（一键 PDF · 55 MB）</span> </a> <a href="https://drive.google.com/file/d/1gmoyK--87KRcLKBGSU7PSWTJRCx1VFVr/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="tutorial-cta-secondary"> <i data-lucide="share-2" class="w-4 h-4" aria-hidden="true"></i> <span>在 Google Drive 上预览或分享样例包</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5" aria-hidden="true"></i> </a>
+</footer>
+</article>
 </div>
 </div>
 <script>
@@ -4335,6 +4612,7 @@ info@erpyas.com
 </div>
 <div class="faq-wrap">
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="rocket"></i>快速开始（约 5 分钟）</h3><details class="faq-item" data-faq-setup-api-keys="1"><summary><span>首次设置：生成您的 API 密钥（30 秒）</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ol><li>在 ERPNext 16 中使用搜索栏（<strong>Ctrl+K</strong> 或 <strong>Cmd+K</strong>）打开 <strong>User</strong> 列表，选择一个有权创建 Purchase Invoices 并读取供应商、物料和科目的集成用户（将该用户的<strong>语言设为英语</strong>；ERPNext 中其他成员可使用任意语言）。</li><li>前往 <strong>Settings</strong> 标签页，展开 <strong>API Access</strong> 部分。</li><li>点击 <strong>Generate Keys</strong>。</li><li>在弹窗中<strong>立即复制 API Secret</strong>（之后不会再显示），并同时复制表单上显示的 <strong>API Key</strong>。</li><li>从浏览器复制您的 ERPNext <strong>网站地址（域名）</strong>——例如 <code>https://yourcompany.frappe.cloud</code>（仅主域名，不要带末尾的 <code>/desk/setup/home</code>）——并将三项粘贴到 ERPYAS 应用中。ERPYAS 仅一次性创建一个占位供应商：<code>Unknown_supplier</code>。</li></ol><p><strong>重要的一次性 ERPNext 设置（强烈推荐 — 15 秒）：在 <code>Unknown_supplier</code> 草稿中显示发票上的真实供应商名称</strong></p><p>由于 ERPYAS 从不修改您的 ERPNext 表单，也不会污染您的供应商主数据，新供应商或未完全匹配的草稿会统一归类在 <code>Unknown_supplier</code> 下。如果不开启此一次性设置，ERPNext 会在采购发票列表中将所有未匹配草稿都显示为 <code>Unknown_supplier</code>，您不得不逐一打开才能知道是谁开的票。只需勾选一次此选项，ERPNext 就会在采购发票列表中直接显示每张发票的<strong>真实印刷供应商名称</strong>，同时保持供应商目录绝对整洁：</p><ol><li>打开 <strong>Customize Form</strong>（使用 <strong>Ctrl+K</strong> 或 <strong>Cmd+K</strong>），选择 <strong>Purchase Invoice</strong>。</li><li>在 <strong>Fields</strong> 表格中，展开 <strong>Supplier Name</strong>（<code>supplier_name</code>）字段。</li><li>向下滚动到 <strong>Fetch From</strong> 部分（显示 <code>supplier.supplier_name</code> 的位置）。</li><li>勾选 <strong>Fetch on Save if Empty</strong>（<code>fetch_if_empty</code>）。</li><li>点击 <strong>Update</strong> 并刷新页面。</li></ol><p><em>提示：</em>在 ERPYAS Outbox 中重新指定供应商时，新的目录名称会自动更新。如果之后您在 ERPNext 网页表单中手动更改 <code>Supplier</code>，请清空 <code>Supplier Name</code> 以便 ERPNext 重新刷新。</p></div></details>
+<details class="faq-item" id="faq-permissions"><summary><span>ERPYAS 需要哪些 ERPNext 权限和角色？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>标准的 ERPNext 管理员账户已默认具备所需权限，开箱即用。如果您使用的是受限用户，或看到权限错误提示（<em>“您的 ERPNext 用户尚无保存发票的权限……”</em>），请让您的 ERPNext 管理员打开 <strong>Users → User → [您的用户] → Roles &amp; Permissions</strong>，勾选以下必要角色，点击 <strong>Save</strong>，然后在 ERPYAS 发件箱中点击<strong>重试</strong>（不会额外消耗额度）：</p><ul><li><strong>Accounts User</strong> 或 <strong>Accounts Manager</strong>（必需）：创建采购发票草稿（Draft Purchase Invoices）、附加发票文件、读取您的会计科目表和公司信息，并运行 CEO 洞察。</li><li><strong>Purchase User</strong> 或 <strong>Purchase Manager</strong>（推荐）：读取供应商和采购记录。添加 <strong>Purchase Master Manager</strong> 后，ERPYAS 即可自动创建唯一的 <code>Unknown_supplier</code> 占位供应商，或从发件箱直接添加新供应商。</li><li><strong>Stock User</strong> 或 <strong>Item Manager</strong>（推荐）：读取您的物料目录和条码，用于自动 SKU 和条码匹配。</li><li><strong>Allow Modules：</strong>请确保已勾选 <strong>Accounts</strong>、<strong>Buying</strong>、<strong>Stock</strong> 和 <strong>Setup</strong>。</li></ul><p>不是 ERPNext 管理员？请联系您的 ERPNext 管理员为您的 API 用户账户启用这些角色。</p></div></details>
 <details class="faq-item"><summary><span>我是新用户，该从哪里开始？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer">
 <p><strong>第 1 步：您已经在用 ERPNext 了吗？</strong> 太好了，直接看第 3 步。</p>
 <p><strong>第 2 步：还没有 ERPNext？几分钟就能开通。</strong> <a href="https://frappe.io/erpnext" target="_blank" rel="noopener">ERPNext</a> 是免费开源的 ERP（会计、采购、销售、库存等），深受成千上万企业信赖。它的开发者 Frappe 为您托管：快速、可靠、自动备份和升级。您只需支付托管费用（<a href="https://frappe.io/erpnext/pricing" target="_blank" rel="noopener">查看 Frappe 价格</a>）：</p>
