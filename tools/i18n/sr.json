@@ -706,7 +706,8 @@
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> или <1>Item Manager</1> (препоручено): чита ваш каталог артикала и бар-кодове ради аутоматског упаривања SKU-ова и бар-кодова.",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules:</0> проверите да ли су означени <1>Accounts</1>, <2>Buying</2>, <3>Stock</3> и <4>Setup</4>.",
     "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "Нисте ERPNext администратор? Обратите се свом ERPNext администратору да укључи ове улоге на вашем налогу API корисника.",
-    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>Свих 80+ фактура креирано као нацрти у ERPNext-у за мање од 5 минута</0> — скуп за чији ручни унос и припрему књиговођи обично треба <1>најмање сат времена</1>."
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>Свих 80+ фактура креирано као нацрти у ERPNext-у за мање од 5 минута</0> — скуп за чији ручни унос и припрему књиговођи обично треба <1>најмање сат времена</1>.",
+    "For product updates and direct contact, join our <0>Telegram channel</0>.": "За новости о производу и директан контакт придружите се нашем <0>Telegram каналу</0>."
   },
   "js": {
     "Redirecting to Stripe...": "Преусмеравам вас на Stripe...",

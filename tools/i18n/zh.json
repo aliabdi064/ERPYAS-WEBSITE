@@ -706,7 +706,8 @@
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> 或 <1>Item Manager</1>（推荐）：读取您的物料目录和条码，用于自动 SKU 和条码匹配。",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules：</0>请确保已勾选 <1>Accounts</1>、<2>Buying</2>、<3>Stock</3> 和 <4>Setup</4>。",
     "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "不是 ERPNext 管理员？请联系您的 ERPNext 管理员为您的 API 用户账户启用这些角色。",
-    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>不到 5 分钟即在 ERPNext 中生成全部 80+ 张发票草稿</0>——这批发票由会计手工录入并起草通常需要<1>至少一小时</1>。"
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>不到 5 分钟即在 ERPNext 中生成全部 80+ 张发票草稿</0>——这批发票由会计手工录入并起草通常需要<1>至少一小时</1>。",
+    "For product updates and direct contact, join our <0>Telegram channel</0>.": "如需获取产品更新和直接联系我们，请加入我们的 <0>Telegram 频道</0>。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳转到 Stripe...",

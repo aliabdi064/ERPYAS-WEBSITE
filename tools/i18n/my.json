@@ -706,7 +706,8 @@
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> သို့မဟုတ် <1>Item Manager</1> (အကြံပြု)- အလိုအလျောက် SKU နှင့် ဘားကုဒ် ချိတ်ဆက်မှုအတွက် သင့် ပစ္စည်းကတ်တလောက်နှင့် ဘားကုဒ်များကို ဖတ်ရှုသည်။",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules (ခွင့်ပြုမည့် မော်ဂျူးများ)-</0> <1>Accounts</1>၊ <2>Buying</2>၊ <3>Stock</3> နှင့် <4>Setup</4> တို့ကို အမှန်ခြစ်ထားကြောင်း သေချာပါစေ။",
     "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "ERPNext စီမံခန့်ခွဲသူ မဟုတ်ပါက သင့် API အသုံးပြုသူအကောင့်တွင် ဤအခန်းကဏ္ဍများ ဖွင့်ပေးရန် သင့် ERPNext စီမံခန့်ခွဲသူထံ ဆက်သွယ်ပါ။",
-    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>ငွေတောင်းခံလွှာ ၈၀ ကျော်အားလုံးကို ၅ မိနစ်မပြည့်မီ ERPNext တွင် မူကြမ်းပြုလုပ်ပြီးစီးသည်</0> — စာရင်းကိုင်တစ်ဦး ကိုယ်တိုင်ရိုက်ထည့်၍ မူကြမ်းပြုလုပ်ပါက ပုံမှန်အားဖြင့် <1>အနည်းဆုံး တစ်နာရီ</1> ကြာမြင့်မည့် အတွဲဖြစ်သည်။"
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>ငွေတောင်းခံလွှာ ၈၀ ကျော်အားလုံးကို ၅ မိနစ်မပြည့်မီ ERPNext တွင် မူကြမ်းပြုလုပ်ပြီးစီးသည်</0> — စာရင်းကိုင်တစ်ဦး ကိုယ်တိုင်ရိုက်ထည့်၍ မူကြမ်းပြုလုပ်ပါက ပုံမှန်အားဖြင့် <1>အနည်းဆုံး တစ်နာရီ</1> ကြာမြင့်မည့် အတွဲဖြစ်သည်။",
+    "For product updates and direct contact, join our <0>Telegram channel</0>.": "ထုတ်ကုန်အပ်ဒိတ်များနှင့် တိုက်ရိုက်ဆက်သွယ်ရန် ကျွန်ုပ်တို့၏ <0>Telegram ချန်နယ်</0> သို့ ဝင်ရောက်ပါ။"
   },
   "js": {
     "Redirecting to Stripe...": "Stripe သို့ သွားနေသည်...",

@@ -706,7 +706,8 @@
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> o <1>Item Manager</1> (recomendado): lee su catálogo de artículos y códigos de barras para la vinculación automática de SKU y códigos de barras.",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules (Módulos permitidos):</0> asegúrese de que <1>Accounts</1>, <2>Buying</2>, <3>Stock</3> y <4>Setup</4> estén marcados.",
     "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "¿No es administrador de ERPNext? Póngase en contacto con su administrador de ERPNext para habilitar estos roles en su cuenta de usuario API.",
-    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>Las más de 80 facturas redactadas como borrador en ERPNext en menos de 5 minutos</0> — un lote que normalmente le llevaría a un contable <1>al menos una hora</1> introducir y registrar manualmente."
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>Las más de 80 facturas redactadas como borrador en ERPNext en menos de 5 minutos</0> — un lote que normalmente le llevaría a un contable <1>al menos una hora</1> introducir y registrar manualmente.",
+    "For product updates and direct contact, join our <0>Telegram channel</0>.": "Para recibir novedades del producto y contactarnos directamente, únase a nuestro <0>canal de Telegram</0>."
   },
   "js": {
     "Redirecting to Stripe...": "Redirigiendo a Stripe...",

@@ -706,7 +706,8 @@
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> या <1>Item Manager</1> (अनुशंसित): स्वचालित SKU और बारकोड मिलान के लिए आपका आइटम कैटलॉग और बारकोड पढ़ता है।",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules (अनुमत मॉड्यूल):</0> सुनिश्चित करें कि <1>Accounts</1>, <2>Buying</2>, <3>Stock</3> और <4>Setup</4> पर टिक लगा हो।",
     "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "क्या आप ERPNext एडमिन नहीं हैं? अपने API उपयोगकर्ता खाते पर ये भूमिकाएँ चालू कराने के लिए अपने ERPNext एडमिनिस्ट्रेटर से संपर्क करें।",
-    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>सभी 80+ इनवॉइस 5 मिनट से कम समय में ERPNext में ड्राफ्ट हो गए</0> — ऐसा बैच जिसे मैन्युअल रूप से दर्ज और ड्राफ्ट करने में एक एकाउंटेंट को आमतौर पर <1>कम से कम एक घंटा</1> लगता है।"
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>सभी 80+ इनवॉइस 5 मिनट से कम समय में ERPNext में ड्राफ्ट हो गए</0> — ऐसा बैच जिसे मैन्युअल रूप से दर्ज और ड्राफ्ट करने में एक एकाउंटेंट को आमतौर पर <1>कम से कम एक घंटा</1> लगता है।",
+    "For product updates and direct contact, join our <0>Telegram channel</0>.": "प्रोडक्ट अपडेट और सीधे संपर्क के लिए हमारे <0>Telegram चैनल</0> से जुड़ें।"
   },
   "js": {
     "Redirecting to Stripe...": "Stripe पर ले जा रहे हैं...",
