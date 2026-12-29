@@ -5438,6 +5438,7 @@ document.addEventListener("DOMContentLoaded", () => {
   <h3 id="ecd-title" class="ecd-title"></h3>
   <p id="ecd-body" class="ecd-body"></p>
   <div class="ecd-actions">
+    <button id="ecd-confirm" type="button" class="ecd-btn ecd-btn-primary" hidden></button>
     <button id="ecd-portal" type="button" class="ecd-btn ecd-btn-primary" hidden></button>
     <button id="ecd-close" type="button" class="ecd-btn">Fechar</button>
   </div>
@@ -5469,8 +5470,10 @@ document.addEventListener("DOMContentLoaded", () => {
   var dlg = document.getElementById("erpyas-checkout-dialog");
   var dlgTitle = document.getElementById("ecd-title");
   var dlgBody = document.getElementById("ecd-body");
+  var dlgConfirm = document.getElementById("ecd-confirm");
   var dlgPortal = document.getElementById("ecd-portal");
   var dlgClose = document.getElementById("ecd-close");
+  var pendingForfeitAction = null;
 
   var consentDlg = document.getElementById("erpyas-consent-dialog");
   var consentForm = document.getElementById("ec-form");
@@ -5479,10 +5482,27 @@ document.addEventListener("DOMContentLoaded", () => {
   var consentErr = document.getElementById("ec-err");
   var consentCancel = document.getElementById("ec-cancel");
 
-  function showDialog(title, body, portalLabel) {
-    if (!dlg) { alert(title + "\n\n" + body); return; }
+  function showDialog(title, body, portalLabel, confirmLabel, onConfirm) {
+    if (!dlg) {
+      if (confirmLabel && typeof onConfirm === "function") {
+        if (window.confirm(title + "\n\n" + body)) onConfirm();
+        return;
+      }
+      alert(title + "\n\n" + body);
+      return;
+    }
     dlgTitle.textContent = title;
     dlgBody.textContent = body;
+    pendingForfeitAction = (confirmLabel && typeof onConfirm === "function") ? onConfirm : null;
+    if (dlgConfirm) {
+      if (pendingForfeitAction) {
+        dlgConfirm.textContent = confirmLabel;
+        dlgConfirm.hidden = false;
+        dlgConfirm.disabled = false;
+      } else {
+        dlgConfirm.hidden = true;
+      }
+    }
     if (portalLabel) {
       dlgPortal.textContent = portalLabel;
       dlgPortal.hidden = false;
@@ -5494,6 +5514,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function closeDialog() {
+    pendingForfeitAction = null;
     if (dlg && dlg.open) dlg.close();
   }
 
@@ -5505,13 +5526,46 @@ document.addEventListener("DOMContentLoaded", () => {
     return u.toString();
   }
 
-  async function finishCheckout(fbUser, planId, interval, triggerEl) {
+  async function finishCheckout(fbUser, planId, interval, triggerEl, confirmForfeit) {
     busy = true;
     var origText = triggerEl ? triggerEl.textContent : null;
     if (triggerEl) triggerEl.textContent = "Opening Stripe…";
     try {
       var token = await fbUser.getIdToken(true);
       lastToken = token;
+      // Step 1: Always check eligibility via /web-status first so existing subscribers (active,
+      // past_due payment problem, or Yearly plan with remaining prepaid months) are never silently
+      // double-charged or forced to forfeit prepaid Yearly months without explicit confirmation.
+      if (!confirmForfeit) {
+        var stResp = await fetch(API_BASE + "/api/v1/stripe/web-status", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ id_token: token })
+        });
+        var stData = await stResp.json().catch(function () { return {}; });
+        if (stResp.ok && stData && stData.eligible === false) {
+          var stReason = stData.reason || "";
+          var stMsg = stData.message || "This account cannot start a new checkout right now.";
+          var stTitle = stReason === "payment_problem"
+            ? "Payment update required"
+            : (stReason === "already_subscribed" ? "Active ERPYAS plan found" : "Checkout notice");
+          showDialog(stTitle, stMsg, stData.has_portal ? "Open Stripe Billing Portal →" : "");
+          return;
+        }
+        if (stResp.ok && stData && stData.requires_forfeit_confirm) {
+          showDialog(
+            "Active Yearly plan will be cancelled",
+            stData.message || "Starting a new plan now will immediately cancel your remaining prepaid Yearly months with no refund.",
+            stData.has_portal ? "Open Stripe Billing Portal →" : "",
+            "Cancel remaining months & continue →",
+            function () {
+              closeDialog();
+              finishCheckout(fbUser, planId, interval, triggerEl, true);
+            }
+          );
+          return;
+        }
+      }
       var resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -5520,7 +5574,8 @@ document.addEventListener("DOMContentLoaded", () => {
           plan_id: planId,
           interval: interval,
           accepted_terms: true,
-          terms_version: TERMS_VERSION
+          terms_version: TERMS_VERSION,
+          confirm_forfeit_existing_plan: Boolean(confirmForfeit)
         })
       });
       var data = await resp.json().catch(function () { return {}; });
@@ -5530,8 +5585,20 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       var errCode = (data.error && data.error.code) || "";
       var errMsg = data.detail || (data.error && data.error.message) || "Could not start Stripe Checkout. Please try again.";
-      if (errCode === "already_subscribed") {
-        showDialog("Active ERPYAS plan found", errMsg, "Open Stripe Billing Portal →");
+      if (errCode === "confirm_yearly_forfeit") {
+        showDialog(
+          "Active Yearly plan will be cancelled",
+          typeof errMsg === "string" ? errMsg : "Starting a new plan now will cancel your remaining prepaid Yearly months with no refund.",
+          "Open Stripe Billing Portal →",
+          "Cancel remaining months & continue →",
+          function () {
+            closeDialog();
+            finishCheckout(fbUser, planId, interval, triggerEl, true);
+          }
+        );
+      } else if (errCode === "already_subscribed" || errCode === "payment_problem") {
+        var title = errCode === "payment_problem" ? "Payment update required" : "Active ERPYAS plan found";
+        showDialog(title, errMsg, "Open Stripe Billing Portal →");
       } else {
         showDialog("Checkout notice", typeof errMsg === "string" ? errMsg : "Could not start Stripe Checkout.", "");
       }
@@ -5621,6 +5688,13 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   if (dlgClose) dlgClose.addEventListener("click", closeDialog);
+  if (dlgConfirm) {
+    dlgConfirm.addEventListener("click", function () {
+      var fn = pendingForfeitAction;
+      pendingForfeitAction = null;
+      if (typeof fn === "function") fn();
+    });
+  }
   if (dlgPortal) {
     dlgPortal.addEventListener("click", async function () {
       if (!lastToken) return;

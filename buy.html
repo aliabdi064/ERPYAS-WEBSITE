@@ -202,7 +202,7 @@
       consentErr.hidden = true;
     }
   });
-  async function goStripe(fbUser) {
+  async function goStripe(fbUser, confirmForfeit) {
     btn.disabled = true;
     btnLabel.textContent = "Opening Stripe…";
     showMsg("", false);
@@ -210,6 +210,37 @@
     try {
       var token = await fbUser.getIdToken(true);
       lastToken = token;
+      if (!confirmForfeit) {
+        var stResp = await fetch(API_BASE + "/api/v1/stripe/web-status", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ id_token: token })
+        });
+        var stData = await stResp.json().catch(function () { return {}; });
+        if (stResp.ok && stData && stData.eligible === false) {
+          showMsg(stData.message || "This account cannot start a new checkout right now.", true);
+          if (stData.has_portal || stData.reason === "already_subscribed" || stData.reason === "payment_problem") {
+            portalBtn.hidden = false;
+          }
+          btn.disabled = false;
+          btnLabel.textContent = "Continue with Google to Stripe";
+          return;
+        }
+        if (stResp.ok && stData && stData.requires_forfeit_confirm) {
+          var okForfeit = window.confirm(
+            (stData.message || "Starting a new plan now will immediately cancel your remaining prepaid Yearly months with no refund.") +
+            "\n\nClick OK only if you want to cancel your remaining prepaid months and continue to Stripe."
+          );
+          if (!okForfeit) {
+            showMsg("Checkout cancelled. Your existing Yearly plan was not changed.", false);
+            if (stData.has_portal) portalBtn.hidden = false;
+            btn.disabled = false;
+            btnLabel.textContent = "Continue with Google to Stripe";
+            return;
+          }
+          confirmForfeit = true;
+        }
+      }
       var resp = await fetch(API_BASE + "/api/v1/stripe/web-checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
@@ -218,7 +249,8 @@
           plan_id: planId,
           interval: interval,
           accepted_terms: true,
-          terms_version: TERMS_VERSION
+          terms_version: TERMS_VERSION,
+          confirm_forfeit_existing_plan: Boolean(confirmForfeit)
         })
       });
       var data = await resp.json().catch(function () { return {}; });
@@ -227,8 +259,15 @@
         return;
       }
       var code = (data.error && data.error.code) || "";
+      if (code === "confirm_yearly_forfeit") {
+        var okRetry = window.confirm(
+          (data.detail || "Starting a new plan now will immediately cancel your remaining prepaid Yearly months with no refund.") +
+          "\n\nClick OK only if you want to cancel your remaining prepaid months and continue to Stripe."
+        );
+        if (okRetry) return goStripe(fbUser, true);
+      }
       showMsg(data.detail || "Could not start Stripe Checkout.", true);
-      if (code === "already_subscribed") portalBtn.hidden = false;
+      if (code === "already_subscribed" || code === "payment_problem") portalBtn.hidden = false;
     } catch (err) {
       showMsg((err && err.message) || "Could not connect to checkout server.", true);
     }
