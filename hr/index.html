@@ -2485,6 +2485,40 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   color: #312e81;
   border-color: #c7d2fe;
 }
+.tutorial-speed-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-block: 0.8rem;
+  padding-inline: 0.95rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 1px solid #6ee7b7;
+  border-inline-start: 4px solid var(--positive);
+  color: #064e3b !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.tutorial-speed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.85rem;
+  block-size: 1.85rem;
+  border-radius: 9999px;
+  background: var(--positive);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-block-start: 0.05rem;
+}
+.tutorial-speed-callout p {
+  margin: 0;
+  color: #064e3b !important;
+}
+.tutorial-speed-callout strong {
+  color: #022c22 !important;
+  font-weight: 800;
+}
 .tutorial-card-foot {
   display: flex;
   flex-direction: column;
@@ -4040,6 +4074,10 @@ Napravljeno za radnike u skladištu, voditelje i direktore. Od brze prijave i of
 </header>
 <div class="tutorial-card-body">
 <p class="tutorial-card-desc">Preuzmite naš stvarni benchmark paket s <strong>više od 80 uzoraka računa na više od 10 jezika</strong> — uključujući <strong>engleski, arapski, španjolski, njemački, francuski, perzijski (farsi), hindski (Indija), kineski</strong> i druge — koji usporedno prikazuje izvorne račune dobavljača i ERPYAS nacrte u ERPNextu.</p>
+<div class="tutorial-speed-callout">
+<span class="tutorial-speed-icon" aria-hidden="true"><i data-lucide="zap" class="w-4 h-4"></i></span>
+<p><strong>Svih 80+ računa izrađeno kao nacrti u ERPNextu za manje od 5 minuta</strong> — skup koji knjigovođi inače oduzima <strong>najmanje jedan sat</strong> ručnog unosa i izrade nacrta.</p>
+</div>
 <ul class="tutorial-chips" role="list">
 <li class="tutorial-chip">Engleski</li>
 <li class="tutorial-chip">Arapski</li>

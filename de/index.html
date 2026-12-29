@@ -2485,6 +2485,40 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   color: #312e81;
   border-color: #c7d2fe;
 }
+.tutorial-speed-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-block: 0.8rem;
+  padding-inline: 0.95rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 1px solid #6ee7b7;
+  border-inline-start: 4px solid var(--positive);
+  color: #064e3b !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.tutorial-speed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.85rem;
+  block-size: 1.85rem;
+  border-radius: 9999px;
+  background: var(--positive);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-block-start: 0.05rem;
+}
+.tutorial-speed-callout p {
+  margin: 0;
+  color: #064e3b !important;
+}
+.tutorial-speed-callout strong {
+  color: #022c22 !important;
+  font-weight: 800;
+}
 .tutorial-card-foot {
   display: flex;
   flex-direction: column;
@@ -4040,6 +4074,10 @@ Gemacht für Lagerteams, Abteilungsleiter und Geschäftsführung. Vom schnellen 
 </header>
 <div class="tutorial-card-body">
 <p class="tutorial-card-desc">Laden Sie unser praxisnahes Benchmark-Paket mit <strong>über 80 Rechnungsmustern in mehr als 10 Sprachen</strong> herunter — darunter <strong>Englisch, Arabisch, Spanisch, Deutsch, Französisch, Persisch (Farsi), Hindi (Indien), Chinesisch</strong> und weitere — mit direktem Vergleich zwischen originalen Lieferantenrechnungen und ERPYAS-Entwürfen in ERPNext.</p>
+<div class="tutorial-speed-callout">
+<span class="tutorial-speed-icon" aria-hidden="true"><i data-lucide="zap" class="w-4 h-4"></i></span>
+<p><strong>Alle über 80 Rechnungen in weniger als 5 Minuten als Entwürfe in ERPNext erstellt</strong> — ein Stapel, für dessen manuelle Eingabe ein Buchhalter normalerweise <strong>mindestens eine Stunde</strong> benötigt.</p>
+</div>
 <ul class="tutorial-chips" role="list">
 <li class="tutorial-chip">Englisch</li>
 <li class="tutorial-chip">Arabisch</li>

@@ -2485,6 +2485,40 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   color: #312e81;
   border-color: #c7d2fe;
 }
+.tutorial-speed-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-block: 0.8rem;
+  padding-inline: 0.95rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 1px solid #6ee7b7;
+  border-inline-start: 4px solid var(--positive);
+  color: #064e3b !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.tutorial-speed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.85rem;
+  block-size: 1.85rem;
+  border-radius: 9999px;
+  background: var(--positive);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-block-start: 0.05rem;
+}
+.tutorial-speed-callout p {
+  margin: 0;
+  color: #064e3b !important;
+}
+.tutorial-speed-callout strong {
+  color: #022c22 !important;
+  font-weight: 800;
+}
 .tutorial-card-foot {
   display: flex;
   flex-direction: column;
@@ -4040,6 +4074,10 @@ SME เสียเวลาหลายชั่วโมงไปกับก�
 </header>
 <div class="tutorial-card-body">
 <p class="tutorial-card-desc">ดาวน์โหลดชุดทดสอบจากเอกสารจริงที่มี<strong>ตัวอย่างใบแจ้งหนี้กว่า 80 ฉบับในมากกว่า 10 ภาษา</strong> — รวมถึง<strong>ภาษาอังกฤษ อาหรับ สเปน เยอรมัน ฝรั่งเศส เปอร์เซีย (ฟาร์ซี) ฮินดี (อินเดีย) จีน</strong> และอีกมากมาย — เปรียบเทียบใบแจ้งหนี้ต้นฉบับจากผู้ขายเคียงข้างกับฉบับร่างที่ ERPYAS สร้างใน ERPNext</p>
+<div class="tutorial-speed-callout">
+<span class="tutorial-speed-icon" aria-hidden="true"><i data-lucide="zap" class="w-4 h-4"></i></span>
+<p><strong>ร่างใบแจ้งหนี้ทั้งหมดกว่า 80 ฉบับใน ERPNext เสร็จในเวลาไม่ถึง 5 นาที</strong> — งานชุดใหญ่ที่ปกติต้องใช้เวลานักบัญชี<strong>อย่างน้อย 1 ชั่วโมง</strong>ในการคีย์และร่างเอกสารด้วยมือ</p>
+</div>
 <ul class="tutorial-chips" role="list">
 <li class="tutorial-chip">ภาษาอังกฤษ</li>
 <li class="tutorial-chip">ภาษาอาหรับ</li>

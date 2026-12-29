@@ -705,7 +705,8 @@
     "<0>Purchase User</0> or <1>Purchase Manager</1> (recommended): reads Suppliers and Buying records. Add <2>Purchase Master Manager</2> if you want ERPYAS to auto-create the single <3>Unknown_supplier</3> placeholder or add new suppliers from Outbox.": "<0>Purchase User</0> 或 <1>Purchase Manager</1>（建議）：讀取供應商與採購紀錄。加入 <2>Purchase Master Manager</2> 後，ERPYAS 即可自動建立單一 <3>Unknown_supplier</3> 預留供應商，或直接從寄件匣新增供應商。",
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> 或 <1>Item Manager</1>（建議）：讀取您的品項目錄與條碼，用於自動 SKU 及條碼比對。",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules：</0>請確認已勾選 <1>Accounts</1>、<2>Buying</2>、<3>Stock</3> 與 <4>Setup</4>。",
-    "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "不是 ERPNext 管理員？請聯絡您的 ERPNext 管理員，為您的 API 使用者帳戶啟用這些角色。"
+    "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "不是 ERPNext 管理員？請聯絡您的 ERPNext 管理員，為您的 API 使用者帳戶啟用這些角色。",
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>不到 5 分鐘即在 ERPNext 中建立全部 80+ 張發票草稿</0>——這批發票由會計人工輸入並起草通常需要<1>至少一小時</1>。"
   },
   "js": {
     "Redirecting to Stripe...": "正在跳轉到 Stripe...",

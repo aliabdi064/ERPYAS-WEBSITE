@@ -2485,6 +2485,40 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   color: #312e81;
   border-color: #c7d2fe;
 }
+.tutorial-speed-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-block: 0.8rem;
+  padding-inline: 0.95rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 1px solid #6ee7b7;
+  border-inline-start: 4px solid var(--positive);
+  color: #064e3b !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.tutorial-speed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.85rem;
+  block-size: 1.85rem;
+  border-radius: 9999px;
+  background: var(--positive);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-block-start: 0.05rem;
+}
+.tutorial-speed-callout p {
+  margin: 0;
+  color: #064e3b !important;
+}
+.tutorial-speed-callout strong {
+  color: #022c22 !important;
+  font-weight: 800;
+}
 .tutorial-card-foot {
   display: flex;
   flex-direction: column;
@@ -4040,6 +4074,10 @@ Napravljeno za radnike u magacinu, rukovodioce i direktore. Od brze prijave i of
 </header>
 <div class="tutorial-card-body">
 <p class="tutorial-card-desc">Preuzmite naš realni benčmark paket sa <strong>preko 80 uzoraka faktura na više od 10 jezika</strong> — uključujući <strong>engleski, arapski, španski, nemački, francuski, persijski (farsi), hindi (Indija), kineski</strong> i druge — koji uporedo poredi originalne fakture dobavljača sa ERPYAS nacrtima u ERPNext-u.</p>
+<div class="tutorial-speed-callout">
+<span class="tutorial-speed-icon" aria-hidden="true"><i data-lucide="zap" class="w-4 h-4"></i></span>
+<p><strong>Svih 80+ faktura kreirano kao nacrti u ERPNext-u za manje od 5 minuta</strong> — skup za čiji ručni unos i pripremu knjigovođi obično treba <strong>najmanje sat vremena</strong>.</p>
+</div>
 <ul class="tutorial-chips" role="list">
 <li class="tutorial-chip">Engleski</li>
 <li class="tutorial-chip">Arapski</li>

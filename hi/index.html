@@ -2485,6 +2485,40 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   color: #312e81;
   border-color: #c7d2fe;
 }
+.tutorial-speed-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-block: 0.8rem;
+  padding-inline: 0.95rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 1px solid #6ee7b7;
+  border-inline-start: 4px solid var(--positive);
+  color: #064e3b !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.tutorial-speed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.85rem;
+  block-size: 1.85rem;
+  border-radius: 9999px;
+  background: var(--positive);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-block-start: 0.05rem;
+}
+.tutorial-speed-callout p {
+  margin: 0;
+  color: #064e3b !important;
+}
+.tutorial-speed-callout strong {
+  color: #022c22 !important;
+  font-weight: 800;
+}
 .tutorial-card-foot {
   display: flex;
   flex-direction: column;
@@ -4040,6 +4074,10 @@ AI मॉडल गलती कर सकते हैं। <span class="text-
 </header>
 <div class="tutorial-card-body">
 <p class="tutorial-card-desc">हमारा वास्तविक बेंचमार्क पैक डाउनलोड करें जिसमें <strong>10 से अधिक भाषाओं के 80+ इनवॉइस सैंपल</strong> शामिल हैं — जिनमें <strong>अंग्रेज़ी, अरबी, स्पेनिश, जर्मन, फ़्रेंच, फ़ारसी (पर्शियन), हिंदी (भारत), चीनी</strong> आदि हैं — और मूल सप्लायर बिलों की तुलना साथ-साथ ERPNext में बने ERPYAS ड्राफ़्ट से करें।</p>
+<div class="tutorial-speed-callout">
+<span class="tutorial-speed-icon" aria-hidden="true"><i data-lucide="zap" class="w-4 h-4"></i></span>
+<p><strong>सभी 80+ इनवॉइस 5 मिनट से कम समय में ERPNext में ड्राफ्ट हो गए</strong> — ऐसा बैच जिसे मैन्युअल रूप से दर्ज और ड्राफ्ट करने में एक एकाउंटेंट को आमतौर पर <strong>कम से कम एक घंटा</strong> लगता है।</p>
+</div>
 <ul class="tutorial-chips" role="list">
 <li class="tutorial-chip">अंग्रेज़ी</li>
 <li class="tutorial-chip">अरबी</li>

@@ -2485,6 +2485,40 @@ footer button[onclick="openEarlyAccessModal()"]:hover,
   color: #312e81;
   border-color: #c7d2fe;
 }
+.tutorial-speed-callout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding-block: 0.8rem;
+  padding-inline: 0.95rem;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+  border: 1px solid #6ee7b7;
+  border-inline-start: 4px solid var(--positive);
+  color: #064e3b !important;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.tutorial-speed-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 1.85rem;
+  block-size: 1.85rem;
+  border-radius: 9999px;
+  background: var(--positive);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-block-start: 0.05rem;
+}
+.tutorial-speed-callout p {
+  margin: 0;
+  color: #064e3b !important;
+}
+.tutorial-speed-callout strong {
+  color: #022c22 !important;
+  font-weight: 800;
+}
 .tutorial-card-foot {
   display: flex;
   flex-direction: column;
@@ -4040,6 +4074,10 @@ footer nav[aria-label="Legal"] ul {
 </header>
 <div class="tutorial-card-body">
 <p class="tutorial-card-desc">بسته‌ی بنچمارک واقعی ما را با <strong>بیش از 80 نمونه فاکتور به بیش از 10 زبان</strong> دانلود کنید — از جمله <strong>انگلیسی، عربی، اسپانیایی، آلمانی، فرانسوی، فارسی، هندی (هند)، چینی</strong> و بیشتر — که فاکتورهای اصلی تأمین‌کنندگان را کنار پیش‌نویس‌های ERPYAS در ERPNext مقایسه می‌کند.</p>
+<div class="tutorial-speed-callout">
+<span class="tutorial-speed-icon" aria-hidden="true"><i data-lucide="zap" class="w-4 h-4"></i></span>
+<p><strong>همه بیش از ۸۰ فاکتور در کمتر از ۵ دقیقه در ERPNext پیش‌نویس شدند</strong> — دسته‌ای که ثبت و پیش‌نویس دستی آن معمولاً <strong>دست‌کم یک ساعت</strong> از وقت حسابدار را می‌گیرد.</p>
+</div>
 <ul class="tutorial-chips" role="list">
 <li class="tutorial-chip">انگلیسی</li>
 <li class="tutorial-chip">عربی</li>

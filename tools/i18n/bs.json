@@ -705,7 +705,8 @@
     "<0>Purchase User</0> or <1>Purchase Manager</1> (recommended): reads Suppliers and Buying records. Add <2>Purchase Master Manager</2> if you want ERPYAS to auto-create the single <3>Unknown_supplier</3> placeholder or add new suppliers from Outbox.": "<0>Purchase User</0> ili <1>Purchase Manager</1> (preporučeno): čita dobavljače i zapise nabave (Buying). Dodajte <2>Purchase Master Manager</2> ako želite da ERPYAS automatski kreira jednog rezervnog dobavljača <3>Unknown_supplier</3> ili dodaje nove dobavljače iz Outboxa.",
     "<0>Stock User</0> or <1>Item Manager</1> (recommended): reads your Item catalogue and barcodes for automatic SKU and barcode matching.": "<0>Stock User</0> ili <1>Item Manager</1> (preporučeno): čita vaš katalog artikala i barkodove za automatsko povezivanje SKU šifri i barkodova.",
     "<0>Allow Modules:</0> make sure <1>Accounts</1>, <2>Buying</2>, <3>Stock</3>, and <4>Setup</4> are ticked.": "<0>Allow Modules (Dozvoljeni moduli):</0> provjerite jesu li označeni <1>Accounts</1>, <2>Buying</2>, <3>Stock</3> i <4>Setup</4>.",
-    "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "Niste ERPNext administrator? Obratite se svom ERPNext administratoru da omogući ove uloge na vašem nalogu API korisnika."
+    "Not an ERPNext admin? Contact your ERPNext administrator to enable these roles on your API user account.": "Niste ERPNext administrator? Obratite se svom ERPNext administratoru da omogući ove uloge na vašem nalogu API korisnika.",
+    "<0>All 80+ invoices drafted in ERPNext in under 5 minutes</0> — a batch that normally takes a bookkeeper <1>at least an hour</1> to enter and draft manually.": "<0>Svih 80+ računa pripremljeno kao nacrti u ERPNextu za manje od 5 minuta</0> — posao za koji knjigovođi obično treba <1>najmanje sat vremena</1> ručnog unosa i pripreme."
   },
   "js": {
     "Redirecting to Stripe...": "Preusmjeravanje na Stripe...",
