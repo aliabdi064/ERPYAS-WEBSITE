@@ -8,8 +8,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +46,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -34,7 +53,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1259,9 +1278,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4677,7 +4694,8 @@ info@erpyas.com
 </tbody>
 </table>
 <p><strong>Para os melhores resultados:</strong> - Use boa luz e fotografe a fatura plana com os quatro cantos visíveis. - Garanta que o nome do fornecedor, o número da fatura, a data e o total se leem. - Os PDF originais dos fornecedores dão a melhor precisão de todas.</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">Quais formatos de código de barras e câmeras de celular são suportados?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>O ERPYAS lê todos os 13 formatos padrão de códigos de barras 1D e 2D para vincular itens do ERPNext na hora:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Tipo de código de barras</th><th scope="col">Aplicação comum</th><th scope="col">Suportado</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>Supermercados do Reino Unido e da Europa</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Pequenos produtos de varejo</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>Produtos de varejo americanos</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Pequenos produtos americanos</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Armazéns, logística e códigos de produto longos</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Manufatura e autopeças</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Estoque industrial</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Caixas e embalagens de atacado</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Bibliotecas e laboratórios</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Pagamentos, produtos e URLs</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Produtos farmacêuticos e eletrônicos</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Documentos de identificação e transporte</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Passagens de trem e avião</td><td>✅</td></tr></tbody></table></div><p><strong>Câmera de celular recomendada:</strong> Para capturar faturas nítidas e ler códigos de barras com rapidez, recomendamos um smartphone com boa câmera de foco automático — aparelhos a partir de cerca de <strong>$400+</strong> costumam entregar leituras nítidas e confiáveis mesmo em letras pequenas e etiquetas compactas.</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">Quais formatos de código de barras e câmeras de celular são suportados?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>O ERPYAS lê todos os 13 formatos padrão de códigos de barras 1D e 2D para vincular itens do ERPNext na hora:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Tipo de código de barras</th><th scope="col">Aplicação comum</th><th scope="col">Suportado</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>Supermercados do Reino Unido e da Europa</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Pequenos produtos de varejo</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>Produtos de varejo americanos</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Pequenos produtos americanos</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Armazéns, logística e códigos de produto longos</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Manufatura e autopeças</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Estoque industrial</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Caixas e embalagens de atacado</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Bibliotecas e laboratórios</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Pagamentos, produtos e URLs</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Produtos farmacêuticos e eletrônicos</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Documentos de identificação e transporte</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Passagens de trem e avião</td><td>✅</td></tr></tbody></table></div><p><strong>Câmera de celular recomendada:</strong> Para capturar faturas nítidas e ler códigos de barras com rapidez, recomendamos um smartphone com boa câmera de foco automático — aparelhos a partir de cerca de <strong>$400+</strong> costumam entregar leituras nítidas e confiáveis mesmo em letras pequenas e etiquetas compactas.</p></div></details>
+<details class="faq-item"><summary><span>Quais tamanhos de fatura, quantidades de fornecedores e tipos de desconto funcionam melhor?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>Listas de fornecedores e lotes:</strong> Envie até 50 faturas de fornecedores em um único lote. O ERPYAS faz correspondência automática com até 10.000 fornecedores ativos do ERPNext (ordenados pelos mais usados recentemente). Gerencia mais de 10.000 fornecedores ou volume corporativo multiempresa? Envie um e-mail para <a href="mailto:info@erpyas.com">info@erpyas.com</a> para uma configuração Enterprise.</li><li><strong>Tamanho da fatura e densidade de itens:</strong> Otimizado para faturas e recibos padrão de PMEs (1 a 3 páginas, normalmente até 15–20 linhas por página) em mais de 20 idiomas e alfabetos — incluindo PDFs, fotos de celular e cupons térmicos.</li><li><strong>Descontos e moedas:</strong> O ERPYAS sempre cria rascunhos de Purchase Invoice (nunca envia automaticamente), processando automaticamente descontos B2B padrão antes do imposto e moedas globais de 2 casas decimais. Para cupons ou vales raros de varejo pós-imposto, basta alterar Apply Additional Discount On → Grand Total no ERPNext antes de clicar em Submit.</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>Qual a rapidez?</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5302,8 +5320,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="Aviso de cookies" hidden>
 <p>Escolhemos a dedo só os cookies analíticos mais legais para melhorar sua experiência. <a href="#compliance">Política de cookies</a></p>
 <div class="cookie-btns">
@@ -5322,7 +5339,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });

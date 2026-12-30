@@ -8,8 +8,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +46,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -34,7 +53,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1259,9 +1278,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4677,7 +4694,8 @@ info@erpyas.com
 </tbody>
 </table>
 <p><strong>För bästa resultat:</strong> - Använd bra ljus och fotografera fakturan platt med alla fyra hörnen synliga. - Se till att leverantörens namn, fakturanumret, datumet och summan är läsbara. - Original-PDF:er från leverantörerna ger allra bäst precision.</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">Vilka streckkodsformat och mobilkameror stöds?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS läser alla 13 vanliga 1D- och 2D-streckkodsformat för direkt artikelmatchning i ERPNext:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Streckkodstyp</th><th scope="col">Vanlig användning</th><th scope="col">Stöds</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>Brittiska och europeiska mataffärer</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Små detaljhandelsprodukter</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>Amerikanska detaljhandelsprodukter</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Små amerikanska produkter</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Lager, logistik och långa produktkoder</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Tillverkning och bildelar</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Industriellt lager</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Kartonger och partihandelsförpackningar</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Bibliotek och laboratorier</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Betalningar, produkter och webbadresser</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Läkemedel och elektronik</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Identitets- och transportdokument</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Tåg- och flygbiljetter</td><td>✅</td></tr></tbody></table></div><p><strong>Rekommenderad mobilkamera:</strong> För skarp fakturafotografering och snabb streckkodsskanning rekommenderar vi en smartphone med en bra autofokuskamera – telefoner från omkring <strong>$400+</strong> ger vanligtvis skarpa och pålitliga skanningar även på finstilt text och små produktetiketter.</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">Vilka streckkodsformat och mobilkameror stöds?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS läser alla 13 vanliga 1D- och 2D-streckkodsformat för direkt artikelmatchning i ERPNext:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Streckkodstyp</th><th scope="col">Vanlig användning</th><th scope="col">Stöds</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>Brittiska och europeiska mataffärer</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Små detaljhandelsprodukter</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>Amerikanska detaljhandelsprodukter</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Små amerikanska produkter</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Lager, logistik och långa produktkoder</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Tillverkning och bildelar</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Industriellt lager</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Kartonger och partihandelsförpackningar</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Bibliotek och laboratorier</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Betalningar, produkter och webbadresser</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Läkemedel och elektronik</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Identitets- och transportdokument</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Tåg- och flygbiljetter</td><td>✅</td></tr></tbody></table></div><p><strong>Rekommenderad mobilkamera:</strong> För skarp fakturafotografering och snabb streckkodsskanning rekommenderar vi en smartphone med en bra autofokuskamera – telefoner från omkring <strong>$400+</strong> ger vanligtvis skarpa och pålitliga skanningar även på finstilt text och små produktetiketter.</p></div></details>
+<details class="faq-item"><summary><span>Vilka fakturastorlekar, antal leverantörer och rabattyper fungerar bäst?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>Leverantörslistor och batcher:</strong> Ladda upp upp till 50 leverantörsfakturor i en batch. ERPYAS matchar automatiskt mot upp till 10 000 aktiva ERPNext-leverantörer (sorterade efter senast använda). Hanterar ni fler än 10 000 leverantörer eller koncernvolym? Mejla <a href="mailto:info@erpyas.com">info@erpyas.com</a> för en Enterprise-lösning.</li><li><strong>Fakturalängd och radtäthet:</strong> Optimerad för vanliga SMB-fakturor och kvitton (1 till 3 sidor, normalt upp till 15–20 rader per sida) på över 20 språk och skriftsystem — inklusive PDF:er, mobilfoton och termokvitton.</li><li><strong>Rabatter och valutor:</strong> ERPYAS skapar alltid enbart utkast av Purchase Invoice (bokför aldrig automatiskt) och hanterar automatiskt vanliga B2B-rabatter före moms samt globala valutor med 2 decimaler. För sällsynta detaljhandelskuponger efter moms ändrar du bara Apply Additional Discount On → Grand Total i ERPNext innan du klickar på Submit.</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>Hur snabbt går det?</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5302,8 +5320,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="Cookiemeddelande" hidden>
 <p>Vi handplockar bara de coolaste analyskakorna för att förbättra din upplevelse. <a href="#compliance">Cookiepolicy</a></p>
 <div class="cookie-btns">
@@ -5322,7 +5339,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });

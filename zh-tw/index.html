@@ -8,8 +8,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +46,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -34,7 +53,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1259,9 +1278,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4677,7 +4694,8 @@ info@erpyas.com
 </tbody>
 </table>
 <p><strong>想要最佳效果：</strong> - 光線充足，把發票平放拍攝，四個角都要拍到。- 確保供應商名稱、發票號、日期和總額清晰可讀。- 供應商提供的原始 PDF 準確度最高。</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">支援哪些條碼格式與手機相機？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 支援讀取全部 13 種常見一維與二維條碼格式，可即時配對 ERPNext 物料：</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">條碼類型</th><th scope="col">常見用途</th><th scope="col">是否支援</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>英國與歐洲超市</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>小型零售商品</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>美國零售商品</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>小型美國商品</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>倉庫、物流與長商品代碼</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>製造業與汽車零組件</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>工業庫存</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>紙箱與批發包裝</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>圖書館與實驗室</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>付款、商品與網址</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>醫藥與電子產品</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>身分證件與運輸文件</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>火車票與機票</td><td>✅</td></tr></tbody></table></div><p><strong>建議手機相機：</strong> 為獲得清晰的發票拍攝效果與更快的條碼掃描速度，建議使用配備優質自動對焦相機的智慧型手機——約 <strong>$400+</strong> 以上的手機通常即使面對細小文字與小型商品標籤也能提供清晰、穩定的掃描結果。</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">支援哪些條碼格式與手機相機？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS 支援讀取全部 13 種常見一維與二維條碼格式，可即時配對 ERPNext 物料：</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">條碼類型</th><th scope="col">常見用途</th><th scope="col">是否支援</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>英國與歐洲超市</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>小型零售商品</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>美國零售商品</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>小型美國商品</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>倉庫、物流與長商品代碼</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>製造業與汽車零組件</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>工業庫存</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>紙箱與批發包裝</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>圖書館與實驗室</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>付款、商品與網址</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>醫藥與電子產品</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>身分證件與運輸文件</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>火車票與機票</td><td>✅</td></tr></tbody></table></div><p><strong>建議手機相機：</strong> 為獲得清晰的發票拍攝效果與更快的條碼掃描速度，建議使用配備優質自動對焦相機的智慧型手機——約 <strong>$400+</strong> 以上的手機通常即使面對細小文字與小型商品標籤也能提供清晰、穩定的掃描結果。</p></div></details>
+<details class="faq-item"><summary><span>哪種發票頁數、供應商數量與折扣類型最適合使用？</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>供應商清單與批次上傳：</strong> 單次批次最多可上傳 50 張供應商發票。ERPYAS 會自動比對最多 10,000 個啟用中的 ERPNext 供應商（依最近使用順序排列）。若您管理超過 10,000 個供應商或多實體企業規模，請寄信至 <a href="mailto:info@erpyas.com">info@erpyas.com</a> 洽詢企業版設定。</li><li><strong>發票長度與明細列密度：</strong> 專為標準中小企業發票與收據最佳化（1 至 3 頁，通常每頁最多約 15–20 列明細），支援 20 種以上語言與文字，包含 PDF、手機照片與感熱紙收據。</li><li><strong>折扣與幣別：</strong> ERPYAS 一律僅建立採購發票草稿（絕不自動提交），自動處理標準 B2B 稅前折扣與全球兩位小數幣別。遇到少見的零售稅後禮券或優惠券時，只需在按下提交前於 ERPNext 將 Apply Additional Discount On 切換為 Grand Total 即可。</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>速度有多快？</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5302,8 +5320,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="Cookie 提示" hidden>
 <p>我們只精挑細選最酷的分析型 Cookie，用來優化您的體驗。<a href="#compliance">Cookie 政策</a></p>
 <div class="cookie-btns">
@@ -5322,7 +5339,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });

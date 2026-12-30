@@ -9,8 +9,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -27,7 +47,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -35,7 +54,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1260,9 +1279,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4853,7 +4870,8 @@ info@erpyas.com
 - Use good light, and photograph the invoice flat with all four corners visible.
 - Make sure the supplier name, invoice number, date and total are readable.
 - Original PDFs from suppliers give the best accuracy of all.</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">Which barcode formats and phone cameras are supported?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS reads all 13 standard 1D and 2D barcode formats for instant ERPNext item matching:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Barcode type</th><th scope="col">Common application</th><th scope="col">Supported</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>UK and European supermarkets</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Small retail products</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>American retail products</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Small American products</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Warehouses, logistics, long product codes</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Manufacturing and automotive parts</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Industrial inventory</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Cartons and wholesale packaging</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Libraries and laboratories</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Payments, products and URLs</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Pharmaceuticals and electronics</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Identification and transport documents</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Railway and airline tickets</td><td>✅</td></tr></tbody></table></div><p><strong>Recommended phone camera:</strong> For crisp invoice capture and fast barcode scanning, we recommend a smartphone with a good-quality autofocus camera — phones from around <strong>$400+</strong> typically deliver sharp, reliable scans even on fine print and small product labels.</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">Which barcode formats and phone cameras are supported?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS reads all 13 standard 1D and 2D barcode formats for instant ERPNext item matching:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Barcode type</th><th scope="col">Common application</th><th scope="col">Supported</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>UK and European supermarkets</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Small retail products</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>American retail products</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Small American products</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Warehouses, logistics, long product codes</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Manufacturing and automotive parts</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Industrial inventory</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Cartons and wholesale packaging</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Libraries and laboratories</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Payments, products and URLs</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Pharmaceuticals and electronics</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Identification and transport documents</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Railway and airline tickets</td><td>✅</td></tr></tbody></table></div><p><strong>Recommended phone camera:</strong> For crisp invoice capture and fast barcode scanning, we recommend a smartphone with a good-quality autofocus camera — phones from around <strong>$400+</strong> typically deliver sharp, reliable scans even on fine print and small product labels.</p></div></details>
+<details class="faq-item"><summary><span>What invoice sizes, supplier counts, and discount types work best?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>Supplier lists &amp; batches:</strong> Upload up to 50 supplier invoices in one batch. ERPYAS automatically matches against up to 10,000 active ERPNext suppliers (sorted by most recently used). Managing more than 10,000 suppliers or multi-entity enterprise volume? Email <a href="mailto:info@erpyas.com">info@erpyas.com</a> for an Enterprise setup.</li><li><strong>Invoice length &amp; line density:</strong> Optimized for standard SME bills and receipts (1 to 3 pages, typically up to 15–20 line items per page) in 20+ languages and scripts — including PDFs, smartphone photos, and thermal receipts.</li><li><strong>Discounts &amp; currencies:</strong> ERPYAS always creates Purchase Invoice Drafts (never auto-submits), automatically handling standard B2B pre-VAT discounts and global 2-decimal currencies. For rare retail post-VAT vouchers or coupons, simply switch Apply Additional Discount On → Grand Total inside ERPNext before clicking Submit.</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>How Fast Is It?</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5516,8 +5534,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="Cookie notice" hidden>
 <p>We hand pick only the coolest analytical cookies to optimise your experience. <a href="#compliance">Cookie Policy</a></p>
 <div class="cookie-btns">
@@ -5536,7 +5553,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });

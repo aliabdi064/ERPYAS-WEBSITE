@@ -8,8 +8,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +46,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -34,7 +53,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1259,9 +1278,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4677,7 +4694,8 @@ info@erpyas.com
 </tbody>
 </table>
 <p><strong>เพื่อผลลัพธ์ที่ดีที่สุด:</strong> - ใช้แสงที่ดี และถ่ายใบแจ้งหนี้ให้ราบ เห็นครบทั้งสี่มุม - ตรวจดูให้ชื่อผู้ขาย เลขที่ใบแจ้งหนี้ วันที่ และยอดรวมอ่านได้ชัด - PDF ต้นฉบับจากผู้ขายให้ความแม่นยำสูงที่สุด</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">รองรับรูปแบบบาร์โค้ดและกล้องโทรศัพท์แบบใดบ้าง?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS อ่านบาร์โค้ดมาตรฐาน 1D และ 2D ครบทั้ง 13 รูปแบบเพื่อจับคู่รายการสินค้า ERPNext ได้ทันที:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">ประเภทบาร์โค้ด</th><th scope="col">การใช้งานทั่วไป</th><th scope="col">รองรับ</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>ซูเปอร์มาร์เก็ตในสหราชอาณาจักรและยุโรป</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>สินค้าค้าปลีกขนาดเล็ก</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>สินค้าค้าปลีกในอเมริกา</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>สินค้าขนาดเล็กในอเมริกา</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>คลังสินค้า โลจิสติกส์ และรหัสสินค้าแบบยาว</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>การผลิตและชิ้นส่วนยานยนต์</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>สินค้าคงคลังภาคอุตสาหกรรม</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>กล่องกระดาษและบรรจุภัณฑ์ค้าส่ง</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>ห้องสมุดและห้องปฏิบัติการ</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>การชำระเงิน สินค้า และ URL</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>ยาและอุปกรณ์อิเล็กทรอนิกส์</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>เอกสารยืนยันตัวตนและเอกสารขนส่ง</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>ตั๋วรถไฟและตั๋วเครื่องบิน</td><td>✅</td></tr></tbody></table></div><p><strong>กล้องโทรศัพท์ที่แนะนำ:</strong> เพื่อการถ่ายภาพใบแจ้งหนี้ที่คมชัดและสแกนบาร์โค้ดได้รวดเร็ว เราแนะนำสมาร์ทโฟนที่มีกล้องออโต้โฟกัสคุณภาพดี โดยโทรศัพท์ราคาประมาณ <strong>$400+</strong> ขึ้นไปมักให้ผลสแกนที่คมชัดและแม่นยำแม้กับตัวอักษรขนาดเล็กและฉลากสินค้าขนาดเล็ก</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">รองรับรูปแบบบาร์โค้ดและกล้องโทรศัพท์แบบใดบ้าง?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS อ่านบาร์โค้ดมาตรฐาน 1D และ 2D ครบทั้ง 13 รูปแบบเพื่อจับคู่รายการสินค้า ERPNext ได้ทันที:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">ประเภทบาร์โค้ด</th><th scope="col">การใช้งานทั่วไป</th><th scope="col">รองรับ</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>ซูเปอร์มาร์เก็ตในสหราชอาณาจักรและยุโรป</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>สินค้าค้าปลีกขนาดเล็ก</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>สินค้าค้าปลีกในอเมริกา</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>สินค้าขนาดเล็กในอเมริกา</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>คลังสินค้า โลจิสติกส์ และรหัสสินค้าแบบยาว</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>การผลิตและชิ้นส่วนยานยนต์</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>สินค้าคงคลังภาคอุตสาหกรรม</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>กล่องกระดาษและบรรจุภัณฑ์ค้าส่ง</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>ห้องสมุดและห้องปฏิบัติการ</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>การชำระเงิน สินค้า และ URL</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>ยาและอุปกรณ์อิเล็กทรอนิกส์</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>เอกสารยืนยันตัวตนและเอกสารขนส่ง</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>ตั๋วรถไฟและตั๋วเครื่องบิน</td><td>✅</td></tr></tbody></table></div><p><strong>กล้องโทรศัพท์ที่แนะนำ:</strong> เพื่อการถ่ายภาพใบแจ้งหนี้ที่คมชัดและสแกนบาร์โค้ดได้รวดเร็ว เราแนะนำสมาร์ทโฟนที่มีกล้องออโต้โฟกัสคุณภาพดี โดยโทรศัพท์ราคาประมาณ <strong>$400+</strong> ขึ้นไปมักให้ผลสแกนที่คมชัดและแม่นยำแม้กับตัวอักษรขนาดเล็กและฉลากสินค้าขนาดเล็ก</p></div></details>
+<details class="faq-item"><summary><span>ขนาดใบแจ้งหนี้ จำนวนซัพพลายเออร์ และประเภทส่วนลดแบบใดทำงานได้ดีที่สุด?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>รายชื่อซัพพลายเออร์และการอัปโหลดเป็นชุด:</strong> อัปโหลดใบแจ้งหนี้ได้สูงสุด 50 ฉบับในชุดเดียว ERPYAS จับคู่อัตโนมัติกับซัพพลายเออร์ ERPNext ที่ใช้งานอยู่ได้สูงสุด 10,000 ราย (เรียงตามการใช้งานล่าสุด) หากคุณจัดการซัพพลายเออร์มากกว่า 10,000 รายหรือปริมาณระดับองค์กรหลายบริษัท โปรดอีเมลไปที่ <a href="mailto:info@erpyas.com">info@erpyas.com</a> สำหรับการตั้งค่าระดับ Enterprise</li><li><strong>ความยาวใบแจ้งหนี้และความหนาแน่นของรายการ:</strong> ปรับแต่งมาสำหรับใบแจ้งหนี้และใบเสร็จมาตรฐานของ SME (1 ถึง 3 หน้า โดยทั่วไปสูงสุดประมาณ 15–20 รายการต่อหน้า) ในกว่า 20 ภาษาและอักษร — รวมถึงไฟล์ PDF ภาพถ่ายจากสมาร์ตโฟน และใบเสร็จกระดาษความร้อน</li><li><strong>ส่วนลดและสกุลเงิน:</strong> ERPYAS สร้างเฉพาะฉบับร่าง Purchase Invoice เสมอ (ไม่เคยกดยืนยันอัตโนมัติ) โดยจัดการส่วนลด B2B มาตรฐานก่อน VAT และสกุลเงินทศนิยม 2 ตำแหน่งทั่วโลกโดยอัตโนมัติ สำหรับคูปองหรือบัตรกำนัลค้าปลีกหลัง VAT ที่พบไม่บ่อย เพียงสลับ Apply Additional Discount On → Grand Total ใน ERPNext ก่อนกด Submit</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>เร็วแค่ไหน?</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5302,8 +5320,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="ประกาศเกี่ยวกับคุกกี้" hidden>
 <p>เราคัดเฉพาะคุกกี้วิเคราะห์ที่เจ๋งที่สุด เพื่อให้คุณได้รับประสบการณ์ที่ดีที่สุด <a href="#compliance">นโยบายคุกกี้</a></p>
 <div class="cookie-btns">
@@ -5322,7 +5339,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });

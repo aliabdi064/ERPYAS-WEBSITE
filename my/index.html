@@ -8,8 +8,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +46,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -34,7 +53,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1259,9 +1278,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4677,7 +4694,8 @@ info@erpyas.com
 </tbody>
 </table>
 <p><strong>အကောင်းဆုံး ရလဒ်အတွက်-</strong> - အလင်းကောင်းကောင်း သုံးပါ၊ ငွေတောင်းခံလွှာကို ပြန့်ပြူးစွာ ထောင့်လေးထောင့်လုံး မြင်ရအောင် ရိုက်ပါ။ - ပေးသွင်းသူ အမည်၊ ငွေတောင်းခံလွှာ နံပါတ်၊ ရက်စွဲနှင့် စုစုပေါင်း ရှင်းရှင်း ဖတ်နိုင်ကြောင်း သေချာပါစေ။ - ပေးသွင်းသူ၏ မူရင်း PDF များသည် အတိကျဆုံး ဖြစ်သည်။</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">မည်သည့် ဘားကုဒ်ပုံစံများနှင့် ဖုန်းကင်မရာများကို ပံ့ပိုးပါသလဲ?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS သည် ERPNext ပစ္စည်းများကို ချက်ချင်းတိုက်ဆိုင်ရန် စံ 1D နှင့် 2D ဘားကုဒ်ပုံစံ 13 မျိုးလုံးကို ဖတ်ရှုနိုင်သည်-</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">ဘားကုဒ်အမျိုးအစား</th><th scope="col">အသုံးများသောနေရာ</th><th scope="col">ပံ့ပိုးသည်</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>ယူကေနှင့် ဥရောပ စူပါမားကတ်များ</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>လက်လီပစ္စည်းအသေးများ</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>အမေရိကန် လက်လီပစ္စည်းများ</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>အမေရိကန် ပစ္စည်းအသေးများ</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>ဂိုဒေါင်များ၊ ထောက်ပံ့ပို့ဆောင်ရေးနှင့် ပစ္စည်းကုဒ်အရှည်များ</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>ကုန်ထုတ်လုပ်ရေးနှင့် မော်တော်ယာဉ်အစိတ်အပိုင်းများ</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>စက်မှုလုပ်ငန်းသုံး ကုန်ပစ္စည်းစာရင်း</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>ကတ်ထူပုံးများနှင့် လက်ကားထုပ်ပိုးမှု</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>စာကြည့်တိုက်များနှင့် ဓာတ်ခွဲခန်းများ</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>ငွေပေးချေမှု၊ ထုတ်ကုန်များနှင့် URL များ</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>ဆေးဝါးနှင့် အီလက်ထရွန်းနစ်ပစ္စည်းများ</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>မှတ်ပုံတင်နှင့် သယ်ယူပို့ဆောင်ရေးစာရွက်စာတမ်းများ</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>ရထားနှင့် လေယာဉ်လက်မှတ်များ</td><td>✅</td></tr></tbody></table></div><p><strong>အကြံပြုထားသော ဖုန်းကင်မရာ-</strong> ငွေတောင်းခံလွှာများကို ပြတ်သားစွာရိုက်ယူရန်နှင့် ဘားကုဒ်များကို မြန်ဆန်စွာစကန်ဖတ်ရန် အရည်အသွေးကောင်း အော်တိုဖိုးကပ်စ်ကင်မရာပါသော စမတ်ဖုန်းကို အကြံပြုပါသည် — <strong>$400+</strong> ဝန်းကျင်နှင့်အထက် ဖုန်းများသည် စာလုံးသေးများနှင့် ပစ္စည်းတံဆိပ်ငယ်များတွင်ပင် ပြတ်သားယုံကြည်ရသော စကန်ရလဒ်ကို ပေးလေ့ရှိသည်။</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">မည်သည့် ဘားကုဒ်ပုံစံများနှင့် ဖုန်းကင်မရာများကို ပံ့ပိုးပါသလဲ?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS သည် ERPNext ပစ္စည်းများကို ချက်ချင်းတိုက်ဆိုင်ရန် စံ 1D နှင့် 2D ဘားကုဒ်ပုံစံ 13 မျိုးလုံးကို ဖတ်ရှုနိုင်သည်-</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">ဘားကုဒ်အမျိုးအစား</th><th scope="col">အသုံးများသောနေရာ</th><th scope="col">ပံ့ပိုးသည်</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>ယူကေနှင့် ဥရောပ စူပါမားကတ်များ</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>လက်လီပစ္စည်းအသေးများ</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>အမေရိကန် လက်လီပစ္စည်းများ</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>အမေရိကန် ပစ္စည်းအသေးများ</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>ဂိုဒေါင်များ၊ ထောက်ပံ့ပို့ဆောင်ရေးနှင့် ပစ္စည်းကုဒ်အရှည်များ</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>ကုန်ထုတ်လုပ်ရေးနှင့် မော်တော်ယာဉ်အစိတ်အပိုင်းများ</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>စက်မှုလုပ်ငန်းသုံး ကုန်ပစ္စည်းစာရင်း</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>ကတ်ထူပုံးများနှင့် လက်ကားထုပ်ပိုးမှု</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>စာကြည့်တိုက်များနှင့် ဓာတ်ခွဲခန်းများ</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>ငွေပေးချေမှု၊ ထုတ်ကုန်များနှင့် URL များ</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>ဆေးဝါးနှင့် အီလက်ထရွန်းနစ်ပစ္စည်းများ</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>မှတ်ပုံတင်နှင့် သယ်ယူပို့ဆောင်ရေးစာရွက်စာတမ်းများ</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>ရထားနှင့် လေယာဉ်လက်မှတ်များ</td><td>✅</td></tr></tbody></table></div><p><strong>အကြံပြုထားသော ဖုန်းကင်မရာ-</strong> ငွေတောင်းခံလွှာများကို ပြတ်သားစွာရိုက်ယူရန်နှင့် ဘားကုဒ်များကို မြန်ဆန်စွာစကန်ဖတ်ရန် အရည်အသွေးကောင်း အော်တိုဖိုးကပ်စ်ကင်မရာပါသော စမတ်ဖုန်းကို အကြံပြုပါသည် — <strong>$400+</strong> ဝန်းကျင်နှင့်အထက် ဖုန်းများသည် စာလုံးသေးများနှင့် ပစ္စည်းတံဆိပ်ငယ်များတွင်ပင် ပြတ်သားယုံကြည်ရသော စကန်ရလဒ်ကို ပေးလေ့ရှိသည်။</p></div></details>
+<details class="faq-item"><summary><span>မည်သည့် ဘောက်ချာအရွယ်အစား၊ ပေးသွင်းသူအရေအတွက်နှင့် လျှော့စျေးအမျိုးအစားများက အကောင်းဆုံးအလုပ်လုပ်သနည်း?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>ပေးသွင်းသူစာရင်းများနှင့် အစုလိုက်တင်ခြင်း:</strong> တစ်ကြိမ်လျှင် ပေးသွင်းသူဘောက်ချာ 50 အထိ အစုလိုက်တင်နိုင်ပါသည်။ ERPYAS သည် ERPNext ရှိ အသုံးပြုနေသော ပေးသွင်းသူ 10,000 အထိ (နောက်ဆုံးအသုံးပြုမှုအလိုက် စီထားသည်) နှင့် အလိုအလျောက် တိုက်ဆိုင်ပေးပါသည်။ ပေးသွင်းသူ 10,000 ထက်ပိုမိုစီမံခန့်ခွဲပါက Enterprise ပြင်ဆင်မှုအတွက် <a href="mailto:info@erpyas.com">info@erpyas.com</a> သို့ အီးမေးလ်ပို့ပါ။</li><li><strong>ဘောက်ချာအရှည်နှင့် စာကြောင်းအရေအတွက်:</strong> SME ပုံမှန်ဘောက်ချာများနှင့် ပြေစာများအတွက် အကောင်းဆုံးချိန်ညှိထားသည် (စာမျက်နှာ 1 မှ 3 မျက်နှာ၊ ပုံမှန်အားဖြင့် တစ်မျက်နှာလျှင် ပစ္စည်းစာကြောင်း 15–20 အထိ) — PDF များ၊ ဖုန်းဓာတ်ပုံများနှင့် အပူပေးပြေစာများအပါအဝင် ဘာသာစကား 20 ကျော်ကို ပံ့ပိုးပေးပါသည်။</li><li><strong>လျှော့စျေးများနှင့် ငွေကြေးများ:</strong> ERPYAS သည် Purchase Invoice မူကြမ်းများကိုသာ အမြဲဖန်တီးပေးပြီး (အလိုအလျောက် Submit ဘယ်တော့မှ မလုပ်ပါ)၊ စံ B2B အခွန်မတိုင်မီ လျှော့စျေးများနှင့် ဒသမ 2 နေရာပါ ကမ္ဘာ့ငွေကြေးများကို အလိုအလျောက် တွက်ချက်ပေးပါသည်။ ရှားပါးသော အခွန်ပြီးနောက် လက်လီကူပွန်များအတွက် ERPNext အတွင်း Submit မနှိပ်မီ Apply Additional Discount On → Grand Total သို့ ပြောင်းပေးရုံသာဖြစ်ပါသည်။</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>ဘယ်လောက် မြန်သလဲ</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5302,8 +5320,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="ကွတ်ကီး အသိပေးချက်" hidden>
 <p>သင့်အတွေ့အကြုံ ပိုကောင်းစေရန် အမိုက်ဆုံး ခွဲခြမ်းစိတ်ဖြာမှု ကွတ်ကီးများကိုသာ ရွေးချယ်ထားပါသည်။ <a href="#compliance">ကွတ်ကီး မူဝါဒ</a></p>
 <div class="cookie-btns">
@@ -5322,7 +5339,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });

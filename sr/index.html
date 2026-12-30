@@ -8,8 +8,28 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-529L5D803E"></script>
-<script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-529L5D803E")</script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window._loadErpyasGA = function(){
+  if (window._erpyasGaLoaded) return;
+  window._erpyasGaLoaded = true;
+  window['ga-disable-G-529L5D803E'] = false;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-529L5D803E';
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', 'G-529L5D803E');
+};
+try {
+  if (localStorage.getItem('erpyas_cookie_choice') === 'cool') {
+    window._loadErpyasGA();
+  } else {
+    window['ga-disable-G-529L5D803E'] = true;
+  }
+} catch (e) {}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/erpyas-logo-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/erpyas-logo-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,7 +46,6 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="dns-prefetch" href="https://unpkg.com">
 <link rel="dns-prefetch" href="https://formsubmit.co">
 <link rel="dns-prefetch" href="https://raw.githubusercontent.com">
 <link rel="dns-prefetch" href="https://www.youtube-nocookie.com">
@@ -34,7 +53,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/tailwind.min.css">
 <script>function refreshIcons(){try{window.lucide&&"function"==typeof window.lucide.createIcons&&window.lucide.createIcons()}catch(e){console.warn("Lucide icon render notice:",e)}}</script>
-<script src="https://unpkg.com/lucide@latest" defer="defer" onload="refreshIcons()"></script>
+<script src="/js/lucide.min.js" defer="defer" onload="refreshIcons()"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer="defer"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer="defer"></script>
 <style>
@@ -1259,9 +1278,7 @@ html.hash-nav footer:not(.tutorial-card-foot) {
 .wf-trust-note strong { color: #c4b5fd; }
 @media (prefers-reduced-motion: reduce) { .faq-chevron { transition: none; } }
 
-/* Cookie notice (owner, 4 Dec 2026): a small box shown once; the choice is only remembered in this
-   browser and changes nothing else (Google Analytics and the server are untouched). Dark glass look of
-   the site (no backdrop-filter: iOS Safari), cyan-to-pink accent line, buttons like the header's. */
+/* Cookie consent notice: shown once on first visit; analytics load only after explicit consent. */
 #cookie-pop{position:fixed;z-index:60;bottom:16px;inset-inline-start:16px;width:min(280px,calc(100vw - 32px));
   background:linear-gradient(160deg,#0f172a,#030712);color:#cbd5e1;
   border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;
@@ -4677,7 +4694,8 @@ info@erpyas.com
 </tbody>
 </table>
 <p><strong>За најбоље резултате:</strong> - Користите добро светло и фотографишите фактуру равно, са сва четири угла видљива. - Нека име добављача, број фактуре, датум и укупан износ буду читљиви. - Оригинални PDF-ови добављача дају највећу тачност.</p></div>
-<details class="faq-item"><summary><span id="faq-barcode-heading">Који формати бар-кодова и камере телефона су подржани?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS чита свих 13 стандардних 1D и 2D формата бар-кодова за тренутно повезивање артикала у ERPNext-у:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Тип бар-кода</th><th scope="col">Уобичајена примена</th><th scope="col">Подржано</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>Супермаркети у УК и Европи</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Мали малопродајни производи</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>Амерички малопродајни производи</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Мали амерички производи</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Магацини, логистика, дуги кодови производа</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Производња и ауто-делови</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Индустријске залихе</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Картони и велепродајна амбалажа</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Библиотеке и лабораторије</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Плаћања, производи и URL адресе</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Фармација и електроника</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Идентификациона и транспортна документа</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Железничке и авионске карте</td><td>✅</td></tr></tbody></table></div><p><strong>Препоручена камера телефона:</strong> За оштро снимање фактура и брзо скенирање бар-кодова препоручујемо паметни телефон са квалитетном аутофокус камером — телефони од око <strong>$400+</strong> обично дају оштре и поуздане снимке чак и код ситног текста и малих етикета производа.</p></div></details></div>
+<details class="faq-item"><summary><span id="faq-barcode-heading">Који формати бар-кодова и камере телефона су подржани?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><p>ERPYAS чита свих 13 стандардних 1D и 2D формата бар-кодова за тренутно повезивање артикала у ERPNext-у:</p><div tabindex="0" role="region" aria-labelledby="faq-barcode-heading"><table><thead><tr><th scope="col">Тип бар-кода</th><th scope="col">Уобичајена примена</th><th scope="col">Подржано</th></tr></thead><tbody><tr><td><strong>EAN-13</strong></td><td>Супермаркети у УК и Европи</td><td>✅</td></tr><tr><td><strong>EAN-8</strong></td><td>Мали малопродајни производи</td><td>✅</td></tr><tr><td><strong>UPC-A</strong></td><td>Амерички малопродајни производи</td><td>✅</td></tr><tr><td><strong>UPC-E</strong></td><td>Мали амерички производи</td><td>✅</td></tr><tr><td><strong>Code 128</strong></td><td>Магацини, логистика, дуги кодови производа</td><td>✅</td></tr><tr><td><strong>Code 39</strong></td><td>Производња и ауто-делови</td><td>✅</td></tr><tr><td><strong>Code 93</strong></td><td>Индустријске залихе</td><td>✅</td></tr><tr><td><strong>ITF</strong></td><td>Картони и велепродајна амбалажа</td><td>✅</td></tr><tr><td><strong>Codabar</strong></td><td>Библиотеке и лабораторије</td><td>✅</td></tr><tr><td><strong>QR Code</strong></td><td>Плаћања, производи и URL адресе</td><td>✅</td></tr><tr><td><strong>Data Matrix</strong></td><td>Фармација и електроника</td><td>✅</td></tr><tr><td><strong>PDF417</strong></td><td>Идентификациона и транспортна документа</td><td>✅</td></tr><tr><td><strong>Aztec</strong></td><td>Железничке и авионске карте</td><td>✅</td></tr></tbody></table></div><p><strong>Препоручена камера телефона:</strong> За оштро снимање фактура и брзо скенирање бар-кодова препоручујемо паметни телефон са квалитетном аутофокус камером — телефони од око <strong>$400+</strong> обично дају оштре и поуздане снимке чак и код ситног текста и малих етикета производа.</p></div></details>
+<details class="faq-item"><summary><span>Које величине фактура, број добављача и врсте попуста најбоље функционишу?</span><i data-lucide="chevron-down" class="faq-chevron"></i></summary><div class="faq-answer"><ul><li><strong>Листе добављача и групно слање:</strong> Отпремите до 50 улазних фактура у једној групи. ERPYAS аутоматски упарује до 10.000 активних ERPNext добављача (поређаних по последњој употреби). Водите више од 10.000 добављача или већи корпоративни обим? Пишите на <a href="mailto:info@erpyas.com">info@erpyas.com</a> за Enterprise подешавање.</li><li><strong>Дужина фактуре и број ставки:</strong> Оптимизовано за стандардне рачуне малих и средњих предузећа (1 до 3 стране, обично до 15–20 ставки по страни) на више од 20 језика и писама — укључујући PDF, фотографије са телефона и термалне рачуне.</li><li><strong>Попусти и валуте:</strong> ERPYAS увек креира искључиво нацрте Purchase Invoice (никада не књижи аутоматски) и аутоматски обрађује стандардне B2B попусте пре ПДВ-а и глобалне валуте са 2 децимале. За ретке малопродајне ваучере после ПДВ-а, само промените Apply Additional Discount On → Grand Total у ERPNext-у пре клика на Submit.</li></ul></div></details></div>
 <div class="faq-group"><h3 class="faq-group-title"><i data-lucide="timer"></i>Колико је брзо?</h3><div class="faq-intro"><table>
 <thead>
 <tr>
@@ -5302,8 +5320,7 @@ document.addEventListener("DOMContentLoaded", () => {
   openFromHash();
 })();
 </script>
-<!-- Cookie notice (owner, 4 Dec 2026): shown once, on the first visit. Either answer only closes it for
-     good in this browser; nothing else changes (no Google Analytics change, nothing sent to the server). -->
+<!-- Cookie consent notice: analytics stay disabled until the visitor explicitly accepts. -->
 <div id="cookie-pop" role="dialog" aria-live="polite" aria-label="Обавештење о колачићима" hidden>
 <p>Пажљиво бирамо само најбоље аналитичке колачиће да бисмо побољшали ваше искуство. <a href="#compliance">Политика колачића</a></p>
 <div class="cookie-btns">
@@ -5322,7 +5339,13 @@ document.addEventListener("DOMContentLoaded", () => {
   box.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button[data-choice]");
     if (!b) return;
-    try { localStorage.setItem(KEY, b.getAttribute("data-choice")); } catch (err) {}
+    var choice = b.getAttribute("data-choice");
+    try { localStorage.setItem(KEY, choice); } catch (err) {}
+    if (choice === "cool" && typeof window._loadErpyasGA === "function") {
+      window._loadErpyasGA();
+    } else {
+      window["ga-disable-G-529L5D803E"] = true;
+    }
     box.classList.remove("show");
     setTimeout(function () { box.hidden = true; }, 300);
   });
