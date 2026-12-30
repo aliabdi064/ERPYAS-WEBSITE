@@ -306,7 +306,11 @@
     }).catch(function (err) {
       var c = (err && err.code) || "";
       if (c === "auth/popup-blocked" || c === "auth/operation-not-supported-in-this-environment") {
-        auth.signInWithRedirect(provider);
+        try { sessionStorage.setItem("erpyas_buy_redirect", "1"); } catch (e) {}
+        auth.signInWithRedirect(provider).catch(function (re) {
+          try { sessionStorage.removeItem("erpyas_buy_redirect"); } catch (e) {}
+          showMsg((re && re.message) || "Your browser blocked Google Sign-In. Please allow popups for www.erpyas.com and try again.", true);
+        });
         return;
       }
       if (c !== "auth/popup-closed-by-user" && c !== "auth/cancelled-popup-request") {
@@ -317,17 +321,46 @@
   function boot(n) {
     if (window.firebase && window.firebase.auth) {
       if (!window.firebase.apps.length) window.firebase.initializeApp(FIREBASE_CONFIG);
-      auth = window.firebase.auth();
-      auth.setPersistence(window.firebase.auth.Auth.Persistence.SESSION).catch(function () {});
-      btn.disabled = false;
-      auth.getRedirectResult().then(function (r) {
-        var agreed = "";
-        try { agreed = sessionStorage.getItem("erpyas_buy_consent") || ""; } catch (err) {}
-        if (r && r.user && agreed === TERMS_VERSION) {
-          consentBox.checked = true;
-          return goStripe(r.user);
-        }
-      }).catch(function () {});
+      var fbAuth = window.firebase.auth();
+      // Await persistence BEFORE enabling the submit button or reading redirect results so
+      // setPersistence never races with signInWithPopup / getRedirectResult.
+      fbAuth.setPersistence(window.firebase.auth.Auth.Persistence.SESSION)
+        .catch(function () {
+          return fbAuth.setPersistence(window.firebase.auth.Auth.Persistence.LOCAL).catch(function () {});
+        })
+        .then(function () {
+          auth = fbAuth;
+          btn.disabled = false;
+          return auth.getRedirectResult();
+        })
+        .then(function (r) {
+          var agreed = "";
+          var wasRedirected = "";
+          try {
+            agreed = sessionStorage.getItem("erpyas_buy_consent") || "";
+            wasRedirected = sessionStorage.getItem("erpyas_buy_redirect") || "";
+          } catch (err) {}
+          var signedUser = (r && r.user) || auth.currentUser;
+          if (signedUser && agreed === TERMS_VERSION && wasRedirected === "1") {
+            try { sessionStorage.removeItem("erpyas_buy_redirect"); } catch (err) {}
+            consentBox.checked = true;
+            return goStripe(signedUser);
+          }
+          if (!signedUser && wasRedirected === "1") {
+            try { sessionStorage.removeItem("erpyas_buy_redirect"); } catch (err) {}
+            showMsg("Google Sign-In did not complete after redirect (your browser may have blocked cross-site sign-in cookies). Please allow popups for www.erpyas.com and click Continue with Google again.", true);
+          }
+        })
+        .catch(function (err) {
+          var wasRedirected = "";
+          try {
+            wasRedirected = sessionStorage.getItem("erpyas_buy_redirect") || "";
+            sessionStorage.removeItem("erpyas_buy_redirect");
+          } catch (e) {}
+          if (wasRedirected === "1" || (err && err.code)) {
+            showMsg((err && err.message) || "Google Sign-In could not complete. Please allow popups for www.erpyas.com and try again.", true);
+          }
+        });
       return;
     }
     if (n < 50) {
